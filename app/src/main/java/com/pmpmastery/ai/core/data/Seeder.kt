@@ -27,10 +27,6 @@ class Seeder(private val c: Context, private val db: PmpDatabase, private val qu
             val f = read("questions.json").obj(); val have = db.questions().all().associate { it.q.id to it.q }
             val qs = f["questions"].arr().map { Codec.fromMap(it.obj()) }.filter { q -> have[q.id].let { it == null || (it.revision == 1 && it.status == Status.AI_REVIEWED && it.hash != Validator.hash(q)) } }
             if (qs.isNotEmpty()) questions.save(f.s("name"), qs, f["cases"].arr().map { val x = it.obj(); CaseRow(x.s("id"), x.s("title"), x.s("text")) }, builtIn = true)
-            val h = read("history.json").obj(); val topics = h["provenance"].arr().map { it.obj() }
-            val old = h["questions"].arr().map { Codec.fromMap(it.obj()) }.filter { q -> have[q.id].let { it == null || (it.revision == 1 && it.status == Status.AI_REVIEWED && it.hash != Validator.hash(q)) } }
-            if (old.isNotEmpty()) questions.save("Period practice", old, builtIn = true)
-            db.history().provenance(topics.map { Provenance(it.s("questionId"), it.s("era"), null, "Original, written in the style of the period", it.s("topic"), "", it.s("context"), it.s("today"), it.s("relevance"), it.s("modern")) })
         }
         settings.set("content", v)
     }

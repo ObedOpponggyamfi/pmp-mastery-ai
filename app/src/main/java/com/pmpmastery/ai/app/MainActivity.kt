@@ -24,7 +24,6 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.pmpmastery.ai.R
 import com.pmpmastery.ai.feature_concepts.*
-import com.pmpmastery.ai.feature_history.*
 import com.pmpmastery.ai.feature_labs.*
 import com.pmpmastery.ai.feature_toolkit.*
 import com.pmpmastery.ai.content_engine.*
@@ -53,7 +52,7 @@ private fun main(f: () -> Unit) { if (android.os.Looper.myLooper() == android.os
 private data class Tab(val route: String, val name: String, val icon: Int)
 private val TABS = listOf(Tab("home", "Home", R.drawable.i_house), Tab("learn", "Learn", R.drawable.i_book_open), Tab("practice", "Practice", R.drawable.i_square_pen), Tab("exam", "Mock exam", R.drawable.i_timer), Tab("tutor", "Tutor", R.drawable.i_message_circle))
 private val MENU = listOf(Tab("home", "Dashboard", R.drawable.i_house), Tab("learn", "Learn", R.drawable.i_book_open), Tab("practice", "Practice", R.drawable.i_square_pen), Tab("exam", "Mock exam", R.drawable.i_timer), Tab("tutor", "AI tutor", R.drawable.i_message_circle), Tab("analytics", "Analytics", R.drawable.i_chart_column), Tab("library", "Library", R.drawable.i_library))
-private val MORE = listOf(Tab("planner", "Study plan", R.drawable.i_calendar_days), Tab("mistakes", "Mistake centre", R.drawable.i_rotate_ccw), Tab("cards", "Flashcards", R.drawable.i_layers), Tab("formulas", "Formula lab", R.drawable.i_calculator), Tab("scenarios", "Scenarios", R.drawable.i_compass), Tab("content", "Question bank manager", R.drawable.i_database), Tab("history", "Question archive", R.drawable.i_file_text), Tab("concepts", "Concept map", R.drawable.i_compass), Tab("labs", "Labs and trainers", R.drawable.i_play), Tab("toolkit", "Project toolkit", R.drawable.i_notebook_pen), Tab("settings", "Settings", R.drawable.i_settings))
+private val MORE = listOf(Tab("planner", "Study plan", R.drawable.i_calendar_days), Tab("mistakes", "Mistake centre", R.drawable.i_rotate_ccw), Tab("cards", "Flashcards", R.drawable.i_layers), Tab("formulas", "Formula lab", R.drawable.i_calculator), Tab("scenarios", "Scenarios", R.drawable.i_compass), Tab("content", "Question bank manager", R.drawable.i_database), Tab("concepts", "Concept map", R.drawable.i_compass), Tab("labs", "Labs and trainers", R.drawable.i_play), Tab("toolkit", "Project toolkit", R.drawable.i_notebook_pen), Tab("settings", "Settings", R.drawable.i_settings))
 
 @Composable fun Root(app: AppContainer) { val prefs by app.settings.flow.state(Prefs()); val ready by app.ready.state(null)
     PmpTheme(prefs.theme, prefs.text) { val dark = ink.dark; val view = androidx.compose.ui.platform.LocalView.current; SideEffect { (view.context as? android.app.Activity)?.window?.let { androidx.core.view.WindowCompat.getInsetsController(it, view).apply { isAppearanceLightStatusBars = !dark; isAppearanceLightNavigationBars = !dark } } }
@@ -82,7 +81,6 @@ private val MORE = listOf(Tab("planner", "Study plan", R.drawable.i_calendar_day
                 composable("bookmarks") { BookmarksScreen() }; composable("mynotes") { MyNotesScreen() }; composable("links") { LinksScreen() }; composable("outline") { OutlineScreen(false) }
                 composable("content") { ContentScreen() }; composable("content/import") { ImportScreen() }; composable("content/list?status={s}", listOf(navArgument("s") { nullable = true; defaultValue = null })) { BankListScreen(it.arguments?.getString("s")) }; composable("content/edit/{id}") { EditScreen(it.arguments!!.getString("id")!!) }; composable("content/quality") { QualityScreen() }; composable("content/generate") { GenerateScreen() }; composable("content/outline") { OutlineScreen(true) }
                 composable("settings") { SettingsScreen() };
-                composable("history") { HistoryScreen() }; composable("history/list?era={e}", listOf(navArgument("e") { defaultValue = "" })) { HistoryListScreen(it.arguments?.getString("e").orEmpty()) }; composable("history/q/{id}") { HistoryItemScreen(it.arguments!!.getString("id")!!) }
                 composable("concepts") { ConceptMapScreen() }; composable("concept/{id}") { ConceptScreen(it.arguments!!.getString("id")!!) }
                 composable("labs") { LabsScreen() }; composable("labs/{id}") { LabScreen(it.arguments!!.getString("id")!!) }
                 composable("toolkit") { ToolkitScreen() }; composable("toolkit/{kind}/{id}", listOf(navArgument("id") { type = NavType.LongType })) { ToolkitDocScreen(it.arguments!!.getString("kind")!!, it.arguments!!.getLong("id")) }

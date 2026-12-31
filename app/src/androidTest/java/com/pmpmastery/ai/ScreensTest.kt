@@ -75,9 +75,7 @@ class ScreensTest {
     @Test fun i_settingsAndDarkMode() {
         menu("settings"); text("Offline and AI status"); Shots.take("41-settings"); click("Offline and AI status"); text("This app has no internet access"); Shots.take("42-ai-status"); back(); click("Dark"); r.waitForIdle(); back(); Shots.take("43-home-dark"); r.onNodeWithTag("tab-practice").performClick(); text("Quick 10"); Shots.take("44-practice-dark"); runBlocking { app.settings.set("theme", "SYSTEM") } }
 
-    @Test fun j_archiveAndConceptMap() {
-        menu("history"); text("2010–2015"); text("does not release past exam papers"); Shots.take("45-archive"); tag("search-archive"); text("Year-by-year practice"); click("2010–2015"); text("12 questions"); Shots.take("46-archive-list")
-        r.onNodeWithTag("list").performScrollToNode(hasText("2010–2015 ·", true)); r.onAllNodes(hasText("2010–2015 ·", true) and hasClickAction()).onFirst().performClick(); to("reveal"); tag("reveal"); see("Then and now"); Shots.take("47-archive-item"); back(); tag("practise"); text("Question 1 of 12"); back(); back()
+    @Test fun j_conceptMap() {
         menu("concepts"); text("A line means"); Shots.take("48-concept-map"); tag("concept-" + com.pmpmastery.ai.feature_concepts.conceptMap(r.activity).nodes.first().id); text("Practise related questions"); Shots.take("49-concept"); tag("practise"); text("Question 1 of"); back(); back() }
 
     @Test fun k_labsAndTrainers() {

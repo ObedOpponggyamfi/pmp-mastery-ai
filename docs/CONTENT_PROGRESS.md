@@ -4,8 +4,6 @@
 
 All 248 are original, written by AI and passed through the app's automatic checks. **None has been reviewed or approved by a PMP expert**, so all carry the status "AI reviewed".
 
-Separately, the question archive has **34 original era-style questions** (2010–15: 12, 2016–20: 12, 2021–25: 10). They are not past exam questions, are not expert-reviewed and are not counted in the 248.
-
 ## Against the plan
 
 | Bank | Planned | Written | Still needed |
@@ -28,7 +26,7 @@ A full mock exam uses 180 questions, so a second full mock repeats many of the f
 The formats other than single answer are thin and should grow first. The predictive share (47%) is above the exam's 40%.
 
 ## Adding the next batch
-1. Write `content/questions_batchNN.txt` in the same layout as the existing files (about 100 to 200 questions). IDs follow file order, so add at the end and never reorder. Period questions live in `content/history_questions.txt`; the concept map and labs in `content/concepts.txt` and `content/labs.txt`.
+1. Write `content/questions_batchNN.txt` in the same layout as the existing files (about 100 to 200 questions). IDs follow file order, so add at the end and never reorder. The concept map and labs live in `content/concepts.txt` and `content/labs.txt`.
 2. Run `python3 content/build.py`, then `tools/engine.sh`. The tests reject validation errors, near-duplicates, and answers that can be guessed from their length.
 3. Commit. CI builds an APK with the new questions; installing it over the old one keeps the learner's history.
 4. A person with PMP knowledge reads each question and approves it in Question bank manager.

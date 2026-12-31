@@ -72,31 +72,8 @@ for f in ['questions_people.txt', 'questions_process.txt', 'questions_business.t
         elif a == '!': q['concept'] = b.strip()
         else: assert not q['_o'], (f, ln, l); q['stem'] = (q['stem'] + '\n' + l).strip()
     finish(q)
-cur_qs, qs, num = qs, [], {}
-# Period practice: same layout as other questions, plus c, t, r and m lines. Kept in its own file and tables.
-q = None; prov = []
-for ln, l in enumerate(read('history_questions.txt'), 1):
-    if not l.strip() or l.startswith('# Original') or l.startswith('# Lines'): continue
-    m = re.match(r'# ([PRB]\d+) ([PAH]) ([BIVE]) (\w+) ([KANSCD]) (\d) era=(E\d{4}) topic=(\w+)$', l)
-    if m:
-        finish(q); e = m[7]; num[e] = num.get(e, 0) + 1
-        q = dict(id=f'PMH-{e[1:]}-{num[e]:03d}', task=m[1], secondary=[], approach=AP[m[2]], difficulty=DI[m[3]], format='SINGLE', category=CA[m[5]], environment=m[4].upper(), stem='', objective=int(m[6]), blueprint='2026', status='AI_REVIEWED', revision=1, _o=[], _e=None)
-        prov.append(dict(questionId=q['id'], era=e, topic=m[8], context='', today='', relevance='', modern='')); continue
-    a, b = l[0], l[2:]
-    if a in '+-' and l[1] == ' ': t, y = b.split(' :: '); q['_o'].append(dict(text=t.strip(), correct=a == '+', why=y.strip()))
-    elif a in 'ctrm' and l[1] == ' ' and q['_o']: prov[-1][dict(c='context', t='today', r='relevance', m='modern')[a]] = b.strip()
-    elif a == '=': q['explanation'] = b.strip()
-    elif a == '~': q['example'] = b.strip()
-    elif a == '!': q['concept'] = b.strip()
-    else: assert not q['_o'], (ln, l); q['stem'] = (q['stem'] + '\n' + l).strip()
-finish(q)
-for q in qs:
-    q['source'] = 'Original practice question written for this app in the style of its period. It is not a past PMI question.'
-assert all(all(p.values()) for p in prov) and len(prov) == len(qs)
-old_qs, qs = qs, cur_qs
 for q in qs: q['source'] = f"Original question for this app. Reference: 2026 PMP Examination Content Outline, {DN[q['task'][0]]}, Task {q['task'][1:]}."
-ver = hashlib.md5(json.dumps([lessons, notes, cards, qs, cases, old_qs, prov, read('labs.txt'), read('concepts.txt')], sort_keys=True).encode()).hexdigest()[:10]
-dump('history.json', dict(questions=old_qs, provenance=prov))
+ver = hashlib.md5(json.dumps([lessons, notes, cards, qs, cases, read('labs.txt'), read('concepts.txt')], sort_keys=True).encode()).hexdigest()[:10]
 dump('questions.json', dict(version=ver, name='Built-in questions, batch 1', questions=qs, cases=cases)); dump('version.json', dict(version=ver))
 # Concept map and practice labs
 nodes, links = [], []
@@ -125,4 +102,4 @@ assert all(len(s['choices']) == 3 and sorted(c['score'] for c in s['choices']) =
 assert all(len(x['options']) == 4 and sum(o['correct'] for o in x['options']) == 1 for x in trainer)
 dump('labs.json', dict(nodes=nodes, links=links, labs=labs, trainer=trainer))
 print(f'{len(nodes)} concepts, {len(links)} links, {len(labs)} labs, {len(trainer)} trainer items')
-print(f'{len(lessons)} lessons, {len(notes)} notes, {len(cards)} flashcards, {len(qs)} questions, {len(cases)} cases, {len(old_qs)} period questions, version {ver}')
+print(f'{len(lessons)} lessons, {len(notes)} notes, {len(cards)} flashcards, {len(qs)} questions, {len(cases)} cases, version {ver}')

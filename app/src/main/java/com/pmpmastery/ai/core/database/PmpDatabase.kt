@@ -58,14 +58,14 @@ data class ExamReviewRow(val position: Int, val questionId: String, val response
     @Transaction @Query("SELECT * FROM question WHERE batchId = :b") suspend fun inBatch(b: Long): List<QuestionFull>
     @Query("SELECT id, task, stem, status, difficulty, format FROM question WHERE (:text = '' OR stem LIKE '%' || :text || '%' OR id LIKE :text || '%' OR concept LIKE '%' || :text || '%') AND (:status IS NULL OR status = :status) AND (:domain IS NULL OR domain = :domain) ORDER BY id LIMIT :limit OFFSET :offset") suspend fun search(text: String, status: Status?, domain: String?, limit: Int, offset: Int): List<BankItem>
     @Query("SELECT COUNT(*) FROM question WHERE status != 'RETIRED'") fun watchCount(): Flow<Int>
-    @Query("SELECT COUNT(*) FROM question WHERE id NOT LIKE 'PMH-%'") suspend fun count(): Int
-    @Query("SELECT status AS `key`, COUNT(*) AS n FROM question WHERE id NOT LIKE 'PMH-%' GROUP BY status") suspend fun byStatus(): List<CountRow>
-    @Query("SELECT CASE WHEN crossDomain THEN 'X' ELSE domain END AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' AND id NOT LIKE 'PMH-%' GROUP BY 1") suspend fun byAllocation(): List<CountRow>
+    @Query("SELECT COUNT(*) FROM question") suspend fun count(): Int
+    @Query("SELECT status AS `key`, COUNT(*) AS n FROM question GROUP BY status") suspend fun byStatus(): List<CountRow>
+    @Query("SELECT CASE WHEN crossDomain THEN 'X' ELSE domain END AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' GROUP BY 1") suspend fun byAllocation(): List<CountRow>
     @Query("SELECT domain AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' GROUP BY domain") suspend fun byDomain(): List<CountRow>
-    @Query("SELECT difficulty AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' AND id NOT LIKE 'PMH-%' GROUP BY difficulty") suspend fun byDifficulty(): List<CountRow>
-    @Query("SELECT approach AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' AND id NOT LIKE 'PMH-%' GROUP BY approach") suspend fun byApproach(): List<CountRow>
-    @Query("SELECT format AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' AND id NOT LIKE 'PMH-%' GROUP BY format") suspend fun byFormat(): List<CountRow>
-    @Query("SELECT task AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' AND id NOT LIKE 'PMH-%' GROUP BY task") suspend fun byTask(): List<CountRow>
+    @Query("SELECT difficulty AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' GROUP BY difficulty") suspend fun byDifficulty(): List<CountRow>
+    @Query("SELECT approach AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' GROUP BY approach") suspend fun byApproach(): List<CountRow>
+    @Query("SELECT format AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' GROUP BY format") suspend fun byFormat(): List<CountRow>
+    @Query("SELECT task AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' GROUP BY task") suspend fun byTask(): List<CountRow>
     @Upsert suspend fun rows(x: List<QuestionRow>); @Insert(onConflict = REPLACE) suspend fun options(x: List<AnswerOption>); @Upsert suspend fun cases(x: List<CaseRow>)
     @Query("DELETE FROM answer_option WHERE questionId IN (:ids)") suspend fun dropOptions(ids: List<String>)
     @Query("SELECT * FROM case_study WHERE id = :id") suspend fun caseStudy(id: String): CaseRow?
@@ -81,7 +81,7 @@ data class ExamReviewRow(val position: Int, val questionId: String, val response
 }
 @Dao interface PracticeDao {
     @Insert suspend fun record(x: PerformanceRecord); @Insert suspend fun records(x: List<PerformanceRecord>)
-    @Query("SELECT p.questionId, q.task, q.approach, q.difficulty, p.correct, p.at, p.ms, p.confident, p.changes, q.category FROM performance_record p JOIN question q ON q.id = p.questionId WHERE p.questionId NOT IN (SELECT questionId FROM question_provenance WHERE era != 'E2026') ORDER BY p.at") suspend fun attempts(): List<AttemptRow>
+    @Query("SELECT p.questionId, q.task, q.approach, q.difficulty, p.correct, p.at, p.ms, p.confident, p.changes, q.category FROM performance_record p JOIN question q ON q.id = p.questionId ORDER BY p.at") suspend fun attempts(): List<AttemptRow>
     @Query("UPDATE performance_record SET mistakeType = :type WHERE id = (SELECT id FROM performance_record WHERE questionId = :q ORDER BY id DESC LIMIT 1)") suspend fun classify(q: String, type: String)
     @Query("SELECT mistakeType AS `key`, COUNT(*) AS n FROM performance_record WHERE correct = 0 AND mistakeType IS NOT NULL GROUP BY mistakeType") suspend fun mistakeTypes(): List<CountRow>
     @Query("SELECT COUNT(*) FROM performance_record") fun watchAttempts(): Flow<Int>
@@ -136,13 +136,6 @@ data class ExamReviewRow(val position: Int, val questionId: String, val response
     @Query("SELECT p.documentId, d.title, p.page, snippet(document_page_fts, '', '', '…', -1, 28) AS snippet FROM document_page_fts JOIN document_page p ON p.id = document_page_fts.rowid JOIN library_document d ON d.id = p.documentId WHERE document_page_fts MATCH :q LIMIT :n") suspend fun search(q: String, n: Int): List<PageHit>
 }
 
-@Dao interface HistoryDao {
-    @Upsert suspend fun provenance(x: List<Provenance>)
-    @Query("SELECT * FROM question_provenance") suspend fun all(): List<Provenance>
-    @Query("SELECT * FROM question_provenance WHERE questionId = :id") suspend fun of(id: String): Provenance?
-    @Query("SELECT p.questionId, p.correct, p.at, p.ms FROM performance_record p JOIN question_provenance v ON v.questionId = p.questionId ORDER BY p.at") suspend fun answers(): List<HistoryAnswer>
-}
-data class HistoryAnswer(val questionId: String, val correct: Boolean, val at: Long, val ms: Long)
 @Dao interface ToolkitDao {
     @Query("SELECT * FROM toolkit_document ORDER BY updatedAt DESC") fun watch(): Flow<List<ToolkitDocument>>
     @Query("SELECT * FROM toolkit_document WHERE id = :id") suspend fun get(id: Long): ToolkitDocument?
@@ -154,11 +147,11 @@ data class HistoryAnswer(val questionId: String, val correct: Boolean, val at: L
     version = PmpDatabase.VERSION, exportSchema = true,
     entities = [UserProfile::class, UserSetting::class, ExamBlueprint::class, ExamDomain::class, ExamTask::class, LearningObjective::class, Lesson::class, LessonSection::class, ReferenceNote::class, CaseRow::class, QuestionBatch::class, QuestionRow::class, AnswerOption::class,
         QuestionVersion::class, QuestionValidation::class, ExamSession::class, ExamQuestion::class, ExamBreak::class, ExamResult::class, PerformanceRecord::class, MistakeRecord::class, Flashcard::class, FlashcardReview::class, Bookmark::class, PersonalNote::class, StudyPlan::class,
-        StudyScheduleItem::class, StudyProgress::class, LearningTime::class, ReadinessAssessment::class, AIConversation::class, AIMessage::class, AIQuestionGeneration::class, LibraryDocument::class, DocumentPage::class, DocumentPageFts::class, Provenance::class, ToolkitDocument::class],
+        StudyScheduleItem::class, StudyProgress::class, LearningTime::class, ReadinessAssessment::class, AIConversation::class, AIMessage::class, AIQuestionGeneration::class, LibraryDocument::class, DocumentPage::class, DocumentPageFts::class, ToolkitDocument::class],
 )
 abstract class PmpDatabase : RoomDatabase() {
     abstract fun outline(): OutlineDao; abstract fun content(): ContentDao; abstract fun questions(): QuestionDao; abstract fun practice(): PracticeDao; abstract fun exams(): ExamDao
-    abstract fun history(): HistoryDao; abstract fun toolkit(): ToolkitDao; abstract fun plans(): PlanDao; abstract fun misc(): MiscDao; abstract fun library(): LibraryDao
+    abstract fun toolkit(): ToolkitDao; abstract fun plans(): PlanDao; abstract fun misc(): MiscDao; abstract fun library(): LibraryDao
     companion object {
         const val VERSION = 2; const val FILE = "pmp-mastery.db"
         /** There is no destructive fallback on purpose: a missing migration must fail in testing and never wipe a learner's history. Add Migration objects here. */
@@ -168,8 +161,6 @@ abstract class PmpDatabase : RoomDatabase() {
                 db.execSQL("ALTER TABLE performance_record ADD COLUMN confident INTEGER")
                 db.execSQL("ALTER TABLE performance_record ADD COLUMN changes INTEGER NOT NULL DEFAULT 0")
                 db.execSQL("ALTER TABLE performance_record ADD COLUMN mistakeType TEXT")
-                db.execSQL("CREATE TABLE IF NOT EXISTS `question_provenance` (`questionId` TEXT NOT NULL, `era` TEXT NOT NULL, `year` INTEGER, `kind` TEXT NOT NULL, `publication` TEXT NOT NULL, `url` TEXT NOT NULL, `context` TEXT NOT NULL, `today` TEXT NOT NULL, `relevance` TEXT NOT NULL, `modern` TEXT NOT NULL, PRIMARY KEY(`questionId`), FOREIGN KEY(`questionId`) REFERENCES `question`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE )")
-                db.execSQL("CREATE INDEX IF NOT EXISTS `index_question_provenance_era` ON `question_provenance` (`era`)")
                 db.execSQL("CREATE TABLE IF NOT EXISTS `toolkit_document` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `kind` TEXT NOT NULL, `title` TEXT NOT NULL, `body` TEXT NOT NULL, `createdAt` INTEGER NOT NULL, `updatedAt` INTEGER NOT NULL)")
                 db.execSQL("CREATE INDEX IF NOT EXISTS `index_toolkit_document_kind` ON `toolkit_document` (`kind`)")
             }
