@@ -78,7 +78,8 @@ private fun short(v: Double) = if (v >= 1000 && v % 1000 == 0.0) "${(v / 1000).t
     Column(modifier, Arrangement.spacedBy(8.dp)) { if (series.size > 1) Key(series.map { it.first to it.third })
         Canvas(Modifier.fillMaxWidth().height(180.dp).clearAndSetSemantics { contentDescription = series.joinToString(". ") { s -> s.first + ": " + s.second.indices.joinToString { "${labels.getOrElse(it) { "" }} ${short(s.second[it])}$unit" } } }) {
             val l = maxOf(tm.measure(short(hi) + unit, st).size.width, tm.measure(short(lo) + unit, st).size.width) + 8.dp.toPx(); val t0 = 8.dp.toPx(); val h = size.height - 20.dp.toPx() - t0; val w = size.width - l - 8.dp.toPx()
-            fun y(v: Double) = t0 + (h * (1 - (v - lo) / (hi - lo))).toFloat(); fun x(i: Int) = l + if (labels.size < 2) w / 2 else w * i / (labels.size - 1)
+            fun y(v: Double) = t0 + (h * (1 - (v - lo) / (hi - lo))).toFloat()
+            fun x(i: Int) = l + if (labels.size < 2) w / 2 else w * i / (labels.size - 1)
             for (k in 0..2) { val v = lo + (hi - lo) * k / 2; drawLine(grid, Offset(l, y(v)), Offset(size.width, y(v)), 1f); val m = tm.measure(short(v) + unit, st); drawText(m, topLeft = Offset(l - m.size.width - 6.dp.toPx(), y(v) - m.size.height / 2)) }
             series.forEach { s -> val guide = s.first.contains("limit", true) || s.first == "Target"; val p = Path(); s.second.forEachIndexed { i, v -> if (i == 0) p.moveTo(x(i), y(v)) else p.lineTo(x(i), y(v)) }
                 drawPath(p, s.third, style = Stroke((if (guide) 1.3f else 2.4f) * density, cap = StrokeCap.Round, join = StrokeJoin.Round, pathEffect = if (guide) PathEffect.dashPathEffect(floatArrayOf(12f, 10f)) else null))

@@ -37,7 +37,8 @@ class Questions(private val db: PmpDatabase, private val settings: Settings) {
     suspend fun dueNow(ids: List<String>) = db.withTransaction { ids.chunked(400).forEach { c -> practice.saveMistakes(practice.mistakes(c).map { it.copy(dueAt = System.currentTimeMillis()) }) } }
 
     // ---- Content management ----
-    suspend fun tracker(): Tracker { val s = dao.byStatus().associate { it.key to it.n }; fun n(vararg k: Status) = k.sumOf { s[it.name] ?: 0 }; val a = dao.byAllocation().associate { it.key to it.n }
+    suspend fun tracker(): Tracker { val s = dao.byStatus().associate { it.key to it.n }; fun n(vararg k: Status) = k.sumOf { s[it.name] ?: 0 }
+        val a = dao.byAllocation().associate { it.key to it.n }
         return Tracker(TARGET, s.values.sum(), n(Status.AI_REVIEWED, Status.EXPERT_REVIEWED, Status.APPROVED, Status.PUBLISHED), n(Status.APPROVED, Status.PUBLISHED), n(Status.RETIRED), PLAN.map { (k, t) -> Triple(DOMAIN_NAMES[k] ?: "Mixed-domain", a[k] ?: 0, t) }, dao.byDifficulty().associate { Difficulty.valueOf(it.key).label to it.n }, dao.byApproach().associate { Approach.valueOf(it.key).label to it.n }, dao.byFormat().associate { Format.valueOf(it.key).label to it.n }, dao.byTask().associate { it.key to it.n }) }
     suspend fun allQuestions() = dao.all().map { it.toEngine() }
     suspend fun save(name: String, qs: List<Question>, cases: List<CaseRow> = emptyList(), rejected: Int = 0, builtIn: Boolean = false): Long = db.withTransaction {
