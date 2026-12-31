@@ -51,7 +51,8 @@ fun DrawScope.diamond(at: Offset, r: Float, c: Color) = drawPath(Path().apply { 
     Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(12.dp)) { Text(label, Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium); Text(right, style = MaterialTheme.typography.labelLarge) }
     Box(Modifier.fillMaxWidth().height(7.dp).clip(RoundedCornerShape(4.dp)).background(ink.line)) { Box(Modifier.fillMaxWidth(value.coerceIn(0.0, 1.0).toFloat()).fillMaxHeight().clip(RoundedCornerShape(4.dp)).background(color)) }
 }
-@Composable fun Key(items: List<Pair<String, Color>>) = Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) { items.forEach { (n, c) -> Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) { Box(Modifier.size(9.dp).clip(RoundedCornerShape(2.dp)).background(c)); Muted(n, style = MaterialTheme.typography.labelMedium) } } }
+@OptIn(ExperimentalLayoutApi::class)
+@Composable fun Key(items: List<Pair<String, Color>>) = FlowRow(horizontalArrangement = Arrangement.spacedBy(14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) { items.forEach { (n, c) -> Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) { Box(Modifier.size(9.dp).clip(RoundedCornerShape(2.dp)).background(c)); Muted(n, style = MaterialTheme.typography.labelMedium) } } }
 
 private fun nice(max: Double): Double { if (max <= 0) return 1.0; val p = Math.pow(10.0, Math.floor(Math.log10(max))); return listOf(1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0, 6.0, 8.0, 10.0).map { it * p }.first { it >= max - 1e-9 } }
 private fun short(v: Double) = if (v >= 1000 && v % 1000 == 0.0) "${(v / 1000).toLong()}k" else com.pmpmastery.engine.Scoring.fmt(Math.round(v * 100) / 100.0)
@@ -77,10 +78,10 @@ private fun short(v: Double) = if (v >= 1000 && v % 1000 == 0.0) "${(v / 1000).t
     val all = series.flatMap { it.second }; val hi = max ?: if (zero) nice(all.maxOrNull() ?: 1.0) else (all.maxOrNull() ?: 1.0) + 1; val lo = if (zero) 0.0 else (all.minOrNull() ?: 0.0) - 1
     Column(modifier, Arrangement.spacedBy(8.dp)) { if (series.size > 1) Key(series.map { it.first to it.third })
         Canvas(Modifier.fillMaxWidth().height(180.dp).clearAndSetSemantics { contentDescription = series.joinToString(". ") { s -> s.first + ": " + s.second.indices.joinToString { "${labels.getOrElse(it) { "" }} ${short(s.second[it])}$unit" } } }) {
-            val l = maxOf(tm.measure(short(hi) + unit, st).size.width, tm.measure(short(lo) + unit, st).size.width) + 8.dp.toPx(); val t0 = 8.dp.toPx(); val h = size.height - 20.dp.toPx() - t0; val w = size.width - l - 8.dp.toPx()
+            val l = maxOf(tm.measure(short(hi) + unit, st).size.width, tm.measure(short(lo) + unit, st).size.width) + 14.dp.toPx(); val t0 = 8.dp.toPx(); val h = size.height - 20.dp.toPx() - t0; val w = size.width - l - 8.dp.toPx()
             fun y(v: Double) = t0 + (h * (1 - (v - lo) / (hi - lo))).toFloat()
             fun x(i: Int) = l + if (labels.size < 2) w / 2 else w * i / (labels.size - 1)
-            for (k in 0..2) { val v = lo + (hi - lo) * k / 2; drawLine(grid, Offset(l, y(v)), Offset(size.width, y(v)), 1f); val m = tm.measure(short(v) + unit, st); drawText(m, topLeft = Offset(l - m.size.width - 6.dp.toPx(), y(v) - m.size.height / 2)) }
+            for (k in 0..2) { val v = lo + (hi - lo) * k / 2; drawLine(grid, Offset(l - 6.dp.toPx(), y(v)), Offset(size.width, y(v)), 1f); val m = tm.measure(short(v) + unit, st); drawText(m, topLeft = Offset(l - m.size.width - 12.dp.toPx(), y(v) - m.size.height / 2)) }
             series.forEach { s -> val guide = s.first.contains("limit", true) || s.first == "Target"; val p = Path(); s.second.forEachIndexed { i, v -> if (i == 0) p.moveTo(x(i), y(v)) else p.lineTo(x(i), y(v)) }
                 drawPath(p, s.third, style = Stroke((if (guide) 1.3f else 2.4f) * density, cap = StrokeCap.Round, join = StrokeJoin.Round, pathEffect = if (guide) PathEffect.dashPathEffect(floatArrayOf(12f, 10f)) else null))
                 if (!guide) s.second.forEachIndexed { i, v -> drawCircle(s.third, 4.dp.toPx(), Offset(x(i), y(v))); drawCircle(dot, 2.dp.toPx(), Offset(x(i), y(v))) } }

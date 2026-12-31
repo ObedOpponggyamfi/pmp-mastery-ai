@@ -44,7 +44,7 @@ object Validator {
     /** Finds pairs that share most of their wording. An index of word pairs keeps this quick for 20,000 questions. Common word pairs are skipped as evidence. */
     fun duplicates(qs: List<Question>, against: List<Question> = emptyList(), threshold: Double = 0.5): List<Dup> {
         val all = against + qs; val g = all.map { grams(it) }; val idx = HashMap<Int, IntArray>(); val n = HashMap<Int, Int>()
-        val out = ArrayList<Dup>(); val cap = maxOf(60, all.size / 100)
+        val out = ArrayList<Dup>(); val cap = 60
         for (i in all.indices) {
             val hits = HashMap<Int, Int>()
             if (i >= against.size) for (x in g[i]) { val c = n[x] ?: 0; if (c in 1..cap) { val l = idx[x]!!; for (j in 0 until c) hits.merge(l[j], 1, Int::plus) } }

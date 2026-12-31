@@ -43,6 +43,9 @@ import kotlinx.coroutines.launch
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) { super.onCreate(savedInstanceState); enableEdgeToEdge(); val app = (application as PmpApp).container; setContent { Root(app) } }
 }
+/** Navigation must happen on the main thread, whichever thread finished the work before it. */
+private val handler = android.os.Handler(android.os.Looper.getMainLooper())
+private fun main(f: () -> Unit) { if (android.os.Looper.myLooper() == android.os.Looper.getMainLooper()) f() else handler.post(f) }
 private data class Tab(val route: String, val name: String, val icon: Int)
 private val TABS = listOf(Tab("home", "Home", R.drawable.i_house), Tab("learn", "Learn", R.drawable.i_book_open), Tab("practice", "Practice", R.drawable.i_square_pen), Tab("exam", "Mock exam", R.drawable.i_timer), Tab("tutor", "Tutor", R.drawable.i_message_circle))
 private val MENU = listOf(Tab("home", "Dashboard", R.drawable.i_house), Tab("learn", "Learn", R.drawable.i_book_open), Tab("practice", "Practice", R.drawable.i_square_pen), Tab("exam", "Mock exam", R.drawable.i_timer), Tab("tutor", "AI tutor", R.drawable.i_message_circle), Tab("analytics", "Analytics", R.drawable.i_chart_column), Tab("library", "Library", R.drawable.i_library))
@@ -56,7 +59,7 @@ private val MORE = listOf(Tab("planner", "Study plan", R.drawable.i_calendar_day
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable private fun Shell(app: AppContainer) { val nc = rememberNavController(); val scope = rememberCoroutineScope(); val drawer = rememberDrawerState(DrawerValue.Closed); val at by nc.currentBackStackEntryAsState(); val route = at?.destination?.route?.substringBefore('?')
     fun top(r: String) { nc.navigate(r) { popUpTo(nc.graph.findStartDestination().id) { saveState = true }; launchSingleTop = true; restoreState = true } }
-    val nav = remember(nc) { Nav({ nc.navigate(it) }, { if (!nc.popBackStack()) top("home") }, { top(it) }, { scope.launch { drawer.open() } }, { r -> nc.navigate(r) { nc.currentBackStackEntry?.destination?.id?.let { id -> popUpTo(id) { inclusive = true } } } }) }
+    val nav = remember(nc) { Nav({ r -> main { nc.navigate(r) } }, { main { if (!nc.popBackStack()) top("home") } }, { r -> main { top(r) } }, { scope.launch { drawer.open() } }, { r -> main { nc.navigate(r) { nc.currentBackStackEntry?.destination?.id?.let { id -> popUpTo(id) { inclusive = true } } } } }) }
     val tab = TABS.any { it.route == route } && (route != "tutor" || at?.arguments?.getString("q").isNullOrBlank()); val wide = androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp >= 840
     CompositionLocalProvider(LocalNav provides nav) { ModalNavigationDrawer({ ModalDrawerSheet(Modifier.widthIn(max = 310.dp), drawerContainerColor = MaterialTheme.colorScheme.background) { Column(Modifier.verticalScroll(rememberScrollState()).padding(horizontal = 12.dp, vertical = 16.dp)) { Text("PMP Mastery AI", Modifier.padding(16.dp, 8.dp), style = MaterialTheme.typography.headlineSmall)
         @Composable fun row(t: Tab) = NavigationDrawerItem({ Text(t.name, style = MaterialTheme.typography.titleSmall) }, route == t.route, { scope.launch { drawer.close() }; if (TABS.any { it.route == t.route }) top(t.route) else nav.go(t.route) }, Modifier.testTag("menu-${t.route}"), { Ico(t.icon) }, shape = MaterialTheme.shapes.small, colors = NavigationDrawerItemDefaults.colors(selectedContainerColor = MaterialTheme.colorScheme.primaryContainer, unselectedContainerColor = MaterialTheme.colorScheme.background))
