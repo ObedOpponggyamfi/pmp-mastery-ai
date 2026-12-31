@@ -6,7 +6,9 @@ import com.pmpmastery.engine.*
 import java.time.DayOfWeek
 import java.time.LocalDate
 
-data class Snapshot(val attempts: List<Attempt> = emptyList(), val mocks: List<Mock> = emptyList(), val readiness: Readiness? = null, val history: List<ReadinessAssessment> = emptyList(), val time: List<LearningTime> = emptyList(), val bank: Int = 0, val seen: Int = 0, val done: Set<String> = emptySet(), val now: Long = 0) {
+data class Snapshot(val attempts: List<Attempt> = emptyList(), val mocks: List<Mock> = emptyList(), val readiness: Readiness? = null, val history: List<ReadinessAssessment> = emptyList(), val time: List<LearningTime> = emptyList(), val bank: Int = 0, val seen: Int = 0, val done: Set<String> = emptySet(), val now: Long = 0,
+    val types: Map<MistakeType, Int> = emptyMap(), val due: Int = 0, val repeated: Int = 0, val skipped: Int = 0) {
+    val next get() = Intelligence.next(attempts, mocks, types, due, repeated, now)
     val accuracy get() = if (attempts.isEmpty()) 0.0 else attempts.count { it.correct }.toDouble() / attempts.size
 }
 class Study(private val db: PmpDatabase, private val questions: Questions, private val exams: Exams) {
@@ -14,7 +16,8 @@ class Study(private val db: PmpDatabase, private val questions: Questions, priva
     fun today() = LocalDate.now().toEpochDay()
 
     suspend fun snapshot(): Snapshot { val now = System.currentTimeMillis(); val a = questions.attempts(); val m = exams.mocks(); val r = Analytics.readiness(a, m, now); if (a.isNotEmpty()) db.practice().readiness(ReadinessAssessment(today(), r.index, r.enough))
-        return Snapshot(a, m, r, db.practice().readiness(), db.practice().timeSince(today() - 27), db.questions().count(), a.map { it.questionId }.toSet().size, db.content().progress().filter { it.completedAt != null }.map { it.task }.toSet(), now) }
+        return Snapshot(a, m, r, db.practice().readiness(), db.practice().timeSince(today() - 27), db.questions().count(), a.map { it.questionId }.toSet().size, db.content().progress().filter { it.completedAt != null }.map { it.task }.toSet(), now,
+            db.practice().mistakeTypes().mapNotNull { r -> enumOf<MistakeType>(r.key)?.let { it to r.n } }.toMap(), db.practice().dueCount(now), db.practice().repeatedCount(), db.practice().skippedCount()) }
 
     suspend fun addTime(kind: String, ms: Long) { if (ms <= 0) return; val d = today(); val p = db.practice(); p.time(LearningTime(d, kind, (p.time(d, kind)?.ms ?: 0) + ms)) }
 

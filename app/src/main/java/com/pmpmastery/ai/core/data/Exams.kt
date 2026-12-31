@@ -33,7 +33,7 @@ class Exams(private val db: PmpDatabase, private val questions: Questions) {
         val s = dao.session(id) ?: return@withTransaction false; if (s.state != "ACTIVE") return@withTransaction false
         val items = dao.questionsOf(id); val qs = questions.get(items.map { it.questionId }).associateBy { it.id }; val now = System.currentTimeMillis()
         val marked = items.map { it.copy(correct = qs[it.questionId]?.let { q -> Scoring.isCorrect(q, it.response) } ?: false) }; dao.updateAll(marked)
-        marked.forEach { i -> qs[i.questionId]?.let { questions.record(it, i.response, i.ms, id, now) } }
+        marked.forEach { i -> qs[i.questionId]?.let { questions.record(it, i.response, i.ms, id, now, changes = i.changes) } }
         dao.update(s.copy(state = "DONE", submittedAt = now, usedMs = used, onBreakSince = null))
         dao.result(ExamResult(id, items.size, marked.count { it.correct == true }, marked.count { !it.response.isNullOrBlank() }, marked.count { it.flagged }, marked.count { it.changes > 0 }, used, s.limitMs, now))
         if (items.size >= 150) db.plans().autoDone(java.time.LocalDate.now().toEpochDay(), StudyKind.MOCK, "FULL", now); true

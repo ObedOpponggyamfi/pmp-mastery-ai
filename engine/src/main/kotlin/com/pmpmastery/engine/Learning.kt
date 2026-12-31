@@ -19,7 +19,8 @@ object Spacing {
     fun mastered(r: Review) = r.streak >= 3 && r.intervalDays >= 14
 }
 
-data class Attempt(val questionId: String, val task: String, val approach: Approach, val difficulty: Difficulty, val correct: Boolean, val at: Long, val ms: Long)
+data class Attempt(val questionId: String, val task: String, val approach: Approach, val difficulty: Difficulty, val correct: Boolean, val at: Long, val ms: Long,
+    val confident: Boolean? = null, val changes: Int = 0, val category: Category = Category.APPLICATION)
 data class Mock(val at: Long, val total: Int, val correct: Int, val answered: Int, val usedMs: Long, val limitMs: Long)
 data class Slice(val key: String, val attempts: Int, val correct: Int, val avgMs: Long) { val accuracy get() = if (attempts == 0) 0.0 else correct.toDouble() / attempts }
 data class Part(val name: String, val score: Double, val weight: Int, val note: String)

@@ -13,11 +13,13 @@ import androidx.room.RoomDatabase
 import androidx.room.Transaction
 import androidx.room.Update
 import androidx.room.Upsert
+import androidx.room.migration.Migration
+import androidx.sqlite.db.SupportSQLiteDatabase
 import com.pmpmastery.engine.*
 import kotlinx.coroutines.flow.Flow
 
 data class RefRow(val id: String, val task: String, val approach: Approach, val difficulty: Difficulty, val format: Format, val environment: Environment, val caseId: String?, val status: Status, val category: Category, val attempts: Int?, val wrong: Int?, val lastCorrect: Boolean?, val lastAt: Long?, val dueAt: Long?, val bookmarked: Boolean?, val difficult: Boolean?, val skipped: Boolean?)
-data class AttemptRow(val questionId: String, val task: String, val approach: Approach, val difficulty: Difficulty, val correct: Boolean, val at: Long, val ms: Long)
+data class AttemptRow(val questionId: String, val task: String, val approach: Approach, val difficulty: Difficulty, val correct: Boolean, val at: Long, val ms: Long, val confident: Boolean?, val changes: Int, val category: Category)
 data class CountRow(val key: String, val n: Int)
 data class BankItem(val id: String, val task: String, val stem: String, val status: Status, val difficulty: Difficulty, val format: Format)
 data class PageHit(val documentId: Long, val title: String, val page: Int, val snippet: String)
@@ -79,8 +81,13 @@ data class ExamReviewRow(val position: Int, val questionId: String, val response
 }
 @Dao interface PracticeDao {
     @Insert suspend fun record(x: PerformanceRecord); @Insert suspend fun records(x: List<PerformanceRecord>)
-    @Query("SELECT p.questionId, q.task, q.approach, q.difficulty, p.correct, p.at, p.ms FROM performance_record p JOIN question q ON q.id = p.questionId ORDER BY p.at") suspend fun attempts(): List<AttemptRow>
+    @Query("SELECT p.questionId, q.task, q.approach, q.difficulty, p.correct, p.at, p.ms, p.confident, p.changes, q.category FROM performance_record p JOIN question q ON q.id = p.questionId WHERE p.questionId NOT IN (SELECT questionId FROM question_provenance WHERE era != 'E2026') ORDER BY p.at") suspend fun attempts(): List<AttemptRow>
+    @Query("UPDATE performance_record SET mistakeType = :type WHERE id = (SELECT id FROM performance_record WHERE questionId = :q ORDER BY id DESC LIMIT 1)") suspend fun classify(q: String, type: String)
+    @Query("SELECT mistakeType AS `key`, COUNT(*) AS n FROM performance_record WHERE correct = 0 AND mistakeType IS NOT NULL GROUP BY mistakeType") suspend fun mistakeTypes(): List<CountRow>
     @Query("SELECT COUNT(*) FROM performance_record") fun watchAttempts(): Flow<Int>
+    @Query("SELECT COUNT(*) FROM mistake_record WHERE dueAt > 0 AND dueAt <= :now AND wrong > 0") suspend fun dueCount(now: Long): Int
+    @Query("SELECT COUNT(*) FROM mistake_record WHERE wrong >= 2") suspend fun repeatedCount(): Int
+    @Query("SELECT COUNT(*) FROM mistake_record WHERE skipped = 1") suspend fun skippedCount(): Int
     @Query("SELECT * FROM mistake_record WHERE questionId = :id") suspend fun mistake(id: String): MistakeRecord?
     @Query("SELECT * FROM mistake_record WHERE questionId = :id") fun watchMistake(id: String): Flow<MistakeRecord?>
     @Upsert suspend fun mistake(x: MistakeRecord); @Upsert suspend fun saveMistakes(x: List<MistakeRecord>)
@@ -129,18 +136,43 @@ data class ExamReviewRow(val position: Int, val questionId: String, val response
     @Query("SELECT p.documentId, d.title, p.page, snippet(document_page_fts, '', '', '…', -1, 28) AS snippet FROM document_page_fts JOIN document_page p ON p.id = document_page_fts.rowid JOIN library_document d ON d.id = p.documentId WHERE document_page_fts MATCH :q LIMIT :n") suspend fun search(q: String, n: Int): List<PageHit>
 }
 
+@Dao interface HistoryDao {
+    @Upsert suspend fun provenance(x: List<Provenance>)
+    @Query("SELECT * FROM question_provenance") suspend fun all(): List<Provenance>
+    @Query("SELECT * FROM question_provenance WHERE questionId = :id") suspend fun of(id: String): Provenance?
+    @Query("SELECT p.questionId, p.correct, p.at, p.ms FROM performance_record p JOIN question_provenance v ON v.questionId = p.questionId ORDER BY p.at") suspend fun answers(): List<HistoryAnswer>
+}
+data class HistoryAnswer(val questionId: String, val correct: Boolean, val at: Long, val ms: Long)
+@Dao interface ToolkitDao {
+    @Query("SELECT * FROM toolkit_document ORDER BY updatedAt DESC") fun watch(): Flow<List<ToolkitDocument>>
+    @Query("SELECT * FROM toolkit_document WHERE id = :id") suspend fun get(id: Long): ToolkitDocument?
+    @Upsert suspend fun save(x: ToolkitDocument): Long
+    @Query("DELETE FROM toolkit_document WHERE id = :id") suspend fun delete(id: Long)
+}
+
 @Database(
     version = PmpDatabase.VERSION, exportSchema = true,
     entities = [UserProfile::class, UserSetting::class, ExamBlueprint::class, ExamDomain::class, ExamTask::class, LearningObjective::class, Lesson::class, LessonSection::class, ReferenceNote::class, CaseRow::class, QuestionBatch::class, QuestionRow::class, AnswerOption::class,
         QuestionVersion::class, QuestionValidation::class, ExamSession::class, ExamQuestion::class, ExamBreak::class, ExamResult::class, PerformanceRecord::class, MistakeRecord::class, Flashcard::class, FlashcardReview::class, Bookmark::class, PersonalNote::class, StudyPlan::class,
-        StudyScheduleItem::class, StudyProgress::class, LearningTime::class, ReadinessAssessment::class, AIConversation::class, AIMessage::class, AIQuestionGeneration::class, LibraryDocument::class, DocumentPage::class, DocumentPageFts::class],
+        StudyScheduleItem::class, StudyProgress::class, LearningTime::class, ReadinessAssessment::class, AIConversation::class, AIMessage::class, AIQuestionGeneration::class, LibraryDocument::class, DocumentPage::class, DocumentPageFts::class, Provenance::class, ToolkitDocument::class],
 )
 abstract class PmpDatabase : RoomDatabase() {
     abstract fun outline(): OutlineDao; abstract fun content(): ContentDao; abstract fun questions(): QuestionDao; abstract fun practice(): PracticeDao; abstract fun exams(): ExamDao
-    abstract fun plans(): PlanDao; abstract fun misc(): MiscDao; abstract fun library(): LibraryDao
+    abstract fun history(): HistoryDao; abstract fun toolkit(): ToolkitDao; abstract fun plans(): PlanDao; abstract fun misc(): MiscDao; abstract fun library(): LibraryDao
     companion object {
-        const val VERSION = 1; const val FILE = "pmp-mastery.db"
+        const val VERSION = 2; const val FILE = "pmp-mastery.db"
         /** There is no destructive fallback on purpose: a missing migration must fail in testing and never wipe a learner's history. Add Migration objects here. */
-        fun open(c: Context, name: String = FILE): PmpDatabase = Room.databaseBuilder(c, PmpDatabase::class.java, name).build()
+        fun open(c: Context, name: String = FILE): PmpDatabase = Room.databaseBuilder(c, PmpDatabase::class.java, name).addMigrations(MIGRATION_1_2).build()
+        val MIGRATION_1_2 = object : Migration(1, 2) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL("ALTER TABLE performance_record ADD COLUMN confident INTEGER")
+                db.execSQL("ALTER TABLE performance_record ADD COLUMN changes INTEGER NOT NULL DEFAULT 0")
+                db.execSQL("ALTER TABLE performance_record ADD COLUMN mistakeType TEXT")
+                db.execSQL("CREATE TABLE IF NOT EXISTS `question_provenance` (`questionId` TEXT NOT NULL, `era` TEXT NOT NULL, `year` INTEGER, `kind` TEXT NOT NULL, `publication` TEXT NOT NULL, `url` TEXT NOT NULL, `context` TEXT NOT NULL, `today` TEXT NOT NULL, `relevance` TEXT NOT NULL, `modern` TEXT NOT NULL, PRIMARY KEY(`questionId`), FOREIGN KEY(`questionId`) REFERENCES `question`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE )")
+                db.execSQL("CREATE INDEX IF NOT EXISTS `index_question_provenance_era` ON `question_provenance` (`era`)")
+                db.execSQL("CREATE TABLE IF NOT EXISTS `toolkit_document` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `kind` TEXT NOT NULL, `title` TEXT NOT NULL, `body` TEXT NOT NULL, `createdAt` INTEGER NOT NULL, `updatedAt` INTEGER NOT NULL)")
+                db.execSQL("CREATE INDEX IF NOT EXISTS `index_toolkit_document_kind` ON `toolkit_document` (`kind`)")
+            }
+        }
     }
 }

@@ -34,7 +34,20 @@ import kotlinx.coroutines.launch
                 if (s.mocks.isNotEmpty()) item { Panel { Text("Exams", style = MaterialTheme.typography.titleMedium); val m = s.mocks.takeLast(8); Bars(m.map { d(it.at).format(DateTimeFormatter.ofPattern("d/M")) }, listOf(Triple("Correct", m.map { 100.0 * it.correct / it.total }, MaterialTheme.colorScheme.primary)), "%", showValues = true); Muted("${plural(s.mocks.size, "exam")} finished. The last eight are shown.", style = MaterialTheme.typography.bodySmall) } }
             }
             "Readiness" -> s.readiness?.let { r ->
+                item { NextSteps(s.next) }
                 item { Panel(gap = 10.dp) { Box(Modifier.fillMaxWidth(), Alignment.Center) { Gauge(r.index / 100.0, "prepared", Modifier.fillMaxWidth(0.72f)) }; Text(r.evidence); Notice(A.LIMITS) } }
+                item { Panel(gap = 10.dp) { Text("Readiness by domain and approach", style = MaterialTheme.typography.titleMedium); Muted("Share of your answers that were right. At least 10 answers are needed for each.", style = MaterialTheme.typography.bodySmall)
+                    DOMAIN_NAMES.forEach { (k, n) -> Level(n, s.attempts.filter { domainOf(it.task) == k }) }; Line(); Approach.entries.forEach { p -> Level(p.label, s.attempts.filter { it.approach == p }) }; Line(); Level("Hard scenario questions", Intelligence.hardScenarios(s.attempts))
+                    Intelligence.trend(s.attempts)?.let { Muted(if (it >= 0) "Your last 40 answers are $it points better than the 40 before." else "Your last 40 answers are ${-it} points lower than the 40 before.", style = MaterialTheme.typography.bodySmall) } } }
+                item { Panel(gap = 8.dp) { Text("Knowledge gaps", style = MaterialTheme.typography.titleMedium)
+                    val untouched = Blueprint2026.tasks.filter { t -> s.attempts.none { it.task == t.code } }; val weak = Analytics.weakTasks(s.attempts, s.now)
+                    weak.take(5).forEach { (w, _) -> Item(Blueprint2026.task(w.key)?.title ?: w.key, "${w.correct} of ${w.attempts} right") { nav.go("lesson/${w.key}") } }
+                    if (untouched.isNotEmpty()) Muted("Not practised yet: ${untouched.size} of ${Blueprint2026.tasks.size} tasks.")
+                    if (weak.isEmpty() && untouched.isEmpty()) Muted("No weak task stands out.")
+                    Muted("${plural(s.skipped, "question")} left unanswered, ${s.repeated} missed more than once.", style = MaterialTheme.typography.bodySmall) } }
+                item { Panel(gap = 10.dp) { Text("Memory over time", style = MaterialTheme.typography.titleMedium); Muted("Questions you had right, and whether they were still right when they came back.", style = MaterialTheme.typography.bodySmall)
+                    Intelligence.retention(s.attempts).forEach { g -> val name = if (g.days == 1) "After 1 day or more" else "After ${g.days} days or more"; if (g.total == 0) Row { Muted(name, Modifier.weight(1f)); Muted("not measured yet") } else HBar(name, g.right.toDouble() / g.total, "${g.right} of ${g.total}") } } }
+                if (s.types.isNotEmpty()) item { Panel(gap = 10.dp) { Text("Why answers were missed", style = MaterialTheme.typography.titleMedium); Muted("These start as the app's guess. Change the guess after a question to make this more accurate.", style = MaterialTheme.typography.bodySmall); val m = s.types.values.max(); s.types.entries.sortedByDescending { it.value }.forEach { (k, v) -> HBar(k.label, v.toDouble() / m, "$v") } } }
                 item { Panel(gap = 14.dp) { Text("What it is made of", style = MaterialTheme.typography.titleMedium); Muted("Each bar is a part score, not a percentage of answers. For accuracy and mock exams, 40% correct or less scores 0 and 80% or more scores full marks.", style = MaterialTheme.typography.bodySmall); r.parts.forEach { p -> Column { HBar("${p.name} (${p.weight}%)", p.score, pct(p.score)); Muted(p.note, style = MaterialTheme.typography.bodySmall) } } } }
                 if (s.history.size > 1) item { Panel { Text("Over time", style = MaterialTheme.typography.titleMedium); val h = s.history.takeLast(20); Lines(h.map { LocalDate.ofEpochDay(it.day).format(DateTimeFormatter.ofPattern("d MMM")) }, listOf(Triple("Readiness", h.map { it.index.toDouble() }, ink.gold)), "", max = 100.0) } }
             }
@@ -52,3 +65,7 @@ import kotlinx.coroutines.launch
         }
     }
 }
+
+@Composable private fun Level(name: String, a: List<Attempt>) { val l = Intelligence.level(a); if (l == null) Row { Muted(name, Modifier.weight(1f)); Muted("${a.size} of 10 answers") } else HBar(name, l / 100.0, "$l%") }
+/** The app's advice on what to do now, worked out from the learner's own answers. */
+@Composable fun NextSteps(l: List<Insight>) { val nav = LocalNav.current; Panel(gap = 4.dp) { Text("What to do next", style = MaterialTheme.typography.titleMedium); l.forEachIndexed { i, x -> if (i > 0) Line(); Item(x.text, maxLines = 5) { if (x.route in setOf("exam", "practice")) nav.top(x.route) else nav.go(x.route) } } } }

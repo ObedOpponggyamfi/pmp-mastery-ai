@@ -68,7 +68,14 @@ data class ExamResult(@PrimaryKey val sessionId: Long, val total: Int, val corre
 
 // ---------- Practice history: one row for each answer ----------
 @Entity(tableName = "performance_record", foreignKeys = [ForeignKey(QuestionRow::class, ["id"], ["questionId"], CASCADE)], indices = [Index("questionId", "at"), Index("at")])
-data class PerformanceRecord(@PrimaryKey(autoGenerate = true) val id: Long = 0, val questionId: String, val sessionId: Long?, val response: String, val correct: Boolean, val ms: Long, val at: Long)
+data class PerformanceRecord(@PrimaryKey(autoGenerate = true) val id: Long = 0, val questionId: String, val sessionId: Long?, val response: String, val correct: Boolean, val ms: Long, val at: Long,
+    val confident: Boolean? = null, @ColumnInfo(defaultValue = "0") val changes: Int = 0, val mistakeType: String? = null)
+
+/** Where a period or imported question came from. Questions without a row are the app's own current questions. */
+@Entity(tableName = "question_provenance", foreignKeys = [ForeignKey(QuestionRow::class, ["id"], ["questionId"], CASCADE)], indices = [Index("era")])
+data class Provenance(@PrimaryKey val questionId: String, val era: String, val year: Int?, val kind: String, val publication: String, val url: String, val context: String, val today: String, val relevance: String, val modern: String)
+@Entity(tableName = "toolkit_document", indices = [Index("kind")])
+data class ToolkitDocument(@PrimaryKey(autoGenerate = true) val id: Long = 0, val kind: String, val title: String, val body: String, val createdAt: Long, val updatedAt: Long)
 /** What the learner has done with one question: exposure, mistakes, bookmarks and when to see it again. */
 @Entity(tableName = "mistake_record", foreignKeys = [ForeignKey(QuestionRow::class, ["id"], ["questionId"], CASCADE)], indices = [Index("dueAt"), Index("wrong")])
 data class MistakeRecord(@PrimaryKey val questionId: String, val attempts: Int = 0, val wrong: Int = 0, val streak: Int = 0, val ease: Double = 2.3, val intervalDays: Double = 0.0, val dueAt: Long = 0, val lastAt: Long = 0, val lastResponse: String? = null, val lastCorrect: Boolean? = null, val bookmarked: Boolean = false, val difficult: Boolean = false, val skipped: Boolean = false)

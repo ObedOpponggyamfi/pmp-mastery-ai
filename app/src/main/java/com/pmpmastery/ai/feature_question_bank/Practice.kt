@@ -26,15 +26,17 @@ class Launcher(private val a: AppContainer) {
     suspend fun start(title: String, p: Pick, planKind: String = "", planRef: String = "") = start(title, a.questions.pick(p), planKind, planRef)
 }
 
-data class PracticeState(val run: Run? = null, val loading: Boolean = true, val q: Question? = null, val case: CaseRow? = null, val response: String? = null, val shown: Boolean = false, val correct: Boolean? = null, val right: Int = 0, val answered: Int = 0, val finished: Boolean = false, val mark: MistakeRecord? = null, val seed: Long = 0, val missed: List<String> = emptyList())
+data class PracticeState(val run: Run? = null, val loading: Boolean = true, val q: Question? = null, val case: CaseRow? = null, val response: String? = null, val shown: Boolean = false, val correct: Boolean? = null, val right: Int = 0, val answered: Int = 0, val finished: Boolean = false, val mark: MistakeRecord? = null, val seed: Long = 0, val missed: List<String> = emptyList(), val confident: Boolean? = null, val changes: Int = 0, val why: MistakeType? = null)
 class PracticeVm(private val a: AppContainer) : ViewModel() {
     val state = MutableStateFlow(PracticeState()); private var from = 0L
     init { viewModelScope.launch { val r = a.loadRun(); state.update { it.copy(run = r, seed = System.nanoTime()) }; if (r == null || r.position >= r.ids.size) state.update { it.copy(loading = false) } else open(r.position) } }
     private suspend fun open(i: Int) { val r = state.value.run!!; val q = a.questions.get(r.ids[i]); if (q == null) { if (i + 1 < r.ids.size) { state.update { it.copy(run = r.copy(position = i + 1)) }; open(i + 1) } else finish(); return }
-        val n = r.copy(position = i); a.saveRun(n); val m = a.db.practice().mistake(q.id); val c = a.questions.case(q.caseId); from = System.currentTimeMillis(); state.update { it.copy(run = n, loading = false, q = q, case = c, response = null, shown = false, correct = null, mark = m) } }
-    fun change(r: String?) = state.update { it.copy(response = r) }
+        val n = r.copy(position = i); a.saveRun(n); val m = a.db.practice().mistake(q.id); val c = a.questions.case(q.caseId); from = System.currentTimeMillis(); state.update { it.copy(run = n, loading = false, q = q, case = c, response = null, shown = false, correct = null, mark = m, confident = null, changes = 0, why = null) } }
+    fun change(r: String?) = state.update { it.copy(response = r, changes = it.changes + if (it.response != null && it.response != r && it.q?.format == Format.SINGLE) 1 else 0) }
+    fun sure(v: Boolean?) = state.update { it.copy(confident = v) }
+    fun why(t: MistakeType) { val q = state.value.q ?: return; viewModelScope.launch { a.db.practice().classify(q.id, t.name); state.update { it.copy(why = t) } } }
     fun check() { val s = state.value; val q = s.q ?: return; if (s.shown || !Scoring.answered(q, s.response)) return; val ms = (System.currentTimeMillis() - from).coerceIn(1000, 600_000)
-        viewModelScope.launch { val ok = a.questions.record(q, s.response, ms, null); val m = a.db.practice().mistake(q.id); state.update { it.copy(shown = true, correct = ok, right = it.right + if (ok) 1 else 0, answered = it.answered + 1, mark = m, missed = if (ok) it.missed else it.missed + q.id) } } }
+        viewModelScope.launch { val ok = a.questions.record(q, s.response, ms, null, confident = s.confident, changes = s.changes); val m = a.db.practice().mistake(q.id); state.update { it.copy(why = if (ok) null else Intelligence.suggest(q, ms, s.changes, s.confident), shown = true, correct = ok, right = it.right + if (ok) 1 else 0, answered = it.answered + 1, mark = m, missed = if (ok) it.missed else it.missed + q.id) } } }
     fun skip() { val q = state.value.q ?: return; viewModelScope.launch { a.questions.record(q, null, 0, null); next() } }
     fun next() { val r = state.value.run ?: return; viewModelScope.launch { if (r.position + 1 < r.ids.size) open(r.position + 1) else finish() } }
     private suspend fun finish() { val r = state.value.run; if (r != null && r.planKind.isNotBlank()) runCatching { a.study.finished(StudyKind.valueOf(r.planKind), r.planRef) }; a.saveRun(null); state.update { it.copy(finished = true, loading = false) } }
@@ -52,7 +54,9 @@ class PracticeVm(private val a: AppContainer) : ViewModel() {
         if (q == null || r == null) { item { Waiting() }; return@Screen }
         item(key = "p") { Column(verticalArrangement = Arrangement.spacedBy(4.dp)) { Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween) { Muted("Question ${r.position + 1} of ${r.ids.size}", style = MaterialTheme.typography.labelLarge); Muted(if (s.answered > 0) "${s.right} of ${s.answered} right" else q.difficulty.label, style = MaterialTheme.typography.labelLarge) }; PathBar((r.position + if (s.shown) 1 else 0).toFloat() / r.ids.size) } }
         item(key = "q${q.id}") { QuestionView(q, s.response, s.seed, prefs.shuffle, s.shown, s.case) { v.change(it) } }
+        if (!s.shown) item(key = "c") { Picks("How sure are you? (optional)", listOf(true, false), setOfNotNull(s.confident), { if (it) "Sure" else "Not sure" }) { v.sure(if (s.confident == it) null else it) } }
         if (s.shown) { item(key = "r") { Notice(if (s.correct == true) "Correct" else "Not correct" + if (q.format != Format.SINGLE && Scoring.partial(q, s.response) > 0) ": you had ${pct(Scoring.partial(q, s.response))} of it. All parts must be right." else "", if (s.correct == true) ink.goodSoft else ink.badSoft, if (s.correct == true) R.drawable.i_check else R.drawable.i_x) }
+            if (s.correct == false) item(key = "w") { Panel(gap = 8.dp) { Picks("Why did you miss it? The app has guessed; change it if wrong.", MistakeType.entries, setOfNotNull(s.why), { it.label }) { v.why(it) }; s.why?.let { Muted(it.advice, style = MaterialTheme.typography.bodySmall) } } }
             item(key = "e") { Explanation(q, s.mark?.bookmarked == true, s.mark?.difficult == true, { v.mark(b = s.mark?.bookmarked != true) }, { v.mark(d = s.mark?.difficult != true) }, { nav.go("lesson/${q.task}") }, { nav.go("tutor?q=" + android.net.Uri.encode("Explain " + q.concept.lowercase())) }) } }
     }
 }

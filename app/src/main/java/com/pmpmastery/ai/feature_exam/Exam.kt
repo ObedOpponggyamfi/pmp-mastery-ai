@@ -91,6 +91,10 @@ class ExamVm(private val a: AppContainer, private val id: Long) : ViewModel() {
 }
 @Composable fun ExamRunScreen(id: Long) { val v = vm("exam$id") { ExamVm(it, id) }; val s by v.state.state(RunState()); val saved by v.saved.state(false); val nav = LocalNav.current; val app = LocalApp.current; val prefs by app.settings.flow.state(Prefs()); var leave by remember { mutableStateOf(false) }; var sure by remember { mutableStateOf(false) }
     val life = androidx.lifecycle.compose.LocalLifecycleOwner.current; DisposableEffect(life) { val o = androidx.lifecycle.LifecycleEventObserver { _, e -> if (e == androidx.lifecycle.Lifecycle.Event.ON_RESUME) v.visible(true) else if (e == androidx.lifecycle.Lifecycle.Event.ON_PAUSE) v.visible(false) }; life.lifecycle.addObserver(o); onDispose { v.visible(false); life.lifecycle.removeObserver(o) } }
+    // Exam-day view: the phone's bars are hidden while the paper is open. A swipe from the edge brings them back.
+    val view = androidx.compose.ui.platform.LocalView.current; DisposableEffect(view) { var c = view.context; while (c is android.content.ContextWrapper && c !is android.app.Activity) c = c.baseContext
+        val bars = (c as? android.app.Activity)?.window?.let { androidx.core.view.WindowCompat.getInsetsController(it, view) }
+        bars?.systemBarsBehavior = androidx.core.view.WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE; bars?.hide(androidx.core.view.WindowInsetsCompat.Type.systemBars()); onDispose { bars?.show(androidx.core.view.WindowInsetsCompat.Type.systemBars()) } }
     TimeTracker("EXAM"); LaunchedEffect(saved, s.submitted, s.x) { if (saved || (s.submitted && s.x == null)) nav.swap("result/$id") }
     BackHandler { if (s.grid) v.grid(false) else if (s.review) v.review(false) else leave = true }
     if (leave) Ask("Pause this exam?", "Your answers are saved and the clock stops. You can continue from the Mock exam screen.", "Pause and leave", "Keep going", onNo = { leave = false }) { leave = false; nav.back() }

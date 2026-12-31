@@ -15,21 +15,21 @@ class Questions(private val db: PmpDatabase, private val settings: Settings) {
     private val dao = db.questions(); private val practice = db.practice()
     companion object { const val TARGET = 10_000; val PLAN = listOf("P" to 3000, "R" to 4000, "B" to 2000, "X" to 1000) }
 
-    suspend fun refs(): List<QRef> = dao.refs(db.outline().active()?.version ?: Blueprint2026.VERSION).map { r -> QRef(r.id, r.task, r.approach, r.difficulty, r.format, r.environment, r.caseId, r.attempts ?: 0, r.wrong ?: 0, r.lastCorrect, r.lastAt ?: 0, r.dueAt ?: 0, r.status, r.category, r.bookmarked == true, r.difficult == true) }
+    suspend fun refs(): List<QRef> = dao.refs(db.outline().active()?.version ?: Blueprint2026.VERSION).let { l -> val old = db.history().all().filter { it.era != "E2026" }.map { it.questionId }.toSet(); l.filter { it.id !in old } }.map { r -> QRef(r.id, r.task, r.approach, r.difficulty, r.format, r.environment, r.caseId, r.attempts ?: 0, r.wrong ?: 0, r.lastCorrect, r.lastAt ?: 0, r.dueAt ?: 0, r.status, r.category, r.bookmarked == true, r.difficult == true) }
     suspend fun complete(p: Pick): Pick = p.copy(approvedOnly = p.approvedOnly || settings.get("expertOnly") == "1", weakTasks = if (p.mode == Mode.WEAK && p.weakTasks.isEmpty()) Analytics.weakness(attempts(), System.currentTimeMillis()) else p.weakTasks)
     suspend fun pick(p: Pick): List<String> = Selector().practice(refs(), complete(p))
     suspend fun available(p: Pick): Int { val q = complete(p); val s = Selector(); return refs().count { s.matches(it, q) } }
     suspend fun get(id: String): Question? = dao.get(id)?.toEngine()
     suspend fun get(ids: List<String>): List<Question> { val m = ids.chunked(400).flatMap { dao.get(it) }.associate { it.q.id to it.toEngine() }; return ids.mapNotNull { m[it] } }
     suspend fun case(id: String?): CaseRow? = id?.let { dao.caseStudy(it) }
-    suspend fun attempts(): List<Attempt> = practice.attempts().map { Attempt(it.questionId, it.task, it.approach, it.difficulty, it.correct, it.at, it.ms) }
+    suspend fun attempts(): List<Attempt> = practice.attempts().map { Attempt(it.questionId, it.task, it.approach, it.difficulty, it.correct, it.at, it.ms, it.confident, it.changes, it.category) }
 
     /** Stores one answer and moves the question's next review. Everything the learner's history needs comes from here. */
-    suspend fun record(q: Question, response: String?, ms: Long, session: Long?, now: Long = System.currentTimeMillis()): Boolean = db.withTransaction {
+    suspend fun record(q: Question, response: String?, ms: Long, session: Long?, now: Long = System.currentTimeMillis(), confident: Boolean? = null, changes: Int = 0): Boolean = db.withTransaction {
         val ok = Scoring.isCorrect(q, response); val m = practice.mistake(q.id) ?: MistakeRecord(q.id)
         if (response.isNullOrBlank()) { practice.mistake(m.copy(skipped = true)); return@withTransaction false }
-        practice.record(PerformanceRecord(questionId = q.id, sessionId = session, response = response, correct = ok, ms = ms, at = now))
-        val r = Spacing.next(Review(m.streak, m.ease, m.intervalDays, m.dueAt, m.attempts, m.wrong), ok, now)
+        practice.record(PerformanceRecord(questionId = q.id, sessionId = session, response = response, correct = ok, ms = ms, at = now, confident = confident, changes = changes, mistakeType = if (ok) null else Intelligence.suggest(q, ms, changes, confident).name))
+        val r = Spacing.next(Review(m.streak, m.ease, m.intervalDays, m.dueAt, m.attempts, m.wrong), ok, now, unsure = confident == false)
         practice.mistake(m.copy(attempts = r.attempts, wrong = r.wrong, streak = r.streak, ease = r.ease, intervalDays = r.intervalDays, dueAt = r.dueAt, lastAt = now, lastResponse = response, lastCorrect = ok, skipped = false)); ok
     }
     suspend fun mark(id: String, bookmarked: Boolean? = null, difficult: Boolean? = null) = db.withTransaction { val m = practice.mistake(id) ?: MistakeRecord(id); practice.mistake(m.copy(bookmarked = bookmarked ?: m.bookmarked, difficult = difficult ?: m.difficult)) }

@@ -40,6 +40,7 @@ android {
 kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17); freeCompilerArgs.add("-Xskip-metadata-version-check") } }
 
 room { schemaDirectory("$projectDir/schemas") }
+android { sourceSets.getByName("androidTest").assets.srcDir("$projectDir/schemas") }
 
 dependencies {
     implementation(project(":engine"))
