@@ -1,0 +1,395 @@
+# G=glossary: title | task | aliases ; then text line. C=comparison. D=decision guide (what should the project manager do).
+G Acceptance criteria | R2 | conditions of satisfaction
+Conditions a deliverable or story must meet before the customer accepts it. They should be testable and agreed before the work starts.
+G Agile | R1 | adaptive approach, adaptive, agile approach
+A way of working that delivers in short cycles, welcomes change and uses frequent feedback. It suits work where the requirements or the solution are uncertain.
+G Assumption log | R1 | assumption, assumptions, constraint, constraints
+A record of things taken as true without proof, and of limits on the project. Review it often, because a wrong assumption is a common source of risk.
+G Backlog refinement | R2 | grooming, backlog grooming
+A regular activity in which the product owner and team clarify, split, estimate and reorder upcoming backlog items so they are ready for a sprint.
+G Baseline | R1 | scope baseline, schedule baseline, cost baseline, performance measurement baseline
+The approved version of scope, schedule or cost. Performance is measured against it, and it changes only through approved change requests.
+G Benefits management plan | R3 | benefits realisation, benefits realization, benefit owner
+Describes what benefits are expected, when they should appear, how they will be measured and who owns them. Some benefits arrive after the project has closed.
+G Burndown chart | R9 | burn down, burndown
+Shows the work left over time. A line above the ideal means that work is finishing more slowly than planned. It does not show clearly when scope has been added.
+G Burnup chart | R9 | burn up, burnup
+Shows work completed and total scope as two lines. When the total line rises, scope has been added.
+G Business case | R3 | justification
+Explains why the project is worth doing: the need, the options, the costs, the benefits and the risks. Check it at key points to confirm that the project still makes sense.
+G Change control board | B3 | ccb
+The group with authority to approve, defer or reject changes above the project manager's limit.
+G Change request | B3 | change requests, change control
+A formal proposal to change a document, deliverable or baseline. It is assessed first, then decided, then carried out.
+G Communication channels | P8 | channels, communication channel
+The number of possible links between people: n × (n − 1) ÷ 2. It grows much faster than the size of the group.
+G Contingency reserve | R6 | contingency
+Money or time held for identified risks. It is inside the cost baseline and the project manager normally controls it.
+G Control chart | R7 | upper control limit, control limits, rule of seven
+Shows whether a process is stable over time. Control limits come from the process itself. Specification limits come from the customer. A point outside the control limits, or seven in a row on one side of the mean, needs investigating.
+G Cost of quality | R7 | coq, cost of conformance, cost of nonconformance
+All the money spent to achieve quality (prevention and inspection) plus the cost of failing to achieve it (rework, scrap, claims). Prevention normally costs least.
+G Cost plus contract | R5 | cost reimbursable, cost reimbursable contract, cpff, cpif, cost plus
+The buyer pays the seller's allowed costs plus a fee. It suits uncertain work and leaves more cost risk with the buyer.
+G Crashing | R8 | crash
+Shortening the schedule by adding resources to critical activities. It normally raises cost.
+G Cumulative flow diagram | R9 | cfd, cumulative flow
+Shows how many items sit in each stage over time. A widening band means that work is queueing at that stage.
+G Daily stand-up | P3 | daily scrum, standup, stand up, daily standup
+A short daily meeting in which the team plans the day and raises obstacles. Problems are solved afterwards by the people concerned.
+G Decision tree | B5 | decision tree analysis
+A diagram that compares choices by adding up the expected monetary value of each branch.
+G Definition of done | R7 | dod
+The checklist that every item must meet before it counts as finished. It applies to all items. Acceptance criteria apply to one item.
+G Definition of ready | R2 | dor
+Agreed conditions that a backlog item should meet before the team takes it into a sprint, such as being clear, sized and small enough.
+G Dependency | R8 | mandatory dependency, discretionary dependency, external dependency, dependencies
+A link that sets the order of activities. It can be mandatory (required by the nature of the work), discretionary (a preference), external or internal.
+G Earned value management | R6 | evm, earned value analysis
+Compares the work planned, the work done and the money spent on one scale, so cost and schedule can be judged together.
+G Enterprise environmental factors | B8 | eef, eefs
+Conditions outside the team's control that affect the project, such as law, market, culture and infrastructure.
+G Epic | R2 | epics
+A large piece of backlog work that will be split into features or stories before it is built.
+G Escalation | B1 | escalate, escalation path
+Taking a matter to someone with more authority because it is beyond your limits. Bring the facts, the options and a recommendation.
+G Fast tracking | R8 | fast track, fast-tracking
+Overlapping activities that were planned one after another. It saves time and raises the risk of rework.
+G Fishbone diagram | R7 | ishikawa, cause and effect diagram, cause-and-effect diagram, root cause analysis
+Sorts the possible causes of a problem into groups so that the team can find the root cause.
+G Fixed price contract | R5 | firm fixed price, ffp, fixed price, lump sum
+The seller delivers a defined scope for an agreed price. It suits clear requirements and leaves more cost risk with the seller.
+G Float | R8 | slack, total float, free float
+The time an activity can slip. Total float protects the project end date. Free float protects the next activity's early start.
+G Gold plating | R2 | goldplating
+Giving the customer extras that were not agreed. It adds cost and risk, even when it is well meant.
+G Governance | B1 | project governance
+The framework of roles, rules, limits and decision points that directs a project.
+G Hybrid approach | R1 | hybrid, hybrid delivery, hybrid project management
+Combining predictive and adaptive methods in one project, for example a fixed plan for construction with iterations for software.
+G Impediment | B4 | blocker, blockers, impediments, obstacle
+Anything that slows or stops the team. The servant leader helps to remove those the team cannot clear itself.
+G Increment | R3 | product increment
+A finished, usable piece of the product. Increments add up over time.
+G Information radiator | P8 | information radiators, kanban board, big visible chart
+A display that shows current project information where everyone can see it without asking.
+G Issue log | B4 | issue, issues
+A record of matters that have already happened and need action, each with an owner, a priority and a due date.
+G Kanban | R9 | wip limit, work in progress limit, pull system
+A method that shows work on a board, limits the work in progress and pulls new work only when there is capacity.
+G Lessons learned register | B6 | lessons learned, lesson learned
+A record of what the project has learned, kept up to date throughout the project and shared with others.
+G Make-or-buy analysis | R5 | make or buy
+Comparing the cost, skill, capacity and risk of doing work inside the organisation with buying it.
+G Management reserve | R6 |
+Money held for work and risks that could not be foreseen. It is outside the cost baseline and normally needs management approval to use.
+G Milestone | R8 | milestones
+A significant point or event in the project. It has no duration.
+G Minimum viable product | R3 | mvp
+The smallest version of a product that can be released to real users to learn from.
+G Monte Carlo simulation | B5 | monte carlo, simulation
+Runs a model thousands of times with varying inputs to show the range of likely results for cost or schedule.
+G MoSCoW | R3 | must should could wont, moscow prioritisation
+Sorts requirements into must have, should have, could have and won't have this time.
+G Organisational process assets | B6 | opa, opas, organizational process assets
+The organisation's own plans, procedures, templates and past project records that a project can use and improve.
+G Pareto chart | R7 | pareto, 80/20
+A bar chart ordered by frequency. It shows the few causes that produce most of the defects.
+G Phase gate | B1 | stage gate, kill point, gate review
+A review at the end of a phase that decides whether to continue, change or stop.
+G Planning poker | R8 | relative estimating, affinity estimating, t-shirt sizing
+A group technique in which team members estimate at the same time and then discuss the differences.
+G Predictive approach | R1 | waterfall, plan-driven, predictive
+Planning most of the scope, schedule and cost early, then controlling change. It suits work that is clear and stable.
+G Procurement statement of work | R5 | statement of work, sow
+Describes what a supplier must provide in enough detail for the supplier to decide whether it can do the work.
+G Product backlog | R2 | backlog, product backlogs
+The ordered list of everything the product may need. The product owner decides the order.
+G Product owner | R3 | po
+The person who maximises the product's value by deciding what goes into the backlog and in what order.
+G Project charter | R1 | charter
+The document that authorises the project and gives the project manager authority. It states the purpose, high-level scope, success criteria and sponsor.
+G Project management office | B1 | pmo
+A group that sets standards and supports projects. It can be supportive, controlling or directive.
+G RACI chart | P3 | raci, responsibility assignment matrix, ram
+Shows who is responsible, accountable, consulted and informed for each item of work. Only one person should be accountable.
+G Requirements traceability matrix | R2 | rtm, traceability matrix
+Links each requirement to its source, its deliverable and its test, so that nothing is lost and nothing extra is added.
+G Residual risk | B5 | secondary risk
+Residual risk is what remains after a response. A secondary risk is a new risk that the response creates.
+G Resource levelling | R4 | resource leveling, levelling, leveling
+Adjusting the schedule to fit limited resources. The end date may move.
+G Resource smoothing | R4 | smoothing resources
+Adjusting activities within their float so that resource use is more even. The end date does not move.
+G Retrospective | B6 | retrospectives, sprint retrospective
+A meeting at the end of an iteration in which the team looks at how it worked and chooses improvements to try next.
+G Risk appetite | B5 | risk tolerance, risk threshold
+Appetite is how much uncertainty an organisation will accept in return for reward. A threshold is the measurable point at which action is needed.
+G Risk register | B5 | risk, risks
+The live list of identified risks with their causes, effects, ranking, responses, owners and status.
+G Rolling wave planning | R1 | progressive elaboration
+Planning the near term in detail and the distant work at a high level, then adding detail as it gets closer.
+G Scope creep | R2 | creep
+Growth in scope without control over time, cost and resources.
+G Scrum master | P3 | scrum
+A servant leader who helps a Scrum team follow its process, improve and clear obstacles. The scrum master does not assign the work.
+G Servant leadership | P3 | servant leader
+A style of leading that puts the team's needs first: removing obstacles, coaching, and protecting the team from interruption.
+G Spike | B5 | risk-based spike
+A short, timeboxed piece of research that reduces uncertainty before the team commits to the work.
+G Sponsor | B1 | project sponsor
+The person who provides the money and support, champions the project and is accountable for enabling its success.
+G Sprint | R8 | iteration, timebox, sprint planning
+A fixed, short period in which a team turns selected backlog items into a finished increment.
+G Sprint review | P6 | demo, demonstration, iteration review
+A meeting at the end of a sprint in which the team shows finished work to stakeholders and gathers feedback for the backlog.
+G Stakeholder engagement assessment matrix | P4 | engagement matrix, stakeholder engagement
+Compares each stakeholder's current level of engagement with the level needed: unaware, resistant, neutral, supportive or leading.
+G Stakeholder register | P4 | stakeholder, stakeholders
+The list of people and groups who affect or are affected by the project, with their interests, influence and needs.
+G Story points | R8 | story point
+A relative measure of the size of backlog items. One team's points cannot be compared with another team's.
+G Tacit knowledge | P7 | explicit knowledge, knowledge transfer
+Know-how that is held in people's experience and is hard to write down. It is best shared by working together. Explicit knowledge can be written down.
+G Team charter | P2 | working agreement, ground rules, social contract
+The team's own agreement on values, behaviour, decisions and how conflict will be handled.
+G Technical debt | R7 | refactoring
+Future rework created by taking shortcuts now. It should be made visible and paid down on purpose.
+G Time and materials contract | R5 | t&m, time and materials
+The buyer pays for hours and materials used. It suits small or urgent work. A ceiling price limits the buyer's risk.
+G Triple constraint | R1 | iron triangle
+Scope, schedule and cost are linked: changing one normally affects the others, and quality with them.
+G User story | R2 | user stories, invest
+A short statement of a need from the user's point of view: who wants it, what they want and why.
+G Value stream mapping | B6 | value stream
+Draws every step from request to delivery and marks which steps add value and which are waiting or waste.
+G Velocity | R8 | team velocity
+The average amount of work a team finishes in an iteration. It helps that team to forecast. It should not be used to compare teams.
+G Virtual team | P3 | remote team, distributed team, virtual teams, colocation
+A team whose members work in different places. It needs clear agreements, suitable tools, fair meeting times and deliberate effort to build trust.
+G WBS dictionary | R2 |
+Gives the detail behind each element of the work breakdown structure: description, owner, acceptance criteria, and often cost and dates.
+G Work breakdown structure | R2 | wbs, work package, work packages
+Divides the whole scope into smaller deliverables. The lowest level is the work package. If something is not in the WBS, it is not in the project.
+G Workaround | B4 | work around
+An unplanned response to a problem that was not foreseen, or was accepted without a plan.
+C Risk and issue | B5 | risks issues
+• Risk: uncertain, in the future. It might happen. It goes in the risk register and has a planned response.
+• Issue: already happened. It goes in the issue log and needs action now.
+When a risk happens, carry out its response and move it to the issue log.
+C Predictive, agile and hybrid | R1 | waterfall agile hybrid predictive adaptive delivery approach plan-driven
+• Predictive: scope is fixed early and change is controlled. Best when the work is clear and stable.
+• Agile: scope evolves, and value is delivered in short cycles. Best when needs are uncertain and early feedback is possible.
+• Hybrid: uses each where it fits, joined by shared milestones. Best when parts of the project differ in uncertainty.
+C Quality control and scope validation | R2 | control quality validate scope verification validation inspection acceptance
+• Controlling quality: the team checks that the deliverable is correct.
+• Validating scope: the customer formally accepts it.
+Quality checks normally come first, so that the customer sees only correct work.
+C Managing quality and controlling quality | R7 | quality assurance quality control
+• Managing quality (assurance): improves the process and gives confidence that it will work. Audits belong here.
+• Controlling quality: measures the actual result against requirements. Inspections belong here.
+C Crashing and fast tracking | R8 | crash fast track schedule compression
+• Crashing adds resources to critical activities. The price is money.
+• Fast tracking overlaps activities. The price is risk of rework.
+Use either only on the critical path. If money is short, look at fast tracking first. If rework would be dangerous, look at crashing first.
+C Resource levelling and resource smoothing | R4 | leveling levelling smoothing
+• Levelling: the resource limit rules, and the end date may move.
+• Smoothing: the end date rules, and only float is used.
+C Contingency reserve and management reserve | R6 | reserves contingency management
+• Contingency: for known risks, inside the cost baseline, controlled by the project manager.
+• Management reserve: for unknown risks, outside the baseline, normally released by management.
+C Acceptance criteria and definition of done | R7 | acceptance definition done
+• Acceptance criteria belong to one story and say what it must do.
+• The definition of done applies to every story and says what "finished" means.
+C Epic, feature and user story | R2 | epic feature story
+• Epic: a large goal that spans many iterations.
+• Feature: a useful function within an epic.
+• User story: a small need that fits inside one iteration.
+C Fixed price and cost reimbursable contracts | R5 | fixed price cost plus reimbursable time materials contract
+• Fixed price: a clear scope and an agreed price. The seller carries more cost risk.
+• Cost reimbursable: an uncertain scope with costs repaid plus a fee. The buyer carries more cost risk.
+• Time and materials: hours at agreed rates for small or urgent work. Set a ceiling.
+C Leading and managing | P3 | leadership management leader manager
+• Managing keeps work ordered: plans, budgets, control.
+• Leading gives direction and energy: vision, trust, growth.
+Projects need both, in different amounts at different times.
+C Mitigate, transfer, avoid and accept | B5 | mitigate transfer avoid accept threat responses risk response
+• Avoid: change the plan so the threat cannot happen.
+• Transfer: move the financial effect to someone else, for example by insurance.
+• Mitigate: reduce the probability or the impact.
+• Accept: take no action now, with or without a reserve.
+• Escalate: pass it up when it is outside the project's authority.
+C Scope creep and gold plating | R2 | creep gold plating
+• Scope creep: uncontrolled additions, usually asked for by others.
+• Gold plating: extras added by the team without being asked.
+Both avoid agreement, and both add cost and risk.
+C Sprint review and retrospective | B6 | review retrospective sprint
+• Review: looks at the product with stakeholders and updates the backlog.
+• Retrospective: looks at how the team works and chooses improvements.
+C Output, outcome and benefit | R3 | output outcome benefit value
+• Output: what the project makes, such as a new clinic.
+• Outcome: what changes, such as shorter waiting times.
+• Benefit: the gain, such as fewer complications and lower cost.
+C Burndown and burnup charts | R9 | burndown burnup burn chart
+• Burndown: work left. Simple, but added scope looks like slow progress.
+• Burnup: work done against total scope. Added scope shows as a rising top line.
+C Product owner, scrum master and team | R3 | product owner scrum master development team roles
+• Product owner: decides what is most valuable and orders the backlog.
+• Scrum master: helps the process work and clears obstacles.
+• Team: decides how to do the work and how much it can take on.
+C Total float and free float | R8 | total free float slack
+• Total float: how long an activity can slip without moving the project's end date.
+• Free float: how long it can slip without moving the next activity's early start. It is never more than the total float in a normal network.
+C Qualitative and quantitative risk analysis | B5 | qualitative quantitative analysis
+• Qualitative: ranks all risks quickly by probability and impact.
+• Quantitative: puts numbers on the most important ones, using expected monetary value, decision trees or simulation.
+C Governance and management | B1 | governance management project
+• Governance decides who may decide, the rules and the limits.
+• Project management does the work inside those limits.
+C Issue escalation and issue resolution | B4 | escalate resolve
+• Resolve it within the team when it is inside your authority.
+• Escalate when it is beyond your limits, and bring facts, options and a recommendation.
+D When to escalate a problem | B1 | escalate a problem, escalate, escalation, sponsor involvement
+Escalate when the matter is beyond your authority, breaks an agreed threshold, or involves law, safety or ethics that must be reported.
+1. Find the facts and the effect on objectives.
+2. Try to settle it with the people involved, if it is within your authority.
+3. Check the thresholds and the escalation path.
+4. Take it to the right person with options and a recommendation.
+5. Record the decision and follow up.
+Escalating before you analyse is one of the most common wrong answers.
+D Responding to a stakeholder who resists the project | P4 | resistance, stakeholder resistance, resistant stakeholder, unhappy stakeholder, difficult stakeholder
+1. Meet the person and listen. Find out what they stand to lose or fear.
+2. Check the effect on the project and update the stakeholder register.
+3. Involve them in shaping a solution where you can.
+4. Agree next steps and keep your promises.
+5. Watch their engagement and adjust.
+Going around them, or going straight to their manager, normally makes it worse.
+D A stakeholder asks for a scope change | B3 | scope change, change request, additional feature, new requirement, extra work
+1. Record the request and find the need behind it.
+2. Assess the effect on scope, time, cost, quality and risk with the team.
+3. Look at the options.
+4. Take it to the right decision maker: the change control board or the product owner.
+5. If approved, update the plans, tell people and carry it out.
+In agile work, it goes to the product owner for ordering in the backlog.
+D A project is behind schedule | R8 | behind schedule, late project, delay, delayed, slipping, schedule slip
+1. Confirm the facts and find the cause.
+2. Check whether the critical path is affected and how much float is left.
+3. Look at options: reorder, fast track, crash, reduce scope by agreement, or accept.
+4. Weigh cost, risk and quality.
+5. If the baseline is affected, raise a change request.
+6. Tell stakeholders the forecast and the plan.
+D A project is over budget | R6 | over budget, overspend, cost overrun, exceeds budget, low cpi
+1. Confirm the figures using EV, AC and CPI.
+2. Find the cause: price, productivity, scope or errors.
+3. Forecast the finish using EAC.
+4. Choose corrective actions with the team.
+5. Use contingency only for the identified risks it was set aside for.
+6. If the baseline cannot be met, raise a change request with options.
+D Two team members are in conflict | P2 | conflict, disagreement, argument, team conflict, disagree
+1. Encourage them to talk to each other first.
+2. If that fails, meet them together in private.
+3. Find the cause using facts, not personality.
+4. Work toward a solution both can support.
+5. Return to the ground rules if they were broken.
+6. Follow up.
+Act at once if there is a safety or serious conduct problem.
+D A new risk is found | B5 | new risk, identified a risk, risk found, unexpected risk
+1. Record it in the risk register with its cause, event and effect.
+2. Analyse its probability and impact.
+3. Plan a response and name an owner and a trigger.
+4. Update the plans, reserves and communication.
+5. Monitor it.
+D A risk has happened | B4 | risk occurred, risk happened, risk becomes issue, risk materialised
+1. Carry out the planned response.
+2. Move it to the issue log with an owner.
+3. Check for residual and secondary risks.
+4. Tell stakeholders.
+5. If there was no plan, agree a workaround, then record what you learned.
+D A supplier fails to deliver | R5 | supplier late, vendor failure, contractor behind, late delivery, contractor behind schedule, breach of contract
+1. Check what the contract requires and what remedies it gives.
+2. Assess the effect on the critical path.
+3. Meet the supplier, find the cause and agree a written recovery plan.
+4. Start any planned risk response, such as a second source.
+5. Use formal notices or claims if recovery fails.
+6. Record performance for future selection.
+D A regulation changes during the project | B8 | regulatory change, new law, new regulation, regulatory requirement changes, legislation
+1. Confirm what has changed and when it applies, with an expert.
+2. Assess the effect on scope, schedule, cost and risk.
+3. Set out options.
+4. Raise a change request, or have the product owner reorder the backlog.
+5. Update the compliance evidence and tell those affected.
+Compliance itself is not optional. How to meet it is the choice.
+D The team keeps missing sprint goals | B6 | missed sprint, sprint commitments, missing sprint goals, velocity drop, overcommitted
+1. Use the retrospective to find the cause with the team.
+2. Look at the size and clarity of stories, interruptions, unfinished dependencies and overcommitment.
+3. Choose one or two changes and an owner.
+4. Plan the next sprint from real velocity.
+5. Check whether it helped.
+Adding people or demanding overtime treats the symptom.
+D The sponsor changes priorities | B8 | sponsor changes, business priorities, new priorities, strategy change, sponsor change
+1. Understand the reason and the new objective.
+2. Assess the effect on the business case, scope and commitments.
+3. Present the options and trade-offs.
+4. Obtain a decision through governance.
+5. Update the plan or backlog and explain the change to the team.
+D A possible safety, legal or ethical breach | B2 | safety breach, ethics, unethical, bribe, gift, illegal, environmental breach, compliance concern, noncompliance
+1. Stop the unsafe or unlawful activity.
+2. Make people safe.
+3. Confirm the facts.
+4. Report through the proper route.
+5. Fix the cause and keep the evidence.
+Never delay to protect the schedule, and never hide it. PMI's code of ethics rests on responsibility, respect, fairness and honesty.
+D A deliverable is rejected by the customer | P6 | rejected deliverable, customer rejects, not accepted, unhappy customer, dissatisfied
+1. Ask exactly which criteria were not met.
+2. Compare the deliverable with the agreed acceptance criteria.
+3. If it is a defect, correct it and find the cause.
+4. If it is a new need, treat it as a change.
+5. Agree how acceptance will be confirmed next time.
+D Your project is cancelled early | R10 | cancelled project, terminated, project stopped, early termination
+1. Confirm the decision and its reason in writing.
+2. Follow the closure process: record what is finished, close contracts, settle payments.
+3. Save the lessons and the documents.
+4. Release and thank the team.
+5. Tell stakeholders.
+A stopped project is still closed properly.
+D A key team member leaves | R4 | key person leaves, resignation, loses a team member, staff turnover
+1. Check the effect on critical work and the risk register.
+2. Capture their knowledge while they are still available.
+3. Rebalance the work with the team.
+4. Agree a replacement with the functional manager.
+5. Help the new person join, and expect the team to need time to settle.
+D Choosing a development approach | R1 | which approach, choose approach, select methodology, methodology selection, tailoring
+Ask these questions:
+1. How clear and stable are the requirements?
+2. Can value be delivered in parts?
+3. What do regulation, safety or contracts require?
+4. How costly is it to change late?
+5. What are the team and organisation used to?
+Clear and costly to change points to predictive. Uncertain and easy to release in parts points to agile. A mix points to hybrid.
+D Using artificial intelligence on a project | B2 | artificial intelligence, ai, ai tools, generative ai, machine learning, chatgpt
+AI can draft, summarise, forecast and spot patterns. The project manager stays accountable for the result.
+1. Check the organisation's policy and the client's agreement.
+2. Keep confidential and personal data out of tools that are not approved.
+3. Check the output for errors, bias and missing context.
+4. Say when AI was used where it matters.
+5. Keep people in charge of decisions about people, safety and money.
+D Bringing sustainability into a project | R7 | sustainability, esg, environmental impact, carbon, social impact, green
+1. Ask what the organisation has committed to.
+2. Add measurable targets to requirements and acceptance criteria, such as energy, waste, water or local jobs.
+3. Include whole-life cost and harm in decisions.
+4. Choose suppliers partly on these measures.
+5. Report results with the other project measures.
+D Leading a virtual or distributed team | P3 | virtual team, remote team, time zones, distributed team, remote working
+1. Agree how the team will work, including response times and tools.
+2. Share the burden of awkward meeting times.
+3. Make work visible in one place.
+4. Hold short one-to-one talks to build trust.
+5. Watch for people who go quiet.
+6. Bring people together in person at important moments, if you can.
+D Preparing for the exam day | R9 | exam day, exam tips, exam strategy, how to answer, answer strategy
+1. Read the last sentence of the question first, so you know what is asked.
+2. Look for clues to the approach: baseline and board suggest predictive, backlog and sprint suggest agile.
+3. Remove answers that ignore the problem, blame people or escalate too early.
+4. Between two good answers, choose the one that finds the cause or involves the right people before acting.
+5. Answer every question, because an unanswered one cannot earn a mark.
+6. Aim for about 80 seconds a question, and use both breaks.

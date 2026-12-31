@@ -83,7 +83,7 @@ data class ExamReviewRow(val position: Int, val questionId: String, val response
     @Query("SELECT COUNT(*) FROM performance_record") fun watchAttempts(): Flow<Int>
     @Query("SELECT * FROM mistake_record WHERE questionId = :id") suspend fun mistake(id: String): MistakeRecord?
     @Query("SELECT * FROM mistake_record WHERE questionId = :id") fun watchMistake(id: String): Flow<MistakeRecord?>
-    @Upsert suspend fun mistake(x: MistakeRecord); @Upsert suspend fun mistakes(x: List<MistakeRecord>)
+    @Upsert suspend fun mistake(x: MistakeRecord); @Upsert suspend fun saveMistakes(x: List<MistakeRecord>)
     @Query("SELECT * FROM mistake_record WHERE questionId IN (:ids)") suspend fun mistakes(ids: List<String>): List<MistakeRecord>
     @Query("SELECT COUNT(*) FROM mistake_record WHERE dueAt > 0 AND dueAt <= :now AND wrong > 0") fun watchDue(now: Long): Flow<Int>
     @Query("SELECT m.* FROM mistake_record m WHERE CASE :kind WHEN 'INCORRECT' THEN m.wrong > 0 AND m.lastCorrect = 0 WHEN 'REPEATED' THEN m.wrong >= 2 WHEN 'DIFFICULT' THEN m.difficult = 1 WHEN 'BOOKMARKED' THEN m.bookmarked = 1 WHEN 'SKIPPED' THEN m.skipped = 1 WHEN 'DUE' THEN m.wrong > 0 AND m.dueAt <= :now ELSE m.wrong > 0 END ORDER BY m.wrong DESC, m.lastAt DESC") suspend fun bank(kind: String, now: Long): List<MistakeRecord>

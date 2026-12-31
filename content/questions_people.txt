@@ -1,0 +1,650 @@
+# P1 P I mining S 4
+Halfway through a tailings dam raise, the environmental team and the construction team each say the other is "working against the project". Both are meeting their own targets. What should the project manager do first?
++ Ask each team how it understands the project's goal and compare the answers :: Both are acting on their own version of success, so the first step is to find where the versions differ.
+- Send both teams the approved project charter and ask them to follow it :: Sending a document again does not show why they read the goal differently.
+- Ask the sponsor to rule on which team's targets should take priority :: The misunderstanding has not been examined yet, so there is nothing to escalate.
+- Combine the two teams under one supervisor until the dam raise is complete :: Changing the structure treats the symptom and may add resentment.
+= When capable teams pull in different directions, look for the root cause of the misunderstanding before choosing a remedy.
+~ On a dam raise, one team may define success as "on level by June" and the other as "no permit exceedance". One shared goal can hold both.
+! Shared vision
+
+# P1 A B it K 1
+A new product team is about to write its product vision. Which statement would serve the team best?
++ "Clinic staff can find any patient's record in ten seconds, so no patient waits for paperwork" :: It says who benefits, what changes and why it matters.
+- "We will complete eleven sprints and release version 2.0 of the record system by November" :: This is a delivery target, not a reason for the work.
+- "The system will use a cloud database with a mobile interface and single sign-on" :: This describes the solution and closes off better ideas.
+- "Our team will become the highest-performing software group in the organisation" :: This is about the team and not about the people it serves.
+= A useful vision describes the change for the people who benefit and leaves the team free to find the best way there.
+~ Teams often test a vision by asking someone outside the project to repeat it a day later.
+! Product vision
+
+# P1 H V manufacturing S 3
+A packaging line project was approved to increase output. Eight months later the company announces that reducing plastic waste is now its first priority. The team keeps designing for speed. What is the best action?
++ Review the vision and objectives with the sponsor and key stakeholders in light of the new priority :: The vision must stay in line with strategy, and the people who own it should confirm any change.
+- Continue with the approved objectives until a formal change request is received :: Waiting while strategy has moved risks delivering something that is no longer wanted.
+- Instruct the designers to add a waste-reduction feature to the current line :: This guesses at the answer and adds scope without agreement.
+- Record the announcement as a risk and review it at the next phase gate :: The strategy has already changed, so it is no longer only a risk.
+= A vision has to stay current. When strategy moves, check the project's purpose with its owners, then adjust the plan through the right route.
+~ A line designed only for speed may use thicker film, which would now count against the company's goal.
+! Keeping the vision current
+
+# P1 A A general S 2
+Attendance at sprint reviews is falling, and developers have begun asking why some backlog items matter at all. The product vision was written nine months ago and has not been mentioned since. What should the project manager encourage?
++ Open each sprint planning and review by linking the goal to the product vision :: Using the vision in regular decisions keeps it alive and gives the work meaning.
+- Print the product vision and display it at the entrance to the team area :: Display helps a little, but a vision that is never used in decisions still fades.
+- Make attendance at sprint reviews compulsory for the whole team :: This forces presence and does nothing about lost meaning.
+- Replace the product vision with a detailed list of release features :: A feature list removes the purpose that the team is asking about.
+= A vision needs to be promoted through everyday use, especially when priorities are set.
+~ A product owner can start planning with "This sprint brings us closer to records in ten seconds by removing the second login".
+! Promoting the vision
+
+# P1 P I government A 1
+A ministry has approved a project to merge three licensing offices. The project manager wants a shared vision before detailed planning starts. Which two actions help the most? (Choose two)
++ Hold a workshop where the three offices describe what success looks like for citizens :: People support a vision that they helped to create.
++ Agree a short statement with the sponsor that explains who benefits and why :: Agreement with the sponsor gives the vision authority, and brevity makes it usable.
+- Write the vision alone so that no office feels favoured over another :: A vision written alone has no owners.
+- Wait until the schedule is baselined so that the vision reflects real dates :: The vision guides planning, so it comes first.
+- Ask each office to write its own vision and attach all three to the charter :: Three separate visions keep three separate projects.
+= Create the vision together and confirm it with the sponsor before planning in detail.
+~ Offices that fear closure often become supporters when they help to define better service for citizens.
+! Building a common vision
+
+# P1 H V healthcare N 4
+In a hospital upgrade, architects have designed for patient privacy while nurses expect open wards for quick observation. Both quote the same charter line: "improve patient care". What does this most likely show?
++ The vision is too general, so each group has filled it with its own meaning :: The words are shared but the understanding is not.
+- The nurses were identified as stakeholders too late in the project :: Nothing in the situation says when they were identified.
+- The architects have exceeded the approved scope of the design work :: The design may be within scope and still not match expectations.
+- The charter should have contained the detailed ward layout from the start :: Layout detail does not belong in a charter.
+= A vision that everyone agrees with but reads differently is not yet shared. Test it with real examples.
+~ Asking "Show me a good night shift on this ward" would have exposed the difference in a few minutes.
+! Root cause of misunderstanding
+
+# P1 A V finance S 2
+A bank's product owner explains features by saying "the regulator wants it". Team members build what is asked but suggest nothing. The project manager wants more initiative. Which step addresses the cause?
++ Work with the product owner to explain the customer and business outcome behind each feature :: People offer better ideas when they know the purpose.
+- Offer a prize each sprint for the best suggestion from the team :: A prize does not supply the missing context.
+- Ask each developer to submit at least one idea at every retrospective :: A quota produces ideas for the quota.
+- Ask the product owner to give more detailed instructions for each feature :: More instruction reduces initiative further.
+= Purpose allows people to contribute beyond instructions. Linking work to outcomes is part of leading with a vision.
+~ "Customers can prove their identity in one visit" invites ideas. "Build form 12B" does not.
+! Purpose and initiative
+
+# P1 P E construction S 3
+On a stadium project, the client's new chief executive says in public that the stadium will also host concerts. The approved vision and design cover sport only. The team is excited and starts sketching stage access. What should the project manager do?
++ Meet the client's representative to confirm the intent, then have the effect on the project assessed :: The remark may signal a real change of vision, so confirm it first and then assess it properly.
+- Allow the sketches to continue, because the client's top executive has spoken :: A public remark is not an approved change.
+- Tell the team to ignore the remark, since the design has been approved :: Ignoring a likely change in vision only delays a larger problem.
+- Issue a change request to add concert facilities to the scope :: It is too early, because no one has confirmed what is wanted.
+= Treat a possible change in vision as information to confirm. Then assess it and take it through the agreed route.
+~ Concert use affects floor loading, noise permits and power supply, so guessing would be costly.
+! Changing vision
+
+# P2 P I mining S 1
+The shift boss and the maintenance planner argue every week about when the crusher may be stopped. Each says the other "does not understand mining". What should the project manager explore first?
++ What each person needs from the crusher time and what information each is using :: The likely source is competing demands or different data, not personality.
+- Which of the two has more authority under the site organisation chart :: Authority settles who wins and not why they clash.
+- Whether one of them could be moved to another section of the project :: Moving a person before knowing the cause solves nothing.
+- Whether the crusher contract sets a penalty for unplanned stoppages :: The contract does not explain the repeated argument.
+= Identify the source of the conflict first. Resource and schedule clashes often sound like personality clashes.
+~ When both see one shared list of planned stops and tonnes needed, the weekly argument often disappears.
+! Sources of conflict
+
+# P2 A I it S 3
+Two senior developers disagree strongly about how to design an interface. The rest of the team has gone quiet and the sprint is slowing. What should the servant leader do?
++ Bring the two together and help them compare the options against the sprint goal :: Facilitated collaboration keeps the decision with the people who do the work.
+- Choose the design that carries the least technical risk and move on :: The leader takes a decision that belongs to the team.
+- Ask the product owner to pick the design that customers would prefer :: The product owner decides what is built, not how.
+- Let the disagreement run, because agile teams organise themselves :: Self-organising does not mean leaving a harmful conflict alone.
+= A servant leader helps the team to resolve its own conflict by facilitating, not deciding or ignoring.
+~ A one-hour test of both designs often settles what days of argument could not.
+! Facilitating conflict
+
+# P2 H V construction A 3
+Match each situation with the conflict approach that fits it best.
+> A crane operator is told to lift over workers and refuses => Force: stop the lift at once
+> Two engineers with time to spare want the best possible drainage design => Collaborate: work out a joint solution
+> Two crews need the same scaffold today and both can manage with half => Compromise: each gives something up
+> Two tired colleagues snap at each other over a trivial seating matter => Withdraw: let it cool down for now
+= Safety calls for immediate authority. Important work with time available deserves collaboration. Equal needs under time pressure suit compromise. Trivial matters can wait.
+~ The same project manager may use all four approaches in one week.
+! Conflict approaches
+
+# P2 A I general S 4
+A team agreed that nobody would check phones in planning meetings. One respected member does it every time, and others are starting to follow. What should be done?
++ Speak with the member privately, refer to the agreed rule and listen to the reason :: It is prompt, private and about the agreed rule and not the person.
+- Raise the broken rule in front of everyone at the next planning meeting :: Public correction embarrasses the person and may cause resistance.
+- Remove the rule, since the team is no longer following it :: Dropping the rule without discussion teaches that agreements do not matter.
+- Report the behaviour to the member's functional manager :: Escalation comes too soon for a matter the team can settle.
+= Uphold ground rules early and respectfully. The person may have a reason, such as being on call for a sick relative.
+~ The outcome may be an agreed exception that the whole team knows about.
+! Ground rules
+
+# P2 P B general K 4
+Who should set the ground rules for how a project team works together?
++ The team members, with help from the project manager :: People keep rules that they helped to make.
+- The project sponsor, as the owner of the project :: The sponsor is not part of the team's daily work.
+- The human resources department, using a standard list :: A standard list may support the rules but does not create ownership.
+- The project manager alone, before the team arrives :: Imposed rules gain less commitment.
+= Ground rules work best when the team writes and owns them, usually in a team charter.
+~ A first team meeting can agree five rules in twenty minutes and review them after a month.
+! Team charter
+
+# P2 H E engineering S 2
+A contractor's engineer and your designer have stopped speaking. The contractor's manager offers to replace his engineer. The engineer is the only person who knows the control logic, and commissioning starts in three weeks. What is the best response?
++ Meet with both people to find the cause and agree how they will work until commissioning :: The stakes and timing make a working relationship more valuable than a replacement.
+- Accept the replacement so that the conflict ends before commissioning begins :: Losing the only expert three weeks before commissioning creates a larger risk.
+- Ask both to send all communication through you until the plant is running :: This makes you a bottleneck and leaves the conflict in place.
+- Remind both of the contract's duty to cooperate and warn of penalties :: A threat may raise the tension and does not find the cause.
+= Read the context: urgency, importance and dependence on the person. Then choose the approach that protects the work and the relationship.
+~ The cause may be simple, such as drawings that were changed without telling the engineer.
+! Conflict context
+
+# P2 A V it N 1
+A team's retrospective notes show the same complaint for four sprints: "testing gets squeezed". Testers blame developers for late code. Developers blame testers for slow feedback. What is the most likely source of this conflict?
++ The way work flows through the sprint, with testing left to the end :: Both sides describe the same process problem from opposite ends.
+- A lack of technical skill among the testers :: Nothing suggests that skill is missing.
+- Personal dislike between the two groups :: Blame is the symptom. The pattern repeats with the process.
+- Unclear priorities from the product owner :: The complaint is about timing within the sprint, not about the order of the backlog.
+= Repeated conflict along a handover often points to the process. Fix the flow and the blame usually fades.
+~ Agreeing to finish and test one story before starting the next can end the squeeze.
+! Process conflict
+
+# P2 P V manufacturing S 3
+During a factory upgrade, two department heads want the same shutdown week. The dates cannot be shared, and the plant manager is away for ten days. The decision is needed within three days. What should the project manager do first?
++ Meet both heads, compare the effect of each option on the project objectives and seek agreement :: The people involved should try to solve it with facts before anyone escalates.
+- Split the week in half so that both departments receive equal time :: An equal split may leave both unable to finish their work.
+- Give the week to the department that asked first :: Order of request says nothing about value or risk.
+- Contact the plant manager and ask for an immediate ruling :: Escalation may be needed later, but not before the parties have tried.
+= Try to solve the conflict at the lowest level with objective criteria. Escalate with options if that fails.
+~ Comparing lost production per day often shows that one department can move at little cost.
+! Problem solving
+
+# P3 A B general K 2
+What best describes empowering a project team?
++ Giving the team authority to make decisions that match its skills :: Empowerment is about real decisions with support.
+- Giving the team more tasks so that members stay fully occupied :: This increases workload and not authority.
+- Asking the team for opinions before the project manager decides :: This is consultation.
+- Letting the team work without goals so that it can be creative :: Empowerment needs clear goals and limits.
+= Empowered teams know the goal and the limits, and decide the way there.
+~ A field crew that may approve repairs up to a set cost avoids days of waiting.
+! Empowerment
+
+# P3 P I construction S 5
+A newly formed site team keeps asking for step-by-step instructions. None of its members has built a clean room before. The project manager prefers to let teams decide for themselves. What should she do now?
++ Give clear direction at first and step back as the team gains experience :: Style should follow the team's readiness.
+- Keep her usual style so that the team learns to be independent :: New work with no experience needs more direction.
+- Ask for an experienced team to replace the current one :: The team can learn, and replacement is costly.
+- Write detailed procedures for the whole project before work continues :: This delays the work and does not develop the team.
+= Adapt leadership to the situation. New teams on new work benefit from direction before delegation.
+~ She might walk through the first clean room bay with the team, and ask them to plan the second.
+! Situational leadership
+
+# P3 H V mining S 4
+Senior management asks for the pit dewatering system two weeks early. The team shows, with pump test data, that this would mean skipping a safety test. What should the project manager do?
++ Present the team's evidence, the risk and other options to management :: Representing the team with facts and options serves everyone.
+- Ask the team to work longer hours so that the new date can be met :: More hours do not remove the need for the test.
+- Tell management that the team has refused the new date :: This gives no reason or alternative and exposes the team.
+- Accept the new date and raise the safety test as an open issue :: This accepts an unsafe commitment.
+= The project manager speaks for the team by carrying its evidence upward, with options.
+~ An option may be to bring one pump on line early while the full system completes its test.
+! Voice of the team
+
+# P3 P I engineering A 6
+A gearbox replacement has stalled because three people each believed someone else was to order the lifting gear. Which tool would have prevented this most directly?
++ A RACI chart that names one accountable person for each item :: It makes responsibility explicit.
+- A detailed network diagram with all dependencies shown :: A network shows order and not ownership.
+- A resource histogram for the lifting crew :: This shows how busy people are.
+- A stakeholder engagement matrix for the workshop team :: This shows attitudes and not duties.
+= Clear roles prevent gaps. One accountable person per item is the main benefit of a RACI chart.
+~ "Lifting gear: Accountable - Adwoa. Responsible - stores. Consulted - rigger. Informed - planner."
+! Roles and responsibilities
+
+# P3 A V it S 3
+A stable team has begun to bring every small technical problem to its scrum master, who solves them quickly. Delivery is good, but the scrum master is overloaded. What should change?
++ The scrum master should coach the team to work through problems itself :: The team keeps its capability and the leader removes only what the team cannot.
+- The scrum master should ask for an assistant to share the load :: This grows the dependence.
+- The team should log problems and send them in one weekly batch :: Problems would wait longer and the dependence would remain.
+- The product owner should decide which problems are worth solving :: Technical problem solving is not the product owner's role.
+= Solve problems with the team, not for it. Quick answers from the leader can weaken a capable team.
+~ "What have you tried, and what would you try next?" is often enough.
+! Coaching
+
+# P3 A I healthcare S 2
+A project team member makes a sensible decision within her authority. It turns out badly and costs two days. What response best supports an empowered team?
++ Review what was learned with her and keep her authority as it was :: It treats the mistake as learning and keeps trust.
+- Take back the authority until she has completed further training :: A sensible decision with a poor result is not proof of a training gap.
+- Require two people to approve all similar decisions in future :: This slows everyone because of one result.
+- Record the decision in her performance review as a warning to others :: Fear stops people from deciding.
+= Empowerment survives only if reasonable mistakes are safe. Judge the quality of the decision and not only the result.
+~ The team may add a simple check that would have shown the problem sooner.
+! Psychological safety
+
+# P3 H I general A 1
+A project manager is starting a hybrid project with eight people from four departments. Which three topics should the first expectations meeting cover? (Choose three)
++ How decisions will be made and by whom :: This prevents confusion between plan-driven and agile work.
++ What the project must achieve and why it matters :: Purpose comes before tasks.
++ What standard of work the team will accept as finished :: A shared standard avoids later rework and dispute.
+- Which team members will be replaced if targets are missed :: Threats at the start damage trust.
+- What each person's salary and allowances will be :: This is private and belongs to their managers.
+= Early clarity on purpose, decisions and standards allows a mixed team to work without constant instruction.
+~ A one-page working agreement can hold all three answers.
+! Setting expectations
+
+# P3 P E engineering S 5
+A project manager took over a turbine overhaul from a very controlling predecessor. The experienced crew now waits for instructions, even for routine steps. Progress is slow. Which first step is most likely to restore the crew's initiative?
++ Agree the outcome and safety limits, then ask the crew to plan the next task itself :: Real authority inside clear limits rebuilds confidence.
+- Announce that everyone is now free to work in the way that they prefer :: Freedom without limits is risky on a turbine and will not be believed at once.
+- Continue detailed daily instructions until the overhaul is back on schedule :: This continues the cause of the slow progress.
+- Offer a bonus if the crew finishes the overhaul ahead of the planned date :: Money does not remove a learned habit of waiting.
+= People who have been closely controlled need a clear, safe chance to decide again, followed by support.
+~ After planning one bearing change well, the crew may propose the order for the next three.
+! Rebuilding empowerment
+
+# P4 P B government K 2
+A regulator has the power to stop your project but shows little interest in its daily progress. On a power and interest grid, how should you treat this stakeholder?
++ Keep satisfied :: High power with low interest means meeting their needs without flooding them with detail.
+- Manage closely :: This suits high power and high interest.
+- Keep informed :: This suits low power and high interest.
+- Monitor :: This suits low power and low interest.
+= The grid guides effort. High power and low interest calls for keeping the stakeholder satisfied.
+~ A short quarterly compliance summary may be all the regulator wants.
+! Power and interest grid
+
+# P4 H I mining S 1
+Drilling is due to start in two weeks. A farmer the project team has never met arrives at the gate and says that the access road crosses his family's grazing land. What should the project manager do first?
++ Add him to the stakeholder register and find out his interest and influence :: A new stakeholder must be identified and analysed before the response is chosen.
+- Offer him the standard compensation paid to other landowners :: The claim and the need are not understood yet.
+- Ask the security team to refer him to the company's legal department :: This turns a conversation into a dispute.
+- Move the access road to avoid any delay to the drilling programme :: This is a costly answer to a question no one has asked yet.
+= When a new stakeholder appears, identify and analyse first, then plan the engagement.
+~ He may need only a gate and a crossing time for his cattle.
+! Identifying stakeholders
+
+# P4 A V it S 5
+A department head has skipped the last five product demonstrations and now says that the product "was built without us". The product is good. How should the project manager rebuild trust?
++ Meet him, ask what he needs from the product and agree a way to take part that suits him :: Trust is rebuilt by listening and then keeping a small agreement.
+- Send him the attendance records of the five demonstrations :: Proving him wrong wins the point and loses the stakeholder.
+- Ask his director to instruct him to attend the next demonstration :: Pressure from above may bring him to the room but not to support.
+- Continue as planned, since the product owner accepted the product :: Adoption in his department is still at risk.
+= Influence comes from trust. Listen, find a format that works for the person, and follow through.
+~ A fifteen-minute preview each month in his own office may bring more than any formal review.
+! Building trust
+
+# P4 P I construction D 2
+The table shows current (C) and desired (D) engagement on a school building project. Which stakeholder needs the most attention now?
+T table|Stakeholder engagement|Stakeholder|Unaware|Resistant|Neutral|Supportive|Leading
+R Head teacher|||C||D
+R Parents' group||C||D|
+R District engineer||||C D|
+R Builder's agent|||C|D|
++ Parents' group :: They are resistant and need to be supportive, which is a wide gap with active opposition.
+- Head teacher :: Neutral to leading is a gap of two steps, but there is no opposition to overcome.
+- District engineer :: Current and desired levels are the same.
+- Builder's agent :: Neutral to supportive is one step.
+= Compare the current and desired levels. Resistance combined with a need for support is the most pressing gap.
+~ Meeting the parents about traffic at school hours may move them more than any newsletter.
+! Engagement assessment
+
+# P4 H V healthcare A 3
+A project manager must tell four groups about a six-week delay to a new clinic. Match each group with the message that suits it best.
+> Finance director => Effect on cost, cash flow and the business case
+> Clinic nurses => New training dates and who to ask about rosters
+> Local community => When the clinic will open and where to go until then
+> Building contractor => Revised handover dates under the contract
+= The facts are the same but each group needs different detail to act. Tailoring is not hiding.
+~ Sending all four groups the contract dates would leave three of them with new questions.
+! Tailored communication
+
+# P4 P V engineering S 4
+A stakeholder engagement plan was approved six months ago. Since then the project moved from design to construction, and two objections have come from people who are not mentioned in it. What should the project manager do?
++ Review the register and the plan now, and add this kind of review to each new phase :: Stakeholders change with phases, so the plan must be updated.
+- Answer the two objections and keep the plan until it is due for renewal :: This treats two symptoms and leaves the plan out of date.
+- Ask the design team why the two people were missed at the start :: They may not have been stakeholders then, and blame does not help.
+- Refer both people to the public relations office to protect the schedule :: Engagement stays part of the project's work.
+= Engagement is not a one-time task. Review it when the phase, location or contractor changes.
+~ Neighbours who did not care about drawings care a great deal about trucks at 5 a.m.
+! Updating engagement
+
+# P4 A I finance S 5
+A powerful branch manager agrees with everything in meetings but has not released the staff he promised for testing. What is the best next step?
++ Speak to him privately to learn what is preventing the release :: Behaviour that does not match words shows a hidden concern.
+- Report the missing staff at the next steering committee :: Public exposure should come only after a direct talk.
+- Test without his staff and record the lower coverage as a risk :: This accepts a poor result before asking a simple question.
+- Send him a written reminder of the commitment each morning :: Repetition does not reveal the reason.
+= Watch actions as well as words. A direct and private talk usually finds the real obstacle.
+~ He may be short of staff at month end and able to release them a week later.
+! Hidden resistance
+
+# P4 P E mining S 2
+Two community groups near a planned mine disagree with each other. One wants jobs, and the other wants no mine. The company's chief has asked the project manager to "work with the friendly group". What should the project manager do?
++ Analyse both groups' influence and concerns, and engage each of them openly :: Ignoring opposition hides risk, and open engagement is fair to both.
+- Follow the chief's direction and record the other group as low priority :: Friendliness is not the same as low influence.
+- Ask the friendly group to persuade the other group on the project's behalf :: This may deepen the split in the community.
+- Pause all engagement until the two groups agree with each other :: The groups may never agree, and silence breeds distrust.
+= Analysis covers every group that affects or is affected by the project, including those who object.
+~ The opposing group may control the water committee whose consent is needed later.
+! Fair engagement
+
+# P5 A I it S 3
+At a backlog workshop, sales wants a loyalty feature first and operations wants faster refunds first. Both call their item "urgent". What should the project manager do?
++ Help both sides compare the items against the agreed product goals and value measures :: Shared criteria move the talk from volume to value.
+- Place both items at the top of the backlog so that work can start on each :: Two first priorities means none.
+- Choose refunds, because operations deals directly with customers :: The choice belongs to a value discussion led by the product owner.
+- Ask the team which feature would be easier to build and start there :: Ease alone ignores value.
+= Align expectations by discussing trade-offs openly against agreed objectives.
+~ Data may show that refunds cause 40% of complaints, which settles the order without a vote.
+! Aligning priorities
+
+# P5 P I construction A 2
+A client says that the finished lobby should "feel welcoming". Which technique would best turn this into something the project can build and accept?
++ Show sketches and a sample area, and record what the client accepts or rejects :: Seeing options helps people express an expectation they cannot put into words.
+- Ask the client to rewrite the request as a measurable specification :: The client is asking for help with exactly that.
+- Use the design of the last lobby that the architect completed :: Another client's taste is not evidence.
+- Write "welcoming" into the scope statement and seek signature :: An unmeasurable word leads to a dispute at acceptance.
+= Prototypes and samples draw out hidden expectations and turn them into acceptance criteria.
+~ "Warm light, seats for twelve and a desk in view of the door" can be built and checked.
+! Eliciting expectations
+
+# P5 H V government S 4
+A new product owner from a ministry has never worked on an agile project. She sends the team a 90-page fixed specification and asks for a finish date. What is the most helpful response?
++ Coach her on ordering a backlog and work through the first items together :: Mentoring gives her the skill that the role needs.
+- Accept the specification and plan the whole project as predictive work :: The document's form does not decide the approach.
+- Ask the ministry to appoint someone with agile experience :: Replacing her loses her knowledge of the service.
+- Send her the agile guide and ask her to read it before the first sprint :: Reading alone rarely prepares someone for a new role.
+= Mentoring stakeholders is part of aligning expectations, especially when roles are new to them.
+~ Turning five pages of the document into eight ordered stories together may teach more than a course.
+! Mentoring stakeholders
+
+# P5 P V manufacturing N 1
+A project manager lists stakeholders for a new bottling line by job title only. Later, two plant managers with the same title demand opposite things. What does this show about the way stakeholders were grouped?
++ They should also be grouped by what they need from the project :: The same title can hide very different interests.
+- Plant managers should not be treated as key stakeholders :: Their demands show that they are.
+- Only one plant manager should have been consulted :: This would have hidden the problem until later.
+- The stakeholder register should be ordered by seniority :: Seniority would have grouped them together again.
+= Categorise by interest, influence and need, not only by position.
+~ One manager runs glass bottles and the other plastic, so "faster changeover" means different things.
+! Categorising stakeholders
+
+# P5 H E healthcare S 3
+Surgeons expect a new theatre system to be live on every ward on day one. The finance team expects spending to stop in March. The vendor can support only two wards a month. All three expectations are written in signed documents. What should the project manager do?
++ Bring the three parties together to compare the conflicting terms and agree a realistic order of delivery :: The conflict sits between them, so the resolution must include them.
+- Follow the document that was signed most recently :: The date of signature does not make the plan possible.
+- Ask the vendor to raise its capacity so that all expectations can be met :: This assumes one answer before the trade-offs are discussed.
+- Plan for the surgeons' date, because patient care comes first :: Good intent does not remove the capacity and funding limits.
+= When commitments conflict, make the conflict visible to everyone involved and agree the trade-offs together.
+~ Starting with the two busiest wards may give most of the benefit before March.
+! Conflicting expectations
+
+# P5 A B general K 2
+Which question is most likely to uncover an expectation that a stakeholder has not mentioned?
++ "What would make you disappointed with the result, even if it works?" :: It invites people to name things they assume are obvious.
+- "Do you agree with the requirements in this document?" :: It invites a simple yes.
+- "Can you confirm that nothing else is needed?" :: It pressures people to close the subject.
+- "Which of these three options do you like best?" :: It limits the answer to what you already know.
+= Open questions about disappointment and past frustrations reveal assumptions.
+~ "If I still had to print it" is an answer that has saved many projects.
+! Hidden expectations
+
+# P5 H I mining A 3
+The mine, the contractor and the community liaison office each hold a different view of what "road rehabilitation complete" means. Put the steps in the best order.
+1 Ask each party to describe what "complete" means to it
+2 List the points where the descriptions differ
+3 Discuss the differences together against the project objectives
+4 Record the agreed definition and who approved it
+= Draw out the views, find the gaps, discuss them together, then record the agreement.
+~ The community may count roadside drains as part of the road while the contractor does not.
+! Reaching alignment
+
+# P5 P I it S 1
+A project has 60 stakeholders. The project manager holds one monthly meeting for all of them, and few speak. Several later complain that their needs were not heard. What would help most?
++ Group stakeholders by shared needs and hold smaller sessions for each group :: Smaller groups with a common interest speak more freely and give useful detail.
+- Double the length of the monthly meeting so that everyone can speak :: Sixty people will still not speak.
+- Ask everyone to send written comments after each meeting :: Some will, but quiet stakeholders often remain quiet.
+- Limit the meeting to the ten most senior stakeholders :: This removes voices rather than hearing them.
+= Categorise stakeholders and choose a setting that lets each group express its expectations.
+~ A session with only the warehouse night staff may reveal problems that no manager knew of.
+! Stakeholder groups
+
+# P6 P I construction S 3
+A client accepts every deliverable of an office fit-out, yet the project manager hears that she is telling others she is "not happy with how it is going". What should the project manager do first?
++ Arrange a conversation to find out what is behind her dissatisfaction :: Acceptance and satisfaction are different, and only she can explain the gap.
+- Point out that every deliverable has met its acceptance criteria :: This defends the document and misses the need.
+- Offer an extra feature at no cost to improve the relationship :: This is gold plating and may not touch the cause.
+- Record the comment and raise it at project closure :: By then it will be too late to act.
+= Monitor satisfaction directly and respond early. Meeting requirements does not guarantee a satisfied customer.
+~ She may simply be tired of learning about noisy work on the morning it happens.
+! Customer satisfaction
+
+# P6 A I it S 2
+During a demonstration the customer says, "This is what I asked for, but it isn't what I need." What should happen next?
++ Explore the need with the customer and let the product owner update and reorder the backlog :: Learning this early is the purpose of the demonstration.
+- Explain that the story met its acceptance criteria and count it as done :: True, but it leaves the need unmet.
+- Ask the team to rework the feature before the next stand-up :: Work should enter through the backlog and planning.
+- Raise a formal change request with the change control board :: In agile work, the product owner handles this through the backlog.
+= Reviews exist to compare the product with real needs. New learning goes into the backlog.
+~ The customer may find that approving a loan on a phone matters more than printing the approval.
+! Feedback in reviews
+
+# P6 H V manufacturing S 1
+A buyer signed a contract for a machine that fills 200 bags a minute. In a casual talk, he says he is "looking forward to 250". What is the best action?
++ Clarify the difference with him now and confirm the agreed figure or start a change :: The gap in expectation is small to fix today and large at acceptance.
+- Say nothing, because the contract clearly states 200 :: Silence allows the wrong expectation to grow.
+- Ask the engineers to aim for 250 without telling the buyer :: Hidden extra work adds cost and risk.
+- Note the remark in the risk register for the acceptance phase :: Recording it does not correct the expectation.
+= Correct expectation gaps as soon as you see them, in a friendly and direct way.
+~ He may have confused the machine's top speed with the guaranteed speed.
+! Expectation gap
+
+# P6 P B general K 3
+Which measure gives the earliest warning that customer satisfaction is falling during a project?
++ The trend in complaints and repeat requests between reviews :: It moves before formal acceptance does.
+- The result of the final acceptance test :: This comes at the end.
+- The number of deliverables planned for the next phase :: This says nothing about satisfaction.
+- The total of approved change requests to date :: Changes can rise for many reasons, good and bad.
+= Use leading signs of satisfaction, such as complaint trends, so there is time to respond.
+~ Three calls about the same drawing in a week tell you more than a yearly survey.
+! Leading indicators
+
+# P6 A V healthcare N 2
+A survey after each release asks users for a score from 1 to 10. The average has stayed at 7 for five releases, but daily use has fallen by a third. How should the project manager read this?
++ Those who still answer are fairly content, but others may have stopped using the product :: Falling use shows a problem that the survey cannot see.
+- Users are satisfied, and lower use reflects their efficiency :: This assumes a favourable reason without evidence.
+- The survey should be stopped, because its result never changes :: The survey needs a companion measure, not removal.
+- The scale should be widened so that scores can move more freely :: The scale is not the issue. Those who left do not answer.
+= Combine what people say with what they do. Then ask the people who stopped.
+~ Calling ten nurses who no longer log in may reveal a slow start-up screen.
+! Measuring satisfaction
+
+# P6 H I government S 3
+Citizens complain that a new permit website is "confusing". The website meets every written requirement. The sponsor asks what to do. Which two actions are best? (Choose two)
++ Watch a few citizens complete an application and note where they stop :: Observation shows the real difficulty.
++ Agree with the sponsor which improvements bring most value, and plan them :: Improvements need priority and agreement.
+- Publish a longer user manual on the front page of the website :: More reading rarely cures confusion.
+- Close the complaints, because the requirements were met :: The purpose was to serve citizens.
+- Rebuild the website with a different supplier :: This is a drastic step with no analysis.
+= Find out where the experience fails, then improve in order of value.
+~ Most people may stop at one badly worded question.
+! Acting on feedback
+
+# P6 P E engineering S 2
+A water treatment plant is built to specification. In a review, the client's operations team learns that running it needs three more operators than they expected. The specification never mentioned staffing. What should the project manager do?
++ Discuss the gap with the client, look at options with operations and raise a change if one is chosen :: The outcome does not match the expectation, so explore options and follow control.
+- Explain that staffing is outside the project's scope and proceed to handover :: It may be out of scope, but the outcome is still at risk.
+- Add automation to reduce the staffing need before handover :: This is a large unapproved change.
+- Ask the client to sign a waiver accepting the staffing level :: This protects the paper and not the result.
+= Align the outcome with the expectation, even when the requirement was silent. Then use change control.
+~ A simple remote alarm may remove the need for a night operator.
+! Aligning outcomes
+
+# P6 A I general A 1
+A product team wants to learn what customers truly expect from a delivery service. Which approach gives the most reliable insight?
++ Watch customers use the service and talk with them about what they did :: Behaviour combined with explanation shows real expectations.
+- Ask the sales team to describe what customers usually want :: This is second-hand and shaped by sales.
+- Copy the features that the main competitor launched this year :: The competitor may be wrong or have different customers.
+- Hold an internal vote on the features that seem most useful :: Staff are not the customers.
+= Go to the customer directly and observe. Second-hand opinion is a weak substitute.
+~ Customers may say they want speed, but watch the map because they want certainty.
+! Customer insight
+
+# P7 P I mining S 1
+The only surveyor who understands the mine's old grid system retires in ten weeks. The project depends on that grid. What should the project manager do first?
++ Identify exactly what he knows that others need, and plan how to pass it on while he is here :: Finding the critical knowledge comes before choosing the method.
+- Ask him to write a full report on the grid during his last week :: A last-week report misses the experience behind it.
+- Ask human resources to extend his contract by one year :: This delays the problem and may not be possible.
+- Convert the project to a modern grid so that his knowledge is not needed :: This is a large change made to avoid a conversation.
+= Identify critical knowledge early and use the remaining time to transfer it.
+~ Two days in the field with a younger surveyor may be worth more than fifty pages.
+! Critical knowledge
+
+# P7 A B it K 2
+Which method is best for sharing tacit knowledge, such as how an expert finds a fault by sound and feel?
++ Working side by side on real tasks :: Tacit knowledge moves through shared experience.
+- Reading the maintenance manual :: This holds explicit knowledge.
+- Searching the shared document store :: This also holds explicit knowledge.
+- Receiving a monthly newsletter :: This spreads news and not skill.
+= Tacit knowledge is hard to write down. Pairing, shadowing and mentoring carry it.
+~ An apprentice who listens to ten pumps with an expert soon hears the failing one.
+! Tacit knowledge
+
+# P7 H V manufacturing S 3
+Engineers rarely record problems in the lessons register. In private they say that last year a colleague was blamed after he reported a mistake. What will help most?
++ Show that reports are used to fix processes, and thank people who raise problems :: People share when it is safe and useful.
+- Make at least one entry a month compulsory for every engineer :: Quotas produce harmless entries.
+- Allow entries to be made only by the quality manager :: This removes the people who know most.
+- Move the register to a tool that is easier to use :: The obstacle is fear and not software.
+= Knowledge flows in an environment of trust. Remove the fear before you improve the tool.
+~ A manager who shares his own mistake first often changes the mood in one meeting.
+! Safe environment
+
+# P7 P I construction S 2
+A bridge project will hand over to the roads authority in four months. When should knowledge transfer to the maintenance team begin?
++ Now, with maintenance staff joining inspections and reviewing documents as they are written :: Early involvement gives time for questions and practice.
+- In the final week, when all documents are complete :: There would be no time to learn or correct gaps.
+- After handover, when the maintenance team finds what it needs to know :: The project team will have left by then.
+- When the maintenance team asks for it :: They may not know what they are missing.
+= Start knowledge transfer early and let the receiving team take part.
+~ A maintenance engineer may notice that a bearing cannot be reached without scaffolding.
+! Early handover
+
+# P7 A V finance N 1
+In a payments team, only Efua has ever changed the fraud rules. The team delivers well, and she is happy with the work. Why should the project manager still act?
++ The project depends on one person for critical knowledge, which is a risk :: If she is absent, the work stops.
+- Efua may expect a higher salary for special knowledge :: This may be true, but it is not the project risk.
+- Agile teams require every member to have identical skills :: They need shared cover, not identical skills.
+- Fraud rules should be managed by a predictive approach :: The approach is not the problem.
+= Good delivery can hide a single point of failure. Spread critical knowledge through pairing or rotation.
+~ If a second person makes the next two rule changes with Efua beside him, the risk falls quickly.
+! Single point of failure
+
+# P7 H I general A 2
+Match each kind of knowledge with the most suitable way to transfer it.
+> The exact steps for a yearly licence renewal => A short checklist with screenshots
+> A feel for how a difficult client likes to negotiate => Joining the expert in client meetings
+> The reasons behind past design decisions => A decision log with brief explanations
+> A new skill that ten people need this month => A hands-on group workshop
+= Written steps suit explicit knowledge. Experience is passed on by taking part. Reasons need a record, and shared skills need practice.
+~ A decision log stops the same argument from starting again each year.
+! Transfer methods
+
+# P7 P V engineering S 3
+A company keeps an excellent library of lessons learned, but new projects repeat old mistakes. What is the best improvement?
++ Build a review of relevant lessons into the planning step of each new project :: Knowledge has value when it is used at the moment of decision.
+- Ask project managers to write longer and more detailed lessons :: Volume is not the problem.
+- Send a monthly reminder that the library exists :: Reminders are easy to ignore.
+- Appoint a librarian to classify the lessons by date :: Dates do not help someone who plans a pump station.
+= Collecting is only half of knowledge transfer. Plan the point at which it will be used.
+~ "Which three lessons from the last shutdown will change our plan?" is a good opening question.
+! Using lessons
+
+# P7 A E it S 2
+Two teams on one program solve the same integration problem in different ways, two weeks apart. Neither knew about the other. Which action deals with the cause at the lowest cost?
++ Set up a short regular exchange where the teams show what they are working on and learning :: It creates a simple path for knowledge between teams.
+- Merge the two teams so that all knowledge sits in one place :: This is a heavy change for a communication gap.
+- Require every technical decision to be approved by a central architect :: This adds delay and does not make the teams talk.
+- Ask each team to read the other team's backlog every day :: Reading a backlog does not show what was learned.
+= Regular light contact between teams prevents duplicate work and spreads solutions.
+~ A twenty-minute demonstration every second week can be enough.
+! Cross-team learning
+
+# P8 P I mining S 3
+Safety instructions for a new blasting procedure were emailed to all supervisors. Two crews still used the old procedure this morning. What should the project manager do first?
++ Stop the old procedure, and find out whether the message was received and understood :: Remove the danger, then find where communication failed.
+- Send the email again and mark it as urgent :: If the first did not work, a second may not either.
+- Discipline the two supervisors for ignoring a safety instruction :: The facts are not known yet.
+- Add a signature sheet for every future safety email :: A signature shows receipt and not understanding.
+= Communication is complete only when the message is understood. In a safety matter, make it safe first.
+~ The two supervisors may have been on leave when the email arrived.
+! Confirming understanding
+
+# P8 P I general C 1
+A project team has 9 people, including the project manager. Three more people join. How many additional communication channels does this create? Type the number.
+? 30 | 0
+= Nine people have 9 × 8 ÷ 2 = 36 channels. Twelve people have 12 × 11 ÷ 2 = 66. The increase is 66 − 36 = 30.
+~ This is why a team that grows by a third may need nearly twice the communication effort.
+! Communication channels
+
+# P8 A B it K 2
+What is the main purpose of an information radiator, such as a visible task board?
++ To let anyone see the current state of the work without having to ask :: Openness reduces questions and rumours.
+- To record each person's hours for payroll :: That is a timesheet.
+- To replace all conversations within the team :: It supports conversation.
+- To show management which team members are the slowest :: Using it to judge people destroys honesty.
+= Information radiators give open, current information at a glance.
+~ A sponsor who walks past the board each morning may stop asking for weekly slides.
+! Transparency
+
+# P8 H V construction S 4
+A steering committee asks for a monthly report in a fixed format. The agile team already shows live progress on a board and sees the report as a waste of time. What is the best solution?
++ Draw the monthly report from the board's live data in the format the committee needs :: Governance needs are met with little extra effort and one source of truth.
+- Ask the committee to use the board and stop the monthly report :: The committee's reporting need is legitimate.
+- Ask the team to stop using the board and work from the report :: The board serves the daily work.
+- Have a project assistant write the report without involving the team :: Two separate versions will soon disagree.
+= Respect governance needs while avoiding duplicate work. One set of data can serve both.
+~ A burnup chart and a list of three decisions needed may satisfy the whole committee.
+! Reporting needs
+
+# P8 H I healthcare A 1
+Which three points should a communication plan answer for each audience? (Choose three)
++ What the audience needs to know or do :: Purpose comes first.
++ When and how often they need it :: Timing decides whether it is useful.
++ Which method suits them :: Night staff and directors use different channels.
+- How the project manager prefers to write :: The audience's need matters more.
+- How many messages were sent last year :: Volume says nothing about need.
+= Plan communication from the receiver's side: need, timing and method.
+~ Ward staff may need a two-line notice at shift handover and not an email.
+! Communication planning
+
+# P8 A V finance S 3
+At sprint reviews, stakeholders nod and leave. Weeks later they complain about features they saw. What change is most likely to help?
++ Let stakeholders try the product themselves and ask what they would do differently :: Active use creates real feedback.
+- Record each review and send the video to those who attended :: They have already watched it once.
+- Ask stakeholders to sign a form at the end of each review :: A signature closes the talk and does not open it.
+- Hold the reviews less often so that stakeholders have more to discuss :: Longer gaps delay feedback further.
+= A feedback loop needs a response, not only attendance. Design the review so that people take part.
+~ Giving the branch manager the keyboard for five minutes often starts the real conversation.
+! Feedback loops
+
+# P8 P V engineering D 4
+A project report shows the figures below. Which line most needs an explanation to the sponsor? Tap the row.
+T table|Status at end of June|Item|Planned|Actual|Trend
+R Concrete poured (m³)|4,000|3,950|Steady
+R Steel delivered (t)|600|610|Steady
+R Rework hours|80|260|Rising
+R Site visits|12|11|Steady
+- Concrete poured (m³) :: It is about 1% from plan and steady.
+- Steel delivered (t) :: It is slightly ahead of plan.
++ Rework hours :: They are more than three times the plan and rising, which threatens cost and time.
+- Site visits :: One visit fewer has little effect on objectives.
+= Good reporting draws attention to what matters: a large variance that is getting worse.
+~ Rising rework may trace back to one unclear drawing.
+! Reporting by exception
+
+# P8 H E government S 2
+A sponsor asks the project manager to leave a serious delay out of the public monthly bulletin "until after the ceremony". The delay is certain. What should the project manager do?
++ Explain the risks of withholding it and propose an accurate, well-worded statement :: Honesty is required, and the wording can still be considerate.
+- Leave it out, because the sponsor owns the bulletin :: This would mislead the public knowingly.
+- Publish the full delay analysis without telling the sponsor :: This breaks trust and may release more than is proper.
+- Leave it out this month and include it in the next bulletin :: This is still a misleading report.
+= Transparency and honesty are professional duties. Help the sponsor to tell the truth well.
+~ "Opening moves to May so that safety tests can be completed" is accurate and respectful.
+! Honest reporting
