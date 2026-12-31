@@ -1,0 +1,35 @@
+# Test report (31 December 2026, commit 8c34563)
+
+## Results
+| Where | Tests | Result |
+|---|---:|---|
+| Engine and content (JVM) | 17 | passed |
+| Data layer on an Android 14 emulator, airplane mode | 9 | passed |
+| Screen walk-through on the same emulator | 9 | passed |
+
+The build succeeds. The APK has no internet permission.
+
+## What they cover
+- Scoring of every question format, domain quotas, shuffling, spaced repetition, readiness, formulas, critical path, planner
+- Question checks, near-duplicates, CSV, Excel and JSON import
+- A full 180-question exam that survives the screen being restarted, with both breaks
+- Practice in every format, a lesson, the tutor (including refusing an out-of-scope question)
+- Adding and searching books, backup and restore, dark mode, no internet access
+
+## Speed with 20,000 questions (emulator, measured on commit ea70a8f)
+| Action | Time |
+|---|---:|
+| Build a full exam | 452 ms |
+| Choose 20 questions | 488 ms |
+| Dashboard from 19,700 answers | 369 ms |
+| Text search | 16 ms |
+| Open one question | 1 ms |
+| Save 19,752 questions | 21 s |
+| Duplicate check over the bank | 41 s (limit lowered since; not re-measured) |
+
+## Not tested
+- A real phone (only the emulator)
+- The optional on-device model with a real model file
+- PDF text extraction on large real books inside the app (EPUB and Word books were read correctly with the same reader code on a computer)
+- Reminder notifications arriving at the set time
+- Review of question content by a PMP expert
