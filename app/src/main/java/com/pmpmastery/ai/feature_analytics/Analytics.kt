@@ -40,7 +40,7 @@ import kotlinx.coroutines.launch
                     DOMAIN_NAMES.forEach { (k, n) -> Level(n, s.attempts.filter { domainOf(it.task) == k }) }; Line(); Approach.entries.forEach { p -> Level(p.label, s.attempts.filter { it.approach == p }) }; Line(); Level("Hard scenario questions", Intelligence.hardScenarios(s.attempts))
                     Intelligence.trend(s.attempts)?.let { Muted(if (it >= 0) "Your last 40 answers are $it points better than the 40 before." else "Your last 40 answers are ${-it} points lower than the 40 before.", style = MaterialTheme.typography.bodySmall) } } }
                 item { Panel(gap = 8.dp) { Text("Knowledge gaps", style = MaterialTheme.typography.titleMedium)
-                    val untouched = Blueprint2026.tasks.filter { t -> s.attempts.none { it.task == t.code } }; val weak = Analytics.weakTasks(s.attempts, s.now)
+                    val untouched = Blueprint2026.tasks.filter { t -> s.attempts.none { it.task == t.code } }; val weak = A.weakTasks(s.attempts, s.now)
                     weak.take(5).forEach { (w, _) -> Item(Blueprint2026.task(w.key)?.title ?: w.key, "${w.correct} of ${w.attempts} right") { nav.go("lesson/${w.key}") } }
                     if (untouched.isNotEmpty()) Muted("Not practised yet: ${untouched.size} of ${Blueprint2026.tasks.size} tasks.")
                     if (weak.isEmpty() && untouched.isEmpty()) Muted("No weak task stands out.")

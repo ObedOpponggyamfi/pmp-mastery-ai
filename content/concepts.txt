@@ -1,0 +1,39 @@
+# id|Title|tasks|column|row|what it is
+# then links: a>b means a shapes b
+integration|Integration|R1|1|0|Bringing every part of the project into one plan and keeping it consistent as things change.
+scope|Scope|R2|0|1|What the project will and will not deliver, and how that boundary is controlled.
+schedule|Schedule|R5|2|1|The order, duration and timing of work, including the critical path.
+quality|Quality|R7|1|1|Meeting agreed criteria by building checks into the work.
+cost|Cost and finance|R3,R8|0|2|Estimating, budgeting and controlling money, and forecasting where it will end.
+risk|Risk|R10,B4|1|2|Uncertain events that could help or harm, and what is planned for them.
+resources|Resources|R4|2|2|People, equipment, materials and suppliers, and how they are obtained.
+delivery|Performance and delivery|R9,R6|1|3|Executing the work, measuring status and closing with accepted results.
+value|Value and benefits|B7,B5|1|4|The reason the project exists: outcomes the organisation actually gains.
+stakeholders|Stakeholders|P4,P5|0|4|People affected by the project, and how they are engaged and their expectations managed.
+communication|Communication|P6,P7|0|3|Giving people the information they need and building shared understanding.
+leadership|Leadership|P1,P2|2|4|Creating a shared vision, leading the team and resolving conflict.
+team|Team growth|P3,P8|2|3|Developing people and keeping knowledge in the project.
+governance|Governance|B1,B2|0|0|Who decides, within what limits, and which rules must be met.
+change|Change|B3,B6|2|0|Assessing and controlling changes to the project, and helping the organisation adopt them.
+governance>integration
+change>integration
+integration>scope
+integration>quality
+integration>schedule
+scope>schedule
+scope>cost
+scope>quality
+schedule>cost
+schedule>resources
+cost>risk
+risk>schedule
+resources>delivery
+quality>delivery
+risk>delivery
+delivery>value
+communication>stakeholders
+stakeholders>value
+leadership>team
+team>delivery
+communication>delivery
+change>value

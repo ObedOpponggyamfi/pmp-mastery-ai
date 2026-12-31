@@ -8,7 +8,7 @@ import org.xml.sax.InputSource
 import org.xml.sax.helpers.DefaultHandler
 
 data class Sheet(val header: List<String>, val rows: List<List<String>>)
-data class RowResult(val row: Int, val question: Question?, val issues: List<Issue>, val duplicateOf: String? = null) { val ok get() = question != null && issues.none { it.level == Issue.Level.ERROR } && duplicateOf == null }
+data class RowResult(val row: Int, val question: Question?, val issues: List<Issue>, val duplicateOf: String? = null, val meta: Map<String, String> = emptyMap()) { val ok get() = question != null && issues.none { it.level == Issue.Level.ERROR } && duplicateOf == null }
 
 object Importer {
     /** Column names for CSV and Excel files, with other names that are accepted. */
@@ -16,10 +16,19 @@ object Importer {
         "id" to listOf("question id", "qid"), "task" to listOf("exam task", "eco task", "task code"), "secondary" to listOf("secondary tasks"), "approach" to listOf("methodology", "method"), "difficulty" to listOf("level"), "format" to listOf("type", "question type"),
         "category" to listOf(), "environment" to listOf("industry", "sector"), "stem" to listOf("question", "question text", "text"),
         *('a'..'f').flatMap { c -> listOf("option_$c" to listOf("$c", "option $c", "answer $c"), "why_$c" to listOf("why $c", "rationale $c", "reason $c"), "match_$c" to listOf("match $c", "pair $c")) }.toTypedArray(),
-        "correct" to listOf("answer", "correct answer", "key"), "tolerance" to listOf(), "explanation" to listOf("rationale", "explain"), "example" to listOf("practical example"), "concept" to listOf("principle"), "objective" to listOf(), "source" to listOf("reference"), "blueprint" to listOf("outline", "exam version"))
+        "correct" to listOf("answer", "correct answer", "key"), "tolerance" to listOf(), "explanation" to listOf("rationale", "explain"), "example" to listOf("practical example"), "concept" to listOf("principle"), "objective" to listOf(), "source" to listOf("reference"), "blueprint" to listOf("outline", "exam version"),
+        // Only for material you are allowed to use that comes from an earlier period.
+        "year" to listOf("exam year"), "publication" to listOf("source details"), "source_url" to listOf("url", "link", "sourceurl"), "source_type" to listOf("classification", "sourcetype"))
+    private val META = listOf("year", "publication", "source_url", "source_type")
+    private fun meta(g: (String) -> String) = META.mapNotNull { k -> g(k).trim().takeIf { it.isNotEmpty() }?.let { k to it } }.toMap()
+    private fun dated(r: RowResult, m: Map<String, String>): RowResult {
+        val y = m["year"]?.toDoubleOrNull()?.toInt()
+        val bad = when { m["year"] == null -> null; y == null || y !in 2010..2100 -> "year must be 2010 or later"; m["publication"] == null && m["source_url"] == null -> "a year needs a publication or source URL"; else -> null }
+        return r.copy(meta = m, issues = if (bad == null) r.issues else r.issues + Issue(Issue.Level.ERROR, bad))
+    }
     fun guess(header: List<String>): Map<String, Int> { val h = header.map { it.trim().lowercase().replace('_', ' ') }; return FIELDS.mapNotNull { (f, alt) -> (listOf(f.replace('_', ' ')) + alt).firstNotNullOfOrNull { n -> h.indexOf(n).takeIf { it >= 0 } }?.let { f to it } }.toMap() }
 
-    fun fromSheet(s: Sheet, map: Map<String, Int> = guess(s.header)): List<RowResult> = s.rows.mapIndexedNotNull { i, r -> if (r.all { it.isBlank() }) null else row(i + 2) { fromRow { f -> map[f]?.let { r.getOrNull(it) }?.trim().orEmpty() } } }
+    fun fromSheet(s: Sheet, map: Map<String, Int> = guess(s.header)): List<RowResult> = s.rows.mapIndexedNotNull { i, r -> if (r.all { it.isBlank() }) null else { val g: (String) -> String = { f -> map[f]?.let { r.getOrNull(it) }?.trim().orEmpty() }; dated(row(i + 2) { fromRow(g) }, meta(g)) } }
     private fun fromRow(g: (String) -> String): Question {
         val fmt = enumOf<Format>(g("format").ifBlank { "SINGLE" }) ?: throw IllegalArgumentException("format is not recognised (\"${g("format")}\")")
         val right = g("correct").lowercase().split(',', ';', ' ', '|').map { it.trim() }.filter { it.isNotEmpty() }
@@ -35,7 +44,7 @@ object Importer {
     fun fromJson(text: String): JsonFile {
         val v = Json.parse(text); val m = v.obj(); val l = if (v is List<*>) v else m["questions"].arr()
         require(l.isNotEmpty()) { "No questions found. The file needs a list called \"questions\"." }
-        return JsonFile(l.mapIndexed { i, x -> row(i + 1) { Codec.fromMap(x.obj()) } }, m["cases"].arr().map { c -> c.obj().let { CaseStudy(it.s("id"), it.s("title"), it.s("text")) } }.filter { it.id.isNotBlank() })
+        return JsonFile(l.mapIndexed { i, x -> val o = x.obj(); dated(row(i + 1) { Codec.fromMap(o) }, meta { k -> o.s(k).ifBlank { if (k == "source_url") o.s("sourceUrl") else if (k == "source_type") o.s("sourceType") else "" } }) }, m["cases"].arr().map { c -> c.obj().let { CaseStudy(it.s("id"), it.s("title"), it.s("text")) } }.filter { it.id.isNotBlank() })
     }
     /** Marks rows that repeat each other or something already in the bank. */
     fun markDuplicates(rows: List<RowResult>, bank: List<Question>): List<RowResult> {

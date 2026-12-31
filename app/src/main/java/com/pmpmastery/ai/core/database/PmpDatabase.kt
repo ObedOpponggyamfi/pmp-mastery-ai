@@ -58,14 +58,14 @@ data class ExamReviewRow(val position: Int, val questionId: String, val response
     @Transaction @Query("SELECT * FROM question WHERE batchId = :b") suspend fun inBatch(b: Long): List<QuestionFull>
     @Query("SELECT id, task, stem, status, difficulty, format FROM question WHERE (:text = '' OR stem LIKE '%' || :text || '%' OR id LIKE :text || '%' OR concept LIKE '%' || :text || '%') AND (:status IS NULL OR status = :status) AND (:domain IS NULL OR domain = :domain) ORDER BY id LIMIT :limit OFFSET :offset") suspend fun search(text: String, status: Status?, domain: String?, limit: Int, offset: Int): List<BankItem>
     @Query("SELECT COUNT(*) FROM question WHERE status != 'RETIRED'") fun watchCount(): Flow<Int>
-    @Query("SELECT COUNT(*) FROM question") suspend fun count(): Int
-    @Query("SELECT status AS `key`, COUNT(*) AS n FROM question GROUP BY status") suspend fun byStatus(): List<CountRow>
-    @Query("SELECT CASE WHEN crossDomain THEN 'X' ELSE domain END AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' GROUP BY 1") suspend fun byAllocation(): List<CountRow>
+    @Query("SELECT COUNT(*) FROM question WHERE id NOT LIKE 'PMH-%'") suspend fun count(): Int
+    @Query("SELECT status AS `key`, COUNT(*) AS n FROM question WHERE id NOT LIKE 'PMH-%' GROUP BY status") suspend fun byStatus(): List<CountRow>
+    @Query("SELECT CASE WHEN crossDomain THEN 'X' ELSE domain END AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' AND id NOT LIKE 'PMH-%' GROUP BY 1") suspend fun byAllocation(): List<CountRow>
     @Query("SELECT domain AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' GROUP BY domain") suspend fun byDomain(): List<CountRow>
-    @Query("SELECT difficulty AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' GROUP BY difficulty") suspend fun byDifficulty(): List<CountRow>
-    @Query("SELECT approach AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' GROUP BY approach") suspend fun byApproach(): List<CountRow>
-    @Query("SELECT format AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' GROUP BY format") suspend fun byFormat(): List<CountRow>
-    @Query("SELECT task AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' GROUP BY task") suspend fun byTask(): List<CountRow>
+    @Query("SELECT difficulty AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' AND id NOT LIKE 'PMH-%' GROUP BY difficulty") suspend fun byDifficulty(): List<CountRow>
+    @Query("SELECT approach AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' AND id NOT LIKE 'PMH-%' GROUP BY approach") suspend fun byApproach(): List<CountRow>
+    @Query("SELECT format AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' AND id NOT LIKE 'PMH-%' GROUP BY format") suspend fun byFormat(): List<CountRow>
+    @Query("SELECT task AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' AND id NOT LIKE 'PMH-%' GROUP BY task") suspend fun byTask(): List<CountRow>
     @Upsert suspend fun rows(x: List<QuestionRow>); @Insert(onConflict = REPLACE) suspend fun options(x: List<AnswerOption>); @Upsert suspend fun cases(x: List<CaseRow>)
     @Query("DELETE FROM answer_option WHERE questionId IN (:ids)") suspend fun dropOptions(ids: List<String>)
     @Query("SELECT * FROM case_study WHERE id = :id") suspend fun caseStudy(id: String): CaseRow?

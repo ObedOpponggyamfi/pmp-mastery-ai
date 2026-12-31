@@ -1,0 +1,173 @@
+# Practice labs. Original situations.
+# @lab id | title | group | what it teaches   then steps: @ situation, followed by choices:
+# * score(0-2) | meter changes | choice | feedback      Meters: Schedule Cost Quality Team Trust, each starting at 60.
+
+@lab agile | Agile simulation | Simulations | Run five sprints of a booking app: backlog, planning, retrospective and product ownership.
+@ Sprint 1 planning. The product owner arrives with 40 unordered requests and says they are all urgent.
+* 2 | Trust+8 Quality+5 | Help the product owner order them by value and risk, then let the team pull what fits | The backlog stays ordered by one owner and the team commits to what it can do.
+* 1 | Schedule-5 Team-3 | Ask the team to size all 40 before anything starts | Sizing helps, but sizing everything delays learning.
+* 0 | Team-12 Quality-10 | Take all 40 into the sprint to show commitment | Overloading produces half-finished work.
+@ Day four. A sales manager asks a developer for a new report and calls it a small favour.
+* 2 | Trust+5 Schedule+3 | Route the request to the product owner, who ranks it against the backlog | The sprint goal is protected and the need is still heard.
+* 0 | Schedule-8 Trust-4 | Let the developer do it quietly | Hidden work makes the forecast wrong.
+* 1 | Trust-8 | Tell the sales manager that no requests are ever accepted mid-project | The sprint is protected, but a partner is shut out.
+@ Sprint 2 review. Users say the booking screen is confusing, although it met the written criteria.
+* 2 | Quality+10 Trust+8 | Watch users try it, then add an improved story near the top of the backlog | Feedback from real use is what the review is for.
+* 0 | Trust-12 | Explain that it was accepted against the criteria and close the matter | Meeting criteria is not the same as delivering value.
+* 1 | Schedule-8 Quality+5 | Stop all new work until the screen is perfect | The concern is real, but the value of other work must be weighed.
+@ Retrospective. The team says testing is always squeezed into the last two days.
+* 2 | Quality+10 Team+8 | Agree one experiment: test each story as it is finished, and check the effect next sprint | A small owned change can be measured.
+* 1 | Cost-10 Quality+5 | Hire a separate tester to test at the end of every sprint | More capacity helps, but the queue at the end remains.
+* 0 | Team-10 | Remind the team to work harder in the last week | Nothing about the system changes.
+@ Sprint 4. Velocity fell from 30 to 21 after two members joined. The sponsor asks what is wrong.
+* 2 | Trust+8 Team+5 | Explain that new members slow a team at first, show the trend and give a range forecast | Honest, data based forecasting keeps trust.
+* 0 | Team-10 Quality-8 | Ask the team to re-estimate so that velocity looks like 30 again | Inflated points hide the truth.
+* 1 | Team-6 Schedule+4 | Ask for weekend work until velocity recovers | Output may rise briefly and then fall further.
+
+@lab predictive | Predictive project simulation | Simulations | Guide a warehouse build through scope, schedule, cost, risk and change decisions.
+@ Initiation. The sponsor wants site work to start next week. There is no charter yet.
+* 2 | Trust+8 Quality+5 | Draft a short charter with the sponsor and get it signed before committing resources | Authority, purpose and limits are agreed first.
+* 0 | Cost-8 Trust-5 | Start site work and write the charter later | Spending without authority invites disputes.
+* 1 | Schedule-8 | Wait until a complete management plan exists before doing anything | Care is good, but early approved work need not wait for every detail.
+@ Planning. The draft schedule ends two weeks after the date the client wants.
+* 2 | Schedule+8 Trust+8 | Examine the critical path, compare crashing and fast tracking, and present options with cost and risk | The decision is informed and the trade-offs are visible.
+* 0 | Quality-10 Team-6 | Cut every duration by ten percent | The dates change on paper only.
+* 1 | Trust-4 | Tell the client the date cannot be met | It may be true, but options have not been examined.
+@ Month two. Excavation finds harder rock than the survey showed, a risk you had listed.
+* 2 | Cost-4 Schedule+5 Trust+5 | Carry out the planned response, draw on contingency and update the forecast | This is what the response and reserve were for.
+* 1 | Schedule-8 | Hold a workshop to think about new responses before acting | Review is useful, but a planned response already exists.
+* 0 | Trust-12 | Absorb the cost quietly and hope to recover it | Hidden overruns surface later and larger.
+@ Month three. The client asks for an extra loading bay and says it is obvious it was needed.
+* 2 | Trust+8 Cost+3 | Record the request, assess scope, cost and schedule impact, and take it to change control | The client gets a clear choice with its price.
+* 0 | Cost-12 Schedule-10 | Build it to keep the relationship good | Unapproved scope erodes budget and date.
+* 1 | Trust-8 | Refuse, since it is not in the baseline | The baseline can be changed through the proper route.
+@ Month five. CPI is 0.88 and SPI is 1.02. The sponsor congratulates you on being ahead.
+* 2 | Trust+10 Cost+5 | Report the cost trend plainly, find its cause and propose corrective action | Good schedule news must not hide a cost problem.
+* 0 | Trust-10 Cost-6 | Accept the praise, as the schedule is what matters | The overrun will grow.
+* 1 | Schedule-6 Cost+6 | Stop all overtime at once without analysis | It may help cost but the cause is not yet known.
+
+@lab stakeholder | Stakeholder management lab | People labs | Work through difficult stakeholder situations.
+@ A department head who must accept the result has not attended any review.
+* 2 | Trust+10 | Meet her to learn what she needs and how she wants to be involved | Engagement starts with understanding.
+* 1 | Trust+2 | Send her the full minutes after each review | She is informed but not engaged.
+* 0 | Trust-10 Schedule-6 | Wait until final acceptance to involve her | Surprises arrive at the worst time.
+@ Two senior stakeholders want opposite things from the same feature.
+* 2 | Trust+8 Schedule+3 | Bring them together around the project objectives, and escalate only if they cannot agree | The conflict is resolved against shared goals.
+* 0 | Trust-10 Quality-6 | Build whatever the more senior person wants | Rank alone does not show value.
+* 1 | Cost-10 Quality-4 | Build both versions | Money is spent to avoid a decision.
+@ A community group posts that the project will damage their water supply.
+* 2 | Trust+12 | Meet them with the environmental data, listen, and add their concern to the risk and stakeholder records | The concern is taken seriously and tracked.
+* 0 | Trust-15 | Ignore it, since the permit is granted | Permission does not remove opposition.
+* 1 | Trust-4 | Publish a statement that the claim is false | A statement without listening rarely persuades.
+@ A friendly stakeholder keeps sending small requests directly to the team.
+* 2 | Team+6 Trust+4 | Thank him, explain the route for requests and make it easy to use | The relationship is kept and the work is controlled.
+* 0 | Team-8 Schedule-8 | Let the team handle them as they come | Scope grows unseen.
+* 1 | Trust-8 | Ask the sponsor to tell him to stop | Escalating before talking damages trust.
+
+@lab leadership | Leadership decision lab | People labs | Servant leadership, conflict, coaching and team development.
+@ Two skilled members argue openly about a design and others are taking sides.
+* 2 | Team+10 Quality+5 | Bring the two together to compare the options against agreed criteria | Collaboration deals with the cause.
+* 1 | Team+2 | Ask them to drop it for now and keep working | It cools things, but the issue returns.
+* 0 | Team-10 | Choose one side in front of the team | One person loses face and the rest learn to take sides.
+@ A junior member asks you how to solve a problem that is within her ability.
+* 2 | Team+8 | Ask questions that help her work out an approach, and offer support | Coaching builds capability.
+* 1 | Schedule+4 | Give her the answer | It is fast, but she learns less.
+* 0 | Team-8 | Tell her to stop asking and work it out alone | She will stop asking when she should.
+@ The team is waiting on another department that has not replied for a week.
+* 2 | Schedule+8 Team+6 | Take on the blocker yourself and agree a date with that department's manager | A servant leader removes obstacles.
+* 0 | Schedule-10 Team-5 | Tell the team to keep sending reminders | The blocker stays with people who cannot clear it.
+* 1 | Trust-6 Schedule+3 | Escalate to the sponsor at once | It may be needed, but try the direct route first.
+@ A strong performer has started missing commitments and seems withdrawn.
+* 2 | Team+8 Trust+4 | Talk privately, listen and agree what support would help | The cause comes before the remedy.
+* 0 | Team-10 | Point out the missed dates in the team meeting | Public criticism harms trust.
+* 1 | Team-2 Schedule+2 | Quietly move his work to others | The work is covered but the person is not helped.
+
+@lab change | Change control simulator | Simulations | Take requests through impact analysis and the right level of approval.
+@ A user asks for a new field on a form. The project is predictive with an approved baseline.
+* 2 | Quality+5 Trust+5 | Log the request and assess its effect before anyone builds it | Every change starts with a record and an impact assessment.
+* 0 | Quality-10 | Ask a developer to add it quickly | Unassessed changes break tests and budgets.
+* 1 | Trust-8 | Reject it because the baseline is approved | Baselines can change through control.
+@ The assessment shows two days of work, within the limit you may approve yourself.
+* 2 | Schedule+5 Trust+5 | Approve it under your delegated authority, update the records and tell those affected | Use the authority you have and keep the trail.
+* 1 | Schedule-8 | Send it to the change control board anyway | It is safe but slow, and it ignores the agreed limits.
+* 0 | Quality-8 | Approve it and leave the documents for later | Plans and reality drift apart.
+@ A regulator requires a design change immediately for safety.
+* 2 | Quality+10 Trust+8 | Make the site safe, then follow the emergency change route and record the decision | Safety comes first and control still applies.
+* 0 | Quality-15 Trust-12 | Continue until the board meets next month | Delay leaves a known hazard.
+* 1 | Trust-4 Quality+6 | Make the change and tell nobody until closure | The hazard is fixed, but governance is bypassed.
+@ The board rejects a change the sponsor wanted. The sponsor asks you to include it quietly.
+* 2 | Trust+8 | Explain that you cannot bypass the decision, and offer to resubmit with new information | Integrity and governance are kept.
+* 0 | Trust-12 Cost-8 | Do as the sponsor asks | This overrides an agreed control.
+* 1 | Trust-6 | Report the sponsor to the board without speaking to him | Talk first unless there is wrongdoing already done.
+
+@trainer FIRST | A key supplier emails that a delivery will be two weeks late. What should you do first?
++ Find out which activities are affected and how much float they have :: You need the size of the problem before choosing a response.
+- Start looking for another supplier who can deliver the same items on the original date :: This may follow, but the impact is unknown.
+- Tell the sponsor the project will be late :: You do not yet know that it will be.
+- Submit a change request for a new end date :: A change may not be needed.
+
+@trainer FIRST | A team member says another member is not doing his share. What should you do first?
++ Listen and establish the facts with those involved, privately :: Understand before acting.
+- Raise it at the next team meeting so that everyone can give a view on who is at fault :: This turns a concern into a public dispute.
+- Ask human resources to act :: This is too far before the facts are known.
+- Reassign the work :: The cause is still unknown.
+
+@trainer FIRST | A stakeholder requests a significant new feature. What should you do first?
++ Assess the impact of the request :: Decisions need the effect on value, scope, cost and time.
+- Add it to the schedule :: It has not been approved.
+- Take the request straight to the change control board for a decision :: The board needs the assessment first.
+- Decline it :: It may be valuable.
+
+@trainer FIRST | A newly identified risk could stop a critical activity. What should you do first?
++ Record it and analyse its probability and impact with the right people :: A response follows analysis.
+- Buy insurance :: The response is chosen before the risk is understood.
+- Spend contingency reserve :: Nothing has happened.
+- Escalate to the sponsor :: Escalate if it exceeds your authority, after assessing it.
+
+@trainer NEXT | You have assessed a change and the change control board has approved it. What do you do next?
++ Update the affected plans and baselines and tell the stakeholders :: Approved changes must be reflected before the team works to them.
+- Start the approved work straight away and bring the documents up to date at closure :: The team would work from old plans.
+- Ask the sponsor to approve it again :: The board has decided.
+- Close the change log entry :: The work is not done.
+
+@trainer NEXT | A risk has occurred, you carried out the planned response and the effect is contained. What next?
++ Check whether the response worked and whether new risks have appeared :: Responses can create secondary and residual risks.
+- Delete the risk from all records :: History is lost.
+- Ask for the money spent to be paid back from management reserve so that contingency stays whole :: Reserve rules do not work that way.
+- Hold a celebration :: The check is not done.
+
+@trainer NEXT | A conflict between two members was resolved in a meeting yesterday. What next?
++ Follow up to see that the agreement is being kept :: Resolution is confirmed over time.
+- Record a formal warning for both members so that the dispute does not happen again :: This punishes a resolved matter.
+- Report the dispute to the sponsor :: There is nothing to escalate.
+- Separate them permanently :: The issue was settled.
+
+@trainer NEXT | Deliverables have passed quality control. What comes next?
++ Obtain the customer's formal acceptance :: Verified deliverables go to validation.
+- Release the team :: Acceptance has not happened.
+- Close the contracts :: Deliverables are not accepted yet.
+- Gather final lessons only :: Lessons matter, but acceptance comes next.
+
+@trainer BEST | The sponsor wants the project finished a month earlier with no extra money. What is the best response?
++ Present options that change scope or sequence, with their risks, and let the sponsor choose :: Honest trade-offs serve the decision.
+- Agree to the new date and ask the whole team to work at weekends until the project is finished :: Cost and fatigue are ignored.
+- Refuse, since the baseline is fixed :: Baselines can be changed with reason.
+- Agree now and explain the problems later :: This misleads the sponsor.
+
+@trainer BEST | A distributed team keeps misunderstanding decisions made in calls. What is the best remedy?
++ Agree with the team a short written record of each decision in one shared place :: Shared understanding needs a lasting reference.
+- Make attendance at every call compulsory for all members, whatever their time zone or working hours :: Time zones make this hard and memory still fades.
+- Send longer emails after each call :: Volume does not create clarity.
+- Record every call and ask people to rewatch :: Few will.
+
+@trainer BEST | Halfway through, a new law makes part of the product unlawful. What is the best course?
++ Assess the effect with legal experts and take a proposed change through governance :: Compliance is assessed and the decision is made at the right level.
+- Deliver the product exactly as planned, because the contract was signed before the new law took effect :: The product still could not be used.
+- Remove the part without telling anyone :: Scope changes need approval.
+- Cancel the project :: The effect has not been assessed.
+
+@trainer BEST | An experienced agile team asks to change its sprint length from four weeks to two. What is the best reply?
++ Support the experiment, agree what you will watch, and review it after a few sprints :: Teams own their way of working and check results.
+- Refuse, because lengths must never change :: Teams may adapt between sprints.
+- Change the length in the middle of this sprint :: The current sprint should finish.
+- Ask the sponsor to decide :: This is the team's choice.

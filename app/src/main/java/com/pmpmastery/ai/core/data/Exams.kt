@@ -23,6 +23,13 @@ class Exams(private val db: PmpDatabase, private val questions: Questions) {
             val id = dao.session(ExamSession(title = s.title, total = n, limitMs = limit, startedAt = now, seed = now, blueprint = bp?.version ?: "2026", spec = "${p.count}")); var i = 0
             dao.questions(sec.flatMapIndexed { k, l -> l.map { ExamQuestion(id, i++, k, it) } }); id }
     }
+    /** An exam made from chosen questions, in one section. */
+    suspend fun startIds(title: String, ids: List<String>, minutes: Int): Long? {
+        if (ids.isEmpty()) return null
+        return db.withTransaction { val now = System.currentTimeMillis()
+            val id = dao.session(ExamSession(title = title, total = ids.size, limitMs = minutes.coerceAtLeast(1) * 60_000L, startedAt = now, seed = now, blueprint = db.outline().active()?.version ?: "2026", spec = "${ids.size}"))
+            dao.questions(ids.mapIndexed { i, q -> ExamQuestion(id, i, 0, q) }); id }
+    }
     suspend fun load(id: Long): ExamState? { val s = dao.session(id) ?: return null; val i = dao.questionsOf(id); val q = questions.get(i.map { it.questionId }).associateBy { it.id }; return ExamState(s, i, q, q.values.mapNotNull { it.caseId }.distinct().mapNotNull { questions.case(it) }.associateBy { it.id }) }
     suspend fun save(q: ExamQuestion) = dao.update(q)
     suspend fun tick(id: Long, used: Long, pos: Int) = dao.tick(id, used, pos)
