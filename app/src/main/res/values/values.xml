@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PMP Mastery AI</string>
+    <color name="navy">#1B2140</color>
+    <color name="paper">#FAF8F3</color>
+    <style name="Theme.Pmp" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:colorPrimary">@color/navy</item>
+    </style>
+</resources>

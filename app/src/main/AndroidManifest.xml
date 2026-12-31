@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <!-- No network access at all: the app cannot call a paid service, even by mistake. Libraries that ask for it are overruled. -->
+    <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <queries><intent><action android:name="android.intent.action.VIEW" /><data android:scheme="https" /></intent></queries>
+    <application android:name=".app.PmpApp" android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:theme="@style/Theme.Pmp" android:allowBackup="false" android:largeHeap="true"
+        android:enableOnBackInvokedCallback="true" android:supportsRtl="true" android:extractNativeLibs="true" tools:targetApi="36">
+        <activity android:name=".app.MainActivity" android:exported="true" android:windowSoftInputMode="adjustResize">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity>
+        <receiver android:name=".app.ReminderReceiver" android:exported="false">
+            <intent-filter><action android:name="android.intent.action.BOOT_COMPLETED" /></intent-filter>
+        </receiver>
+        <uses-native-library android:name="libOpenCL.so" android:required="false" />
+    </application>
+</manifest>
