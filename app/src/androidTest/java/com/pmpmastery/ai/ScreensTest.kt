@@ -72,4 +72,26 @@ class ScreensTest {
 
     @Test fun i_settingsAndDarkMode() {
         menu("settings"); text("Offline and AI status"); Shots.take("41-settings"); click("Offline and AI status"); text("This app has no internet access"); Shots.take("42-ai-status"); back(); click("Dark"); r.waitForIdle(); back(); Shots.take("43-home-dark"); r.onNodeWithTag("tab-practice").performClick(); text("Quick 10"); Shots.take("44-practice-dark"); runBlocking { app.settings.set("theme", "SYSTEM") } }
+
+    @Test fun j_archiveAndConceptMap() {
+        menu("history"); text("2010 to 2015"); text("does not release past exam papers"); Shots.take("45-archive"); tag("search-archive"); text("Year-by-year practice"); click("2010 to 2015"); text("12 questions"); Shots.take("46-archive-list")
+        r.onNodeWithTag("list").performScrollToNode(hasText("2010 to 2015 ·", true)); r.onAllNodes(hasText("2010 to 2015 ·", true) and hasClickAction()).onFirst().performClick(); has(hasTestTag("reveal")); tag("reveal"); see("Then and now"); Shots.take("47-archive-item"); back(); tag("practise"); text("Question 1 of 12"); back(); back(); back()
+        menu("concepts"); text("A line means"); Shots.take("48-concept-map"); tag("concept-" + com.pmpmastery.ai.feature_concepts.conceptMap(r.activity).nodes.first().id); text("Practise related questions"); Shots.take("49-concept"); tag("practise"); text("Question 1 of"); back(); back() }
+
+    @Test fun k_labsAndTrainers() {
+        menu("labs"); text("Decisions"); Shots.take("50-labs"); click("First, next or best", true); has(hasTestTag("choice-0")); tag("choice-0"); has(hasTestTag("next")); Shots.take("51-trainer"); back()
+        click("Agile", true); has(hasTestTag("choice-0")); tag("choice-0"); has(hasTestTag("next")); Shots.take("52-simulation"); tag("next"); text("Step 2 of"); back()
+        click("Formula memory", true); has(hasTestTag("choice-0")); tag("choice-0"); has(hasTestTag("next")); Shots.take("53-formula-memory"); back()
+        click("Timed drills", true); click("10 questions in 12 minutes", true); text("Question 1 of 10"); Shots.take("54-drill"); back() }
+
+    @Test fun l_toolkit() {
+        menu("toolkit"); text("Start a new one"); Shots.take("55-toolkit"); click("Risk register", true); has(hasTestTag("add")); tag("add"); r.waitForIdle()
+        r.onNodeWithTag("list").performScrollToNode(hasTestTag("title")); r.onNodeWithTag("title").performTextClearance(); r.onNodeWithTag("title").performTextInput("Pit risks"); androidx.test.espresso.Espresso.closeSoftKeyboard(); tag("save"); text("Saved."); Shots.take("56-toolkit-doc")
+        r.waitUntil(8000) { runBlocking { app.db.toolkit().watch().first().any { it.title == "Pit risks" } } }; back(); text("My documents"); see("Pit risks") }
+
+    @Test fun m_answersHeldUntilTheEnd() {
+        val ids = runBlocking { app.questions.allQuestions() }.filter { it.format == Format.SINGLE && it.caseId == null }.take(2)
+        runBlocking { app.settings.set("instant", false); app.saveRun(Run("Held back", ids.map { it.id })) }; r.onNodeWithTag("tab-practice").performClick(); click("Continue where you stopped"); text("Submit answer")
+        ids.forEach { q -> text(q.stem.take(40)); tag("option-${q.options.first { it.correct }.key}"); r.onNodeWithTag("check").performClick(); r.waitForIdle() }
+        text("2 of 2 correct"); see("See the answer and explanation"); Shots.take("57-held-back"); runBlocking { app.settings.set("instant", true) } }
 }
