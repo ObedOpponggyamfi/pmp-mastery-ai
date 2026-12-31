@@ -66,7 +66,7 @@ data class ExamReviewRow(val position: Int, val questionId: String, val response
     @Query("SELECT task AS `key`, COUNT(*) AS n FROM question WHERE status != 'RETIRED' GROUP BY task") suspend fun byTask(): List<CountRow>
     @Upsert suspend fun rows(x: List<QuestionRow>); @Insert(onConflict = REPLACE) suspend fun options(x: List<AnswerOption>); @Upsert suspend fun cases(x: List<CaseRow>)
     @Query("DELETE FROM answer_option WHERE questionId IN (:ids)") suspend fun dropOptions(ids: List<String>)
-    @Query("SELECT * FROM case_study WHERE id = :id") suspend fun case(id: String): CaseRow?
+    @Query("SELECT * FROM case_study WHERE id = :id") suspend fun caseStudy(id: String): CaseRow?
     @Query("SELECT * FROM case_study ORDER BY id") suspend fun cases(): List<CaseRow>
     @Insert(onConflict = IGNORE) suspend fun version(x: QuestionVersion); @Query("SELECT * FROM question_version WHERE questionId = :id ORDER BY revision DESC") suspend fun versions(id: String): List<QuestionVersion>
     @Insert suspend fun validation(x: List<QuestionValidation>); @Query("SELECT * FROM question_validation WHERE questionId = :id ORDER BY at DESC") suspend fun validations(id: String): List<QuestionValidation>
