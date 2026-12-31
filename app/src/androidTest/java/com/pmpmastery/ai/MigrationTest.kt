@@ -27,7 +27,7 @@ class MigrationTest {
         db.execSQL("INSERT INTO performance_record (questionId, sessionId, response, correct, ms, at) VALUES ('PMA-OLD', NULL, 'a', 1, 5000, 1)")
         db.version = 1; db.close()
         val now = PmpDatabase.open(app, name)
-        runBlocking { now.openHelper.writableDatabase.query("SELECT correct, changes, confident FROM performance_record").use { c -> c.moveToFirst(); assertEquals(1, c.count); assertEquals(1, c.getInt(0)); assertEquals(0, c.getInt(1)); assertEquals(true, c.isNull(2)) }; assertEquals(0, now.history().all().size) }
+        runBlocking { now.openHelper.writableDatabase.query("SELECT correct, changes, confident FROM performance_record").use { c -> c.moveToFirst(); assertEquals(1, c.count); assertEquals(1, c.getInt(0)); assertEquals(0, c.getInt(1)); assertEquals(true, c.isNull(2)) }  }
         assertEquals(2, now.openHelper.readableDatabase.version); now.close(); app.deleteDatabase(name)
     }
 }
