@@ -1,11 +1,11 @@
-# Test report (31 December 2026, commit 8c34563)
+# Test report (31 December 2026, commit 92c3941)
 
 ## Results
 | Where | Tests | Result |
 |---|---:|---|
-| Engine and content (JVM) | 17 | passed |
-| Data layer on an Android 14 emulator, airplane mode | 9 | passed |
-| Screen walk-through on the same emulator | 9 | passed |
+| Engine and content (JVM) | 23 | passed |
+| Data layer and database upgrade on an Android 14 emulator, airplane mode | 10 | passed |
+| Screen walk-through on the same emulator | 13 | passed |
 
 The build succeeds. The APK has no internet permission.
 
@@ -14,6 +14,8 @@ The build succeeds. The APK has no internet permission.
 - Question checks, near-duplicates, CSV, Excel and JSON import
 - A full 180-question exam that survives the screen being restarted, with both breaks
 - Practice in every format, a lesson, the tutor (including refusing an out-of-scope question)
+- Upgrading a version 1 database without losing answers
+- Concept map, labs, trainers, the toolkit, and answers held until a set ends
 - Adding and searching books, backup and restore, dark mode, no internet access
 
 ## Speed with 20,000 questions (emulator, measured on commit ea70a8f)
