@@ -35,7 +35,7 @@ import kotlinx.coroutines.launch
             }
             "Readiness" -> s.readiness?.let { r ->
                 item { Panel(gap = 10.dp) { Box(Modifier.fillMaxWidth(), Alignment.Center) { Gauge(r.index / 100.0, "prepared", Modifier.fillMaxWidth(0.72f)) }; Text(r.evidence); Notice(A.LIMITS) } }
-                item { Panel(gap = 14.dp) { Text("What it is made of", style = MaterialTheme.typography.titleMedium); r.parts.forEach { p -> Column { HBar("${p.name} (${p.weight}%)", p.score, pct(p.score)); Muted(p.note, style = MaterialTheme.typography.bodySmall) } } } }
+                item { Panel(gap = 14.dp) { Text("What it is made of", style = MaterialTheme.typography.titleMedium); Muted("Each bar is a part score, not a percentage of answers. For accuracy and mock exams, 40% correct or less scores 0 and 80% or more scores full marks.", style = MaterialTheme.typography.bodySmall); r.parts.forEach { p -> Column { HBar("${p.name} (${p.weight}%)", p.score, pct(p.score)); Muted(p.note, style = MaterialTheme.typography.bodySmall) } } } }
                 if (s.history.size > 1) item { Panel { Text("Over time", style = MaterialTheme.typography.titleMedium); val h = s.history.takeLast(20); Lines(h.map { LocalDate.ofEpochDay(it.day).format(DateTimeFormatter.ofPattern("d MMM")) }, listOf(Triple("Readiness", h.map { it.index.toDouble() }, ink.gold)), "", max = 100.0) } }
             }
             "Topics" -> {
