@@ -1,0 +1,50 @@
+{
+ "version": 1,
+ "questions": [
+  {
+   "id": "SAMPLE-J1",
+   "task": "P1",
+   "secondary": [],
+   "approach": "HYBRID",
+   "difficulty": "ADVANCED",
+   "format": "SINGLE",
+   "category": "SITUATIONAL",
+   "environment": "MANUFACTURING",
+   "stem": "A quarry opens a new face, and the crusher crew was not told. Trucks queue for an hour. What should the project manager look at first?",
+   "objective": 3,
+   "blueprint": "2026",
+   "status": "DRAFT",
+   "revision": 1,
+   "explanation": "A vision has to stay current. When strategy moves, check the project's purpose with its owners, then adjust the plan through the right route.",
+   "example": "A line designed only for speed may use thicker film, which would now count against the company's goal.",
+   "concept": "Keeping the vision current",
+   "options": [
+    {
+     "key": "a",
+     "text": "How news of the new face was meant to reach the crusher crew",
+     "correct": false,
+     "why": "The strategy has already changed, so it is no longer only a risk."
+    },
+    {
+     "key": "b",
+     "text": "Continue with the approved objectives until a formal change request is received through the change control process",
+     "correct": false,
+     "why": "Waiting while strategy has moved risks delivering something that is no longer wanted."
+    },
+    {
+     "key": "c",
+     "text": "Instruct the designers to add a waste-reduction feature to the current line",
+     "correct": false,
+     "why": "This guesses at the answer and adds scope without agreement."
+    },
+    {
+     "key": "d",
+     "text": "Review the vision and objectives with the sponsor and key stakeholders in light of the new priority",
+     "correct": true,
+     "why": "The vision must stay in line with strategy, and the people who own it should confirm any change."
+    }
+   ],
+   "source": "Sample file written for this app"
+  }
+ ]
+}
