@@ -20,6 +20,8 @@
 ## CSV and Excel
 One row for each question, with the columns in `samples/questions-sample.csv`. `correct` holds the letters, such as `a` or `a c`.
 
+Optional columns (or JSON fields) for dated material: `year` (2010 or later), `publication`, `source_url`, `source_type`. A year needs a publication or a link. Only add a year you can show from the source.
+
 ## Checks before saving
 Missing text, wrong number of correct answers, unknown task, no explanation, no reason for a wrong option, no source, repeated IDs, and near-duplicates (numbers are ignored, so changing only figures is caught). Every import arrives as a **draft**.
 
