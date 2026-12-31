@@ -1,0 +1,661 @@
+# B1 P I government S 3
+Every small design change on a road project waits two weeks for the steering committee. Most are approved without discussion. What should the project manager propose?
++ Agree thresholds so that small changes are decided at a lower level :: Clear limits keep control and remove needless delay.
+- Collect the small changes and send them once every quarter :: The waiting time would grow.
+- Carry out the small changes first and inform the committee later at its next meeting :: This bypasses governance.
+- Ask the committee to meet every week until the project ends :: This uses senior time on minor matters.
+= Good governance sets who can decide what. Thresholds reserve senior attention for large decisions.
+~ "Up to $5,000 with no effect on safety or dates: project manager decides and records."
+! Decision thresholds
+
+# B1 A V finance S 1
+A bank moves its first team to agile work. Its governance needs a signed document at the end of design, build and test. The team now does all three in every sprint. What should the project manager do?
++ Work with the governance group on checks that fit increments and still give the assurance it needs :: Governance is adapted and not avoided.
+- Prepare the three documents at the end of every sprint to satisfy the rule, and store them in the project's document system :: This follows the form and wastes effort.
+- Ask the team to return to separate design, build and test phases :: This gives up the approach to suit a form.
+- Skip the documents, because agile teams value working software more than documents and the bank asked for agility :: The bank's need for assurance is real.
+= Governance should fit the approach. Keep its purpose, and change its form with the people who own it.
+~ A reviewed increment, test results and a risk summary may give better evidence than three signatures.
+! Tailoring governance
+
+# B1 P B general K 1
+Who normally provides funding, champions the project and helps to remove obstacles beyond the project manager's authority?
++ The project sponsor :: This describes the sponsor's role.
+- The project scheduler :: This role plans dates.
+- The functional manager :: This role leads a department and its staff.
+- The quality auditor :: This role checks processes.
+= The sponsor is the project's champion at senior level and is accountable for enabling its success.
+~ A sponsor can settle in one call a dispute between departments that has lasted for weeks.
+! Sponsor role
+
+# B1 H I mining S 2
+A sponsor says that a new assay laboratory will be a success "if it opens on time". The laboratory manager says success means "results within 24 hours". What should the project manager do?
++ Agree success measures with both that include delivery and the business result :: Governance needs shared measures of success.
+- Use the opening date, because the sponsor funds the project and will decide whether it was successful :: A laboratory that opens on time and works slowly would be a failure.
+- Use the 24-hour target, because it matters more to the user :: The sponsor's need would be ignored.
+- Report each measure only to the person who asked for it :: Two versions of success will collide at the end.
+= Define success early with those who will judge it, including the outcome as well as the delivery.
+~ "Open by 1 August, and 90% of results within 24 hours by 1 October."
+! Success metrics
+
+# B1 P V construction S 3
+A supplier offers a 15% discount if a large order is signed today. The value is above the project manager's authority. The sponsor cannot be reached until tomorrow. What should the project manager do?
++ Respect the limit, ask the supplier to hold the offer and use the agreed escalation route :: The authority limit applies even to a good opportunity.
+- Sign the order, because the saving benefits the project :: This exceeds the authority given.
+- Split the order into two parts that each fall below the limit, so that the discount can be kept within the rules :: This is a way around governance.
+- Decline the offer and forget it, because it is too late to get the approval that this size of order needs :: This gives up without trying the proper route.
+= Authority limits protect everyone. Use the escalation path, including any deputy, and do not bypass it.
+~ Governance should name who decides when the sponsor is away.
+! Authority limits
+
+# B1 H V healthcare A 3
+Which three items make an escalation useful to the person who receives it? (Choose three)
++ The effect on the project's objectives :: This shows why it matters.
++ The options that have been considered :: This shows that analysis has been done.
++ A recommendation and the date when a decision is needed :: This makes it possible to act.
+- The names of the people who caused the problem :: Blame does not help a decision.
+- Every email exchanged on the subject :: This hides the main point.
+= Escalate with the effect, the options and a recommendation. Make it easy to decide.
+~ "Without a decision by Thursday, the ward opens a week late. I recommend option B."
+! Effective escalation
+
+# B1 P I it N 1
+A company's project management office provides templates and advice, but projects are free not to use them. What type of project management office is this?
++ Supportive :: It gives help with a low degree of control.
+- Controlling :: This type requires compliance with its methods.
+- Directive :: This type manages the projects directly.
+- Regulatory :: This is not one of the usual types.
+= A supportive office advises, a controlling office requires, and a directive office manages.
+~ A supportive office is often used where departments already run projects well.
+! Project management office
+
+# B1 A E manufacturing S 3
+An agile team has authority to choose its own tools. It picks a cloud tool that stores customer designs in another country. Company policy requires security approval for such storage. The team says governance is "blocking agility". What should the project manager do?
++ Explain the reason for the policy and help the team obtain a quick security review :: The team's freedom works within the organisation's limits.
+- Support the team, because it has authority to choose its tools and customers want quick results :: That authority does not cover customer data policy.
+- Ban all new tools until the project has been completed :: This is too broad and harms the team.
+- Let the team go on while security considers the matter :: Customer data would already be exposed.
+= Self-organisation operates inside governance limits. Remove the delay and not the control.
+~ A list of tools that are already approved can avoid the whole debate next time.
+! Limits on team authority
+
+# B2 P I mining S 4
+During a site walk, the project manager sees that a contractor is storing oil drums beside a stream, which breaks the environmental permit. No oil has leaked. What should be done first?
++ Have the drums moved to safe storage at once and report it through the site's process :: Stop the breach first, then report and correct the cause.
+- Note it for the monthly environmental audit in two weeks and ask the auditor to check whether any oil has leaked :: The breach would continue in the meantime.
+- Email the contractor and ask for an explanation of why the drums were placed there last week :: This leaves the risk in place.
+- Take no action, because no oil has leaked :: The permit is broken whether or not oil leaks.
+= Correct a compliance breach immediately, report it, and then find out why it happened.
+~ The contractor may never have been shown the permit conditions.
+! Compliance breach
+
+# B2 H V healthcare S 1
+A project will use patient records to test a new scheduling system. The developer says that real records give the best test. What should the project manager do?
++ Confirm the privacy rules and use data that has been made anonymous or approved :: Legal duties come before convenience.
+- Use the real records inside the hospital network only :: The location does not decide whether the use is lawful.
+- Use the real records and delete them after testing :: The unlawful use would already have happened.
+- Ask the developer to sign a confidentiality form and proceed with the real records as planned :: A signature does not replace the legal basis.
+= Identify compliance requirements before the work and build them into the plan.
+~ Invented records that follow the same patterns are often good enough for a scheduling test.
+! Data privacy
+
+# B2 P V construction A 2
+A project faces four compliance threats. Which should be dealt with first?
++ Unprotected edges at height, where a fall is likely and could kill :: It combines high likelihood with the most serious consequence.
+- A late yearly report, which carries a small fine :: The consequence is minor.
+- An internal template that uses the old company logo :: This has almost no consequence.
+- A possible change in tax rules in three years :: This is distant and uncertain.
+= Classify compliance threats by likelihood and consequence. Danger to life comes first.
+~ Work at the edge should stop until barriers are in place.
+! Ranking compliance threats
+
+# B2 A I finance S 4
+A team builds payment software in two-week sprints. Auditors check compliance once a year and found 30 gaps last time. How can the team improve?
++ Add compliance checks to the definition of done for every story :: Each increment is then compliant and has evidence.
+- Ask the auditors to visit at the end of each sprint :: This depends on others to find the team's gaps.
+- Add a compliance sprint just before the yearly audit :: Gaps would still build up all year.
+- Give one developer the task of fixing the gaps after the audit :: This repairs and does not prevent.
+= Build compliance into daily work so that evidence grows with the product.
+~ An automatic test that blocks card numbers in logs collects evidence every day.
+! Continuous compliance
+
+# B2 P B general K 1
+Which of these is a legal compliance requirement and not an internal policy?
++ Holding the environmental permit that the law requires before clearing land :: It comes from law and carries legal penalties.
+- Using the company's report template for all documents that leave the project office :: This is an internal rule.
+- Holding a weekly team meeting :: This is a management choice.
+- Naming files according to the project standard and storing them in the approved shared folder :: This is an internal rule.
+= Classify requirements by their source: law, contract or internal policy. The consequences differ.
+~ Breaking a template rule brings a reminder. Clearing land without a permit may bring a court case.
+! Compliance categories
+
+# B2 H E government S 3
+A sponsor asks the project manager to approve a building's opening although the fire certificate will arrive a week later. "The minister is coming. It is only paper." What should the project manager do?
++ Refuse to open without the certificate, explain the consequences and offer other ways to hold the event :: Safety law cannot be traded, and an alternative helps the sponsor.
+- Open for the ceremony only, with extra staff present :: The law still applies.
+- Ask the sponsor for a written instruction and then proceed :: A written instruction does not make it lawful.
+- Report the sponsor to the authorities before speaking further to the sponsor, so that the matter is on record :: First say no and offer a lawful way forward.
+= Never trade legal or safety duties for schedule. Be firm on the duty and helpful about the options.
+~ The minister could unveil a plaque outside while the building stays closed.
+! Refusing noncompliance
+
+# B2 P I manufacturing D 4
+The table shows safety inspections on four production lines. Which line needs attention first? Tap the row.
+T table|Safety checks this month|Line|Checks planned|Checks done|Serious findings open
+R Line 1|20|20|0
+R Line 2|20|19|1
+R Line 3|20|9|4
+R Line 4|20|18|0
+- Line 1 :: All checks were done and nothing is open.
+- Line 2 :: One check was missed and one finding is open.
++ Line 3 :: More than half of the checks were missed, and four serious findings are open.
+- Line 4 :: Two checks were missed, but nothing serious is open.
+= Measure compliance by activity and by result. Line 3 is weak in both.
+~ The four open findings should have named owners and dates today.
+! Measuring compliance
+
+# B2 A V it S 1
+A team wants to use a public generative AI tool to summarise confidential client contracts. The organisation has no policy on it yet. What should the project manager do?
++ Hold back confidential data and ask the legal and security teams for guidance :: The duty to protect client data exists even without an AI policy.
+- Allow it, because no policy forbids it :: Client agreements and privacy law may forbid it.
+- Allow it if the client's name is removed from each contract and the file is deleted afterwards :: Other details can still identify the client.
+- Ban all AI tools for the rest of the project, including those that are already approved :: This goes further than the concern requires.
+= A gap in policy is not permission. Protect the data, ask those responsible, and look for a safe option.
+~ The security team may already offer an approved tool that keeps data inside the company.
+! Responsible use of AI
+
+# B3 P I construction S 1
+A foreman changed the drainage route on his own and saved two days. The new route works. What should the project manager do?
++ Record the change and assess it through change control, then remind the team of the process :: Even a good unapproved change must be assessed and documented.
+- Praise the foreman publicly and take no further action :: This encourages others to skip control.
+- Order the original route to be restored :: This wastes a possibly good result before it is assessed.
+- Leave it, because the project is now ahead of schedule and nobody has complained about the new route so far :: The drawings and other work may no longer match.
+= Unapproved changes are assessed after the fact, then accepted or corrected. The process is reinforced.
+~ An unmarked pipe may be cut by the next excavation.
+! Unapproved change
+
+# B3 P B general A 1
+Put the main steps of change control in the correct order.
+1 Record the change request
+2 Assess its effect on scope, schedule, cost, quality and risk
+3 Obtain a decision from the authorised person or board
+4 Update the plans and baselines
+5 Carry out the change and check the result
+= Record, assess, decide, update, carry out. The decision comes after the assessment and before the work.
+~ Skipping step two means that the board is asked to decide without knowing the price.
+! Change control sequence
+
+# B3 A I it S 1
+A competitor launches a feature that customers now ask for. The team is halfway through a sprint. How should the change be handled?
++ The product owner adds it to the backlog and orders it for a coming sprint :: This is the normal route and protects the current sprint goal.
+- The team stops the sprint and starts on the new feature today and leaves the present work :: The sprint goal should be protected except in rare cases.
+- The project manager sends it to the change control board :: The product owner manages the backlog.
+- The team finishes the full release plan before looking at it or reporting it to the product owner :: This gives up the ability to respond.
+= Agile teams welcome change through the backlog, between sprints.
+~ With two-week sprints, the wait is at most a few days.
+! Change in agile work
+
+# B3 H V manufacturing S 3
+A board approved a change to a packaging line. Three weeks later the installers are still using the old drawings. What was most likely missed?
++ Updating the documents and telling those who carry out the work :: Approval has no effect until it reaches the work.
+- A second vote by the change control board :: One approval is enough.
+- A new business case for the packaging line :: The change was already approved.
+- A penalty clause in the installers' contract, which would have made them check :: Nobody told them about the change.
+= After approval, update the documents, communicate and check that it was done.
+~ A simple change log with a column "installers told on" would have shown the gap.
+! Implementing approved changes
+
+# B3 P V engineering S 1
+In one month, seven change requests arrive about the control room layout. Each is small. What should the project manager look into?
++ Whether the operators' needs were properly understood when the layout was agreed :: Many related changes point to a weak requirement.
+- Whether the change control board can approve them more quickly when they are this small and simple :: This treats the flow and not the source.
+- Whether the operators can be asked to stop sending requests after the layout has been approved :: This hides the problem.
+- Whether a fee for each request would reduce the number :: This also hides the problem.
+= A cluster of changes is a signal. Look for the shared cause.
+~ One hour with the operators in a full-size mock-up may settle all seven, and the eighth.
+! Causes of change
+
+# B3 H E government S 1
+The change control board rejects a change. The client's director, who sits above the board, tells the project manager in private to "do it anyway". What should the project manager do?
++ Explain that the change was rejected and help the director to take it back through governance :: Governance decides, and the director has a proper route.
+- Carry out the change, because the director is more senior than the board and will take responsibility for it :: Rank does not replace the agreed decision process.
+- Carry it out and record it as a correction :: This falsifies the record.
+- Ignore the request and say nothing to anyone :: The director deserves a clear and honest answer.
+= Decisions follow the agreed governance. A private instruction is not an approval.
+~ New information from the director may well lead the board to a different decision.
+! Respecting governance
+
+# B3 P I mining C 1
+A change would add $40,000 in cost but remove a risk that has a 30% chance of costing $200,000. Looking only at expected monetary value, what is the net effect of making the change?
++ A gain of $20,000 :: The risk is worth 0.30 × 200,000 = 60,000, and 60,000 − 40,000 = 20,000.
+- A loss of $40,000 :: This ignores the risk that is removed.
+- A gain of $160,000 :: This treats the risk as certain.
+- A loss of $20,000 :: The subtraction is the wrong way round.
+= Compare the cost of the change with the expected value of the risk that it removes.
+~ The board may also weigh effects that are hard to price, such as safety.
+! Assessing change
+
+# B3 A V healthcare S 2
+A product owner accepted a change to the patient check-in screen. Reception staff first learn of it on Monday morning, with queues at the desk. What should be improved?
++ Tell affected users about changes before release and prepare them :: Communicating change is part of managing it.
+- Require reception staff to approve each backlog item before the team begins work on it :: This would slow the product owner's work.
+- Release changes only once a year :: This removes the benefit of frequent delivery.
+- Return to the previous screen and cancel the change until the reception staff have agreed :: The change may be good. Its introduction was not.
+= Managing change includes informing the people whose work will differ.
+~ A two-line notice and a short demonstration on Friday would have avoided Monday's queue.
+! Communicating change
+
+# B4 A I it S 3
+Every afternoon, a team's test server is taken over by a training department. The team has asked twice for a fixed time and was refused. What should the servant leader do?
++ Take it up with the managers of both departments and agree a lasting solution :: The obstacle is now beyond the team's reach.
+- Ask the team to test in the evenings :: This moves the cost onto the team.
+- Tell the team to keep asking until the other department agrees :: The team has tried and lacks the authority.
+- Reduce the team's sprint commitment for the rest of the project and inform the product owner :: This accepts the obstacle.
+= Remove impediments that the team cannot remove by itself.
+~ A second small server may cost less than one lost sprint.
+! Removing impediments
+
+# B4 P B general K 5
+A risk register lists "the main pump may fail during testing". This morning it failed. What is the correct next step?
++ Carry out the planned response and manage the failure as an issue :: The uncertain event has now happened.
+- Raise the probability of the risk to 100% and keep watching :: It is no longer uncertain.
+- Hold a workshop to identify the risk again :: It has been identified and has happened.
+- Close the risk, because it can no longer happen :: The effect still has to be managed.
+= When a risk occurs, it becomes an issue. Use the planned response and track it in the issue log.
+~ The planned response may be a spare pump that was kept in the store.
+! Risk and issue
+
+# B4 H I construction A 2
+A project manager has four open impediments. Which should be dealt with first?
++ A missing permit that has stopped all work on the critical path :: It blocks the work that sets the finish date.
+- A broken printer in the site office :: This causes little delay.
+- A slow approval for next month's visitor passes :: There is still time.
+- A disagreement about the colour of the hoarding :: This has almost no effect.
+= Rank impediments by their effect on value and on the critical path.
+~ One day lost on the permit costs a full day of the project.
+! Prioritising impediments
+
+# B4 A V manufacturing S 3
+During the daily stand-up, a team spends 25 minutes trying to solve a machine setting problem that affects two people. What should happen?
++ Note the problem and have the two people solve it right after the meeting :: The stand-up shows impediments, and the people concerned solve them later.
+- Extend the stand-up to 45 minutes so that problems can be solved while everyone is there :: This takes everyone's time.
+- Cancel the stand-up until the machine is working :: The team would lose its daily coordination.
+- Ask the team to stop raising problems at the stand-up so that it ends on time :: Problems would be hidden.
+= Keep the stand-up short. Raise the obstacle there, and solve it afterwards with those who are needed.
+~ Many teams call this the "parking lot": a short list for after the meeting.
+! Stand-up
+
+# B4 P V mining S 4
+An issue log holds 46 open items. Many have no owner, and some are five months old. What should the project manager do first?
++ Review the list, close what no longer matters, and give the rest an owner, a priority and a date :: It turns a list into managed work.
+- Start a new log and archive the old one :: This hides issues that are still open.
+- Send the full list to the sponsor for action :: The analysis has not been done.
+- Assign all the items to the site superintendent, because the superintendent knows the site best and can decide :: One owner for 46 items means no owner.
+= Issues need an owner, a priority and a regular check until they are closed.
+~ Often a third of the items have already been solved and never closed.
+! Issue log
+
+# B4 H E finance S 1
+A new system cannot go live, because an old interface fails on one transaction in a thousand. Fixing it takes six weeks. A manual check of failed items needs two people for two hours a day. The launch supports a legal deadline in ten days. What is the best recommendation?
++ Launch with the manual check as a temporary measure and plan the permanent fix with an end date :: It meets the deadline, controls the fault and keeps the fix visible.
+- Launch and accept the errors, because one in a thousand is very few, and tell the regulator about the fault later :: Failed transactions harm customers and may break rules.
+- Delay the launch until the interface has been fixed :: This breaks the legal deadline when a safe option exists.
+- Launch with the manual check and leave it in place for good, since two people can handle the work without difficulty :: A temporary measure without an end date becomes a hidden cost.
+= Judge the effect, use a controlled workaround when time demands it, and commit to the lasting solution.
+~ The check needs a named owner and a daily count that is reported until the fix is live.
+! Workaround
+
+# B4 A I healthcare S 4
+A team removed the same impediment three times: missing approval for test data. It returns with every release. What should the team do next?
++ Find out why the approval is missing each time and change the process that causes it :: Removing the cause ends the pattern.
+- Remove it again as quickly as possible :: This treats the symptom a fourth time.
+- Add a week to each release plan for the approval, so that the delay no longer comes as a surprise :: This makes the waste permanent.
+- Stop using test data that needs approval :: This may weaken the tests.
+= A returning impediment has a cause that has not been treated.
+~ A yearly approval for a standard set of invented records might end the problem.
+! Recurring impediments
+
+# B4 P I engineering A 3
+Match each situation with the best way to handle it.
+> A crew cannot agree on the order of two small tasks => Let the crew settle it with your support
+> A supplier has stopped work over an unpaid invoice => Work with finance and the supplier under the contract
+> A design error could cause injury => Stop the affected work at once
+> The project needs $300,000 above your authority => Escalate with options and a recommendation
+= Match the response to the effect and to the authority needed.
+~ Escalating the first or solving the last alone would both be mistakes.
+! Choosing an intervention
+
+# B5 P I mining S 1
+A geologist tells the project manager about possible soft ground under a planned haul road. What should the project manager do first?
++ Record it in the risk register and have the probability and impact assessed :: Identify and analyse before choosing a response.
+- Move the haul road to another route :: This is a response before any analysis.
+- Add a reserve of 10% to the road budget and review it when the drilling is complete :: The size of the risk is not known.
+- Ask the geologist to monitor it and report if it gets worse during the drilling programme :: The risk needs analysis and an owner now.
+= New risk: record, analyse, plan a response, then monitor.
+~ Two test pits may show within a day whether the concern is real.
+! Risk identification
+
+# B5 P B general K 4
+A company buys insurance against storm damage to a crane. Which risk response is this?
++ Transfer :: The financial effect moves to the insurer.
+- Avoid :: The storm can still damage the crane.
+- Mitigate :: The chance and the damage are not reduced.
+- Accept :: The company has taken action.
+= Transfer moves the financial effect to a third party, usually for a fee.
+~ The project still has to manage the delay if the crane is damaged.
+! Risk transfer
+
+# B5 A V it S 1
+A team plans to use a new payment service that no one has worked with. The feature is due in the last sprint of the release. What is the best way to reduce the risk?
++ Run a short spike early in the release to test the service :: It brings the learning forward while there is time to change.
+- Keep it in the last sprint and add more developers :: Problems would appear when no time is left.
+- Double the story's points to allow for the unknown :: A larger number does not reduce uncertainty.
+- Remove the feature, because the service is new :: This gives up value without any test.
+= Deal with uncertain work early. A spike is a small, timeboxed test.
+~ Two days of testing may show that the service does not support local banks.
+! Risk spike
+
+# B5 P V construction C 2
+A project has two risks. A flood has a 20% chance and would cost $150,000. An early delivery has a 40% chance and would save $50,000. What is the total expected monetary value?
++ −$10,000 :: (0.20 × −150,000) + (0.40 × 50,000) = −30,000 + 20,000 = −10,000.
+- −$50,000 :: The saving was subtracted when it should be added.
+- $10,000 :: The sign is wrong. The threat is larger than the opportunity.
+- −$100,000 :: This ignores the probabilities.
+= Multiply each impact by its probability. Threats are negative and opportunities are positive. Then add them.
+~ The figure helps to size a reserve. The project will see the flood or not, never "20% of a flood".
+! Expected monetary value
+
+# B5 H I healthcare A 4
+Match each action with the risk response that it shows.
+> Drop an unproven scanner from the design => Avoid
+> Train two backup operators in case one leaves => Mitigate
+> Share an early-opening bonus with the builder => Share
+> Set aside money and take no other action => Accept
+= Avoid removes the threat. Mitigate reduces it. Share gives part of an opportunity to a partner. Accept takes the risk, here with a reserve.
+~ The same risk may need more than one response.
+! Risk responses
+
+# B5 P V engineering S 3
+To reduce the risk of late steel, a project orders from a second supplier. The second supplier's steel needs a different welding method that the crew has never used. What is this new uncertainty called, and what should be done?
++ A secondary risk, which should be analysed and given its own response :: The response to the first risk created it.
+- A residual risk, which can be ignored because it is small compared with the late steel :: Residual risk is what remains of the first risk.
+- An issue, which should be moved to the issue log :: Nothing has happened yet.
+- An assumption, which should be written in the charter :: It is uncertain and has an effect, so it is a risk.
+= Check each response for the new risks that it brings.
+~ A one-day welding trial may be all the response that is needed.
+! Secondary risk
+
+# B5 A I general S 5
+In an agile project, how should risks normally be reviewed?
++ Often, in planning, stand-ups and reviews, with high-risk items moved up the backlog :: Risk work is part of every cycle.
+- Once, at the start of the release :: New risks appear all the time.
+- Only by the project manager, in a private register that is updated once in each release phase :: The team sees many risks first.
+- They need no review, because short sprints remove risk by delivering a finished increment every time :: Short sprints reduce risk but do not remove it.
+= Agile teams manage risk continuously and in the open.
+~ A small red mark on a task card can start the right talk at the next stand-up.
+! Risk in agile work
+
+# B5 P E finance D 2
+The matrix scores each risk as probability × impact, on scales from 1 to 5. The plan says that a score of 15 or more needs a response plan and an owner within a week. Which risk needs one? Tap the row.
+T table|Branch upgrade risks|Risk|Probability|Impact|Owner
+R Power supply fails|2|5|Kojo
+R Data transfer errors|4|4|None
+R Late furniture|5|2|Esi
+R Staff illness|3|3|Yaw
+- Power supply fails :: The score is 10.
++ Data transfer errors :: The score is 16, above the threshold, and it has no owner.
+- Late furniture :: The score is 10.
+- Staff illness :: The score is 9.
+= Compare the scores with the agreed threshold. The highest impact or the highest probability alone does not decide.
+~ The response may be a trial transfer of one branch's records.
+! Risk ranking
+
+# B6 A I it S 1
+Three sprints in a row, a team has missed its sprint goal. What should happen first?
++ Use the retrospective to find the causes with the team and choose one improvement :: Learning from the team's own data comes first.
+- Add two developers to the team :: Capacity may not be the cause.
+- Lengthen the sprint from two weeks to four :: This hides the cause and slows feedback.
+- Ask the team to work weekends until it catches up and the sprint goals are being met again :: This harms people and treats the symptom.
+= Improvement starts by finding the cause together, then trying one change.
+~ The cause may be stories that arrive in planning without test data.
+! Retrospective
+
+# B6 P I construction S 1
+At the end of the foundation phase, a project has cut its concrete waste by half through a new pouring order. The company has six similar projects. What should the project manager do?
++ Share the lesson now and propose an update to the company's standard method :: Improvement grows when process assets are updated.
+- Record it in the final report at the end of the project, where every other project can read it :: The other projects would lose months of benefit.
+- Keep the method as an advantage for this project :: The organisation is the owner of the learning.
+- Ask the other projects to visit when they have time to see how the pouring was done on this site :: This is too weak to spread a proven gain.
+= Lessons are shared while they are useful and built into standard ways of working.
+~ A half-page note with one photograph may be enough for the other six sites.
+! Process assets
+
+# B6 H B general A 1
+Put the steps of a simple improvement cycle in order.
+1 Plan a change that addresses a known cause
+2 Try it on a small scale
+3 Check the result against what was expected
+4 Adopt it, adjust it or drop it
+= Plan, do, check, act. A small trial limits the cost of being wrong.
+~ One shift can try a new checklist for a week before the whole site does.
+! Improvement cycle
+
+# B6 A V manufacturing D 1
+The Pareto data show the causes of 100 delayed work orders. Which cause should the team work on first? Tap the row.
+T table|Causes of delay|Cause|Orders delayed
+R Waiting for spare parts|52
+R Wrong drawing revision|24
+R Operator absent|13
+R Tool not found|11
++ Waiting for spare parts :: It causes more than half of all the delays.
+- Wrong drawing revision :: It is second.
+- Operator absent :: It has a much smaller effect.
+- Tool not found :: It has the smallest effect.
+= Work first on the few causes that produce most of the effect.
+~ Keeping stock of five common parts may remove half of the delays.
+! Pareto thinking
+
+# B6 P V healthcare S 1
+After a ward opened late, a project manager holds a lessons session. The discussion turns into a search for the guilty person. How should the project manager guide it?
++ Turn the talk to what in the process allowed the delay and what to change :: Learning needs safety and a focus on causes.
+- End the session and interview each person alone :: This may feel like an investigation and increase fear.
+- Name the person responsible so that the group can move on :: Blame ends honest talk in future.
+- Let the discussion continue so that feelings can be expressed by everyone in the room :: The purpose will be lost.
+= Look at the system and not at the person. People then speak openly.
+~ "Where could we have caught this earlier?" is better than "Who missed this?"
+! Blame-free learning
+
+# B6 H I general S 2
+A company's project template asks for 14 reports. Teams say that they use four of them. What should the project manager do as part of continuous improvement?
++ Gather evidence on which reports are used and propose a simpler template to its owner :: Processes should be kept current and useful.
+- Fill in only the four useful reports from now on and leave the other ten blank without telling anyone :: This ignores the process owner.
+- Ask the teams to complete all 14 without comment :: This keeps a known waste.
+- Design a new reporting system for the whole company that all project teams would have to use from next year :: This goes far beyond the need.
+= Keep processes relevant. Bring evidence to those who own them, and suggest a change.
+~ Ask who read each report last month. Silence is evidence.
+! Keeping processes current
+
+# B6 A E finance S 1
+A team tried a new code review rule for one month. Defects fell by 40%, but stories now take twice as long. The team wants to keep the rule. What should the project manager suggest?
++ Look at where the extra time goes and test an adjusted version that keeps most of the gain :: The check step should lead to an adjustment, not only yes or no.
+- Keep the rule, because quality comes before speed :: The cost is large, and a better balance may exist.
+- Drop the rule, because delivery has slowed :: This throws away a large gain in quality.
+- Ask the product owner to choose between quality and speed, and to record the choice for the whole company :: This presents a false choice.
+= After a trial, look at benefits and side effects, then refine it.
+~ Reviewing only high-risk code may keep most of the benefit for a quarter of the time.
+! Evaluating improvements
+
+# B6 P I government N 3
+Why should lessons from a project be stored in the organisation's process assets and not only in the project's own files?
++ So that future projects can find and use them when they plan :: Process assets are shared by the whole organisation.
+- So that the project's files take up less space on the shared server :: Storage is not the reason.
+- So that the project team can be assessed :: Lessons are for learning.
+- So that the client can review the team's mistakes when it accepts the final report :: This is not their purpose.
+= Lessons have lasting value when they improve shared templates, estimates and checklists.
+~ An updated estimate for bridge piles helps every future bridge.
+! Organisational learning
+
+# B7 H I healthcare S 1
+Nurses are not using a new tablet system, even though they were trained. What should the project manager do first?
++ Spend time with them to learn what makes the system hard to use in their work :: Resistance often points to a real obstacle.
+- Ask the hospital director to make its use compulsory for all nurses from the start of next month :: Force hides the reason.
+- Repeat the same training for all nurses :: They were trained. The cause lies elsewhere.
+- Remove the paper forms so that no choice remains :: This risks patient care.
+= Find the cause of low adoption by listening and watching.
+~ Logging in may take 40 seconds with gloves on, forty times a day.
+! Resistance to change
+
+# B7 P V mining S 2
+Halfway through a maintenance system project, the company announces that two mines will merge their engineering departments. What should the project manager do?
++ Assess how the merger affects the project's users, sponsor, scope and plan :: Organisational change can alter a project's assumptions.
+- Continue, because the approved scope has not been changed and the merger is a matter for others :: The users and even the sponsor may be about to change.
+- Pause the project until the merger is complete :: This is a heavy decision without analysis.
+- Change the design to suit the larger department, since it has more users and more equipment :: This guesses at the outcome.
+= Judge the effect of organisational change on the project before acting.
+~ Two departments may use different equipment codes, and one system must hold both.
+! Effect of reorganisation
+
+# B7 A I manufacturing S 1
+A company with a strong habit of top-down decisions wants its first agile team. Team members wait for permission for every step. What is the best way to begin?
++ Agree with leaders which decisions the team may take, and show early results :: It works with the culture and builds trust in steps.
+- Tell the team to ignore the company's normal rules :: This will meet strong resistance.
+- Start with ten agile teams so that the culture changes quickly from the top to the bottom :: A large change on weak ground is risky.
+- Give up the idea, because the culture does not suit agile work :: Culture can shift with support and results.
+= Read the culture, then choose steps that it can accept and build on.
+~ "The team may choose the order of work within the sprint" is a small and safe first freedom.
+! Organisational culture
+
+# B7 P B general K 3
+Which activity best supports people through a change that a project brings?
++ Explaining the reason, involving those affected and training them early :: It builds understanding, ownership and ability.
+- Announcing the change on the day that it starts so that everyone hears it at the same time :: This gives no time to prepare.
+- Sending the project schedule to all staff :: A schedule does not explain or support.
+- Asking managers to report those who object to the change so that they can be corrected :: This creates fear.
+= People accept change when they understand it, help to shape it and feel able to do it.
+~ Letting two clerks choose the layout of a new form makes them its first supporters.
+! Supporting change
+
+# B7 H V government S 3
+A project will replace 60 local filing clerks' tasks with an online system. The plan covers software, equipment and training. What important part is missing?
++ The effect on the clerks' roles, and how the organisation will support them :: The project's effect on the organisation includes its people.
+- A second supplier for the equipment :: This is a procurement matter.
+- A larger marketing budget for the online system so that more citizens learn about it :: This does not address the staff.
+- A longer warranty for the software :: This is a contract matter.
+= Judge the project's impact on the organisation: roles, skills, workload and morale.
+~ Clerks who help citizens to use the new system may be its best support.
+! Impact on people
+
+# B7 A V finance D 1
+A bank releases a new loan tool in stages. The chart shows weekly use, by share of branch staff. What is the best reading and next step?
+T line|Staff using the tool (%)|W1|W2|W3|W4|W5|W6
+R With a local champion|20|38|55|68|77|84
+R Without a champion|18|22|24|25|24|23
++ Champions appear to help, so find out what they do and extend it to other branches :: The data suggest a cause that is worth testing.
+- The tool has failed, because use without a champion has stopped growing after the first few weeks :: Use is high in the other group.
+- Staff without a champion need stricter instructions :: The chart gives no evidence for this.
+- Adoption is complete, because one group has passed 80% in its share of staff using the tool :: The other group is at 23%.
+= Measure adoption, compare groups and spread what works.
+~ Champions may simply sit beside a colleague for the first three loans.
+! Measuring adoption
+
+# B7 P I it S 2
+Two months before a new finance system goes live, the finance director, who sponsored it, leaves. The new director has not seen the project. What should the project manager do first?
++ Meet the new director to present the purpose, status and decisions needed, and hear any concerns :: A new sponsor must be engaged early.
+- Continue as planned and introduce the project at go-live, when the new director can see the finished system in use :: A surprise at go-live could stop it.
+- Ask the former director to write a letter of support :: This may help but does not build the new relationship.
+- Escalate to the chief executive to protect the project :: There is no problem to escalate yet.
+= A change of sponsor is an organisational change. Rebuild the shared understanding quickly.
+~ The new director may want one extra control report, which is easy now and costly later.
+! Change of sponsor
+
+# B7 H E mining S 1
+A mine introduces remote-controlled loaders. Operators fear for their jobs, the union has asked for a meeting, and production managers want a quick start. The project manager can choose one first action. Which will help the change the most?
++ Meet operators and the union to share the plans, hear the concerns and discuss new roles :: Trust and honest information decide whether the change will last.
+- Start with a night shift trial so that few people notice and the union has less time to organise a response :: Secrecy will confirm the fears.
+- Offer each operator a payment for accepting the change :: Money without answers does not remove the fear.
+- Ask production managers to explain the benefits to their crews and to ask for their early support :: They want speed, and the concerns are about jobs.
+= When people fear a loss, begin with honest talk and involvement.
+~ Experienced operators often become the best remote operators, and saying so early matters.
+! Fear of loss
+
+# B8 P I mining S 2
+The gold price falls by a quarter during a plant expansion. The project is on time and on budget. What should the project manager do first?
++ Assess with the sponsor how the fall affects the business case :: An outside change may alter the project's value.
+- Continue, because the project is meeting its targets :: The targets may no longer justify the investment.
+- Stop all spending until the price recovers :: This is a major decision without analysis.
+- Cut the scope by a quarter to match the price :: This response has no basis.
+= Evaluate the effect of external change on value before you recommend any action.
+~ The energy-saving part may still pay back while the second mill does not.
+! External change
+
+# B8 A I finance S 3
+A new rule will require customers to give consent before their data is used. It takes effect in four months. The product is in active development. What should happen?
++ The product owner, with advice from compliance, moves the needed work up the backlog :: The backlog responds to outside change, and the date is fixed by law.
+- The team finishes the current release plan and then looks at the rule together with the legal team :: This risks missing the legal date.
+- The project manager asks the regulator for an exemption :: This is unlikely and wastes time.
+- The team stops using customer data immediately and for good :: This goes further than the rule requires.
+= Assess the external change and reorder the backlog to respond in time.
+~ A simple consent screen in the next release leaves three months to improve it.
+! Regulatory change
+
+# B8 P B general K 1
+What does the word PESTLE help a project manager to remember?
++ Six areas of the outside environment to scan for change :: Political, economic, social, technological, legal and environmental.
+- Six steps for closing a contract :: Contract closure is a different subject.
+- Six styles of leadership :: Leadership styles are a different subject.
+- Six measures of earned value :: Earned value uses other terms.
+= PESTLE stands for political, economic, social, technological, legal and environmental.
+~ A yearly PESTLE review is often too rare. A short check each quarter works better.
+! PESTLE
+
+# B8 H V government S 3
+An election brings a new government that supports solar energy. Your diesel power project is 30% complete. Which two actions come first? (Choose two)
++ Assess how likely changes in policy could affect the project :: Facts and likely effects come first.
++ Prepare options for the sponsor, such as a mix of diesel and solar :: Good options help the sponsor to decide.
+- Cancel the diesel contracts before the policy changes :: This is costly and has no authority.
+- Speak to the press about the project's benefits :: This is not the project manager's role here.
+- Speed up the work so that the project is too far along to stop :: This hides a decision from its owners.
+= Look at the likely effect and prepare options. Do not rush, hide or give up.
+~ The site and power lines may serve solar panels as well.
+! Political change
+
+# B8 P V manufacturing S 4
+In January a project manager assessed a new import tax as "low impact". In June the tax is widened to include the project's main material. What does this show?
++ External conditions need repeated review and not a single assessment :: The situation moved after the first look.
+- The first assessment was careless :: It may have been right at the time.
+- Taxes should always be rated as high impact in the first assessment of a project :: Rating everything high hides what matters.
+- The project should buy only local materials in future so that taxes no longer matter :: This is too broad a lesson.
+= Keep reviewing the external environment throughout the project.
+~ A named person who checks trade notices each month would have given weeks of warning.
+! Continuous review
+
+# B8 A V it S 2
+A new open tool now does for free what your team planned to build over the next three months. What should the project manager encourage the product owner to do?
++ Compare the tool with the needs and reorder the backlog toward what still adds value :: New technology changes what is worth building.
+- Continue with the plan, because the team has already designed it and the work was approved last month :: Money already spent should not drive the choice.
+- Adopt the tool at once and release the team :: Its fit, licence and security are unknown.
+- Keep the news from stakeholders until the release is finished :: This is not honest.
+= Technology shifts can change value. Reassess and use the freed effort where it counts.
+~ The team could adopt the tool for basic reports and build only the part that customers pay for.
+! Technology change
+
+# B8 H I construction A 3
+A material shortage will delay steel by ten weeks. Put the project manager's actions in the best order.
+1 Confirm the facts with the supplier and the market
+2 Assess the effect on the schedule, cost and business case
+3 Develop options with the team, such as redesign, another source or a new work order
+4 Recommend an option to the decision makers
+5 Update the plan and keep watching the market
+= Confirm, assess, develop options, recommend, then update and monitor.
+~ Starting the brickwork first may use seven of the ten weeks.
+! Responding to external change
+
+# B8 P E healthcare S 2
+A drought has led the city to ration water. Your new hospital wing meets its design, which assumed normal supply. It opens in five months. No one has asked you to act. What should the project manager do?
++ Assess the risk to operation and bring options, such as storage or reuse, to the sponsor :: The outside change threatens the outcome, even though the scope is met.
+- Take no action, because the wing meets its approved design and the water supply is the city's responsibility :: A hospital without water delivers no benefit.
+- Add water tanks to the project and report it afterwards when the wing has opened and is in use :: This is a good idea without approval.
+- Record the drought as a lesson for future hospitals :: The present hospital needs a response.
+= Watch the environment and raise what threatens the benefits, even when no one has asked.
+~ Collecting roof water for toilets and gardens may cut demand by a third.
+! Protecting outcomes

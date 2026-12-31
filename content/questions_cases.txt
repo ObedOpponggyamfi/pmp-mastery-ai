@@ -1,0 +1,426 @@
+@case C01 | Kilnside crusher replacement
+A gold mine is replacing its main crusher during a planned 21-day shutdown. The work is run with a predictive approach and a fixed baseline. Three contractors share the site: civil works, mechanical and electrical. The new crusher frame arrived two days late, and the mechanical contractor has asked to work at night to recover. The night plan would put two crews in the same area. The production manager loses $180,000 for each extra day of shutdown. The project has a contingency reserve of $220,000 for late delivery, which is a risk in the register.
+
+# R8 P V mining S 6 x=B5 case=C01
+What should the project manager do first about the two-day delay?
++ Check whether the late frame affects the critical path and how much float is left :: The size of the problem must be known before a recovery plan is chosen.
+- Approve the night work so that the lost time is recovered at once and the end date is safe :: Night work brings risk and cost and may not be needed.
+- Tell the production manager that the shutdown will last 23 days :: The effect on the end date is not known yet.
+- Add a second mechanical contractor to share the work :: This adds cost and crowding before any analysis.
+= Analyse the variance and its effect on the critical path before choosing a response.
+~ If the electrical work was driving the end date, the frame may have a day or two of float.
+! Schedule variance
+
+# B2 P V mining S 2 x=R4 case=C01
+Analysis shows that the delay is critical. The mechanical contractor's night plan would place two crews beneath the same crane. What should the project manager do?
++ Require a revised plan that keeps the crews apart before any night work is approved :: Safety duties come first, and recovery is still possible.
+- Approve the plan with an extra safety officer on site who can watch both crews during the lift :: The unsafe arrangement remains.
+- Approve the plan, because the shutdown cost is very high and each day of delay matters to the mine :: Cost does not outweigh a safety duty.
+- Refuse all night work for the rest of the shutdown :: Night work may be safe if it is planned properly.
+= Compliance with safety rules is not traded for schedule. Ask for a safe way to reach the same goal.
+~ The electrical crew could work in the substation while the lift takes place.
+! Safety and schedule
+
+# R6 P I mining C 6 case=C01
+The safe recovery plan costs $95,000. How should it be paid for?
++ From the contingency reserve, because late delivery is an identified risk :: This is what the reserve was set aside for.
+- From the management reserve, because the delay was a surprise :: It was in the risk register.
+- From the production budget, because production gains the most :: This is not the project's funding.
+- By a change to the cost baseline, because it exceeds the plan :: The baseline already includes the contingency.
+= Identified risks that occur are paid for from the contingency reserve. $125,000 would remain.
+~ The project manager should check whether $125,000 still covers the other open risks.
+! Contingency reserve
+
+# P2 P V mining S 1 case=C01
+On day nine, the civil and mechanical supervisors argue over the radio about who has priority at the only access ramp. Work slows. What is the best action?
++ Bring both together at the ramp, find out what each needs and agree a timetable for it :: The conflict comes from a shared resource, and a joint solution lasts.
+- Give priority to the mechanical contractor for the rest of the shutdown because it has more work left :: This may block civil work that others depend on.
+- Ask both contractors' head offices to instruct their supervisors :: This is slow and moves the problem away from the people who know it.
+- Tell both supervisors to stay off the radio :: This hides the argument.
+= Find the source, a shared ramp, and solve it with those involved.
+~ Alternating two-hour windows, shown on a board at the ramp, may end the argument.
+! Resource conflict
+
+@case C02 | One Health booking service
+A regional health service is building an online booking service with an agile approach. The team works in two-week sprints. The product owner is a former clinic manager who is new to the role. After four sprints, patients can book visits at two pilot clinics. Clinic staff say they were "not told" about the last two changes. A patients' group has written to the newspaper to say that older people cannot use the service. The sponsor wants to extend it to all 30 clinics next month.
+
+# P4 A V healthcare S 4 case=C02
+What should the project manager do first about the patients' group?
++ Meet the group, learn which problems older people have and include them in reviews :: Direct engagement brings facts and builds trust.
+- Answer the newspaper with figures that show high use :: This argues in public and learns nothing.
+- Ask the product owner to add larger text to the next sprint and to announce the improvement in the newspaper :: This guesses at the need.
+- Record the group as a resistant stakeholder and monitor it in the newspaper until the rollout is complete :: Its concern needs a response now.
+= A group that criticises the service holds useful knowledge about it. Engage it early.
+~ The real problem may be a code sent by text message to a phone that is shared by a family.
+! Engaging critics
+
+# P5 A I healthcare S 4 case=C02
+The product owner accepts every request and orders the backlog by date. What is the best support?
++ Coach the product owner to order items by value and to say "not now" with reasons :: Mentoring builds the skill that the role needs.
+- Take over the ordering of the backlog until the rollout is complete :: The product owner would not learn, and the roles become confused.
+- Ask the team to choose the items that it can finish fastest :: Speed is not value.
+- Ask the sponsor to replace the product owner :: The product owner knows clinics well and is still learning.
+= Mentor people who are new to their role. Value, not date, sets the order.
+~ Scoring the top ten items together takes an hour and teaches the method.
+! Coaching the product owner
+
+# B7 A V healthcare S 2 x=P8 case=C02
+Clinic staff were surprised by the last two changes. What should be put in place before more clinics join?
++ A short plan for each clinic: early notice, a demonstration, a contact person and support in week one :: It prepares people and gives them a voice.
+- A rule that nothing changes for six months after a clinic joins the service, so that staff can get used to it :: This stops improvement for every clinic.
+- An email to all clinics each time that new code is released :: This is noise for most people, and it is not preparation.
+- A form on which staff confirm that they accept future changes :: A signature does not prepare anyone.
+= Support the organisation through change with notice, practice and help close at hand.
+~ A receptionist from a pilot clinic is often the best trainer for the next one.
+! Change readiness
+
+# R3 A E healthcare S 3 x=B5 case=C02
+The sponsor wants all 30 clinics to join next month. What is the best recommendation?
++ Extend in small groups of clinics and use what each group teaches before adding more :: It delivers value steadily and limits the risk.
+- Extend to all 30, because the pilot works at two clinics and staff there have learned to use it :: Known problems would be multiplied by fifteen.
+- Wait until every reported problem has been solved :: Most clinics would wait a long time for the benefit.
+- Extend to the 15 largest clinics and leave out the others until the service has been proven for a year :: This is still a large jump, and it leaves small communities behind.
+= Incremental delivery balances value with risk. Learn from each step.
+~ Four clinics every two weeks reaches all 28 remaining clinics in 14 weeks.
+! Incremental rollout
+
+@case C03 | Harbour Bridge approach road
+A government agency is building a 6 km approach road with a predictive approach. The contract is a fixed price. At month five: BAC $12.0 million, PV $5.0 million, EV $4.5 million, AC $5.0 million. The contractor claims that rock found at kilometre 3 was not shown in the tender documents and asks for $600,000 and four weeks. The mayor has announced an opening date that is two weeks before the baseline finish. No one consulted the project.
+
+# R9 P V government C 3 case=C03
+What does the earned value data show at month five?
++ The project is behind schedule and over budget, with both indexes at 0.90 :: 4.5 ÷ 5.0 = 0.90 for both SPI and CPI.
+- The project is on budget, because actual cost equals planned value :: AC and PV must not be compared. Cost is judged with EV.
+- The project is behind schedule but under budget by $0.5 million :: CV = 4.5 − 5.0 = −0.5, so it is over budget.
+- The project is ahead of schedule, because 42% of the budget has been spent :: Spending does not measure progress.
+= Compare EV with PV for schedule and with AC for cost. Here both are 0.90.
+~ AC equal to PV is a common trap. It looks healthy and hides two problems.
+! Earned value
+
+# R5 P E government S 4 case=C03
+How should the project manager handle the contractor's claim about the rock?
++ Check the contract's terms on ground conditions, verify the facts on site and follow its claims process :: The contract decides who carries this risk.
+- Reject it, because the contract has a fixed price and the contractor accepted the site risk when it signed :: Many fixed-price contracts allow for conditions that no one could foresee.
+- Accept it, because the rock is real and the work is delayed, and the opening date must be protected at any cost to the budget :: Real rock does not settle who pays or how much.
+- Offer half of the amount to avoid a long dispute :: This gives public money away without a basis.
+= Go to the contract first, then to the evidence, then to the agreed process.
+~ Drilling records and photographs from the day of discovery are worth more than any later argument.
+! Contract claims
+
+# P6 P V government S 1 x=B1 case=C03
+What should the project manager do about the mayor's announced opening date?
++ Give the sponsor a clear forecast and options, and agree how the mayor will be told :: It corrects the expectation early through the right channel.
+- Order the contractor to finish two weeks early :: This changes the contract without analysis or authority.
+- Say nothing, because the mayor did not consult the project and the date is a political matter :: The gap will grow and become public.
+- Write to the newspaper to correct the date :: This embarrasses a key stakeholder and goes around the sponsor.
+= Manage expectations early with facts and options, through the proper route.
+~ One option may be to open one lane on the mayor's date and the rest later.
+! Correcting expectations
+
+# R6 P V government C 5 case=C03
+If the present cost performance continues, what is the estimate at completion, in millions of dollars? Round to one decimal place.
+? 13.3 | 0.05
+= EAC = BAC ÷ CPI = 12.0 ÷ 0.90 = 13.33, or $13.3 million.
+~ That is $1.3 million over the budget, before any decision on the claim.
+! Estimate at completion
+
+@case C04 | Solar panels for rural schools
+A charity is installing solar power in 40 rural schools. Site work follows a fixed plan by district. A monitoring app is being built in iterations by a small remote team in three countries. Twelve schools are complete. A new import tax will raise the price of batteries by 18% from next quarter. Teachers at two finished schools have switched the system off, because they do not trust it. The donor measures success by "schools with lights on at night".
+
+# B8 H V engineering S 2 case=C04
+What should the project manager do first about the import tax?
++ Assess the effect on cost and timing, including buying the remaining batteries early :: Evaluate the change, then prepare options.
+- Reduce the number of schools by 18% :: This answer has no analysis behind it and hurts the purpose.
+- Ask the donor to pay the difference in price so that the plan can stay as it is :: Options should be studied before asking for money.
+- Change to a cheaper type of battery at once that is made in the country and is not taxed :: Quality and life may suffer.
+= Assess an external change first, then compare options against the project's value.
+~ Buying 28 sets now may save the tax but needs safe storage and early cash.
+! External cost change
+
+# B7 H I engineering S 3 x=P7 case=C04
+Why are the two switched-off schools a serious matter for this project?
++ The benefit depends on people using the system, and that has not happened :: A system that is installed but switched off gives no light.
+- The equipment warranty may end if the system is switched off :: This is a minor matter.
+- The installation team will have to be replaced :: Nothing shows poor installation.
+- The donor pays only for systems that were installed on time :: The donor measures lights and not dates.
+= Adoption is part of success. An output with no use produces no benefit.
+~ An hour with the teachers may reveal a fear of fire, which one demonstration can settle.
+! Adoption and benefit
+
+# P3 H V it S 5 case=C04
+The app team is spread over three countries. Two members have stopped speaking up in calls. What should the project manager do?
++ Talk with each of them privately to find out what makes it hard to take part, then adjust :: Virtual teams need care to notice and include quiet members.
+- Require every member to speak in every call :: This creates pressure and does not find the cause.
+- Record the calls so that quiet members can listen again, and send them the notes with the main decisions :: This deals with listening and not with taking part.
+- Give the two members tasks that need no discussion :: This isolates them further.
+= In a virtual team, silence is a signal. Ask in private, then change how the team meets.
+~ The calls may fall at 9 p.m. for them, or move too fast in a second language.
+! Virtual teams
+
+# B1 H V engineering A 2 case=C04
+Which set of measures best supports the donor's idea of success?
++ Share of schools with working lights each night, and the time taken to repair faults :: These follow the result that the donor wants.
+- Number of panels installed and kilometres travelled by the crews in each month of the project :: These measure output and activity.
+- Number of app features released and the team's velocity over the last three iterations of work :: These help the team but do not show the result.
+- Share of the budget spent and number of reports sent :: These are not measures of success.
+= Success measures should follow the outcome and be agreed with those who judge it.
+~ The app can collect the first measure by itself every evening.
+! Outcome measures
+
+@case C05 | Meridian Bank core upgrade
+A bank is replacing the system that holds customer accounts. The regulator must approve each data migration, so the migration follows a predictive plan with formal gates. New customer screens are built with an agile approach. During the second trial migration, 340 of 90,000 accounts showed a wrong balance. The migration lead says that this is "within a normal error rate". The next gate is in nine days. A senior developer is the only person who understands the old system's date rules.
+
+# R7 H V finance S 3 case=C05
+What should the project manager do about the 340 wrong balances?
++ Treat them as a serious defect, find the root cause and repeat the trial before the gate :: Balances must be right, and the cause may affect more accounts.
+- Accept them, because fewer than 0.4% of the accounts were affected and the next gate is only nine days away :: A wrong balance harms a customer and breaks the regulator's rules.
+- Correct the 340 accounts by hand and continue to the gate :: The cause would remain.
+- Ask the regulator to approve an error rate of 0.5% :: This asks permission for a failure that can be fixed.
+= Quality criteria come from the requirement and not from what is usual. Find the cause.
+~ All 340 accounts may have been opened on 29 February, which points straight to the date rules.
+! Quality criteria
+
+# B2 H E finance S 4 case=C05
+The migration lead suggests leaving the 340 cases out of the gate report, "since we will fix them anyway". What should the project manager do?
++ Include them, with the cause, the correction and the result of the repeated trial :: Honest evidence is a compliance duty and builds trust with the regulator.
+- Leave them out and add them later if the regulator asks :: This misleads the regulator.
+- Mention them only as "minor findings" :: This hides their nature.
+- Ask the lead to sign the report alone :: This avoids responsibility.
+= Compliance reporting must be complete and honest. A known problem with a plan is stronger than a hidden one.
+~ Regulators see problems every week. Hidden problems are what end careers.
+! Honest compliance reporting
+
+# P7 H V finance S 1 case=C05
+What should be done about the senior developer who alone understands the date rules?
++ Have another developer work with her on the present defect and record the rules as they go :: Real work transfers tacit knowledge, and the record keeps it.
+- Ask her to postpone all leave until the migration is complete, and pay her a bonus for staying on the project :: This does not remove the dependence.
+- Ask her to write a complete manual before the next gate :: She is needed for the defect, and a manual alone is not enough.
+- Accept the risk, since the migration will soon be finished and the old system will be switched off for good :: Nine days is a long time with a single point of failure.
+= Transfer critical knowledge through shared work, now and not later.
+~ The defect is an ideal lesson, because it uses exactly the rules that no one else knows.
+! Knowledge risk
+
+# B3 H V finance S 1 case=C05
+After the cause is found, the fix needs a change to the approved migration plan. The gate is in six days. What is the right route?
++ Raise a change request with the effect on dates and risk, and obtain approval before carrying it out :: The migration is under formal control.
+- Add the fix to the screen team's backlog for the next sprint, so that the team that knows the system can do it :: The migration does not follow the agile route.
+- Apply the fix now and record it after the gate :: This bypasses control on regulated work.
+- Delay the fix until after the gate :: The defect would pass through the gate.
+= In a hybrid project, use the control route that belongs to the part being changed.
+~ An urgent change can be approved in a day if the board knows that it is coming.
+! Change route in hybrid work
+
+@case C06 | Volta Foods packaging line
+A food company is installing a new packaging line with a predictive approach. The line must run at 120 packs a minute with less than 1% waste. In the acceptance test it reached 120 packs a minute with 2.6% waste. The supplier says the target can be met "once operators gain experience". Most of the waste comes from misaligned film. The plant manager wants to start production on Monday to meet a large order. The final payment to the supplier is due on acceptance.
+
+# R7 P V manufacturing A 5 case=C06
+Which first step will most directly help to reduce the waste?
++ Study what causes the film to misalign, using data from the test :: The largest source of waste needs a root cause.
+- Slow the line until waste falls below 1% :: This trades one requirement for another.
+- Train the operators for another two weeks on loading and cleaning the machine :: Training may help, but the cause has not been shown.
+- Inspect every pack at the end of the line and remove the packs that are damaged :: This finds waste but does not reduce it.
+= Go to the main cause with data before choosing a remedy.
+~ The waste may rise only when a new roll is loaded, which points to one step.
+! Root cause
+
+# R10 P V manufacturing S 1 x=R5 case=C06
+Should the project manager accept the line now?
++ No. The waste criterion has not been met, so acceptance waits or is agreed with written conditions :: Acceptance follows the agreed criteria.
+- Yes, because the line reaches the required speed :: Speed is only one of the two criteria.
+- Yes, because the plant manager needs it on Monday :: Urgency does not change the criteria.
+- Yes, because the supplier expects the waste to fall as the operators learn how to run the line at full speed :: An expectation is not evidence.
+= Accept against the criteria. If use must start early, agree conditions in writing that protect the project's rights.
+~ Final payment is a strong reason for the supplier to solve the problem quickly.
+! Acceptance criteria
+
+# P5 P E manufacturing S 3 case=C06
+The plant manager, the quality manager and the supplier meet. The plant manager wants to start, the quality manager refuses, and the supplier wants payment. What approach is most likely to succeed?
++ Look at what each one truly needs and explore a controlled start with conditions they can all accept :: It aligns interests and not positions.
+- Let the most senior person in the room decide, since the order is large and time is very short this week :: The others' needs would return as problems.
+- Delay the meeting until the waste is below 1% and both the quality manager and the supplier are satisfied :: The order will be lost while no one talks.
+- Ask each person to give up one demand :: Trading demands may leave the real needs unmet.
+= Align expectations by finding interests, then building an option that serves the objectives.
+~ Running the large order at the present waste level, with part of the payment held back until 1% is reached, may suit all three.
+! Interests and positions
+
+# B4 P I manufacturing S 3 case=C06
+On Saturday the film supplier reports that the correct film will arrive on Wednesday. Monday's start depends on it. The risk was never identified. What should the project manager do?
++ Log it as an issue, assess the effect and work with the team on a workaround :: It has happened, and there is no planned response.
+- Add it to the risk register and assess its probability :: It is no longer uncertain.
+- Use the planned risk response :: There is no such response.
+- Wait until Wednesday, since the date is outside the project's control :: Options may exist, such as another film or another plant's stock.
+= An unforeseen event that has happened is an issue. It needs a workaround.
+~ A sister plant may hold enough film of the right width for three days.
+! Workaround
+
+@case C07 | Greenline mobile app
+A transport company is developing a ticket app with an agile approach. The team has nine people. After six sprints, its velocity is steady at 40 points. The release goal needs 200 more points. The marketing director has told customers that the app will launch in eight weeks. The company has asked all projects to report their carbon effect. Several stories have been marked "done" without accessibility checks, although the checks are in the definition of done.
+
+# R8 A V it C 3 case=C07
+Sprints last two weeks. If velocity holds, when will the release goal be reached?
++ In about 10 weeks, which is two weeks later than the date that customers were given :: 200 ÷ 40 = 5 sprints, and 5 × 2 = 10 weeks.
+- In about 5 weeks, which is three weeks earlier than the date given to the customers :: Five is the number of sprints and not weeks.
+- In exactly 8 weeks, because the date has been announced :: An announcement does not change the pace.
+- It cannot be estimated, because agile scope is flexible :: Velocity supports a forecast.
+= Remaining points ÷ velocity gives the sprints. Multiply by the sprint length.
+~ Knowing now leaves eight weeks to choose the right features for the first launch.
+! Release forecast
+
+# R3 A V it S 2 case=C07
+The date given to customers cannot move. What should the project manager encourage?
++ Work with the product owner to find the smallest release that customers will value by that date :: Fixed time, flexible scope, chosen by value.
+- Ask the team to raise its velocity to 50 points by working more closely together in each sprint :: Velocity is a measure and not an instruction.
+- Remove testing from the last two sprints :: This lowers quality and stores up trouble.
+- Add three developers next week :: New people often slow a team at first.
+= When time is fixed, adjust the scope by value. Protect quality.
+~ Buying a single ticket may be essential, while sharing one with friends can wait.
+! Scope by value
+
+# R7 A I it S 3 case=C07
+What should be done about the stories without accessibility checks?
++ Treat them as not done, and plan the checks through the backlog :: The definition of done applies to every story.
+- Leave them, because the product owner has seen them working :: Seeing them work does not replace the check.
+- Remove accessibility from the definition of done :: This lowers the standard to hide the gap.
+- Ask the testers to complete the checks after the launch :: Customers with disabilities would be excluded, and it may break the law.
+= Work that misses the definition of done is unfinished. Make it visible and complete it.
+~ The team's true velocity was a little lower than 40, which matters for the forecast.
+! Definition of done
+
+# P8 A I it S 2 case=C07
+How should the project manager tell the marketing director about the forecast?
++ Soon and in person, showing the forecast and the choices for the first release :: Early and open news leaves time to act together.
+- By inviting her to read the team's task board :: She may not see what it means for her promise.
+- After two more sprints, when the forecast is more certain :: This wastes the time in which choices exist.
+- By asking her why she gave a date without asking the team and what she plans to do now :: Blame closes the conversation.
+= Communicate difficult news early, directly and with options.
+~ "We can launch on your date with these seven features. Shall we look at them together?"
+! Difficult messages
+
+@case C08 | Osei Pit water treatment
+A mining company must build a water treatment plant to meet a new discharge limit that takes effect in 14 months. Construction follows a predictive approach. The nearest village uses the river. Early talks went well, but a rumour now says that the plant will "take the village's water". Two vendors have offered different treatment methods. Method A costs $3.0 million and has been used at ten mines. Method B costs $2.2 million, uses 40% less energy and has been used once.
+
+# P1 P V mining S 4 x=P4 case=C08
+How should the project manager deal with the rumour?
++ Meet the village leaders, find out how it started and show how the plant returns clean water :: It addresses the root of the misunderstanding.
+- Publish a notice that says the rumour is false :: A denial does not explain, and may feed the rumour.
+- Ask the police to find the source of the rumour and to warn those who are spreading it among the houses :: This treats neighbours as enemies.
+- Wait, because the plant will prove the rumour wrong when it is running and the river can be tested :: Trust may be lost long before then.
+= Find the cause of the misunderstanding and respond in person, with something people can see.
+~ Inviting six villagers to visit a similar plant may do more than any leaflet.
+! Misunderstanding
+
+# B5 P E mining A 2 case=C08
+Which piece of information would most help the choice between Method A and Method B?
++ How likely Method B is to miss the limit by the legal date, and what that would cost :: The main uncertainty is compliance, and its effect may exceed the saving.
+- Which vendor can offer the longer payment period :: This is minor beside the legal date.
+- How many engineers each vendor employs :: This says little about the result.
+- Which method the project team finds more interesting and would learn most from building :: Interest is not a criterion.
+= Focus the analysis on the uncertainty that matters most to the objectives.
+~ A small trial of Method B with the mine's own water could answer this within weeks.
+! Risk-based decisions
+
+# R5 P V mining S 3 x=R7 case=C08
+The company asks for an evaluation that includes sustainability. What should the project manager do?
++ Agree weighted criteria before scoring: compliance, whole-life cost, energy use and proven record :: It is fair, open and covers what matters.
+- Choose Method B, because it uses less energy :: One criterion should not decide alone.
+- Choose Method A, because it has been used more often and the legal date leaves little room for any mistakes :: This is also a single criterion.
+- Ask both vendors to lower their prices before comparing them, and then choose the vendor that offers the larger reduction :: Price talks do not replace evaluation.
+= Set the criteria and their weights before scoring, and include whole-life cost and sustainability.
+~ Energy saved over twenty years may be worth more than the difference in price.
+! Weighted criteria
+
+# R9 P I mining S 4 case=C08
+Six months later, the environmental manager, the finance director and the village committee all want progress reports. What is the best way?
++ Use one set of facts and present to each group the parts that it needs :: The truth is the same, and the focus differs.
+- Send all three the full monthly report :: Most of it will not be read.
+- Report to the finance director and let him inform the others :: The message may be lost or changed.
+- Give the village committee only the good news :: This damages trust when problems appear.
+= Communicate status in a form that suits each audience, from a single source of facts.
+~ The village may want one line: "This month's river test: clean."
+! Reporting to audiences
+
+@case C09 | Northgate records merger
+Two government departments are merging. A project will combine their records systems with a hybrid approach: data work follows a plan, and staff screens are built in iterations. Staff from one department fear that they will lose their jobs. The two directors give the team different instructions. An audit has found that 8% of the old records have no owner. The deputy minister asks for "one simple number" that shows progress.
+
+# B1 H V government S 3 case=C09
+What should the project manager do about the two directors' different instructions?
++ Agree with both, and with the sponsor, who decides what and how disagreements are settled :: The gap is in governance, so fix it there.
+- Follow the director of the larger department :: Size does not give authority.
+- Ask the team to choose the instruction that makes more sense for the public and to follow that one :: This puts the team between two directors.
+- Follow the most recent instruction in each case :: The work will swing back and forth.
+= Conflicting direction calls for clear decision rights and an escalation path.
+~ A one-page list of decisions, with one name beside each, can solve most of it.
+! Decision rights
+
+# P2 H V government S 1 x=B7 case=C09
+In workshops, staff from one department answer every question with "ask the others, they are taking over". What should the project manager do?
++ Acknowledge the worry, find out what they fear and bring in someone who can speak honestly about jobs :: The conflict comes from fear, and only honest answers help.
+- Remind them that workshops are for discussing screens only, and that questions about jobs belong to another meeting :: This dismisses the cause.
+- Hold separate workshops for the two departments, so that each one can speak freely about its own system :: This deepens the divide.
+- Report their attitude to their director :: This will increase the fear.
+= Look beneath the behaviour. Fear about jobs cannot be solved by a discussion about screens.
+~ The project manager should not promise that jobs are safe, but can bring the person who knows.
+! Source of conflict
+
+# R1 H V government S 6 case=C09
+How should the plan deal with the 8% of records that have no owner?
++ Add the work to the plan with an owner, assess its effect and decide the rules before migration :: New facts must flow into the integrated plan.
+- Leave those records behind and tell no one :: Records may have legal value.
+- Move them as they are and solve the matter after the merger, when the new department will have more time for it :: The problem would become larger and harder.
+- Stop the project until every record has an owner :: This is out of proportion to the 8%.
+= Keep the integrated plan current when new facts appear.
+~ A rule such as "the department that last used the record owns it" may settle most cases.
+! Updating the plan
+
+# R9 H E government S 1 case=C09
+What is the best answer to the request for "one simple number"?
++ Offer one measure tied to the result, such as the share of records found in the new system, with a short note on risk :: It is simple and honest, and it reflects value.
+- Give the percentage of the budget spent :: Money spent does not show progress.
+- Refuse, because a hybrid project cannot be reduced to one number without hiding what matters to the people who must decide :: The need for a simple view is fair.
+- Average the team's velocity and the plan's SPI to give one figure that covers both parts of the project's work :: The average has no meaning.
+= Choose a simple measure that follows the outcome, and explain what it does not show.
+~ "62% of records moved and checked. Main risk: 8% still without an owner."
+! Simple, honest measures
+
+@case C10 | Campus data centre
+A university is building a small data centre with a predictive approach. The mechanical design is complete. A new campus policy asks for all new buildings to use 30% less energy than before. The cooling contractor has offered the project manager's family free tickets to an event. One engineer has twice worked past midnight, and has made a wiring error that was found in time. The final electrical inspection is booked for the 28th.
+
+# B3 P V engineering S 1 x=B8 case=C10
+What should happen about the new energy policy?
++ Assess its effect on the design, cost and schedule, and take the options through change control :: A new requirement on an approved design needs formal control.
+- Ignore it, because the design was completed before the policy and the contractor has already been given the drawings :: Whether it applies must be checked.
+- Ask the designer to add the savings quietly :: This is an uncontrolled change.
+- Ask the university to exempt the project :: This may be one option, but the effect must be assessed first.
+= An outside or organisational change to requirements goes through assessment and change control.
+~ Raising the room temperature by two degrees may give a large part of the saving at no cost.
+! New requirement
+
+# B2 P I engineering S 4 case=C10
+How should the project manager respond to the offer of tickets?
++ Decline politely and report it as the organisation's policy requires :: It avoids a conflict of interest and is open.
+- Accept, because the contract has already been signed :: The contractor's work still has to be judged fairly.
+- Accept and pass the tickets to the team :: The influence remains.
+- Decline and say nothing to anyone :: Declining is right, but the policy may require a report.
+= Avoid conflicts of interest, and be open about offers.
+~ A short note to the procurement office protects both the project manager and the contractor.
+! Conflict of interest
+
+# P3 P I engineering S 3 case=C10
+What should the project manager do about the engineer who made the wiring error?
++ Talk with him about the workload, find out why he works so late and rebalance the work :: The error is a sign of an overload that can be corrected.
+- Give him a written warning for the error and explain that a second one will lead to his removal :: This punishes the symptom.
+- Thank him for his commitment and ask him to be careful when he works late, because the inspection is close :: The overload would continue.
+- Remove him from the electrical work :: This loses his knowledge and overloads someone else.
+= Leaders look after the people who do the work. Fatigue is a safety and quality risk.
+~ He may be covering for a colleague's sick leave that no one had mentioned.
+! Care for the team
+
+# R4 P V engineering S 2 case=C10
+Two tests need the only certified test set in the same week before the inspection on the 28th. One test must be done before the inspection. The other has six days of float after it. What is the best plan?
++ Do the test needed for the inspection first and move the other within its float :: The scarce resource goes to the critical work, and the end date holds.
+- Share the test set between the two tests each day :: Switching wastes time and may delay both.
+- Ask to move the inspection to the following month so that both tests can be done in full :: This is not needed, because float exists.
+- Buy a second test set for the week :: This spends money on a problem that planning can solve.
+= Use float to smooth demand for a scarce resource.
+~ The certified technician's calendar should be checked too, and not only the test set's.
+! Scarce equipment

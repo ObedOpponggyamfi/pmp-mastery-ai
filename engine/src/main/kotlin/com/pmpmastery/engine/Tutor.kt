@@ -30,6 +30,8 @@ class Index(val passages: List<Passage>) {
     }
     /** How much of the question's meaningful wording the passage covers, 0 to 1. Used to decide when to admit not knowing. */
     fun coverage(q: String, p: Passage): Double { val t = Words.terms(q).distinct(); if (t.isEmpty()) return 0.0; val i = passages.indexOf(p); if (i < 0) return 0.0; val w = t.sumOf { idf(it) }; return t.filter { it in tf[i] }.sumOf { idf(it) } / w }
+    /** Share of the words that appear anywhere in the notes. A question full of unknown words is outside the subject. */
+    fun known(q: String): Double { val t = Words.terms(q).distinct(); return if (t.isEmpty()) 0.0 else t.count { it in df }.toDouble() / t.size }
 }
 
 enum class Sure(val label: String) { HIGH("Matched directly in the study notes"), MEDIUM("Closest match in the study notes"), LOW("Not covered well in the study notes") }
@@ -57,13 +59,14 @@ class Tutor(passages: List<Passage>) {
         compare(low)?.let { return it }
         // Short follow-ups such as "why?" or "tell me more" are about the last topic.
         val body = if (Words.terms(q).isEmpty() && previous.isNotBlank()) previous else q
+        if (Words.terms(body).isEmpty()) named(low)?.let { return define(it, it.title) }
         if (Words.terms(body).isEmpty()) return Answer("Tell me the topic and I will explain it. For example: critical path, servant leadership or procurement.", emptyList(), Sure.LOW)
         val situational = Regex("\\b(should|when|respond|handle|deal|react|do first|best way|how do i|how does a|what if)\\b").containsMatchIn(low)
         if (!situational) named(low)?.let { return define(it, body) }
         val hits = index.search(body, 8, setOf(Kind.LESSON, Kind.GUIDE, Kind.GLOSSARY, Kind.COMPARE, Kind.FORMULA)).let { h -> if (situational) h.sortedByDescending { it.score * if (it.passage.kind == Kind.GUIDE) 1.5 else 1.0 } else h }
         val best = hits.firstOrNull() ?: return unknown(body)
         val c = index.coverage(body, best.passage)
-        if (c < 0.34) named(low)?.let { return define(it, body) } ?: return unknown(body)
+        if (c < 0.34 || (c < 0.6 && best.score < 9 && index.known(body) < 0.99)) named(low)?.let { return define(it, body) } ?: return unknown(body)
         val extra = hits.drop(1).filter { it.score > best.score * 0.6 && it.passage.kind != best.passage.kind }.take(1)
         return Answer(render(best.passage) + extra.joinToString("") { "\n\n**Related: ${it.passage.title}**\n" + render(it.passage) }, listOf(best.passage) + extra.map { it.passage }, if (c > 0.65) Sure.HIGH else Sure.MEDIUM, actions(best.passage), best.passage.title)
     }
@@ -71,7 +74,7 @@ class Tutor(passages: List<Passage>) {
         return Answer("I can't answer that confidently from the study notes in this app, and I won't guess." + (if (near.isEmpty()) " Try naming the topic another way, or check PMI's official outline." else " These topics are the closest:\n" + near.joinToString("\n") { "• " + it.title }), near, Sure.LOW, near.mapNotNull { it.task }.distinct().take(2).map { Action.Lesson(it) } + Action.Outline) }
     private fun named(low: String): Passage? = names.firstOrNull { it.first.length > 1 && low.contains(" ${it.first} ") || it.first.length > 5 && low.contains(" ${it.first}s ") }?.second
     private fun define(p: Passage, q: String): Answer {
-        val more = index.search(q + " " + p.title, 5, setOf(Kind.LESSON, Kind.GUIDE)).firstOrNull { index.coverage(p.title, it.passage) > 0.6 }?.passage
+        val more = index.search((q + " " + p.title).ifBlank { p.title }, 5, setOf(Kind.LESSON, Kind.GUIDE)).firstOrNull { index.coverage(p.title, it.passage) > 0.6 }?.passage
         return Answer("**${p.title}**\n" + render(p) + (more?.let { "\n\n**${it.title}**\n" + render(it) } ?: ""), listOfNotNull(p, more), Sure.HIGH, actions(p) + (more?.let { actions(it) } ?: emptyList()), p.title).let { it.copy(actions = it.actions.distinct()) }
     }
     private fun render(p: Passage) = p.text
