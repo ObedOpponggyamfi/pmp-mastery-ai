@@ -48,7 +48,7 @@ val LocalNav = staticCompositionLocalOf<Nav> { error("No navigation") }
 @Composable
 fun Screen(title: String, root: Boolean = false, actions: @Composable RowScope.() -> Unit = {}, bottom: @Composable () -> Unit = {}, onBack: (() -> Unit)? = null, body: LazyListScope.() -> Unit) {
     val nav = LocalNav.current
-    Scaffold(containerColor = MaterialTheme.colorScheme.background, contentWindowInsets = WindowInsets.safeDrawing.only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal), bottomBar = bottom, topBar = { Bar(title, root, onBack ?: nav.back, actions) }) { p ->
+    Scaffold(containerColor = MaterialTheme.colorScheme.background, contentWindowInsets = WindowInsets.safeDrawing.only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom), bottomBar = bottom, topBar = { Bar(title, root, onBack ?: nav.back, actions) }) { p ->
         LazyColumn(Modifier.fillMaxSize().padding(p).imePadding().testTag("list"), contentPadding = PaddingValues(16.dp, 4.dp, 16.dp, 28.dp), verticalArrangement = Arrangement.spacedBy(12.dp), content = body)
     }
 }
