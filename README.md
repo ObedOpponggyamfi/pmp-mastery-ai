@@ -11,6 +11,10 @@ Kotlin, Jetpack Compose, Material 3, Room, MVVM. No internet permission, no acco
 | `samples/` | Example CSV, Excel and JSON question files |
 | `docs/` | User guide, architecture, question format, test report, content progress |
 
+## Web version
+`docs/web/` is a plain HTML and JavaScript version for iPhone and other browsers. `docs/` is the tester page and is published with GitHub Pages.
+After changing the questions, the lessons or the web app's files, run `python3 tools/web_build.py`.
+
 ## Build
 Open in Android Studio, or run `./gradlew :app:assembleDebug`. The APK is `app/build/outputs/apk/debug/app-debug.apk`.
 GitHub Actions builds and tests every push. Results go to the `ci-build` and `ci-emulator` branches.
