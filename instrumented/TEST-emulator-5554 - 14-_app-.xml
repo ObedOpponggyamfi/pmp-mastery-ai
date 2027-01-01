@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.pmpmastery.ai.DataTest" tests="23" failures="0" errors="0" skipped="0" time="315.334" timestamp="2027-01-01T09:53:13" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 14" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="twentyThousandQuestionsStayQuick" classname="com.pmpmastery.ai.DataTest" time="59.094" />
+  <testcase name="importsCheckEveryRow" classname="com.pmpmastery.ai.DataTest" time="16.379" />
+  <testcase name="fullExamSurvivesBeingClosed" classname="com.pmpmastery.ai.DataTest" time="5.571" />
+  <testcase name="planAdaptsToProgress" classname="com.pmpmastery.ai.DataTest" time="4.851" />
+  <testcase name="theAppCannotUseTheInternet" classname="com.pmpmastery.ai.DataTest" time="0.001" />
+  <testcase name="contentIsCompleteAndRepeatStartChangesNothing" classname="com.pmpmastery.ai.DataTest" time="10.108" />
+  <testcase name="booksAreReadAndSearched" classname="com.pmpmastery.ai.DataTest" time="5.294" />
+  <testcase name="backupComesBack" classname="com.pmpmastery.ai.DataTest" time="0.886" />
+  <testcase name="answersBuildHistoryMistakesAndReviews" classname="com.pmpmastery.ai.DataTest" time="5.623" />
+  <testcase name="historyFromVersionOneSurvives" classname="com.pmpmastery.ai.MigrationTest" time="0.307" />
+  <testcase name="a_planAndDashboard" classname="com.pmpmastery.ai.ScreensTest" time="12.443" />
+  <testcase name="b_practiceEveryFormat" classname="com.pmpmastery.ai.ScreensTest" time="35.023" />
+  <testcase name="c_examWithBreaksAndRestart" classname="com.pmpmastery.ai.ScreensTest" time="31.05" />
+  <testcase name="d_learnAndLesson" classname="com.pmpmastery.ai.ScreensTest" time="8.292" />
+  <testcase name="e_tutor" classname="com.pmpmastery.ai.ScreensTest" time="11.592" />
+  <testcase name="f_analyticsAndLibrary" classname="com.pmpmastery.ai.ScreensTest" time="19.689" />
+  <testcase name="g_revisionAndFormulas" classname="com.pmpmastery.ai.ScreensTest" time="19.22" />
+  <testcase name="h_questionBankManager" classname="com.pmpmastery.ai.ScreensTest" time="13.876" />
+  <testcase name="i_settingsAndDarkMode" classname="com.pmpmastery.ai.ScreensTest" time="9.756" />
+  <testcase name="j_conceptMap" classname="com.pmpmastery.ai.ScreensTest" time="6.802" />
+  <testcase name="k_labsAndTrainers" classname="com.pmpmastery.ai.ScreensTest" time="12.632" />
+  <testcase name="l_toolkit" classname="com.pmpmastery.ai.ScreensTest" time="12.125" />
+  <testcase name="m_answersHeldUntilTheEnd" classname="com.pmpmastery.ai.ScreensTest" time="7.632" />
+</testsuite>
