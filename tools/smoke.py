@@ -40,7 +40,7 @@ def finish(rc):
     note('RESULT: ' + ('PASS' if rc == 0 else 'FAIL')); sys.exit(rc)
 
 sh('logcat', '-c'); sh('shell', 'settings', 'put', 'secure', 'immersive_mode_confirmations', 'confirmed'); sh('shell', 'settings', 'put', 'global', 'hide_error_dialogs', '1')
-sh('push', 'app/src/androidTest/assets/sample.pdf', '/sdcard/Download/sample.pdf')
+sh('push', 'app/src/androidTest/assets/sample.pdf', '/sdcard/Download/sample.pdf'); sh('shell', 'content', 'call', '--method', 'scan_volume', '--uri', 'content://media', '--arg', 'external_primary'); time.sleep(5)
 note(sh('install', '-r', 'app/build/outputs/apk/debug/app-debug.apk').strip())
 start(); see('Today', 180)
 press('Make a study plan', scroll=True); see('When is your exam'); press('60 days', scroll=True); press('Build my plan', scroll=True); see('days to go', 60)
