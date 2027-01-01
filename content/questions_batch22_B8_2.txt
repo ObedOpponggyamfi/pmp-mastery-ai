@@ -1,0 +1,439 @@
+# B8 P I engineering S 2
+A key component maker announces that the part in your design will be discontinued in eight months. Production continues for five years after your project. What should you do first?
++ Establish lifetime demand and compare a last-time buy with redesign for a successor part :: The decision depends on needs well beyond the project end.
+- Buy enough parts to finish the project and leave later supply to the operations team :: Operations would face an unplanned gap.
+- Redesign immediately around the first alternative part in a catalogue :: The alternative is untested.
+- Ask the maker to continue production for your order alone at the present price :: This is unlikely and unsupported by any analysis.
+= Obsolescence must be judged over the product's whole life.
+~ A five-year stock costs less than redesign.
+! Obsolescence
+
+# B8 A V finance C 2
+Your savings app's roadmap was built while interest rates were near zero. Rates have risen and customers now compare returns. The current sprint goal concerns budgeting charts. What should the product owner do?
++ Revisit value with fresh evidence, reorder the backlog and change the sprint only if its goal is obsolete :: The market change is significant, but it does not automatically void the sprint.
+- Cancel the sprint immediately and have the developers start a rate comparison screen :: The sprint goal may still hold value.
+- Keep the roadmap unchanged, because it was approved before rates began to move :: Approval does not preserve value.
+- Let the developers decide which rate features to add as spare time allows :: Ordering belongs to the product owner.
+= Large market shifts reshape the backlog; sprint changes need more care.
+~ Rate alerts move to the next sprint.
+! Market shift
+
+# B8 H V government S 3
+A proposed law could require your digital tax service to add a second identity check. Parliament may amend the bill. Build is starting. What is the best recommendation?
++ Design so that the check can be added cheaply, and decide on building it at a set milestone :: It limits rework while the final wording is unknown.
+- Build the strictest possible check now so that no amendment could require more :: This may waste effort and burden users.
+- Ignore the bill entirely until it has received formal approval and been published :: Late change could be costly.
+- Pause the whole service until parliament has finished debating the bill :: Most work is unaffected.
+= Keep options open under regulatory uncertainty.
+~ The sign-in flow is built with a plug-in step.
+! Flexible design
+
+# B8 P B construction K 1
+Which source would best give early notice of changes to building regulations?
++ Consultation notices from the regulator and trade bodies :: They signal changes before they take effect.
+- The team's record of defects from the last completed building :: This looks backwards at quality.
+- The invoice from the firm that supplies the site's concrete :: Invoices carry no regulatory news.
+- The project's own communications management plan :: It records how to communicate, not regulation.
+= Watch sources that speak early.
+~ A consultation on insulation closes in March.
+! Early notice
+
+# B8 A B healthcare S 1
+Your health product team wants to track changes in clinical practice. Which arrangement is most useful?
++ A clinical adviser joins refinement regularly with a short update on changes :: Expert knowledge reaches backlog decisions directly.
+- Developers search medical news when they have finished their sprint tasks :: Irregular and unexpert.
+- The team reads the annual report of the health ministry each December :: Too infrequent and general.
+- Users are asked to report new practice through the app's star rating :: A rating cannot convey this.
+= Put expert scanning where priorities are set.
+~ A monthly ten-minute slot.
+! Expert input
+
+# B8 H E mining C 4
+An external review done at your project's start rated community relations stable. Since then, a nearby mine suffered a dam failure. No one has complained about your tailings work. What should you do?
++ Reassess community, regulatory and insurance effects now, and engage early on what has changed :: An event elsewhere can shift expectations before any complaint arrives.
+- Keep the rating, since the failure happened at another company's site :: Public and regulator concern often spreads.
+- Wait for the regulator to issue new rules before reviewing your design :: Late review limits options.
+- Issue a statement that your dam could never fail in the same way :: An unsupported claim damages trust.
+= Events elsewhere can change your environment.
+~ Villagers' concerns are heard and monitoring data is shared.
+! Events elsewhere
+
+# B8 P V it S 2
+Your data centre project's plan assumed the local utility could supply enough power. The utility now says new connections will wait two years. What should you do first?
++ Confirm the details with the utility and analyse which objectives are at risk :: Accurate facts and impact come before options.
+- Order diesel generators for permanent supply without checking emissions limits :: This may breach rules and cost far more.
+- Delay the whole project by two years and release all of the project team :: Alternatives have not been examined.
+- Continue building and expect the utility to change its position by completion :: Hope is not a plan.
+= Test a broken external assumption before acting.
+~ A smaller first phase fits the existing supply.
+! Broken assumption
+
+# B8 A I manufacturing S 2
+A new trade agreement opens a large export market with different voltage rules. The roadmap has no item for it. What should the product owner do?
++ Research the market and size the change, then decide where it sits in the backlog :: Opportunities need the same assessment as threats.
+- Add the new voltage to every product at once before any demand is confirmed :: Unvalidated spend.
+- Leave the market out, since the roadmap was fixed before the agreement :: Roadmaps should respond.
+- Promise delivery to buyers abroad and ask the team to find a way later :: Commitment precedes feasibility.
+= External change brings opportunities as well as threats.
+~ A trial order tests demand.
+! New market
+
+# B8 H I construction S 3
+Timber prices fall by a third during a hybrid project where the design chose steel to save money. Structural design is not yet final. What should you do?
++ Ask the designers to re-cost a timber option, including redesign and time, then advise :: A favourable change is worth testing while design is open.
+- Keep steel without comment, since only price rises need to be assessed :: Opportunities are missed.
+- Switch to timber immediately and book the saving in this month's report :: Redesign cost and risk are unknown.
+- Wait until construction is complete and record the fall as a lesson :: The opportunity would be gone.
+= Assess favourable price changes too.
+~ Timber saves money even after redesign fees.
+! Price opportunity
+
+# B8 P B government S 4
+Which practice best keeps external factors visible to a steering group throughout a long programme?
++ A short standing agenda item showing changes, their effect and actions :: Regular concise reporting supports timely decisions.
+- A single appendix in the charter that is never revised after approval :: It becomes stale.
+- A bundle of news clippings emailed to members with no commentary :: Raw news offers no judgement.
+- A verbal mention only after a change has already caused a delay :: Too late for decisions.
+= Report external change with its meaning.
+~ One table lists change, effect, owner and date.
+! Steering visibility
+
+# B8 A V general S 3
+A competitor is breached and customers suddenly ask about your product's security. Your backlog has no security items this quarter. Sales want a press statement claiming you are immune. What should the product owner do?
++ Have the team check for the same weakness, add what is needed and communicate only verified facts :: It responds to real exposure without making claims that cannot be proved.
+- Issue the statement quickly, while the competitor's customers are still looking :: No product is immune.
+- Do nothing, as the breach happened to another company and not to yours :: Shared weaknesses are possible.
+- Stop all feature work for a year and rebuild the product with security first :: Disproportionate without findings.
+= Learn from others' events and stay truthful.
+~ A dependency check finds one outdated library.
+! Peer incident
+
+# B8 H E finance S 2
+Your project will replace a payment system. The industry announces a new messaging standard, mandatory in three years; your system goes live in one. The vendor can support it now at extra cost. What should guide the choice?
++ Whole-life cost and risk of adopting now compared with converting later, decided by the sponsor :: Timing of a known mandate is an investment choice.
+- Adopting now without analysis, since a mandatory standard should never be delayed :: Early adoption may carry immature rules.
+- Deferring without analysis, since the deadline falls after the project has closed :: A later conversion may cost much more.
+- Whichever option keeps the current budget figure the same, whatever comes later :: Budget comfort is not value.
+= Consider future mandates in present design decisions.
+~ Adopting now saves a second migration.
+! Future mandate
+
+# B8 P B general S 3
+A project manager has found an external change that affects the project. What should the recommendation to the sponsor include?
++ Options, their effects and a preferred course :: Decision makers need a choice with consequences.
+- Only the news article :: This gives no analysis.
+- A list of the people who failed to notice it earlier :: Blame helps nobody.
+- A promise that nothing further will ever change :: No one can promise that.
+= Bring options, not just alerts.
+~ Continue, adjust or pause, with costs.
+! Decision options
+
+# B8 A B it S 4
+After releasing a response to a regulatory change, what should the team do next?
++ Keep watching for guidance and enforcement that may refine what is needed :: Interpretation often develops after a rule starts.
+- Remove the regulation from its watch list, since the feature has shipped :: Later guidance may change requirements.
+- Freeze the feature so that it cannot be altered for at least two years :: Adjustments may be needed.
+- Assume the reading chosen was correct until a fine is received :: Waiting for penalties is poor practice.
+= Compliance is reviewed, not ticked once.
+~ New guidance narrows the consent wording.
+! Ongoing compliance
+
+# B8 H V healthcare S 2
+A laboratory project's equipment depends on a gas that a global shortage has put on quota. The supplier can promise only 60% of needs. What should you recommend first?
++ Rank the tests by clinical need and explore recovery, substitutes and other sources :: It protects the most important use while options are pursued.
+- Order the full amount from several suppliers without telling any of them :: Hoarding may breach quota terms.
+- Reduce every test by the same share so that the shortage is felt equally :: Equal cuts ignore clinical priority.
+- Delay the laboratory opening until the global shortage has fully ended :: The end date is unknown.
+= Under shortage, prioritise by value and find alternatives.
+~ Urgent tests keep full supply.
+! Quota shortage
+
+# B8 P I construction N 3
+Delay to an external permit costs 3,000 per week in standby. Paying 10,000 for an expedited review would cut an expected 6-week wait to 2 weeks. What is the net saving?
++ A net saving of 2,000 from expediting :: Four weeks saved at 3,000 is 12,000, less 10,000 is 2,000.
+- A net saving of 12,000 from expediting :: This ignores the 10,000 fee.
+- A net saving of 8,000 from expediting :: This uses all 6 weeks of wait less 10,000.
+- A net loss of 4,000 from expediting :: This compares only 2 weeks of standby with the fee.
+= Weigh the cost of a response against the delay it avoids.
+~ Confirm first that the expedited route is lawful.
+! Expediting value
+
+# B8 A I government S 2
+A new rule says public services must send reminders by text only with permission. Your backlog contains a reminders feature due next. How should it be handled?
++ Add permission capture to the feature's acceptance criteria before building it :: The rule shapes what done means for that item.
+- Build reminders as written and add permission in a release later this year :: The release would break the rule.
+- Delete reminders from the backlog, as the rule makes them impossible :: They remain possible with permission.
+- Leave the rule for the testers to think about after development is complete :: Late discovery means rework.
+= Reflect external rules in acceptance criteria.
+~ A consent tick box is tested with each send.
+! Acceptance criteria
+
+# B8 H I finance S 2
+An economic downturn is forecast. Your project's benefits rely on growing sales volume. What is the best response?
++ Test the business case with lower volumes and share the results with the sponsor :: Sensitivity shows how much the decision depends on the assumption.
+- Keep the growth figures, since forecasts of downturns are sometimes wrong :: Uncertainty calls for testing, not ignoring.
+- Halve every benefit in the business case and recommend immediate closure :: An arbitrary cut is not analysis.
+- Move the benefits to later years so that the total value appears unchanged :: This hides the risk.
+= Stress test the assumptions behind benefits.
+~ The case breaks even at 80% of planned volume.
+! Sensitivity check
+
+# B8 P V general S 2
+A religious or national holiday has been newly declared in the week of your cutover. Suppliers and users will be absent. What should you do?
++ Review the cutover dependencies and replan with those who will be needed :: The new constraint affects specific people and steps.
+- Keep the cutover date and expect suppliers to attend despite the holiday :: Their absence is foreseeable.
+- Move the cutover by a month without asking who is affected or by how much :: The delay may be excessive.
+- Run the cutover with whoever appears and handle any failures afterwards :: This risks a failed changeover.
+= Small external changes can break critical dates.
+~ Cutover moves forward by five days.
+! Calendar change
+
+# B8 A E it C 2
+A platform's new privacy setting cuts off most of the tracking data your advertising product uses. Revenue depends on it. What should the product owner lead the team to do?
++ Test consent-based and aggregate alternatives in small slices, and reshape the roadmap on results :: The change is structural, so the product must find new ways to create value.
+- Find a technical trick that keeps tracking users who have chosen to opt out :: This overrides user choice and breaks rules.
+- Carry on with the roadmap and hope that most users will turn the setting off :: Revenue risk is unaddressed.
+- Rebuild the whole product for a different platform before testing any idea :: Large unvalidated move.
+= Respect external constraints and experiment for new value.
+~ Contextual adverts are trialled with two clients.
+! Privacy shift
+
+# B8 H V engineering S 3
+A neighbouring country's new pollution limit applies to equipment your project will export there in year two. Your prototype passes today's limit but not the new one. What should the team do?
++ Estimate redesign against losing that market and take both options to the sponsor :: The benefit case and design choice are linked.
+- Certify under the old limit and sell as many units as possible before year two :: The plan beyond year two remains unresolved.
+- Redesign without approval, as meeting a stricter limit is always worthwhile :: It may not pay back.
+- Remove the country from the sales forecast and tell no one of the reason :: A hidden change to benefits.
+= Link foreign rules to the business case.
+~ A filter upgrade costs less than the lost sales.
+! Export rule
+
+# B8 P B mining S 1
+Which is the best example of proactive external scanning on a mine road project?
++ Reviewing weather outlooks and permit consultations each month against the plan :: It looks ahead and links findings to the plan.
+- Repairing the road after an unexpected storm has washed part of it away :: This is reaction.
+- Filing the insurance claim once the flood damage has been measured :: This follows the event.
+- Recording the storm in the lessons register at project closure :: This is after the fact.
+= Proactive scanning looks ahead of events, not back at them.
+~ A wet season forecast moves earthworks earlier.
+! Proactive scanning
+
+# B8 A V healthcare C 4
+Your team reviews the external environment in a lengthy workshop each quarter. Two important changes were noticed late. What is the best improvement?
++ Keep a light continuous watch with named owners, and use the workshop to weigh patterns :: Events are caught when they happen while deeper review remains.
+- Double the length of the quarterly workshop so that more topics can be covered :: The gap is timing, not length.
+- Replace the workshop with one annual report prepared by an outside firm :: Even less frequent.
+- Ask every team member to read all health news daily and report all of it :: Unfocused effort will lapse.
+= Combine continuous watching with periodic reflection.
+~ Alerts feed refinement weekly.
+! Review design
+
+# B8 H E government S 2
+Mid-programme, a new coalition government publishes priorities that omit your programme's aim but add a related one. Funding is set until March. What should you do?
++ Show how the programme could serve the new priority, with honest options including stopping :: Leaders need a truthful basis to decide before funding ends.
+- Rename the programme with the new priority's wording and change nothing else :: Relabelling misleads.
+- Spend the remaining funds before March so that the work cannot be undone :: This misuses public money.
+- Say nothing until March and see whether the funding is quietly renewed :: Delay removes options.
+= Reassess strategic fit when political priorities change.
+~ Two workstreams serve the new aim; one does not.
+! Political priorities
+
+# B8 P B it S 2
+A software supplier announces that it will stop security updates for your operating system next year. What kind of change is this for the project?
++ An external technological change that may affect scope and risk :: It comes from outside and affects the solution.
+- An internal organisational change that affects reporting lines :: The source is a supplier.
+- A stakeholder conflict that needs to be resolved by the team :: No conflict is described.
+- A quality defect that the testers should log in the defect tool :: It is not a product defect.
+= Vendor lifecycle notices are external technology changes.
+~ An upgrade item is added to the plan.
+! Vendor lifecycle
+
+# B8 A I construction S 3
+Residents' habits have shifted and many now work from home. Your office refurbishment team has a backlog full of fixed desks. What should the product owner recommend?
++ Check expected attendance with users and shift priority toward shared, bookable space :: Evidence of changed behaviour should reshape what is built.
+- Install the fixed desks as listed, since staff will surely return to old habits :: An untested assumption.
+- Remove all desks from the scope and provide only sofas for whoever attends :: Extreme without user input.
+- Wait two years to see how working patterns settle before doing any work :: Value can be delivered now.
+= Social change alters user needs.
+~ Booking data shows peak use of 55%.
+! Work patterns
+
+# B8 H V manufacturing S 3
+A new tariff makes your imported machine 25% dearer. It can still be cancelled for a fee of 5%. A local machine costs 10% more than the original price but has lower output. What should you do?
++ Compare total cost, output and schedule for both, including the fee, before recommending :: The cheapest purchase price may not give the best benefit.
+- Cancel at once, because 10% more is clearly better than 25% more :: This ignores the fee and output.
+- Keep the import, because cancelling always wastes the fee that is paid :: The fee may be worth paying.
+- Buy both machines so that output is protected whatever the tariff does next :: Doubles capital without basis.
+= Compare options on full cost and benefit.
+~ Import 125 against local 115 with output 15% lower.
+! Option comparison
+
+# B8 P I healthcare S 4
+A project manager monitors a pending drug safety ruling. The ruling is issued and does not affect the project. What is the appropriate action?
++ Record the outcome, close the related risk and tell those who were concerned :: Closing the loop keeps records accurate and reassures stakeholders.
+- Keep the risk open with its old score in case the ruling is ever changed :: The register would mislead.
+- Raise a change request so that the ruling appears in the change log :: No change is needed.
+- Do nothing, because a ruling without effect needs no record of any kind :: Others would not know it was checked.
+= Close external risks explicitly.
+~ A two-line note goes to the steering group.
+! Closing risks
+
+# B8 A V it S 2
+A new AI capability could automate a feature your team plans to build by hand over two months. Its accuracy on your data is unknown. What should happen?
++ Run a short time-boxed experiment on real data before changing the backlog :: It replaces speculation with evidence at low cost.
+- Replace the planned feature with the AI service in the next release without tests :: Accuracy is unknown.
+- Ignore the capability until competitors have used it for at least a year :: A possible advantage is lost.
+- Cancel the feature, since AI will soon make all hand-built work obsolete :: Unsupported generalisation.
+= Use spikes to assess new technology.
+~ Accuracy on 500 records decides the choice.
+! Technology spike
+
+# B8 H I general S 3
+An external change makes one deliverable worthless, while the rest of the project still has value. What should you recommend?
++ Remove or replace that deliverable through change control and restate the benefits :: Scope should follow value, with approval.
+- Finish the deliverable anyway because it appears in the approved baseline :: Building worthless output wastes money.
+- Cancel the whole project, since one part of it no longer has a purpose :: The rest still has value.
+- Quietly stop work on it and keep reporting it as on schedule :: False reporting.
+= Adjust scope to preserve value.
+~ Freed budget is returned or reassigned.
+! Obsolete deliverable
+
+# B8 P E finance S 3
+A new capital rule makes your lending product's benefits fall by 40% if launched as designed. Remaining cost is 2 million; revised future benefit is 2.4 million with high uncertainty. What is the best recommendation?
++ Present redesign, staged release and stopping, showing the thin margin and its uncertainty :: A small expected surplus with wide uncertainty needs an informed decision.
+- Continue, because the revised benefit of 2.4 million exceeds the remaining cost :: The margin ignores uncertainty and alternatives.
+- Stop, because any fall of 40% in benefits makes a project not worth doing :: The remaining value is still positive.
+- Report only the original benefit until the effect of the rule is certain :: This conceals a known change.
+= Show margins and uncertainty, not a single number.
+~ A staged launch limits exposure.
+! Thin margin
+
+# B8 A I mining C 2
+A new mine safety directive requires proximity alerts within a year. Your team's fleet app has reporting features next. What should the product owner do?
++ Break the alert requirement into slices and place them so that the date is met with margin :: The mandate is ordered early enough to learn and adjust.
+- Schedule all alert work for the final month so that reporting can finish first :: Leaves no margin.
+- Pass the directive to the safety department and keep the backlog unchanged :: The product must meet it.
+- Replace the whole backlog with alert items, whether they relate or not :: Reporting may still be valuable.
+= Plan mandated work early, in slices.
+~ A warning tone ships first, then logging.
+! Mandated features
+
+# B8 H E it S 4
+Your programme's external risk log has 60 items and reviews now run long. Leaders have stopped reading it. What should you change?
++ Rank items by impact and proximity, report the few that need decisions and watch the rest :: Focus restores attention while nothing relevant is lost.
+- Delete every item that has not changed during the last three months :: Quiet items may still matter.
+- Review all 60 items in even more detail so that none can be overlooked :: This worsens the problem.
+- Stop keeping the log and rely on members to remember what they have heard :: Memory is unreliable.
+= Prioritise external factors so that attention goes where needed.
+~ Five items reach the board each month.
+! Prioritised watch
+
+# B8 P B manufacturing S 1
+Which group inside the organisation is most likely to notice early changes in customer demand?
++ Sales and customer service staff :: They hear from customers every day.
+- The payroll team :: Their work does not involve customers.
+- The facilities team that maintains buildings :: Demand is outside their view.
+- The internal audit team that checks accounts :: They review past records.
+= Use frontline staff as sensors.
+~ Service calls show new requests for smaller packs.
+! Frontline signals
+
+# B8 A E healthcare S 2
+A regulator reclassifies your wellbeing app as a medical device because of one symptom-checking feature. Certification takes a year. The other features bring most of the value. What is the best approach?
++ Take expert advice on separating the feature, then release the rest while certifying it :: It may keep value flowing lawfully while the regulated part follows its route.
+- Rename the symptom checker as a wellness guide and release everything now :: Relabelling does not change its function.
+- Hold every feature for a year so that the whole app is certified together :: Value is delayed without need.
+- Delete the symptom checker permanently without asking what users need from it :: A valuable feature may be lost needlessly.
+= Decompose the product to manage regulated parts.
+~ The checker is switched off behind a flag until certified.
+! Reclassification
+
+# B8 H B engineering S 4
+Six months after adjusting your design to a new standard, what should you check?
++ Whether guidance or amendments have changed what compliance now requires :: Standards are often clarified after issue.
+- Whether the old standard can be used again to reduce the project's cost :: A superseded standard is not an option by default.
+- Whether the team still remembers the date on which the change was agreed :: This has no bearing.
+- Whether the change request form used the correct company logo :: Formatting is irrelevant.
+= Review the response as the environment develops.
+~ An amendment relaxes one test interval.
+! Follow-up review
+
+# B8 P V general C 2
+A partner funding 40% of your project announces financial difficulty in the press. No formal notice has arrived. What should you do?
++ Tell the sponsor, check the facts and contract, and prepare for a funding gap :: A credible threat to funding needs early, measured action.
+- Wait for the partner's formal notice before mentioning the matter to anyone :: Time to prepare would be lost.
+- Stop all work that the partner funds and announce the reason to the team :: Premature and possibly damaging.
+- Bring forward the partner's invoices by billing work that is not yet done :: Billing undone work is dishonest.
+= Act early and proportionately on partner risk.
+~ Payment terms and step-in rights are reviewed.
+! Partner distress
+
+# B8 A I finance S 2
+Fraud methods change and criminals now use cloned voices. Your telephone banking roadmap relies on voice checks. What should the team do?
++ Raise the priority of added verification and reassess the voice check with fraud experts :: A new external threat changes both risk and value.
+- Keep the voice check, because it passed testing before cloning became common :: Past tests did not cover this threat.
+- Switch off telephone banking permanently without looking at any other control :: Disproportionate.
+- Add a notice that warns customers, and make no change to the product itself :: A warning does not reduce the weakness.
+= Threat changes reorder the backlog.
+~ A second factor is added for payments.
+! Emerging threat
+
+# B8 H V government S 1
+A smart city project team scans technology news closely but was surprised by a residents' campaign. What should be added?
++ Regular attention to social and political signals, including community channels :: The scan was too narrow.
+- More technology sources, so that the team hears of new devices even sooner :: The gap is not technological.
+- A rule that campaigns are handled only after they reach national newspapers :: Too late.
+- A legal notice telling residents that the project has already been approved :: This provokes and does not scan.
+= Scan all categories, not only the familiar ones.
+~ A liaison officer follows neighbourhood meetings.
+! Broad scanning
+
+# B8 P I it S 3
+A new internet law limits where certain traffic may be routed. Your network design is affected. What should you prepare for the change authority?
++ An impact statement with design options, cost, time and risk :: The board needs these to decide.
+- A marked-up copy of the law :: The text alone gives no impact.
+- A finished redesign that has already been ordered from suppliers :: This pre-empts approval.
+- A statement that the law is unfair and should not be applied here :: Opinion does not support a decision.
+= Change requests explain impact and choices.
+~ Option B adds a local node and three weeks.
+! Impact statement
+
+# B8 A V general S 4
+A team checks market news at every refinement, and now reorders its backlog after each headline. Little gets finished. What should the product owner do?
++ Agree what size of change justifies reordering and hold lesser signals for periodic review :: It keeps responsiveness while protecting focus.
+- Stop looking at market news so that the backlog is never disturbed again :: Blindness is the opposite error.
+- Let whoever shouts loudest decide which headline should change the order :: Not a basis for priority.
+- Freeze the backlog for a year so that every item can be completed in turn :: Too rigid.
+= Filter signals by significance.
+~ Only changes affecting a top objective trigger reordering.
+! Signal filter
+
+# B8 H I mining S 2
+A water licence renewal will now require monthly testing that your processing project did not plan. What is the first step?
++ Confirm the conditions and work out which deliverables, costs and dates change :: Impact analysis starts with the exact requirement.
+- Hire a testing laboratory for ten years before reading the licence terms :: Premature commitment.
+- Record that testing belongs to operations and exclude it from the project :: Sampling points may need to be built.
+- Start commissioning early so that the plant runs before the licence changes :: Rushing to evade conditions is unacceptable.
+= Understand a new condition before responding.
+~ Sampling ports are added to the design.
+! Licence condition
+
+# B8 P B manufacturing K 2
+Which of these describes assessing the impact of an external change?
++ Working out which objectives, deliverables and risks it affects :: Impact links the change to the project.
+- Finding out which newspaper was the first to report the change :: This is of no use to the decision.
+- Deciding who in the team should be blamed for not foreseeing it :: Blame is unhelpful.
+- Updating the team's social media pages about what has happened :: This is not analysis.
+= Connect external events to project elements.
+~ Two work packages and one milestone are affected.
+! Impact assessment
+
+# B8 A I general S 3
+A new public holiday calendar and a shift in customer buying season mean your release would arrive after the peak. What should the product owner propose?
++ Release a smaller useful set before the peak and deliver the remainder afterwards :: It captures time-bound value.
+- Keep the full set and the date, since scope was agreed at the start of the year :: Value would be missed.
+- Double the team for the last two weeks so that everything arrives before the peak :: Late additions slow delivery.
+- Drop testing so that all features can be released before buying begins :: Quality risk.
+= Timing affects value; slice to meet it.
+~ Gift cards ship first, loyalty points later.
+! Time-bound value

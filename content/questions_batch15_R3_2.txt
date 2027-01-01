@@ -1,0 +1,360 @@
+# R3 P I engineering S 1
+A utility is replacing pumping station controls. The sponsor has approved the budget but has never said which matters more, energy savings or fewer breakdowns, and design choices now pull apart. What should the project manager do?
++ Ask the sponsor to rank the two aims, showing what each design favours for the sponsor's aims :: Design trade-offs need a stated value priority.
+- Let the design engineer optimise for whichever aim is technically more interesting to achieve :: Engineering interest is not business value.
+- Design for both aims in full and present the additional cost after the design is completed :: This may overspend before the sponsor has chosen.
+- Favour fewer breakdowns, because reliability is always more valuable than any saving in energy :: Relative value depends on the organisation.
+= When aims compete, the owner of the value should say which comes first.
+~ Variable speed drives save power; duplicate fixed pumps add resilience.
+! Competing value aims
+
+# R3 A V finance N 2
+A product owner has capacity for eight points. Story F is worth 50 and needs eight points. Stories G and H are worth 30 and 28 and need four points each. The stories are independent. What gives the most value this sprint?
++ Take G and H, which together are worth 58 :: Both fit in eight points and beat F.
+- Take F, because it is the single most valuable story that is waiting in the backlog today :: One story worth 50 is less than two worth 58.
+- Take F now and squeeze G into the same sprint by working some extra evenings to finish :: This exceeds the team's capacity.
+- Take G and half of F, so that the most valuable story is at least partly under way :: Half a story delivers nothing.
+= Choose the set that fits capacity and yields the most value.
+~ 30 plus 28 beats 50 for the same eight points.
+! Value for capacity
+
+# R3 P B government K 5
+Which of these is a lagging measure for a project to reduce road accidents at a junction?
++ The number of accidents recorded there in the year after completion :: It shows the result after the fact.
+- The number of new warning signs installed at the junction :: This is an output of the work.
+- The average approach speed measured in the first week :: Speed is an early indicator of the likely result.
+- The share of drivers who notice the new road markings :: Awareness is a leading indicator.
+= Lagging measures confirm results; leading measures hint at them early.
+~ Track approach speeds now and accident counts over later years.
+! Leading and lagging measures
+
+# R3 H I healthcare S 3
+A hospital group is building a new pharmacy robot installation and the software that runs it. The robot cannot arrive for ten months. Ward staff want relief from order errors now. What should the project manager explore?
++ Releasing the electronic ordering checks first, ahead of the robot :: Software can reduce errors before hardware arrives.
+- Bringing the whole programme to a pause until the robot's delivery date has been confirmed in writing :: This delays benefit that is available.
+- Asking ward staff to be patient, as the benefit was planned for the time the robot is working :: Plans can be adjusted to release value sooner.
+- Renting staff to check every order by hand until the complete system is ready for use :: This adds cost without using the project's own parts.
+= Separate the parts that can deliver benefit on their own.
+~ Allergy and dose checks go live on two wards in month three.
+! Decoupling value
+
+# R3 P V general S 1
+A university wants a new student portal. Each faculty submits its own wish list and claims top priority. There is no shared statement of what the portal is for. What should the project manager arrange?
++ A facilitated session to agree the portal's goals and how requests will be judged against them :: Shared goals give a basis for choosing among lists.
+- A vote among the faculties in which each one gets a number of votes in line with its student numbers :: Votes without goals reward size.
+- A merged list of every request, delivered in the order in which the faculties submitted them to you :: Submission order carries no value.
+- Separate portals for each faculty, so that none of them has to give way to another on priority :: This multiplies cost and fragments students' experience.
+= Agree the purpose first, then judge requests against it.
+~ "Help students complete enrolment without visiting an office."
+! Shared value goals
+
+# R3 A I it S 4
+A subscription product's team ships steadily, but the sponsor cannot tell whether the spending is paying off. What should be built into the way of working?
++ A regular review of outcome measures and cost with the sponsor and product owner at agreed points in the year :: Value is examined continually, not assumed.
+- A report of story points completed in each sprint, with a trend line showing the team's velocity :: Velocity shows throughput, not value.
+- An annual audit of the code base by an outside firm to confirm the quality of what has been shipped :: Quality checks do not show business return.
+- A promise to review value once the product has reached the end of its planned development life :: By then the money is spent.
+= Check at intervals that the value still exceeds the cost of continuing.
+~ Each quarter compare retention gain with team cost.
+! Continuous value review
+
+# R3 H I manufacturing S 2
+A factory upgrade mixes a fixed equipment installation with software built in sprints. The software backlog is ordered without regard to when each machine arrives. What should the project manager encourage?
++ Order software items so that each is ready when the machine it serves is installed in the factory, not before :: Value appears only when both are present.
+- Keep the software backlog separate, since agile teams should not be affected by predictive schedules :: Ignoring dependencies strands finished software.
+- Have the equipment supplier delay all deliveries until the software is completely finished and tested :: This delays all value and may breach contracts.
+- Build the software for the most expensive machine first, whatever month it is due to arrive :: Price of the machine does not set timing value.
+= In hybrid work, order by value that can actually be realised.
+~ The first press arrives in May, so its monitoring screen is built in April.
+! Aligning delivery streams
+
+# R3 P I mining S 5
+A new dust suppression system has been handed over. The benefit is lower dust exposure over the dry season, which starts in three months. What should be in place at handover?
++ A monitoring plan with an owner, sampling points and review dates for use through the dry season :: The benefit can only be shown later.
+- A certificate stating that exposure has been reduced, signed on the day of handover by the installer :: Reduction cannot be certified before the dry season.
+- An instruction to operations to raise the matter only if workers complain about the level of dust :: Complaints are a poor measure of exposure.
+- A copy of the design calculations, filed so that the predicted reduction can be quoted in reports :: A prediction is not a measured result.
+= Plan how a future benefit will be measured before the project hands over.
+~ Personal samplers on haul road crews every fortnight.
+! Post-handover measurement
+
+# R3 A E healthcare S 4
+A telehealth team finds that video visits, its main planned feature, are rarely wanted, while a simple photo message to a nurse is used heavily. The approved roadmap is built around video. What should the project manager do?
++ Support the product owner in taking the evidence to the sponsor and reshaping the roadmap in the light of what has been learnt :: Learning about value should change the plan.
+- Deliver the video features as approved, since the roadmap was signed off by the steering group in good faith :: Following a disproved plan wastes money.
+- Remove video from the roadmap at once and begin extending photo messaging without informing anyone :: Governance needs to know of a major change of direction.
+- Run a campaign to persuade patients to use video, so that the planned benefits can still be reported :: This forces demand to fit the plan.
+= Evidence of what users value should steer the roadmap.
+~ Move photo triage up and hold video at its current level.
+! Pivoting on evidence
+
+# R3 P B construction K 3
+What is the main value reason for handing over a large project in phases?
++ Benefits start earlier from the parts already in use :: Early use brings early returns.
+- It removes the need for a final inspection of the completed works :: Each part and the whole still need checking.
+- It always reduces the total construction cost of the project :: Phasing can even add cost.
+- It means the client cannot raise defects on earlier parts :: Defect rights remain.
+= Phasing brings forward benefit, sometimes at extra cost, so weigh both.
+~ One carriageway opens while the second is still being built.
+! Phased delivery value
+
+# R3 H V finance S 2
+A regulator's deadline, a revenue feature and a fix for frequent customer complaints all compete for the same two months. The revenue feature has the loudest sponsor. What should the project manager help the product owner do?
++ Secure the deadline work first, then compare the other two by value and cost of delay for each week of waiting :: Fixed obligations and relative value set the order.
+- Start with the revenue feature, because its sponsor controls the most funding and will escalate otherwise :: Influence is not the measure of value.
+- Divide the team into three so that work on all of the items begins in the first week together :: Thin spreading risks missing the deadline.
+- Start with the complaints fix, because unhappy customers always matter more than a rule or new income :: This may put compliance at risk.
+= Sort constraints first, then optimise value among what remains.
+~ The regulatory report is done in weeks one to three.
+! Constraint and value
+
+# R3 P I it S 4
+An ERP project's business case assumed that 12 old systems would be switched off. Design now keeps five of them. What should the project manager do?
++ Update the expected savings and show the sponsor the effect on the case on the business case before the design goes further :: A key benefit assumption has changed.
+- Record the design choice in the decision log and leave the savings figure as it was until closure :: The case would then mislead.
+- Insist that all twelve systems are switched off even if some business functions are then lost :: Forcing it may destroy more value.
+- Wait to see whether the five systems can be switched off by another project at some later date :: Hoping is not an updated case.
+= Keep the business case honest as the design evolves.
+~ Five retained licences cut annual savings by 35 percent.
+! Updating the case
+
+# R3 A I government S 5
+A team's new online appeal form is live. Which approach will best show whether it is delivering value?
++ Compare completion rate and processing time with the old paper route that it is meant to replace for the same type of appeal :: These show user and agency benefit.
+- Count the number of times the form's web page has been opened since the day that it was launched :: Page views do not show success.
+- Ask the developers to confirm that every acceptance criterion for the form was met in full :: This verifies the output, not its value.
+- Check that the form was released within the sprint in which the team had forecast to finish it :: Delivery timing is not value.
+= Compare results with the situation the work was meant to improve.
+~ Online appeals complete at 85 percent against 60 percent on paper.
+! Outcome comparison
+
+# R3 P E finance C 4
+An automation costs 90,000 once and 10,000 a year to run. It saves 40,000 a year in processing. Over five years, ignoring discounting, what is the return on investment, taken as net gain divided by total cost?
++ About 43 percent :: Savings 200,000 less cost 140,000 is 60,000; divided by 140,000.
+- About 122 percent, being total savings less the purchase price, divided by the purchase price alone :: Running costs must be included.
+- About 67 percent, being five years of net yearly savings over the price of 90,000 :: This divides net gain by the wrong cost.
+- About 143 percent, being total savings divided by total costs over the five years :: That is a benefit-cost ratio, not net gain over cost.
+= Include every cost and follow the definition given.
+~ 60,000 / 140,000 = 0.43.
+! Return on investment
+
+# R3 H I engineering S 1
+A client asks for a "world class" control room. The team cannot tell what to design. What should the project manager do?
++ Ask what should be possible there that is not possible today, and what difference that should make to operators :: This turns a slogan into needs.
+- Visit the most expensive control room in the industry and copy its layout for the client's site :: Expensive is not the same as valuable to them.
+- Specify the newest screens and furniture available, so that the phrase is clearly satisfied :: Equipment may not meet any need.
+- Record "world class" as an acceptance criterion and let the client judge at final handover :: An untestable criterion invites dispute.
+= Turn vague wishes into observable outcomes.
+~ "One operator can manage both sites during a night shift."
+! Clarifying value
+
+# R3 A V manufacturing S 3
+A team wants to release a production scheduling tool to all four plants at once, after six months. One plant manager is keen and has messy but typical data. What is the strongest proposal?
++ Release a first version to the keen plant early and use what is learnt for the rest :: A willing, typical site gives fast useful feedback.
+- Keep the single release, because the tool's benefit can only be judged once all four plants are using it together :: One plant can show benefit on its own.
+- Release first to the plant with the cleanest data, so that the first results look as favourable as possible :: An untypical site teaches little.
+- Release one screen to all four plants each month, even though no screen can be used without the others :: Unusable pieces deliver no value.
+= Pick an early release that is usable and that teaches something true.
+~ Plant three schedules one line with the tool from month two.
+! Early adopter release
+
+# R3 P I general S 5
+A project's benefits register lists the expected gains. A new process will also add an hour of weekly work for another department. How should this be treated?
++ Record it as a disbenefit, with an owner, and include it in the net value :: Negative effects count in the overall picture.
+- Leave it out, because a benefits register should contain only the gains that a project produces :: This overstates net value.
+- Treat it as a project risk that may or may not happen and review it at the monthly meeting :: It is an expected effect, not uncertain.
+- Ask the other department to absorb the hour without recording it anywhere in the project :: Hidden costs damage trust and accuracy.
+= Net value subtracts what the change makes worse.
+~ Sales saves five hours; finance gains one hour of checking.
+! Disbenefits
+
+# R3 A I general S 4
+A learning app team has two months of funding left. The sponsor asks what could be dropped without much loss. What should the product owner use to answer?
++ The value and usage evidence for each remaining item, set against its effort, reviewed together with the users of the app :: It shows where the least value is lost.
+- The order in which items were added to the backlog, dropping the newest ones before any others :: Age does not indicate worth.
+- The items that developers find hardest, since removing those will lower the risk of running late :: Difficulty alone ignores value.
+- An equal percentage cut from every item, so that no single requester feels treated unfairly :: Partial items may be worthless.
+= Cut by value for effort, not by fairness or age.
+~ A badge animation goes before offline access.
+! Trimming scope by value
+
+# R3 P V government S 3
+A benefits payment system must replace the old one by a fixed legal date. A single switchover is risky, but running both systems is costly. What should the project manager recommend the sponsor consider?
++ Moving claimant groups over in waves that finish before the legal date :: Waves limit harm and still meet the deadline.
+- A single switchover on the final legal date, so that the cost of running two systems is avoided entirely :: The risk of mass payment failure is high.
+- Running both systems indefinitely until every member of staff says that they are fully confident :: Indefinite parallel running breaks the legal date.
+- Moving the most complex claimants first on the last weekend, when all the specialists can attend :: Starting with the hardest cases late is risky.
+= Weigh risk, cost and date when choosing how to deliver.
+~ Pensioners move in April after a smaller group proves the run in February.
+! Wave delivery
+
+# R3 H B general K 1
+Who should normally take part in defining what "value" means for a project?
++ Sponsor, customers, users and others affected by the result :: Value is judged by those who pay and those who benefit.
+- Only the project manager, who is accountable for the delivery plan :: Delivery accountability is not ownership of value.
+- Only the finance department, since value is a matter of money :: Value is wider than money.
+- Only the delivery team, as they know what is possible to build :: Feasibility is not value.
+= Value is defined with its recipients.
+~ A library project asks borrowers as well as funders.
+! Who defines value
+
+# R3 P I construction S 4
+At the design gate of a warehouse project, steel prices have raised the forecast cost by 25 percent. The expected rental income is unchanged. What should happen before construction is approved?
++ The business case is recalculated and the sponsor decides whether to go on :: A major cost change affects justification.
+- The design is approved as planned, because rental income has not changed since the case was written :: Return depends on cost as well as income.
+- The project manager removes the fire protection to bring the cost back to the original estimate :: Safety cannot be traded away.
+- The higher cost is paid from contingency without any review, so that the gate is not delayed :: Contingency is for identified risks, and the case still needs checking.
+= A gate tests value against current cost and benefit.
+~ Rework the return with the new steel price and a smaller option.
+! Gate business case
+
+# R3 A V it S 2
+Technical debt is slowing every new feature, but the product owner will only order items with visible customer value. What should the project manager help the team do?
++ Show how the debt delays coming features and propose regular capacity to reduce it, so that the product owner can weigh it with other items :: Stating the value effect lets it be prioritised.
+- Fix the debt secretly inside feature estimates, so that the product owner need not be troubled by technical matters :: Hidden work destroys transparency.
+- Stop all feature work for six months until every piece of technical debt has been completely removed :: This halts value delivery.
+- Accept the slowdown, as the product owner alone has the right to decide which things have any value :: The owner needs the information to decide well.
+= Make the cost of technical debt visible in value terms.
+~ Reports take twice as long because of one tangled module.
+! Technical debt value
+
+# R3 P I healthcare S 2
+A ward refurbishment has funds for only some improvements. Nurses, infection control and estates each propose different ones. What should the project manager do?
++ Agree criteria with them and the sponsor, then score each improvement :: A common yardstick gives a fair, defensible choice.
+- Let estates choose, because they will have to maintain whatever is installed in the ward afterwards :: Maintenance is one criterion, not the only one.
+- Share the money in three equal parts so that each of the groups can choose some items of its own :: This may fund weak items ahead of strong ones.
+- Fund the cheapest items first until the money is gone, to maximise the number of changes made :: Number of changes is not value.
+= Use shared criteria when groups compete for limited funds.
+~ Infection risk, patient dignity, staff time and upkeep cost.
+! Criteria-based selection
+
+# R3 H E mining N 4
+An autonomous drilling trial runs in agile cycles inside a fixed capital programme. Results show 5 percent gain against the 15 percent assumed, and the full fleet order is due next month. What should the project manager advise?
++ Hold the fleet order decision until the case is tested with the trial figures and a smaller first order :: The large commitment rests on a disproved assumption.
+- Place the order on schedule, because the capital programme is predictive and was approved with its own figures :: Approval does not override new evidence.
+- Place the order and continue the trial, expecting that the gain will rise once more drills are operating :: Hope is no basis for a major purchase.
+- End autonomous drilling work permanently, since a trial that misses its target has shown it has no value :: Five percent may still justify a smaller step.
+= Use trial evidence before committing capital.
+~ Recalculate with 5 percent and consider a two-drill order.
+! Evidence before investment
+
+# R3 A B general K 2
+In a product backlog, which items should normally be near the top and described in most detail?
++ The highest-value items that the team will work on soon :: Detail is added just before it is needed.
+- The items that were requested longest ago, whatever their worth :: Age does not set priority.
+- The largest items, so that they can be started without delay :: Large items are usually split first.
+- The items that are easiest to describe in writing for the team :: Ease of writing is irrelevant.
+= A backlog is ordered by value and refined progressively.
+~ Next sprint's stories have acceptance criteria; later ideas are one line.
+! Backlog ordering
+
+# R3 P V engineering S 5
+A predictive maintenance system's benefit is fewer unplanned stoppages. Records of past stoppages are patchy. What should the project manager do before installation?
++ Start recording stoppages consistently now to build a usable baseline :: A baseline cannot be recreated later.
+- Estimate the baseline after installation from the memory of the most experienced maintenance supervisors :: Recall after the change is unreliable.
+- Use the supplier's industry average figure as this site's baseline so that no time is lost :: An average may not reflect this site.
+- Drop the benefit measure and report the number of sensors installed as evidence of success :: Sensors installed are outputs.
+= Capture the starting point before the change happens.
+~ Log cause and duration of every stoppage for two months.
+! Building a baseline
+
+# R3 H I finance S 1
+A payments project's team believes speed is what merchants value. Early interviews suggest they care far more about clear reconciliation. What should the project manager encourage?
++ Test the finding with more merchants and revisit the priorities with the product owner before more of the backlog is built :: Evidence should correct the assumption.
+- Continue to optimise speed, because the team's technical judgement was the basis of the original plan :: A plan built on a wrong assumption loses value.
+- Change the whole backlog to reconciliation at once, on the strength of the first few interviews :: A few interviews need confirming.
+- File the interview notes for the next project, since requirements have already been signed off :: Value learning should not be shelved.
+= Validate assumptions about value with the customer.
+~ Show twenty merchants two mock-ups and see which they choose.
+! Validating value
+
+# R3 P B healthcare K 4
+Which best describes opportunity cost when choosing between two projects?
++ The value given up from the option that is not chosen :: Choosing one forgoes the other.
+- The extra money needed if the chosen project overruns its budget :: That is an overrun.
+- The price paid to suppliers for the opportunity to bid for the work :: This is not what the term means.
+- The sum already spent on studying both of the options before choosing :: That is sunk cost.
+= Every choice forgoes the next best alternative.
+~ Funding the scanner means not gaining the clinic's 40,000 a year.
+! Opportunity cost
+
+# R3 A E finance S 2
+Four teams share one product backlog. Each has started picking the items that suit its own skills, so lower-value work is being done while key items wait. What should the project manager promote?
++ One ordered backlog that teams pull from the top, with skills shared to remove barriers whenever they appear :: Value order should drive what is started.
+- A separate backlog for each team, ordered by that team, so that everyone can stay busy with familiar work :: This locks in local optimisation.
+- A rule that the most senior team takes all high-value items and the others take whatever is left over :: It creates a bottleneck and harms morale.
+- Extra overtime for the team holding the key skills until the most important items have all been done :: Overtime is not sustainable and misses the cause.
+= Optimise value across teams, not busyness within each.
+~ Pairing spreads payment knowledge so two teams can take those items.
+! Cross-team value flow
+
+# R3 P I government S 3
+A national census app can be delivered complete in one release or with core data capture first and analysis later. Field work begins before analysis is needed. What is the better plan?
++ Deliver capture before field work and analysis before it is needed :: Each part arrives when it can give value.
+- Deliver everything in one release after field work has ended, to avoid two rounds of testing and training :: Capture would be too late to use.
+- Deliver the analysis screens first, since senior officials will be most interested in seeing those results :: There is no data to analyse yet.
+- Deliver capture without testing so that it is ready earlier, and test it along with the analysis later :: Untested capture risks the whole census.
+= Plan releases around when value can be used.
+~ Enumerators get the capture app in March; dashboards follow in June.
+! Release timing
+
+# R3 H V it S 4
+A migration programme's sponsor wants to keep funding because "we have come this far". Updated figures show future costs well above future benefits. What should the project manager do?
++ Present the forward-looking figures and the option to stop, respectfully and clearly :: The decision needs the facts without sunk cost.
+- Agree with the sponsor, since the person who funds the work has the final say and needs no further figures :: The sponsor decides but must be informed.
+- Adjust the benefit estimates upward so that the sponsor's wish to continue is supported by the numbers :: Falsifying figures is unethical.
+- Stop the work personally by releasing the team, so that no further money can be lost on the programme :: The project manager lacks that authority.
+= Give decision makers honest future costs and benefits.
+~ Finishing costs 2 million for 1.1 million of benefit.
+! Escalating commitment
+
+# R3 A I manufacturing S 5
+A team wants a measure to check weekly whether its new changeover checklist app is on track to cut machine downtime, which is only totalled each quarter. What should it use?
++ Time per changeover, recorded each week on the machines using the app, compared with earlier weeks :: It is an early indicator of downtime.
+- The number of times the app has been downloaded onto the tablets that are kept on the shop floor :: Downloads do not show effect.
+- The quarterly downtime total, checked again each week even though the figure has not yet changed :: A quarterly figure cannot steer weekly work.
+- The number of checklist items that the team has added to the app since its first release :: Adding items is activity.
+= Use a leading indicator that moves before the final benefit.
+~ Changeovers fall from 48 to 36 minutes.
+! Leading indicators
+
+# R3 P E construction C 4
+Two designs for a plant room are compared over ten years without discounting. Design A costs 200,000 to build and 30,000 a year to run. Design B costs 280,000 and 18,000 a year. Which has the lower ten-year cost, and by how much?
++ B, by 40,000 :: A totals 500,000 and B totals 460,000.
+- A, by 80,000, because its building cost is that much lower than the cost of design B :: This ignores running costs.
+- B, by 120,000, which is the difference in running cost over the whole ten years of use :: The higher build cost of 80,000 must be deducted.
+- A, by 40,000, once the lower building cost is set against the yearly running cost :: The totals show B is cheaper.
+= Compare whole life cost, not only the initial price.
+~ 200 + 300 = 500 against 280 + 180 = 460, in thousands.
+! Life cycle cost
+
+# R3 A I general S 1
+Stakeholders in a community app cannot agree what matters most. Which activity would best reveal their relative priorities?
++ Give each group a limited budget of points to spend across the features :: Scarcity forces real trade-offs.
+- Ask each group to mark every feature as high, medium or low priority without any limit on how many :: Without limits most become high.
+- Have the team list the features by how long each one would take and share the list for comment :: Effort does not show stakeholder value.
+- Circulate the full list and treat any feature that nobody objects to as a top priority for all :: Silence is not priority.
+= Force choice with a limited budget to reveal true preferences.
+~ A hundred points each; booking halls draws most.
+! Forced ranking
+
+# R3 H I healthcare S 3
+A clinic wants to offer online booking, but its records upgrade will take a year. The team says booking could work now with a simple daily export. What should the project manager do?
++ Weigh the early benefit against the cost of the temporary link, then decide with the sponsor so that the choice is open and informed :: Interim value may or may not be worth the rework.
+- Reject the idea, as any temporary solution is waste that should never be considered on a project :: Temporary steps can be worthwhile.
+- Approve it at once, as any early release is worth more than the rework that it may later cause :: The cost and risk must be checked.
+- Let the team build it quietly and announce it only if patients turn out to like the new service :: Unapproved work undermines governance and data control.
+= Interim solutions are justified when their benefit exceeds their cost and risk.
+~ Nine months of fewer phone calls against three weeks of throwaway work.
+! Interim solutions
+
+# R3 P I mining S 2
+A mine has one capital slot this year. One proposal raises output, another cuts a serious safety risk that is currently above the company's tolerance. The first has the higher financial return. What should the project manager advise?
++ Treat the intolerable safety risk as taking priority, and show both cases :: Risk above tolerance is not optional.
+- Fund the output proposal, as capital should always go to whatever offers the highest financial return :: This leaves an unacceptable hazard.
+- Split the capital and half complete each proposal so that both parts of the business are satisfied :: Half of each may deliver neither.
+- Put both proposals off until next year, when more capital may allow the two of them to be funded :: The risk persists meanwhile.
+= Financial return does not outweigh a risk the organisation has said it will not accept.
+~ Fund the ventilation fix and resubmit the output case.
+! Risk tolerance and priority
+

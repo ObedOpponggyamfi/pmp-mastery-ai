@@ -1,0 +1,429 @@
+# P2 P I construction S 2
+A concrete supplier's dispatcher and the site foreman are arguing by phone while a truck waits and the load begins to stiffen. The argument is about who booked the wrong time. What should the project manager do?
++ Settle whether the load can be placed safely now and leave the question of blame until the pour is done :: The material has a short life, so the urgent decision comes before the cause.
+- Gather the booking records from both parties before deciding anything :: The load would be lost while records are collected.
+- Ask both to calm down and hold a joint meeting this afternoon :: The truck cannot wait for the afternoon.
+- Support the foreman, as he represents the project on site :: Taking sides does not resolve the immediate need.
+= Deal first with what cannot wait, then with why it happened.
+~ Booking confirmations can be reviewed after the pour.
+! Urgency first
+
+# P2 P V it N 1
+A migration team's infrastructure and application leads dispute who caused a failed weekend cutover. Each presents logs that support only their own view. What should the project manager do?
++ Convene a blame-free review that builds one timeline from both sets of logs and other records :: A shared factual account has to replace two partial ones before causes can be agreed.
+- Accept the infrastructure lead's account, since infrastructure failed first :: That assumes the disputed conclusion.
+- Ask an executive to decide which lead was responsible for the failure :: A verdict will not prevent a repeat.
+- Require each lead to write a defence and file both with the project records :: Two defences entrench the two stories.
+= Establish shared facts before discussing responsibility.
+~ Aligning the clocks in the two logs may change the picture.
+! Blame-free review
+
+# P2 P E finance S 3
+A mediated deal between the risk and sales heads gave sales a faster approval path and risk a monthly sample review. Sales now says the samples are "harassment". What should the project manager do?
++ Review the agreement with both heads using the sample results, and change it only by joint consent :: The deal was reciprocal, so complaints are tested with evidence and handled by both parties.
+- Drop the sample review to keep the sales head cooperative with the project :: This removes what risk received in exchange.
+- Tell the sales head that the agreement is final and cannot be discussed :: Refusing talk invites quiet non-compliance.
+- Remove the faster path too, so that both parties lose something equally :: Punishing both destroys the settlement.
+= A bargain holds when both sides of it are honoured or renegotiated together.
+~ If samples show few errors, both may agree to check fewer.
+! Reciprocal agreements
+
+# P2 P B manufacturing K 1
+Which is a common source of conflict in project work?
++ Competition for scarce people, equipment or time :: Scarcity forces trade-offs that people contest.
+- A clear and agreed definition of each person's responsibilities :: Clarity tends to reduce conflict.
+- Objectives that are shared by all of the departments involved :: Shared goals reduce friction.
+- Reliable information that is available to everyone at once :: Good information prevents many disputes.
+= Resources, priorities and unclear roles are frequent sources.
+~ Two lines wanting the same electrician on Monday.
+! Common sources
+
+# P2 P I healthcare S 4
+A hospital fit-out team includes clinicians, who address consultants by title, and tradespeople, who use first names and blunt language. Offence is being taken on both sides. What should the project manager do?
++ Have the group agree how to address one another and raise concerns on this project :: A jointly written norm respects both cultures and gives a common standard.
+- Instruct the tradespeople to follow hospital etiquette at all times :: A one-sided order may breed resentment.
+- Keep the two groups in separate meetings until the works are complete :: Coordination would suffer.
+- Ask the clinicians to overlook it, as the tradespeople mean no harm :: Dismissing offence does not resolve it.
+= Different workplace cultures need an explicit shared code.
+~ Agreeing "no remarks about people, only about work" helps both.
+! Blending cultures
+
+# P2 P V government S 2
+Two ministries' representatives disagree about data ownership. The matter has legal implications, neither representative has authority to concede and the decision is not yet urgent. What should the project manager do?
++ Define the question clearly and take it to those with authority, with legal advice, before it becomes urgent :: The people in dispute cannot settle it, so early and well-prepared escalation is right.
+- Keep facilitating until the two representatives reach a compromise :: They cannot bind their ministries.
+- Decide ownership in the project's data plan and see whether anyone objects :: This assumes authority the project lacks.
+- Leave the matter until design requires an answer, as it is not urgent yet :: Late escalation leaves no time to decide well.
+= Escalate when the resolution lies outside the parties' authority.
+~ A one-page options paper speeds the decision.
+! Escalation
+
+# P2 P I mining S 3
+A drilling supervisor and a geotechnical engineer agree that their dispute was caused by late ground reports. What is the best resolution to implement?
++ An agreed time by which reports arrive, with a named person responsible and a backup :: Removing the cause prevents the conflict from returning.
+- A meeting at which the two shake hands and promise to be more patient :: Patience does not deliver reports.
+- A rule that drilling continues whether or not the report has arrived :: This creates a safety risk.
+- A transfer of one of them to a different shift to reduce contact :: The late reports would still cause trouble.
+= Implement a remedy that addresses the agreed cause.
+~ "Report by 05:30, or the duty engineer phones the face."
+! Fixing root causes
+
+# P2 P B engineering K 3
+What does a compromise typically involve?
++ Each party gives up something to reach an acceptable agreement :: Both concede part of what they wanted.
+- One party obtains everything it wanted and the other nothing :: That is forcing.
+- The issue is set aside without any decision being taken on it :: That is withdrawing.
+- Both parties' interests are met in full by a new solution :: That is the aim of collaboration.
+= Compromise is quick and workable but leaves both partly unsatisfied.
+~ Splitting a test window between two teams.
+! Compromise
+
+# P2 P E construction S 1
+A façade installer complains that the window supplier is "deliberately sabotaging" him. Deliveries match the supplier's order, but the order was raised from a superseded schedule held by the project office. What should the project manager do?
++ Acknowledge the project office's error, correct the order and clear the accusation with both firms :: The source lies in the project's own process, and honesty repairs trust between the firms.
+- Ask the installer and supplier to resolve their differences directly :: Neither of them caused the problem.
+- Correct the order quietly and let the firms' irritation fade by itself :: The accusation of sabotage would linger.
+- Warn the installer that unproven accusations breach the site code :: This ignores why he believed it.
+= The source of a conflict may be your own side; say so.
+~ A single controlled schedule prevents a repeat.
+! Owning the cause
+
+# P2 P V it A 2
+Two leads dispute whether to patch a server tonight. Waiting a week exposes a known exploited flaw; patching tonight risks a two-hour outage of a non-critical report. Which assessment is soundest?
++ The security exposure outweighs the minor outage, so decide to patch and handle the concern about reports :: The stakes are unequal, which calls for a firm decision rather than splitting the difference.
+- Patch half the servers tonight so that each lead obtains part of the outcome :: Half-patched systems remain exposed.
+- Delay until both leads agree, because lasting solutions need full consensus :: Waiting leaves an exploited flaw open.
+- Avoid the decision, since disputes between leads tend to resolve themselves :: The risk will not resolve itself.
+= Weigh consequences before choosing how much consensus to seek.
+~ Tell report users about the outage window in advance.
+! Weighing stakes
+
+# P2 P I general S 4
+At a project's start, external consultants ask how disagreements with the client's staff should be handled. What should the project manager provide?
++ An agreed path: raise it directly, then with named leads, with time limits at each step :: A clear route tells outsiders how to act and prevents premature escalation.
+- An instruction to report all disagreements straight to the sponsor :: This floods the sponsor with minor matters.
+- Advice to avoid disagreeing with client staff for the sake of relations :: Useful challenge would be lost.
+- A copy of the contract's termination clause for their information :: This is irrelevant and threatening.
+= Publish the route for resolving disputes to all parties.
+~ "Two working days at each level."
+! Escalation path
+
+# P2 P V manufacturing S 3
+A quality manager wins a dispute by citing the standard, and the production manager complies while openly resentful. Further cooperation is needed for months. What should the project manager do now?
++ Meet the production manager to address the practical burden the ruling created and rebuild cooperation :: The decision stands, but the cost to the relationship and to output still needs attention.
+- Reverse the ruling in part so that the production manager feels less defeated :: The standard should not be traded.
+- Do nothing, since the matter was correctly decided by reference to the standard :: Being right does not restore cooperation.
+- Ask the quality manager to apologise for having pressed the point so hard :: Applying a standard needs no apology.
+= After a forced outcome, repair the relationship.
+~ Help may be offered to reduce the inspection delay.
+! After forcing
+
+# P2 P B healthcare S 2
+A project manager notices two colleagues disagreeing politely about which of two good training dates to choose. What is the best course?
++ Let them work it out, offering help only if they stall :: Healthy, low-stake disagreement needs no intervention.
+- Take the decision immediately so that the disagreement does not grow :: Intervention is unnecessary.
+- Refer the two of them to the ground rules on respectful behaviour :: Nothing disrespectful has happened.
+- Arrange a mediation session with a person from human resources :: This is far too formal.
+= Not all disagreement is a problem to be managed.
+~ They settle it with a glance at the ward rota.
+! Healthy disagreement
+
+# P2 P E it S 3
+A database vendor and an integration partner each say the other's component is at fault. Both contracts run through your organisation, and tests cannot yet isolate the defect. What should the project manager do?
++ Set up a joint test with agreed evidence and shared duties, reserving contractual remedies :: Cooperative diagnosis finds the fault while rights are protected if it fails.
+- Issue formal breach notices to both suppliers on the same day :: This is adversarial before the fault is known.
+- Pay the integration partner to investigate and rewrite whatever it finds :: This prejudges fault and may waive remedies.
+- Wait for one supplier to concede once the delay starts to cost it money :: Passive delay harms the project most.
+= Get the parties to diagnose together before allocating fault.
+~ A traced transaction seen by both sides ends speculation.
+! Joint diagnosis
+
+# P2 P I engineering S 1
+A draughtsperson and a site engineer argue because drawings "never match what is built". Investigation shows field changes are made verbally. What is the source of the conflict?
++ A missing process for recording and passing back field changes :: Without it, each is working from a different reality.
+- Poor drawing skills on the part of the project's draughtsperson :: The drawings reflect what was last communicated.
+- A stubborn attitude in the site engineer towards office staff :: The evidence points to process.
+- The distance between the drawing office and the construction site :: Distance alone does not stop changes being recorded.
+= Process gaps often appear as interpersonal blame.
+~ A simple redline form closes the loop.
+! Process source
+
+# P2 P V finance S 4
+A project has ground rules on respectful challenge, but the sponsor's deputy regularly belittles analysts in workshops. Analysts have stopped contributing. What should the project manager do?
++ Raise the behaviour and its effect with the deputy in private, and involve the sponsor if it continues :: The rules apply to everyone, and the project manager protects the team while using proportionate steps.
+- Exempt senior stakeholders from the ground rules, as they are not team members :: This legitimises the behaviour.
+- Advise analysts to prepare better so that the deputy has less to criticise :: This blames those affected.
+- Confront the deputy sharply during the next workshop in front of the group :: Public confrontation may escalate matters.
+= Ground rules need to be upheld upwards as well as within the team.
+~ Quoting two specific remarks is more useful than "your tone".
+! Upholding rules upwards
+
+# P2 P I general S 2
+A lecturer and a timetabling officer disagree about a new exam system. Their argument is calm but has continued across three meetings, and configuration must be fixed next week. What should the project manager do?
++ Hold a working session with both, set out their needs and close on a decision before the deadline :: The matter is calm and important with a near date, so structured joint work with a time limit fits.
+- Allow the discussion to continue in later meetings, since it remains polite :: The configuration deadline would pass.
+- Configure the system as the officer wishes, because she will operate it :: This ignores the lecturer's need without testing it.
+- Refer the matter to the university council for a formal ruling on it :: That is slow and out of proportion.
+= Politeness does not remove the need to close a conflict in time.
+~ A list of three must-haves from each narrows the choice.
+! Time-bound resolution
+
+# P2 P B mining S 1
+Two crews argue over who should clean a shared workshop. Neither the procedures nor the contracts say. What type of source is this?
++ Unclear roles and responsibilities :: Nobody has been assigned the duty.
+- Incompatible personal values between the crews :: No values are at stake.
+- A disagreement over the project's technical approach :: Nothing technical is involved.
+- A conflict over the project's overall budget :: Money is not mentioned.
+= Define ownership of shared duties.
+~ A rota on the wall ends it.
+! Unclear duties
+
+# P2 P E government S 2
+A dispute between two officials stems from a pending restructure that will keep only one of their posts. They argue about project details. What is realistic for the project manager to do?
++ Agree working rules for the project's decisions and tell line management how the uncertainty affects delivery :: The root lies outside the project, so contain its effect and inform those who can address it.
+- Promise both officials that their posts are safe so that they will cooperate again :: The project manager cannot promise that.
+- Mediate until the two set aside their concern about the restructure entirely :: Mediation cannot remove a real threat to their jobs.
+- Remove both officials from the project until the restructure has concluded :: This loses knowledge and may harm them.
+= Recognise the limits of resolution when the source lies elsewhere.
+~ Written decision rights reduce the chance to compete.
+! External source
+
+# P2 P V healthcare S 4
+A clinical team's ground rule says decisions made in meetings are final. New safety evidence contradicts a decision made last week, and a member is accused of "reopening things" for raising it. What should the project manager do?
++ Support raising the evidence and refine the rule so that material new information can reopen a decision :: Rules serve the work and should not silence a safety concern.
+- Enforce the rule and ask the member to save the evidence for the project review :: This could cause harm.
+- Suspend all of the team's ground rules so that anything may be reopened at will :: Wholesale suspension invites churn.
+- Take the member aside and ask her not to upset colleagues over settled matters :: This discourages necessary challenge.
+= Good ground rules include when a decision may be revisited.
+~ "Reopen only with new facts, stated at the start."
+! Evolving ground rules
+
+# P2 A I it S 2
+Two developers disagree about a naming convention during a sprint. The team has a four-hour timebox left before a demonstration. What should the team do?
++ Pick an acceptable convention for now and note it for a fuller discussion at the retrospective :: A minor issue under time pressure suits a quick, provisional agreement.
+- Stop work and debate until everyone agrees on the best possible convention :: The cost is out of proportion to the issue.
+- Let each developer use their own convention permanently to avoid a dispute :: Inconsistency harms the code.
+- Ask the product owner to choose, as the person who orders the backlog :: Code conventions belong to the developers.
+= Fit the effort of resolution to the weight of the issue.
+~ An automated formatter may end the matter later.
+! Proportionate resolution
+
+# P2 A V finance S 1
+Developers and an embedded compliance officer argue in every refinement. Developers want to learn by releasing small changes; the officer requires sign-off before any release. What is at the root?
++ Differing approaches to managing risk, each driven by a legitimate responsibility :: Both positions protect something real, so the design of the process is the issue.
+- The officer's lack of familiarity with how agile teams are supposed to work :: Training may help but does not remove the duty.
+- The developers' wish to escape any form of control over what they deliver :: This assumes bad motives.
+- Refinement sessions that are too long for the officer to remain patient :: Session length is not the cause.
+= Role-based tensions can often be designed around.
+~ Pre-approved change types may satisfy both.
+! Role tension
+
+# P2 A E it S 3
+A staff engineer concedes in meetings, then rewrites colleagues' code at night to match his own design. Colleagues are furious. What should the scrum master do first?
++ Speak privately with him about the behaviour and its effect, and find out why he will not disagree openly :: The hidden conflict must come into the open, beginning with the person causing harm.
+- Remove his access to the repository so that no more code can be rewritten :: Drastic restriction precedes any conversation.
+- Raise it at the retrospective and ask colleagues to describe their anger to him :: A group confrontation may humiliate him.
+- Suggest that colleagues review his code equally harshly to show how it feels :: Retaliation escalates the conflict.
+= Covert resistance is conflict that still needs resolving.
+~ He may feel his view was voted down unfairly.
+! Covert conflict
+
+# P2 A B general S 4
+Who should write a new agile team's working agreement on handling disagreements?
++ The whole team, with facilitation if needed :: People follow rules that they have made.
+- The product owner, who sets the priorities :: Priority setting is a different role.
+- The most experienced developer on the team :: One voice does not create ownership.
+- The organisation's human resources department :: HR policy sets limits but not team habits.
+= Working agreements belong to the team.
+~ A short session in the first sprint is enough.
+! Working agreement ownership
+
+# P2 A I manufacturing S 3
+A mixed hardware squad resolves a quarrel about test rig access by agreeing a booking board. What should happen at the next retrospective?
++ Check whether the board has reduced the friction and adjust it with the team :: An agreed fix is an experiment to be inspected.
+- Declare the matter closed and remove it from the team's list of actions :: Closure without checking may be premature.
+- Add further booking rules in case the first version turns out to be weak :: Adding rules before evidence is wasteful.
+- Ask the two who quarrelled to report on each other's use of the board :: Mutual policing renews tension.
+= Inspect and adapt applies to conflict remedies too.
+~ Count clashes before and after.
+! Inspecting remedies
+
+# P2 A V government S 2
+A team member cries during a heated sprint review exchange with a stakeholder. The review has fifteen minutes left. What should the facilitator do?
++ Pause the exchange, give the person space and agree when the point will be taken up again :: Emotion needs care and the issue needs a safer setting.
+- Continue the discussion so that the stakeholder's point is not lost today :: Carrying on may do lasting harm.
+- Ask the member to explain in front of everyone why the remark upset her :: This exposes her further.
+- End the review and cancel future reviews with that particular stakeholder :: Cancelling cuts off needed feedback.
+= Protect people first, then return to the substance.
+~ A quiet follow-up that afternoon shows respect.
+! Emotional moments
+
+# P2 A I it S 4
+A distributed team has rules for disagreement, written in English idioms that some members misread. "Push back hard" has caused offence. What is the best action?
++ Rewrite the rules together in plain words, with examples of acceptable challenge :: Rules only work when all members understand them the same way.
+- Ask the members who misread the idioms to take an advanced English course :: This places the burden unfairly.
+- Keep the wording and have the scrum master explain it whenever offence arises :: Repeated repair is inefficient.
+- Remove the rules and rely on members' good judgement about how to disagree :: Differences in culture make judgement vary.
+= Communicate conflict principles in language everyone shares.
+~ "Say what worries you and what you suggest instead."
+! Clear conflict principles
+
+# P2 A E finance S 1
+Two squads' members quarrel about code ownership. Management had told each squad privately that it "owns" the payments module. What should the project manager do?
++ Take the contradiction to those managers and obtain one clear statement of ownership :: The source is conflicting direction from above, which the squads cannot fix.
+- Facilitate the squads until they agree between themselves which of them owns it :: They cannot override contradictory instructions.
+- Give the module to the squad whose members have committed to it most often :: This assumes an authority to assign it.
+- Ask both squads to stop discussing ownership and concentrate on delivery :: Suppression leaves the contradiction.
+= Trace conflict to organisational causes where they exist.
+~ A single written owner with a contribution route resolves it.
+! Conflicting mandates
+
+# P2 A I healthcare S 2
+A squad's disagreement about a user interface has stayed factual, lively and respectful for one session, and new ideas are appearing. What should the facilitator do?
++ Let it continue within a timebox while keeping attention on the user need :: Constructive task conflict improves decisions and should be guided, not stopped.
+- Stop the discussion and move to a vote before anyone becomes upset :: This cuts off useful exploration.
+- Remind the participants of the rule that requires calm behaviour :: They are already behaving well.
+- Ask the product owner to decide so that the team can return to coding :: A premature ruling loses ideas.
+= Productive conflict is an asset.
+~ Two sketches become a better third one.
+! Task conflict
+
+# P2 A B mining S 3
+A team resolved a dispute about stand-up time by agreeing a new slot. What is the simplest way to implement it?
++ Update the working agreement and calendar, and try it for a few weeks :: Recording and trialling makes the resolution real.
+- Rely on members to remember the new time from the verbal discussion :: Memory produces confusion.
+- Announce it as permanent and refuse to discuss the time again :: The slot may not work.
+- Keep both times running for a month so that nobody is inconvenienced :: Two stand-ups split the team.
+= Make agreements visible and reviewable.
+~ Put a review date on it.
+! Implementing agreements
+
+# P2 A V it N 1
+A squad's tension is high after a new performance scheme ranks individuals by closed tickets. Members now avoid helping each other and argue over who takes easy tickets. What should the project manager do?
++ Show management the link between the ranking and the behaviour, and propose team-based measures :: The incentive is producing the conflict, so it must be addressed at its source.
+- Run a team-building day to restore the goodwill that members used to have :: Goodwill will fade against the incentive.
+- Assign tickets personally so that nobody can argue about who receives the easy ones :: This removes self-organisation and leaves the ranking.
+- Coach the two most argumentative members on how to collaborate with others :: The problem is not individual.
+= Incentives can manufacture conflict.
+~ Fewer pairing sessions since the scheme is useful evidence.
+! Incentive-driven conflict
+
+# P2 A I construction S 2
+Site crews in a lean construction team disagree in the weekly planning huddle about sequencing. Work for tomorrow depends on it, but later weeks do not. What should the facilitator do?
++ Agree tomorrow's sequence now and schedule time to solve the wider pattern :: Separate the urgent part from the part that deserves fuller work.
+- Keep the huddle running until the whole sequencing question is resolved :: The huddle is short and crews are waiting.
+- Let each crew start where it wishes tomorrow and see what happens :: Clashes and rework are likely.
+- Postpone tomorrow's work until the crews have reached full agreement :: Idle time is costly.
+= Split a conflict by time horizon.
+~ Decide the crane order today and review the method next week.
+! Splitting the issue
+
+# P2 A E general S 3
+A coach helped two members agree a plan. One now says she agreed only because the coach "clearly preferred" that option. What should the coach do?
++ Reopen it, withdraw any appearance of preference and help them reassess on their own criteria :: Agreement obtained under perceived pressure is fragile and needs to be genuine.
+- Hold her to the agreement, since she stated her consent at the time it was made :: Compliance will be half-hearted.
+- Ask the other member to persuade her that the plan was the best one available :: This adds further pressure.
+- Change the plan to her original proposal to make up for the coach's influence :: This swaps one imposition for another.
+= A facilitator's neutrality is part of the quality of a resolution.
+~ "I have no stake in which option you choose."
+! Facilitator neutrality
+
+# P2 A I it S 4
+A team member asks whether disagreeing with the product owner in front of stakeholders breaks the working agreement, which says nothing about it. What should happen?
++ Bring the question to the team and product owner to agree an expectation :: Gaps in the agreement are filled by those bound by it.
+- Tell the member that any public disagreement with the owner is forbidden :: The project manager should not invent rules alone.
+- Tell the member that anything not written in the agreement is permitted :: This invites surprise and conflict.
+- Suggest that the member avoid disagreeing with the owner altogether :: Useful challenge would be lost.
+= Extend the agreement when new situations appear.
+~ They may agree: raise it beforehand where possible.
+! Filling gaps in rules
+
+# P2 A V manufacturing S 2
+A squad conflict about design has turned into remarks about each other's competence. One member has asked to leave. What does this change, and what should the project manager do?
++ The conflict is now personal, so intervene directly with each member before any joint design talk :: Relationship damage must be addressed before the task can be discussed productively.
+- Nothing changes; a timeboxed design debate should settle both matters together :: A debate may inflame personal attacks.
+- The member should be allowed to leave at once, which will end the conflict :: Losing a member may not be needed.
+- The team should vote on the design so that the competence remarks become moot :: The harm would remain.
+= Watch for task conflict turning into relationship conflict.
+~ Private talks first, then agreed rules for the joint session.
+! Relationship conflict
+
+# P2 A B engineering K 1
+Which sign suggests that a disagreement is about values rather than facts?
++ More data does not move either side's position :: Values are not settled by measurements.
+- Both sides ask for the same test to be run :: This suggests a factual question.
+- One side has not yet seen the latest report :: This is an information gap.
+- The disagreement ends when a number is checked :: That was a factual dispute.
+= Identify the type of conflict before choosing a method.
+~ Speed of delivery against care of craft.
+! Values versus facts
+
+# P2 A I finance S 1
+Members of an agile team argue about whether a story is finished. Some include documentation and some do not. What is the source?
++ The team has no shared definition of done :: Each is applying a different standard.
+- The product owner is accepting stories too slowly :: Acceptance speed is not the issue.
+- Some members are deliberately cutting corners :: They may follow a different understanding.
+- The sprint is too short for documentation :: Length does not define what finished means.
+= Shared definitions remove a recurring source of dispute.
+~ Write the checklist and apply it to the next story.
+! Definition of done
+
+# P2 A V general S 3
+After a mediated talk, two members agree to "communicate better". A week later nothing has changed. What was wrong and what should be done?
++ The agreement was too vague, so help them state specific behaviours and when to review them :: A resolution needs observable actions to be carried out.
+- The members were insincere, so their managers should be asked to take over :: Vagueness explains it without bad faith.
+- The talk was too short, so a full day of mediation should now be arranged :: Length would not add specificity.
+- The conflict is beyond repair, so the two should be kept on separate work :: It is far too early to conclude this.
+= Agreements must be concrete enough to act on and check.
+~ "Reply to review requests within four working hours."
+! Specific agreements
+
+# P2 A E mining S 4
+A contractor's squad follows its own firm's rule that disputes go to its supervisor first. Your team's rule is to raise them directly. Confusion grows. What should the project manager do?
++ Agree with the contractor firm and both groups one route for project matters, noting what stays internal :: The two rules must be reconciled with the authority of the firm that sets one of them.
+- Require the contractor's staff to ignore their firm's rule while working here :: The project cannot simply override their employer.
+- Leave both rules in place and let each group handle disputes in its own way :: Cross-group disputes would have no route.
+- Drop your team's rule and send every dispute to the contractor's supervisor :: This hands control of your team's issues away.
+= Harmonise resolution routes with external organisations.
+~ Technical points go direct; employment matters go to the firm.
+! External conflict routes
+
+# P2 A I government A 3
+A retrospective records these options for a recurring dispute about urgent requests: ignore it, let the loudest requester win, or agree an intake rule. Which should the facilitator support?
++ An intake rule agreed with requesters, with a named person to apply it :: It removes the cause and is fair and predictable.
+- Ignoring it, because urgent requests are a normal part of team life :: The dispute will continue.
+- The loudest requester winning, since strong feeling shows real urgency :: Volume is not a measure of value.
+- A rotating rule in which each requester wins in turn every sprint :: Turns ignore actual need.
+= Replace repeated negotiation with an agreed policy.
+~ The product owner may be the named person.
+! Intake rules
+
+# P2 A B healthcare S 2
+Two members have a sharp disagreement while one is clearly exhausted after a night shift. What is the sensible timing for resolving it?
++ Agree to return to it after rest, on a named day :: A short, definite deferral improves the chance of a good outcome.
+- Resolve it immediately while the details are still fresh in both minds :: Exhaustion makes escalation likely.
+- Drop it entirely, as tired arguments do not reflect real concerns :: The concern may be real.
+- Wait until the end of the project, when pressure will be lower :: That is far too long.
+= Timing is part of reading a conflict.
+~ "Thursday morning, over coffee."
+! Timing
+
+# P2 A V it S 3
+A squad's two front-end developers cannot agree on a framework. Both can build a small trial in a day, and the choice will last for years. What should the team do?
++ Timebox small trials against agreed criteria and decide together from the results :: A costly, lasting choice justifies evidence and joint decision.
+- Let the developer with the longer service choose and move on straightaway :: Service length is no test of fitness.
+- Use one framework for half the screens and the other for the remaining half :: A split creates lasting maintenance burden.
+- Toss a coin, since either framework could be made to work well enough :: The long life of the choice warrants more care.
+= Experiments turn opinion contests into shared learning.
+~ Criteria: load time, team skill and support life.
+! Experiment to resolve
+
+# P2 A I government S 1
+A learning app squad's designer and developer clash whenever designs arrive mid-sprint and change agreed work. What should be addressed?
++ How and when design work enters the sprint, so that changes are planned :: The friction arises from the flow of work between them.
+- The designer's attitude towards the constraints that developers face :: This presumes fault in one party.
+- The developer's willingness to accept changes in the agile way of working :: Welcoming change does not mean unplanned disruption.
+- The length of the sprint, which should be doubled to absorb late designs :: Longer sprints only delay the problem.
+= Fix the handover that generates the clash.
+~ Designs ready one sprint ahead.
+! Handover conflict

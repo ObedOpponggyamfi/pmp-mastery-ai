@@ -1,0 +1,429 @@
+# R10 P I it S 2
+A charter gives no closure conditions for a telephony replacement. Halfway through, the project manager notices the gap. What is the best course now?
++ Draft measurable conditions with the key stakeholders and have them approved :: It is better to agree them now than to dispute them at the end.
+- Wait until the final month, when the delivered system will show what can reasonably be required of it :: Late criteria tend to follow whatever was built.
+- Assume that the technical supplier's own acceptance test is enough to close the whole project :: A supplier test may not cover business conditions.
+- Leave the charter alone, since a charter can never be amended once the sponsor has signed it :: It can be changed by the proper authority.
+= Fill gaps in completion criteria as soon as they are seen.
+~ "All sites take calls for ten days without a critical fault."
+! Filling criteria gaps
+
+# R10 A I government S 2
+A grant portal team and its sponsor disagree about whether the product is "ready to close". The backlog still has 60 items. What is the most useful first step?
++ Check the remaining items against the release goals and the agreed measures of success :: The question is whether the remaining work is needed to achieve the purpose.
+- Count the items and keep the project open until the total has fallen to zero :: Backlog size is not a completion test.
+- Close at once, because agile products are never finished and the items can be dropped :: Some items may be essential.
+- Ask the developers to vote on whether they would like to continue working on it :: Preference does not settle value.
+= Judge completion by value, not backlog length.
+~ Four items block a goal; 56 are refinements.
+! Backlog and closure
+
+# R10 P V construction S 1
+An owner's facilities team, design consultant and fire authority must each approve a building. The project manager has scheduled all approvals in the final week. What is the weakness?
++ Approvals have different evidence and lead times, so they need planning and staging well ahead :: Late discovery of a missing approval can stall completion.
+- The owner's facilities team should be the only approver, so the other two reviews are unnecessary :: The others hold their own authority.
+- The final week is too early, since approvals should be sought after the project has been closed :: Closure depends on them.
+- Three approvers are too many for one building and they should be combined into a single signature :: Their responsibilities cannot be merged.
+= Plan the path to approval early.
+~ Fire authority needs the alarm certificate first.
+! Approval planning
+
+# R10 P I manufacturing S 3
+A new furnace is ready for handover. Which arrangement best protects operations during the first months?
++ A defined support period with named contacts, response times and exit conditions :: It sets clear cover and a clear point at which operations takes full charge.
+- An informal promise that the project team will help whenever anyone telephones :: Informal help may evaporate.
+- Keeping the project open without an end date until no faults have occurred at all :: Closure would never be reached.
+- Handing over the manuals and telling operators that the project has now ended :: Early-life problems need support.
+= Define early-life support and its end.
+~ Four weeks on call; exit when faults fall below two a week.
+! Early-life support
+
+# R10 H I finance S 4
+A card fraud project is closing. Its agile team kept lessons in retrospective notes, while the infrastructure team kept none. What should the project manager do?
++ Run a closing review with both teams and record actions for the organisation :: It captures the missing experience and the interaction between teams.
+- Submit the agile team's retrospective notes as the project's full lessons learned :: Half of the project is then unrepresented.
+- State in the final report that the infrastructure work produced no lessons :: Absence of notes does not mean absence of lessons.
+- Ask the infrastructure team to write lessons after joining other projects :: Memory fades and priorities shift.
+= Capture lessons from every part before people disperse.
+~ "Test failover before the release freeze."
+! Cross-team lessons
+
+# R10 P B general K 4
+Which activity is part of closing a project?
++ Archiving project records for future reference :: Records are stored according to organisational rules.
+- Developing the project charter for approval :: That belongs to initiation.
+- Creating the work breakdown structure :: That belongs to planning.
+- Identifying the initial set of stakeholders :: That belongs to initiation.
+= Closure includes preserving the records.
+~ Files moved to the project office repository.
+! Records archiving
+
+# R10 P V healthcare S 2
+A theatre refit meets all specifications, yet the clinical director will not sign because surgeons "do not like" the lighting. The lighting matches the design the department approved. What should the project manager do?
++ Show the approved design and test results, understand the concern and treat any change separately :: Agreed criteria govern acceptance, while the concern still deserves a proper route.
+- Replace the lighting at the project's expense so that the director is willing to sign the acceptance :: Unapproved rework rewards a late change of preference.
+- Record the project as accepted, since meeting the specification makes a signature unnecessary :: Formal approval is still needed.
+- Escalate to the chief executive to overrule the director before discussing the concern with anyone :: Escalation comes after direct engagement.
+= Separate acceptance against criteria from new preferences.
+~ New lighting logged as a departmental request.
+! Preference versus criteria
+
+# R10 A I manufacturing S 3
+An app for recording machine faults is ready to move from a pilot line to all lines. What best shows readiness?
++ Pilot results meet agreed measures, and support, training and rollback are in place :: Readiness covers performance and the ability to operate and recover.
+- The developers have completed every story that was planned for the pilot iterations :: Story completion does not show operational readiness.
+- The pilot line's manager says that she enjoyed taking part in the development work :: Enjoyment is not evidence.
+- The app has been installed on the devices that will be handed out to all the lines :: Installation is only one step.
+= Check readiness across product, people and support.
+~ Rollback rehearsed to paper forms.
+! Rollout readiness
+
+# R10 P I mining S 3
+A new crusher is to be handed to the production department. Production managers have not been involved since the design stage. What should the project manager have done?
++ Involved them in defining readiness and rehearsing operation throughout the project :: Early involvement avoids surprises at handover.
+- Sent the production managers the completion certificate once commissioning had been fully completed :: Notification is not preparation.
+- Kept the production managers away, so that the construction team could work without interruption :: Their absence creates handover risk.
+- Invited the production managers to the final celebration so that they could see the crusher running :: This is far too late.
+= Prepare the receiver long before handover.
+~ Shift supervisors joined dry commissioning.
+! Early operations involvement
+
+# R10 H V government S 2
+A hybrid immigration system has legal, technical and user criteria for closure. Legal and technical ones are met. User criteria cannot be measured until a busy season five months away. What should the project manager propose?
++ Ask governance to approve closure with the user measure transferred to a named owner, or to stage closure :: The decision on changing or deferring a criterion belongs to those with authority.
+- Declare the user criteria met on the strength of the positive comments received during the testing sessions :: Comments are not the agreed measure.
+- Delete the user criteria from the plan, because they cannot be measured before the planned end date :: Criteria cannot be dropped unilaterally.
+- Keep the whole team in place for five months without telling the governance board why it is still there :: This spends funds without a decision.
+= Take unmeasurable criteria back to governance.
+~ Service manager to report in the peak month.
+! Deferred criteria
+
+# R10 P B it S 4
+A server project is closing. Temporary administrator accounts were created for contractors. What should happen to them?
++ Remove or disable them and confirm this as part of closure :: Lingering privileged access is a security risk.
+- Leave them active in case the contractors are hired again :: This keeps unmanaged access open.
+- Pass the passwords to the help desk for general use :: Shared credentials remove accountability.
+- Record them in the lessons learned register for later review :: Recording does not remove the risk.
+= Closure includes withdrawing temporary access.
+~ Access list checked against leavers.
+! Access removal
+
+# R10 P V engineering N 4
+A project closes with 8% of budget unspent, partly because a planned spare transformer was never bought, though it remains in the agreed scope. The sponsor praises the saving. What should the project manager do?
++ Make clear that a scope item is outstanding and seek a decision before closure is claimed :: The apparent saving is partly undelivered work.
+- Accept the praise and report the whole unspent amount as a saving in the closure report :: This misrepresents the result.
+- Buy the transformer quickly after closure using the project's code and say nothing about it :: Spending after closure without authority is improper.
+- Remove the transformer from the scope records so that the delivered work matches the plan :: Scope changes need approval.
+= Check that an underspend is not missing scope.
+~ Spare transformer: defer by approved change or buy now.
+! Underspend check
+
+# R10 A V it N 3
+A release meets its functional criteria. Load tests show it handles 300 users; the agreed transition criterion is 500. Marketing wants to launch to a smaller first group of 200. What should the project manager recommend?
++ Seek approval for a limited launch with a user cap, monitoring and a plan to reach 500 :: A staged transition can be sound if the authorised owner accepts the gap explicitly.
+- Record the criterion as met, since the first group is comfortably within the tested capacity :: The agreed figure has not been achieved.
+- Forbid any launch until 500 is reached, whatever the size of the first user group may be :: This ignores a manageable option.
+- Launch to everyone and rely on the servers coping better in live use than in the tests :: This invites failure.
+= Deviations from transition criteria need explicit approval and controls.
+~ Invitations capped at 200.
+! Staged transition
+
+# R10 P B construction S 4
+At the end of a roadworks project, hired equipment remains on site, unused. What should the project manager do?
++ Return it under the hire terms and confirm that the charges have stopped :: Releasing resources promptly closes the cost commitment.
+- Leave it on site until the final report has been approved by the sponsor :: Hire charges continue meanwhile.
+- Move it to another project without informing the hire company or finance :: This may breach the hire contract.
+- Wait for the hire company to notice and come to collect it in its own time :: The project stays liable.
+= Release hired resources as soon as they are no longer needed.
+~ Off-hire note number recorded.
+! Off-hiring
+
+# R10 H I healthcare S 1
+Who should confirm that a hybrid radiology project's imaging room and its scheduling software are complete?
++ The approvers named for each deliverable, with overall closure by the sponsor :: Authority should follow the governance agreed for each part.
+- The software product owner alone, who confirms both the imaging room and the software :: A product owner may lack authority over the room.
+- The construction contractor alone, who confirms both the imaging room and the software :: A supplier cannot accept on the customer's behalf.
+- Whichever stakeholder happens to be available on the day that the work comes to an end :: Availability does not confer authority.
+= Define approval authority for each deliverable.
+~ Estates signs the room; radiology signs scheduling.
+! Approval matrix
+
+# R10 P V finance S 3
+A new reconciliation system is to replace a manual process at month end. Transition is planned for the last day of the financial year. What should the project manager do?
++ Move the transition to a quieter date or put strong parallel running and fallback in place :: Readiness includes the timing and the ability to recover at a critical period.
+- Keep the planned date, as switching over on the final day gives a clean start to the new financial year :: A neat boundary does not offset the risk.
+- Keep the planned date and remove the old manual process the day before to force staff to use the new system :: Removing the fallback is dangerous.
+- Leave the timing entirely to the supplier, since the supplier is the expert on its own reconciliation system :: The business risk belongs to the organisation.
+= Choose a transition window the business can survive.
+~ Switch mid-month after one parallel close.
+! Transition timing
+
+# R10 P B it K 3
+What is the purpose of a transition plan?
++ To set out how the deliverables move into use and ongoing ownership :: It covers people, timing, support and readiness.
+- To describe how the project team will be recruited and trained :: That is resource planning.
+- To list the risks of starting the project later than intended :: That is risk work.
+- To record how each change request will be reviewed and approved :: That is change control.
+= Transition planning links delivery to operation.
+~ Training, cutover, support and handback steps.
+! Transition plan
+
+# R10 A V finance S 1
+A trading tool team's product owner accepts the final increment, but compliance has not yet reviewed it. The definition of done includes compliance review. The sponsor asks for closure today. What should the project manager do?
++ Explain that the increment is not done and obtain the compliance review before claiming completion :: An agreed quality condition remains unmet.
+- Close today on the product owner's acceptance and send the increment to compliance afterwards :: The definition of done would be breached.
+- Remove compliance review from the definition of done so that the increment then satisfies it :: Changing the rule to fit is improper.
+- Ask a developer with some knowledge of the rules to certify compliance in place of the department :: The developer lacks that role.
+= Closure cannot bypass the definition of done.
+~ Review booked; closure date moved by a week.
+! Unmet done condition
+
+# R10 P I government S 4
+A public consultation project has ended. Records include personal details of respondents. What should the project manager do with them at closure?
++ Retain, secure or destroy them according to the applicable data retention rules :: Legal and policy duties govern how such records are handled.
+- Keep all of them indefinitely on the project manager's laptop in case of queries :: This is insecure and likely unlawful.
+- Delete every project record at once, including the decisions and approvals :: Some records must be retained.
+- Share the full set with other departments so that they can reuse the contacts :: Reuse without basis breaches privacy.
+= Archive in line with legal and policy duties.
+~ Raw responses deleted after the set period.
+! Records retention
+
+# R10 H I construction S 3
+A stadium's lighting is built to a fixed plan and its control app is delivered iteratively. The operator must take both on the same day. What should the project manager arrange?
++ An integrated rehearsal in which operator staff run a full event scenario with both :: It proves that the parts work together in the operator's hands.
+- Give separate handovers, one by each supplier, to whichever member of the operator's staff happens to be available :: The combined behaviour would remain untested.
+- Give a demonstration of the control app on a laptop to operator staff before any of the stadium lights are installed :: This does not prove the integrated system.
+- Obtain a signed statement from each of the two suppliers confirming that its own part of the work has been completed :: Completion of parts is not readiness of the whole.
+= Validate transition end to end.
+~ Blackout and restore run by venue staff.
+! Integrated rehearsal
+
+# R10 P E it S 4
+A fixed-price supplier says its work is finished and submits the final invoice. The team finds two deliverables accepted verbally but never recorded, and one change with no agreed price. What should the project manager do before closing the contract?
++ Work through procurement to record the acceptances and settle the change in writing, then pay what is due :: Open items must be formally resolved so that no claim survives closure.
+- Pay the final invoice in full straight away, since the supplier has completed all of the work that the team asked it for :: The records and price are unresolved.
+- Refuse to pay the whole of the invoice until the supplier agrees to carry out the changed work entirely free of charge :: This may breach the contract.
+- Close the contract now and deal with the unpriced change through a future order that is placed with the same supplier :: A future order does not settle a present obligation.
+= Resolve every open contractual item before closure.
+~ Change priced, acceptances signed, final account agreed.
+! Open contract items
+
+# R10 P V government S 3
+A records office has been trained on a new archive system, but its two trained staff are both leaving before handover. What should the project manager do?
++ Raise the readiness gap with the office manager and agree replacements and training before transfer :: Trained people who will not be there do not constitute readiness.
+- Proceed with the handover as planned, since the training requirement in the transition plan has already been completed in full :: The purpose of training is no longer met.
+- Pass the departing staff's personal notes to whoever arrives next, and then record the transition to the office as complete :: Notes alone may not be enough.
+- Offer to have the project team run the archive system for the office on a permanent basis :: That is not the project's role.
+= Readiness can lapse and should be rechecked.
+~ Two new clerks certified before go-live.
+! Readiness lapse
+
+# R10 A I it S 3
+A team has built a data pipeline that an operations group will run. The group asks what "handover complete" means. How should this be settled?
++ Agree checkable conditions with the group, such as running and recovering the pipeline unaided :: Shared conditions make the transfer clear for both sides.
+- Tell the operations group that the handover is to be regarded as complete on the day the code is merged into the main branch :: Merging code does not transfer capability.
+- Leave it to the operations group to decide alone, at any later time that suits them, whether they have received enough help :: This leaves the end open.
+- Declare that the handover is complete as soon as all of the developers have moved across to their next piece of project work :: Departure is not transfer.
+= Define handover in observable terms.
+~ Operations recovers a failed run twice.
+! Handover definition
+
+# R10 P I engineering N 4
+A design contract closes. The final cost is 5% above the approved budget, explained by two approved changes and one estimating error. What should the closure report say?
++ Show the variance against each cause, including the estimating error and its lesson :: A candid analysis improves future estimates.
+- Attribute the whole of the variance to the two approved changes, on the grounds that these were properly authorised :: This hides the error.
+- State only that the project finished close to its budget and needs no analysis :: Useful learning would be lost.
+- Name the estimator who made the error in the report, so that other project managers can avoid working with that person :: Blame discourages honesty.
+= Explain variances honestly and without blame.
+~ 3% approved changes, 2% missed quantity.
+! Final variance analysis
+
+# R10 P V manufacturing S 2
+A new labelling line passes a one-hour demonstration. The contract calls for performance over five consecutive shifts. The plant manager, pleased, offers to sign now. What should the project manager do?
++ Run the five-shift test before acceptance, or have any relaxation approved formally :: The agreed test has not been performed.
+- Take the signature while the manager is pleased and run the longer test if problems arise :: Acceptance may forfeit remedies.
+- Record the one-hour demonstration as five shifts, since the line ran without any fault :: This is falsification.
+- Decline the signature and ask the supplier to replace the line with a proven model :: Nothing shows that the line has failed.
+= Accept only on the agreed basis of evidence.
+~ Shift test begins Monday.
+! Performance acceptance
+
+# R10 H V it S 4
+A hybrid project is cancelled with a mobile app half built and servers already installed. The sponsor wants the budget back quickly. What should the project manager do?
++ Agree what has value to keep, close contracts, reassign resources and document the state of the work :: An orderly shutdown protects assets and leaves a usable record.
+- Stop all activity today and return the remaining budget without reviewing any outstanding commitments :: Committed costs may still fall due.
+- Finish the mobile app anyway, so that the money already spent on it is not simply wasted :: Cancelled work should not continue without authority.
+- Discard the app code and the design notes, since a cancelled project cannot have useful outputs :: Partial work may be reused.
+= Salvage and settle when a project is stopped.
+~ Servers moved to another programme; code tagged.
+! Orderly cancellation
+
+# R10 P B healthcare S 2
+A nurse call system project wants clear conditions for finishing. Which is the best stated condition?
++ All bed points alert the correct station within five seconds in a witnessed test :: It is specific, measurable and verifiable.
+- The system performs well in daily use and the nurses are generally satisfied with how it works :: These terms cannot be tested consistently.
+- The installer has spent all of the hours that were set aside for carrying out the installation :: Hours used do not show performance.
+- The system is installed to a high standard in line with everyone's expectations :: Expectations vary and are unstated.
+= Write criteria that can be passed or failed.
+~ 120 of 120 points tested.
+! Testable criteria
+
+# R10 A V manufacturing S 4
+A team's final sprint is ending, and members are being pulled early onto an urgent programme. Knowledge transfer and the closing review are unfinished. What should the project manager do?
++ Negotiate a short, protected overlap with the receiving managers and prioritise the critical transfer :: A bounded arrangement protects the handover while recognising the urgency.
+- Let everyone leave at once and send support staff to find them later if questions arise :: Their availability is not assured.
+- Refuse to release anyone until every closure task, however minor, has been completed in full :: This ignores organisational priorities.
+- Drop knowledge transfer, since a working product should speak for itself to those who support it :: Support needs more than the product.
+= Secure essential transfer when resources are recalled.
+~ Two developers stay half time for one week.
+! Release with overlap
+
+# R10 P B finance S 1
+A sponsor says she will approve closure "when I am comfortable". What should the project manager do?
++ Agree with her what specific evidence and conditions would support approval :: Turning comfort into criteria makes approval achievable.
+- Send her reminders every week until she finally gives in and agrees to sign the closure document :: Pressure does not produce informed approval.
+- Treat the project as closed, because her comment implies that she has no real objection to it :: No approval has been given.
+- Add further features to the product in the hope that one of them will make her feel comfortable :: This invents scope.
+= Convert vague approval conditions into explicit ones.
+~ Three reports reconciled for two month ends.
+! Approval conditions
+
+# R10 P E healthcare S 3
+A hospital records system is due for cutover. Testing is complete, but a rehearsal took 14 hours against an agreed outage window of 8. The vendor says the live run "should be faster". What should the project manager do?
++ Report that the readiness condition is unmet and fix and rehearse again, or seek an informed change of window :: The evidence shows the cutover will not fit the agreed limit.
+- Proceed on the vendor's assurance, since live systems commonly run much faster than the rehearsal environment does :: Hope is not evidence.
+- Proceed and, if the window is exceeded, ask clinical staff to manage on paper for as long as it takes :: An unplanned outage endangers patients.
+- Shorten the testing that follows the data transfer so that the whole run fits within eight hours :: Cutting verification risks corrupt records.
+= Rehearsal results are evidence of readiness.
+~ Data loaded in two stages; rehearsal takes 7 hours.
+! Cutover rehearsal
+
+# R10 H I manufacturing S 1
+A packaging project's customer accepted software features after each iteration and now has the new machine installed. What remains before final approval?
++ Approval of the machine and the integrated result against the agreed criteria :: Earlier feature acceptance does not cover the whole.
+- Nothing, because the customer has already accepted features in every iteration :: The machine and integration are unapproved.
+- Approval of the software once again, feature by feature, from the beginning :: Accepted work need not be repeated.
+- Only the supplier's delivery note showing that the machine arrived on site :: Delivery is not acceptance.
+= Final approval covers the integrated outcome.
+~ A full shift run with live orders.
+! Integrated acceptance
+
+# R10 P V it S 2
+A programme asks a project manager to close phase one and start phase two. Phase one's exit criteria are unmet in two areas, and phase two's team is idle. What should the project manager do?
++ Present the gaps, their risks and options to the gate authority for an explicit decision :: The gate owner decides whether to proceed, proceed with conditions or hold.
+- Start phase two quietly and finish the two phase one areas alongside it when time allows :: This bypasses governance.
+- Mark both areas as met so that the idle phase two team can begin work without delay :: This is a false record.
+- Keep the phase two team idle without informing anyone until both areas are fully complete :: Governance should know and decide.
+= Phase gates are decisions for the authorised body.
+~ Approved to start with two dated conditions.
+! Gate decision
+
+# R10 A I construction S 4
+A design studio's team has finished its last cycle for a client. What is a good way to close the team's work together?
++ Reflect on the whole engagement, record improvements and recognise contributions :: It supports learning and gives the team a proper ending.
+- Disband the moment the last file is sent, with no further contact of any kind :: Learning and recognition would be lost.
+- Rank the members from best to worst and share the list with their managers :: Ranking damages trust.
+- Plan another cycle of optional work so that the team does not have to separate :: Closure should not be avoided.
+= Bring the work of a team to a deliberate and respectful end.
+~ Each member names one practice to keep.
+! Team closure
+
+# R10 P B mining S 2
+A tailings monitoring project is preparing for closure. Which belongs on its closure checklist?
++ Instruments calibrated, data flowing to the owner and acceptance signed :: Each item is a verifiable completion condition.
+- A new business case for extending monitoring to another site next year :: That is future work.
+- A revised stakeholder register for the start of the following project :: Closure does not require it.
+- A fresh estimate of the durations of all the original activities :: Estimating belongs to planning.
+= Use a checklist of verifiable closure conditions.
+~ 14 piezometers reporting to the control room.
+! Closure checklist
+
+# R10 P V construction N 4
+A contractor has raised a delay claim worth a large sum that is still being assessed, while the works are complete and in use. How should closure be handled?
++ Record the open claim with its reserve and owner, and follow the rules for when closure may proceed :: The liability must remain visible and managed until resolved.
+- Close the project and release all of the remaining funds, since the works are complete and are in daily use :: Funds may be needed for the claim.
+- Reject the claim without assessment so that the accounts can be closed on the planned date :: This invites dispute and may breach the contract.
+- Leave the claim out of the closure report, as its value has not yet been decided by either party :: Omitting a liability misleads.
+= Open claims must be carried, owned and funded.
+~ Claim provision transferred with an accountable director.
+! Open claims
+
+# R10 H I government S 3
+A hybrid parking enforcement project is handing over. Wardens use the app and technicians maintain roadside sensors. What training approach suits transition readiness?
++ Role-based practice for each group, followed by a check that each can do its tasks :: Training is effective when it matches roles and is verified.
+- One long presentation about the whole project given to both groups together :: Much of it is irrelevant to each role.
+- A shared manual placed on the intranet for the groups to read when they can :: Reading is not assured or verified.
+- Training for the technicians only, since an app should be easy enough for anyone :: Wardens need preparation too.
+= Tailor and verify training by role.
+~ Warden issues a test notice offline.
+! Role-based readiness
+
+# R10 P B it S 1
+A customer has tested a new booking system and reports satisfaction by telephone. What should the project manager request next?
++ Written sign-off referring to the test results and acceptance criteria :: It creates an authorised, traceable approval.
+- A written testimonial that the sales team can show to new customers :: Marketing material is not acceptance.
+- Payment of the next project's deposit to show continued goodwill :: This is unrelated.
+- Nothing more, as a telephone call from a satisfied customer closes the matter :: A call leaves no verifiable record.
+= Make sure that acceptance is recorded and traceable.
+~ Signed form with two known minor issues listed.
+! Written sign-off
+
+# R10 A V healthcare S 2
+A product team proposes to declare success when all committed stories are done. The sponsor funded the work to cut missed appointments. What should the project manager recommend?
++ Include an outcome condition on missed appointments, with an agreed way to judge it :: Completion should reflect why the work was funded.
+- Accept the completion of the stories as the test, as it is the only thing that the team can fully control :: Control alone does not make it the right test.
+- Require the number of missed appointments to reach zero before the project is permitted to be closed :: An unrealistic target prevents closure.
+- Let the sponsor decide some time after delivery whether the result of the work now feels worthwhile :: Criteria should be agreed in advance.
+= Tie closure criteria to the purpose.
+~ Missed rate below 8% over eight weeks, or a named owner tracks it.
+! Purpose-based criteria
+
+# R10 P B finance K 4
+Why should a project be formally closed and not simply allowed to fade out?
++ So that acceptance, obligations, records and resources are all properly settled :: Formal closure leaves nothing unowned or unrecorded.
+- So that the project manager can properly avoid being asked to take on the lead of any further projects :: This has nothing to do with closure.
+- So that the approved baselines can then be changed to match whatever the final actual results were :: Baselines are not rewritten at closure.
+- So that stakeholders are from that point no longer permitted to raise any concerns about it at all :: Closure does not silence concerns.
+= Closure settles what would otherwise linger.
+~ No open purchase orders or orphaned systems.
+! Why close formally
+
+# R10 P V engineering S 3
+A substation is ready to energise, but the utility's protection settings have not been independently verified. The grid operator has only one slot this month. What should the project manager do?
++ Treat verification as a precondition and arrange it, even if the slot is lost :: Energising unverified protection is a safety and asset risk that the slot cannot justify.
+- Use the slot and verify the settings during the first week of live operation :: Faults could occur before then.
+- Use the slot if the installer states that the settings were entered with care :: Self-assurance is not independent verification.
+- Ask the grid operator to carry the responsibility for any incorrect setting :: Responsibility cannot be passed informally.
+= Safety preconditions are not traded for schedule.
+~ Independent test booked; next slot reserved.
+! Energisation precondition
+
+# R10 H V finance S 4
+A hybrid programme is closing. Finance wants one final cost figure, but some agile team costs were charged to a shared run budget. What should the project manager do?
++ Agree an allocation method with finance, apply it openly and state it in the report :: A transparent method gives a defensible total.
+- Report only the costs that were charged to the project code and leave out the rest :: The total would be understated.
+- Estimate the shared costs privately and add them without saying how they were derived :: Hidden methods cannot be checked.
+- Move all the predictive costs into the run budget too so that the two streams match :: This distorts both records.
+= Make final cost allocation transparent.
+~ Team time apportioned by sprint records.
+! Cost allocation
+
+# R10 P B manufacturing S 4
+Lessons from an equipment installation show that drawings from a vendor arrived late. What is the most useful entry?
++ "Require vendor drawings as a dated contract milestone linked to payment" :: It gives a concrete action for future projects.
+- "The vendor was very slow and should never be trusted with drawings again" :: Judgement without action helps little.
+- "Drawings were late on this project, which caused some inconvenience" :: It states a fact without guidance.
+- "Communication with outside parties could perhaps be improved in future" :: It is too vague to act on.
+= Write each lesson as an action that someone can take.
+~ Added to the procurement template.
+! Actionable lesson
+
+# R10 A E government S 1
+A department funds an agile service team for a year to improve a benefits service. At month twelve, outcomes are partly achieved and the team wants to continue. Who decides, and on what basis?
++ The funding authority, on evidence of outcomes, remaining value and cost of continuing :: Ending or extending investment is a governance decision informed by results.
+- The team itself, on whether the backlog still contains items that its members would like to deliver :: A team cannot extend its own funding.
+- The product owner alone, on whether the goal set for the most recent iteration was fully achieved :: One iteration does not settle investment.
+- Nobody, because an agile service team simply continues until its own members choose to leave it :: Funding and governance still apply.
+= Closure or continuation is a deliberate investment decision.
+~ Six months more, with two named outcome targets.
+! Continue or close

@@ -1,0 +1,429 @@
+# R2 P I engineering S 1
+A client's requirement says a tank "must not corrode". The engineers cannot design to this. What should the project manager arrange?
++ Agree a measurable condition, such as service life in the stated chemical environment :: A testable statement allows design, pricing and acceptance.
+- Accept the wording and rely on the engineers to choose the best material for the purpose :: Without a measure, no design can be proved adequate.
+- Delete the requirement because no metal can be guaranteed never to corrode in every possible condition :: The underlying need is still real.
+- Add a general warranty clause to cover any corrosion found later on :: A warranty does not define what to build.
+= Turn absolutes into measurable conditions.
+~ "At least 20 years' life holding 30% caustic solution."
+! Measurable requirements
+
+# R2 A I finance S 3
+A story for online statements is too big. Which split keeps each part valuable?
++ By customer need: view this month's statement, then search older ones, then export :: Each slice delivers something a customer can use.
+- By role: analysis first, then coding, then testing, each as its own story with its own estimate :: Phases are not usable increments.
+- By component: database, service and screen as three separate stories , delivered in that order :: No part works alone.
+- By developer, giving each person the part that matches their skills :: Skills do not define value.
+= Split by value, operations or data, not by activity.
+~ Viewing alone can go live while search follows.
+! Splitting by value
+
+# R2 H V manufacturing S 1
+A plant wants a fixed new mezzanine and "smarter" stock control. The first draft scope describes both in the same level of detail by guessing at the software. What should the project manager change?
++ Specify the mezzanine fully and state the stock goals and limits for iterative definition :: Honest scope shows certainty where it exists and direction where it does not.
+- Keep the guessed software detail, marking each item with a note saying it is provisional until confirmed later :: Guesses still tend to become commitments.
+- Remove the stock control from scope until someone is able to specify it completely in every detail :: The goal is known and can be stated.
+- Reduce the mezzanine to goals as well, so that the whole document is written consistently :: The structure needs firm specification.
+= Match definition to knowledge.
+~ "Pickers find any pallet in under two minutes."
+! Honest scope definition
+
+# R2 A I government S 2
+The statutory regulator, the funding department and the user group must all accept a scope. The product will be built in iterations. The user group has not replied to two requests. What should the project manager do?
++ Arrange another way for the group to review it, and flag the risk to the sponsor :: Their agreement matters, so the obstacle to obtaining it should be removed.
+- Record their silence as acceptance so that the baseline date can be protected and work can start on time :: Silence gives no dependable agreement.
+- Remove the group from the approval list, since they have not shown any interest :: Their acceptance may still be essential.
+- Wait without limit and hold all work until the group chooses to reply to one of the requests :: Passive waiting wastes time.
+= Seek agreement actively and make gaps visible.
+~ A short session at their own monthly meeting gets their view.
+! Obtaining agreement
+
+# R2 P B mining C 3
+A breakdown structure shows a workshop project with 4 deliverables. Each deliverable has 3 work packages, and each work package has an average of 5 activities. How many work packages are there?
++ 12 work packages :: Four deliverables times three packages each gives 12.
+- 60 work packages :: This is the number of activities, not work packages.
+- 7 work packages :: This adds deliverables and packages instead of multiplying.
+- 15 work packages :: This multiplies packages by activities and ignores deliverables.
+= Know the levels: deliverables, work packages, then schedule activities.
+~ Each of the 12 packages gets one accountable owner.
+! Breakdown levels
+
+# R2 A V healthcare S 2
+A clinical safety officer joins sprint reviews late in a release and rejects stories the team counted as done. What should change?
++ Include the safety criteria in the definition of done and involve her early :: Agreeing the standard in advance prevents late rejection.
+- Stop inviting the officer, since the product owner alone accepts stories at the end of the sprint :: Safety acceptance cannot be bypassed.
+- Add a final safety sprint in which every rejected story is repaired at once before the release :: Problems would still surface late.
+- Record her comments as new requirements for a later release of the product :: Unsafe work would be released.
+= Agree quality and compliance conditions before work starts.
+~ Hazard checks are listed on every story that touches medication.
+! Shared definition of done
+
+# R2 P V construction S 2
+After the scope is signed, the client's operations manager says she never saw it and disputes the loading bay size. The client's director signed. What should the project manager do first?
++ Confirm who holds approval authority, then assess her concern through change control :: The signed baseline stands unless properly changed, and her concern may be valid.
+- Change the drawings to suit the operations manager, since she will use the loading bay :: An approved baseline is not altered informally.
+- Tell her that the director has signed and that the matter can no longer be discussed :: A real operational problem may be ignored.
+- Reissue the whole scope statement to every employee of the client for fresh approval :: This is disproportionate.
+= Respect the baseline while hearing legitimate concerns.
+~ Swept-path drawings show whether the larger lorries can turn.
+! Late stakeholder objection
+
+# R2 A I it S 1
+What is the most useful content of a product goal for a new help-desk tool?
++ A measurable change for users that the product is intended to bring about :: It guides which items belong and shows progress.
+- A complete list of screens that the tool will contain when it is finished and released to staff :: That is a design inventory.
+- The names of the developers who will work on each part of the product over the coming year :: This is staffing.
+- The technology stack chosen for building and hosting the new tool :: Technology is a means.
+= A product goal states direction and value.
+~ "Half of password problems solved without calling the desk."
+! Product goal
+
+# R2 P I manufacturing S 3
+A work package reads "Miscellaneous items" and holds a quarter of the budget. What should the project manager do?
++ Break it into identified deliverables with owners and acceptance criteria :: Vague packages hide scope and defeat control.
+- Keep it as a handy reserve for anything that may have been overlooked during the original planning :: Reserve should be explicit and risk-based.
+- Split it equally between the other work packages to remove the heading from the reports :: The content is still unknown.
+- Ask the sponsor to approve it separately from the rest of the baseline :: Separate approval does not define it.
+= Every package should describe real, identifiable work.
+~ It turns out to contain guarding, drainage and signage.
+! Undefined work packages
+
+# R2 H E it N 3
+A hybrid programme breaks down the data centre by physical component and the application by team. Reports cannot show whether "online ordering" is complete. What is the best correction?
++ Link both breakdowns to shared end-user capabilities and their acceptance tests :: A capability view cuts across component and team structures.
+- Reorganise the data centre work by software team so that the two structures match :: Team-based structure repeats the problem.
+- Report the two percentages of completion side by side and let readers combine them :: Readers cannot tell which capability works.
+- Add a work package called "online ordering" and assign it a separate budget of its own :: This duplicates scope already held elsewhere.
+= Trace components to the outcomes they enable.
+~ Ordering needs the load balancer, payment service and catalogue.
+! Capability traceability
+
+# R2 H I healthcare S 2
+A project manager must get agreement on scope from very busy consultants. The project joins a clinic refit with iteratively developed software. Which method is most effective?
++ A short, focused review of the items that affect their work, with decisions recorded :: Relevance and brevity make informed agreement possible.
+- The full 80-page document sent with a request to comment within the next two days :: It is unlikely to be read.
+- A meeting of three hours for all consultants to go through every page together :: Few could attend.
+- Approval from the hospital administrator on behalf of every consultant affected :: Clinical needs may be missed.
+= Make it easy for stakeholders to agree knowingly.
+~ Twenty minutes at the theatre team's morning meeting.
+! Focused review
+
+# R2 A V government S 1
+A team has detailed stories but nobody can say which user problem the release solves. Stories keep being added. What should the product owner and team do?
++ Step back to agree the release goal, then keep only the stories that serve it :: A goal provides the test that the story list lacks.
+- Estimate all the stories again so that the release can be given a firm final date :: Estimates do not give purpose.
+- Deliver the stories in the order they were written until the budget has been used :: Order of writing is not value.
+- Ask each stakeholder to rank their own stories and take the top three from each :: Individual favourites may not form a solution.
+= A clear release goal keeps the detail coherent.
+~ "Applicants can check status without phoning."
+! Release goal
+
+# R2 A V it S 3
+A breakdown for a software migration lists analysis, design, build and test as its first level. The team plans to release in increments. The client cannot tell what will be handed over. What would be better?
++ A first level of deliverables, such as migrated data, interfaces and trained users :: A deliverable view shows what the client receives and accepts.
+- Adding start and end dates to each phase so that handovers can be inferred :: Dates do not show content.
+- Listing the team members responsible for each of the four phases in turn :: Names do not identify outputs.
+- Splitting each phase into weekly steps to show progress in much finer detail :: More activity detail does not help.
+= Organise the breakdown so that stakeholders can recognise what they will get.
+~ "Customer records migrated and reconciled."
+! Deliverable-based breakdown
+
+# R2 A E engineering N 2
+A team's acceptance criteria are all written by developers just after building each item. Every item passes, yet users complain. What is the root weakness?
++ The criteria describe what was built, not what users had agreed they needed :: Criteria written afterwards cannot guide or verify the intent.
+- Developers are testing their own work, which is the only thing that caused the complaints :: Independent testing against the same criteria would still pass.
+- The items are too small for meaningful acceptance criteria to be written for them :: Size is not indicated.
+- Users complain about any new product for some weeks before they grow used to it :: This dismisses evidence.
+= Agree criteria with users before building.
+~ The product owner and a user draft examples in refinement.
+! Criteria before construction
+
+# R2 P B general S 2
+What should the project manager do with the scope statement once the key stakeholders have accepted it?
++ Record the approval and use it as the reference for later changes :: The accepted scope forms part of the baseline.
+- Keep editing it informally as new ideas come up in meetings :: That destroys the baseline.
+- Archive it and rely on the schedule to define the work from then on :: The schedule does not define scope fully.
+- Hide it from the team so that they cannot question what was agreed :: The team needs it to deliver.
+= An approved scope is baselined and controlled.
+~ Version 1.0 is dated, signed and shared.
+! Baselining scope
+
+# R2 H I construction S 1
+A museum project has a fixed building brief and exhibits that curators want to test with visitors. How should the scope be defined?
++ Detail the building now and define exhibits through prototypes within agreed themes :: The definition method follows each part's certainty.
+- Detail both building and exhibits now so that a single fixed price can be obtained :: Untested exhibits would be guesses.
+- Define both through prototypes, including the foundations and structural frame :: Structure cannot be prototyped cheaply.
+- Define the building only and let the curators add the exhibits after opening day :: The exhibits are part of the project.
+= Use progressive definition where learning is needed.
+~ Visitors try cardboard versions of three displays.
+! Hybrid scope definition
+
+# R2 H E finance N 1
+The scope statement says a system will "support all regulatory reports". The hybrid project has a fixed regulatory core and iterative screens. The team has priced twelve. The bank's compliance staff expect nineteen. What should the project manager conclude?
++ The statement was never specific, so the list must be agreed and its impact assessed :: An open phrase left each side with its own scope.
+- The team is right, because it priced the reports it knew about at the time of signing :: Its assumption was not recorded as a boundary.
+- Compliance is right, so the seven extra reports must be built at no change to cost :: The effect on cost still has to be decided.
+- The seven extra reports are scope creep and should be rejected without discussion :: They may be legally required.
+= Name the items; avoid "all" without a list.
+~ An appendix lists each report by code.
+! Open-ended wording
+
+# R2 A B general S 3
+What is the main aim of backlog refinement?
++ To make upcoming items clear, small enough and ready to be planned :: Refinement breaks down and clarifies work progressively.
+- To assign every item in the backlog to a named developer for the year :: Assignment comes much later, if at all.
+- To report the past sprint's results to the sponsor and managers :: That is closer to a review.
+- To freeze the scope so that no further items can be added to it :: The backlog stays open.
+= Refine just enough, just ahead.
+~ The top two sprints' worth of items are ready.
+! Refinement
+
+# R2 P V mining S 1
+An operations team asks for a dewatering system "like the one at the north pit". The south pit has more water, harder access and weaker power supply. What should the project manager do?
++ Identify what they value in the north system and define requirements for south conditions :: The comparison signals needs that must be restated for the new context.
+- Copy the north pit design exactly, as the operations team has asked for the same thing as before :: Conditions differ materially.
+- Ignore the comparison and let the designers specify whatever they consider to be best for the new site :: The operators' intent would be lost.
+- Copy the north design and plan to deal with the differences during commissioning :: Late discovery is costly.
+= Find the need behind a reference example.
+~ They value quick pump replacement without a crane.
+! Reference-based requests
+
+# R2 P B healthcare K 2
+What does formal agreement on acceptance criteria give a project?
++ A shared test for deciding whether deliverables are acceptable :: Both sides know in advance what success looks like.
+- A guarantee that no defect will be found in any deliverable :: Criteria do not prevent all defects.
+- A fixed cost for any change requested by the stakeholders :: Changes are assessed separately.
+- A way to close the project without handing anything over :: Acceptance concerns handover.
+= Agree how acceptance will be judged before building.
+~ "Alarm sounds at the nurses' station within five seconds."
+! Acceptance criteria
+
+# R2 A I manufacturing S 3
+Every item in a machine-learning inspection backlog is phrased as "improve the model". None can be finished. How should the work be broken down?
++ Into bounded experiments or targets, such as one defect type at a stated accuracy :: Bounded items have an end and produce learning.
+- Into one item per week of model work, each closed when the week is over :: Time passing does not show a result.
+- Into one large item that stays open until the model is perfect for every defect :: It can never be done.
+- Into items for each developer, each titled with the developer's own name :: This does not bound the outcome.
+= Give exploratory work a clear question and finish line.
+~ "Detect scratches over 2 mm with 95% recall."
+! Bounded experiments
+
+# R2 P I construction S 3
+Which check best shows that a work breakdown structure is complete?
++ The child elements of each item add up to all of its parent's work, and nothing more :: This is the 100 per cent rule applied level by level.
+- Each branch has been broken down to exactly the same number of levels as the others :: Depth can differ.
+- The structure fits on one page and can be shown to the steering group at a glance :: Size does not show completeness.
+- Every element has a start date and a finish date agreed with the supplier :: Dates belong to the schedule.
+= Check completeness level by level.
+~ "Roof" equals structure, covering and drainage.
+! Completeness check
+
+# R2 H V government S 2
+A policy team agreed a scope in workshops. The IT supplier's contract annex lists a different, narrower set of functions. Delivery starts in a week. What should the project manager do?
++ Reconcile the two with both parties and correct the documents before work begins :: Conflicting agreements must be resolved into one.
+- Tell the supplier to build the workshop scope, since it was agreed with the users who took part :: The contract may not cover or pay for it.
+- Let the supplier build the annex scope and treat the rest as a later enhancement to be funded separately :: This silently drops agreed needs.
+- Start work and reconcile the differences at the first stage acceptance review :: Disputes would arise after spend.
+= One scope should be agreed across business and commercial documents.
+~ Seven functions are either added to the annex or formally dropped.
+! Aligning agreements
+
+# R2 A I healthcare S 1
+A product owner hears only from managers, not from the porters who will use a task app. What is the risk to scope?
++ Important daily needs may be missed or wrongly assumed :: Those who do the work hold knowledge others lack.
+- The backlog will become too short to fill any of the planned sprints :: Length is not the concern.
+- The developers will be unable to estimate stories written by managers :: Estimation is possible but may be misdirected.
+- The porters will not be able to attend the sprint planning meeting :: Attendance at planning is not the point.
+= Involve real users in defining the product.
+~ Porters reveal that they cannot type while pushing beds.
+! User involvement
+
+# R2 H V engineering S 3
+A team finds that testing, documentation and training appear nowhere in its breakdown. A hybrid project has planned packages and a software backlog. Members say these are "part of everything". What should the project manager do?
++ Make them visible, either as deliverables or explicitly within each package :: Hidden work is unfunded and easily dropped.
+- Leave them out, since skilled people will do them as a natural part of their jobs :: Effort and acceptance remain undefined.
+- Add them to the risk register in case there is no time left for them at the end :: They are required work, not risks.
+- Give them to the project manager to complete after the other packages are finished :: This is neither realistic nor visible.
+= Visible scope includes supporting deliverables.
+~ "Operator manual approved" appears with an owner.
+! Hidden work
+
+# R2 A I finance S 2
+A team and product owner keep disputing whether items were "agreed" for the sprint. What working practice helps most?
++ A visible sprint goal and backlog agreed in planning, with changes noted openly :: One visible record removes reliance on memory.
+- Detailed minutes of every conversation, signed by the owner and each developer :: Heavy bureaucracy slows the team.
+- Letting the product owner add items at any time as long as they are written down :: Recording does not protect capacity.
+- Having the project manager decide after the sprint what had really been agreed :: Judging afterwards resolves nothing.
+= Make agreements visible to everyone involved.
+~ The board shows what was planned and what was swapped.
+! Visible agreement
+
+# R2 P B it S 1
+Which technique traces each requirement from its source through design and testing to delivery?
++ A requirements traceability matrix :: It links requirements to their origin and verification.
+- A responsibility assignment matrix :: This maps work to people.
+- A probability and impact matrix :: This ranks risks.
+- A stakeholder engagement matrix :: This compares current and desired engagement.
+= Traceability shows that every need is covered and justified.
+~ Requirement R14 links to a design item and two tests.
+! Traceability matrix
+
+# R2 H E healthcare N 2
+A sponsor approved a clinic project's scope. Clinicians approve software increments fortnightly. Estates approves room drawings. A conflict appears between a drawing and a demonstrated workflow. What is most clearly lacking?
++ A defined way to reconcile approvals given by different parties on linked items :: Separate approval routes need a rule for resolving interactions.
+- A single approver with the technical skill to judge both buildings and software :: One person is unlikely to have the knowledge.
+- Fortnightly approval of the room drawings to match the rhythm of the software :: Matching cadence does not settle conflicts.
+- A rule that drawings always override any workflow that is shown in a demonstration :: Neither should automatically prevail.
+= Design the approval process for linked scope.
+~ A joint review is held when a change crosses the two.
+! Linked approvals
+
+# R2 A V manufacturing S 1
+A stakeholder's requirement states the solution: "install a second labeller". The team works adaptively. The goal is to meet peak demand. What should the project manager do?
++ Record the underlying need and evaluate options, including the one proposed :: Defining the need allows a better solution to be found.
+- Write the second labeller into scope, since the stakeholder has asked for it clearly :: It may not meet peak demand.
+- Reject the requirement because stakeholders must never suggest any solutions :: Suggestions are welcome as options.
+- Order the labeller and check afterwards whether peak demand has been met :: This spends before analysing.
+= Separate needs from solutions.
+~ Shorter changeovers might raise peak output more cheaply.
+! Need versus solution
+
+# R2 A B construction S 3
+A team working on a site-inspection app writes the item "reporting". Which refinement is most useful?
++ Break it into specific reports tied to a user and a decision :: Each item then has a purpose and can be accepted.
+- Estimate it as it stands and schedule it for the final sprint :: It remains undefined.
+- Assign it to one developer to interpret as work proceeds :: Interpretation without agreement invites rework.
+- Split it into morning, afternoon and evening development work :: Time slots do not define scope.
+= Refine broad themes into valuable items.
+~ "Supervisor sees open safety snags by block."
+! Refining epics
+
+# R2 H I government S 2
+Two directors give the project manager opposite instructions about what is in scope. The project mixes planned works with iterative software releases. Neither has seen the other's view. What is the best action?
++ Bring the difference to them together, with its impact, for one agreed decision :: A shared decision by those with authority settles the boundary.
+- Follow whichever director spoke to the project manager most recently :: Recency is not authority.
+- Include both directors' items and hope that the budget will cover them :: This expands scope without approval.
+- Choose the option the project team finds easiest and inform both later :: The team cannot decide this.
+= Surface conflicting instructions to the decision-makers.
+~ A one-page comparison shows cost and date for each view.
+! Conflicting authority
+
+# R2 P E engineering N 3
+A design contractor delivers every work package listed, but the plant still cannot start because nobody was tasked with connecting the control system to the site network. What failed?
++ The breakdown did not cover the interface between packages as part of total scope :: Interfaces are work and need an owner.
+- The contractor failed to perform, since a working plant was obviously expected :: Its listed packages were delivered.
+- The schedule was too short to allow the connection to be made before start-up :: No activity for it existed at all.
+- The acceptance tests for each separate package were not strict enough :: Package tests cannot cover unassigned work.
+= Give every interface an owner in the breakdown.
+~ "Network integration and test" becomes its own package.
+! Interface scope
+
+# R2 A V general S 1
+A sponsor wants a detailed two-year requirements list before funding an adaptive product. What is a sound way to meet the underlying concern?
++ Offer a goal, a roadmap of outcomes, near-term detail and funding review points :: The sponsor gains control without false detail.
+- Write the two-year list from guesses and quietly replace the items as work proceeds :: This misleads the sponsor.
+- Refuse any written scope, because adaptive teams respond to change over plans :: Direction and boundaries are still needed.
+- Spend a year gathering requirements so that the list can be complete and final :: Needs will shift and value is delayed.
+= Provide assurance through goals and checkpoints.
+~ Funding is released every quarter against outcomes shown.
+! Scope assurance
+
+# R2 P B mining S 2
+What is the best evidence that stakeholders agree the scope?
++ Their informed, recorded acceptance of the scope and its acceptance criteria :: It is explicit and checkable.
+- Their attendance at the kick-off meeting where the project was introduced :: Attendance shows no agreement.
+- The absence of any complaint during the first month after circulation :: Silence proves little.
+- A statement by the project manager that everyone seemed content with it :: This is an impression.
+= Obtain explicit agreement and record it.
+~ Signed approval with two noted clarifications.
+! Evidence of agreement
+
+# R2 P V construction C 3
+A work package is estimated at 200 hours. It is split into four sub-deliverables estimated at 70, 55, 60 and 45 hours. What does this suggest?
++ The finer breakdown exposes 30 more hours, so the basis of both figures needs checking :: The parts total 230 hours against 200 for the whole.
+- The parts should each be cut by about 13% so that they match the 200-hour figure :: Forcing agreement hides information.
+- The larger figure should be ignored because four small estimates are always right :: Neither is automatically right.
+- The difference is 15 hours, which lies within normal rounding and needs no action :: The difference is 30 hours.
+= Reconcile top-down and bottom-up figures.
+~ One sub-deliverable may include work the package estimate missed.
+! Breakdown reconciliation
+
+# R2 H B manufacturing S 2
+Before a hybrid line project starts, which agreement matters most about the software backlog?
++ Who may add and order items, and within what boundaries :: Decision rights keep an evolving scope under agreed control.
+- The exact content of every sprint from the first to the last :: That removes the flexibility intended.
+- The brand of tool in which the backlog items will be stored :: The tool is secondary.
+- The number of items the backlog must contain at all times :: A count has no value.
+= Agree the rules for evolving scope.
+~ The operations lead orders items; new safety items go straight to the top.
+! Backlog governance
+
+# R2 A I it S 2
+A developer says a story is clear; the tester reads it differently. What should they do before building it?
++ Talk it through with the product owner and write the agreed examples :: This settles meaning before effort is spent.
+- Let the developer build first and have the tester log any differences :: Defects would stem from ambiguity.
+- Follow the tester's reading, since testing decides whether it passes :: The tester does not define the need.
+- Remove the story from the backlog until the wording improves by itself :: Wording needs active work.
+= Clarify ambiguity through conversation and examples.
+~ Three examples settle how discounts combine.
+! Three-way conversation
+
+# R2 P V healthcare S 2
+A project's scope includes a new sterile store. The infection control lead approves "subject to airflow verification", but no airflow criterion is written. What should be done?
++ Write the airflow criterion with the lead and include it before final agreement :: A condition must be defined to be verified.
+- Treat the approval as final and test the airflow informally after handover :: The condition would be undefined.
+- Remove infection control from approvals to avoid any conditional sign-offs :: Their approval is essential.
+- Record the condition in the minutes and leave the scope statement as it is :: It would not drive design or acceptance.
+= Convert approval conditions into written criteria.
+~ "At least 10 air changes an hour with positive pressure."
+! Conditions of approval
+
+# R2 P B general K 3
+What is a work package?
++ The lowest level of the breakdown at which cost and effort are estimated and managed :: It is the unit for assignment and control.
+- A single activity of one day shown on the project's network diagram :: Activities sit below work packages.
+- The highest level of the breakdown, representing the whole project :: That is the top of the structure.
+- A bundle of contract documents sent to suppliers when they are invited to bid :: That is a procurement package.
+= Work packages are the base of the breakdown.
+~ "Reception desk supplied and fitted."
+! Work package
+
+# R2 A I mining S 2
+A site manager approves features verbally at the shift change, and later denies doing so. How should the product owner handle future approvals?
++ Capture each decision briefly where both can see it, linked to the item :: Light, visible records support trust without heavy process.
+- Require a signed form in triplicate before any feature can be started :: Excessive for an adaptive team.
+- Stop consulting the site manager and rely on the team's own judgement :: Site input is needed.
+- Record conversations secretly so that the manager cannot deny them later :: This is unethical.
+= Make decisions traceable in a light way.
+~ A note on the story: "Agreed 6 May, J. Owusu."
+! Decision records
+
+# R2 P B finance S 1
+Which source would most likely reveal a scope requirement that no stakeholder has mentioned?
++ Applicable regulations and internal standards :: Obligations exist whether or not anyone asks.
+- The project manager's personal preferences for the new system :: Preferences are not requirements.
+- The list of team members and the dates of their annual leave :: This concerns resourcing.
+- The agenda of the weekly status meeting for the project :: It records discussion topics.
+= Check documents and obligations as well as people.
+~ A retention rule adds an archiving requirement.
+! Document analysis
+
+# R2 A E manufacturing N 3
+A team splits every large story into "build", "test" and "fix" stories. Velocity looks healthy, but nothing is releasable until late. What is the problem?
++ Work is split by activity, so completed items do not deliver usable results :: Only thin, complete slices give feedback and value early.
+- The stories are now too small, which makes velocity an unreliable measure :: Size is not the core fault.
+- Testing should be done by a separate team after all the build stories are over :: This would delay usable results further.
+- Velocity should also count the defects found, to encourage faster fixing of them :: Counting defects rewards the wrong thing.
+= Each item should be done when it works.
+~ "Operator logs a stoppage" includes its build and test.
+! Activity-based splitting
+
+# R2 P I government S 3
+A large programme team wants to decompose work three years away to the same depth as next month's. What is the best advice?
++ Use planning packages for distant work and decompose them as information improves :: Depth follows knowledge while the total scope stays visible.
+- Decompose it all now, because a predictive plan cannot be changed once approved :: Predictive plans allow controlled elaboration.
+- Leave distant work out of the structure until the year in which it is to be done :: Total scope would be understated.
+- Decompose only the distant work now, since it carries the greatest uncertainty :: Uncertain work is hardest to detail.
+= Rolling-wave decomposition keeps totals honest.
+~ Year three appears as "regional rollout" with an outline estimate.
+! Planning packages

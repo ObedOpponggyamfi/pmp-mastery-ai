@@ -1,0 +1,349 @@
+# P1 P I construction S 1
+A flood barrier project's sponsor says the vision is obvious and needs no discussion. Early conversations suggest that the insurer, the port and residents expect different things. What should the project manager do?
++ Show the sponsor these differing expectations and propose a short session to agree the aim :: Evidence helps the sponsor see why discussion is worth the time.
+- Accept the sponsor's view and begin planning, returning to the matter only if complaints are received :: The differences are already visible and will grow.
+- Hold the session without telling the sponsor, then present the agreed result for approval :: Going around the sponsor damages the working relationship.
+- Write the three sets of expectations into the requirements and leave the vision unstated :: Requirements without a common aim will conflict.
+= Use observed differences to justify work on a common vision.
+~ The port may expect open shipping while residents expect a fixed wall.
+! Making the case for a vision
+
+# P1 P B manufacturing S 4
+Two leads disagree about a line upgrade, and the project manager suspects they understand the goal differently. What is the simplest way to check?
++ Ask each to describe what success will look like when the line is running :: Their descriptions expose any difference in the intended outcome.
+- Ask each whether they have read the project charter and agree with everything written in it :: Both will probably say yes.
+- Review which of the two has attended more of the planning meetings since the project was started :: Attendance does not show understanding.
+- Compare the hours each lead's team booked this month :: Effort figures reveal nothing about the goal.
+= Invite people to describe the end state in their own words.
+~ One talks about tonnes; the other talks about changeover time.
+! Describing success
+
+# P1 P V healthcare S 2
+A hospital's electronic prescribing project is promoted as "modernisation". Senior doctors are unmoved and some are openly sceptical. What is the most effective change?
++ Reframe the message around preventing medication errors, using their own ward data :: People respond to an aim connected to what they already care about.
+- Ask the chief executive to repeat the modernisation message at each of the medical staff meetings this quarter :: More of an unconvincing message will not help.
+- Offer doctors new tablet computers to encourage a more positive view of the modernisation :: Equipment does not supply a reason to care.
+- Concentrate communication on nurses and expect doctors to follow once the system is live :: Leaving sceptics out entrenches them.
+= Promote a vision through the values of the audience.
+~ Three recent near misses speak louder than "digital transformation".
+! Framing for the audience
+
+# P1 P E government S 3
+A long infrastructure programme's vision dates from five years ago. Each annual review has confirmed it "without change" in a few minutes. Travel patterns have since shifted sharply. What should the project manager recommend?
++ A review that tests the vision's underlying assumptions against current travel evidence :: A routine confirmation is not a real test; the assumptions need examining.
+- A new vision statement drafted at once, as any vision older than five years has certainly expired :: Age alone does not make it wrong.
+- Continuation of the present annual confirmation, since it has been performed as the plan requires :: The process is met but its purpose is not.
+- A change request to lengthen the programme so that new travel patterns can be studied at leisure :: This extends work without deciding what to test.
+= Review the assumptions, not just the words.
+~ Commuter peaks may have flattened as home working grew.
+! Testing vision assumptions
+
+# P1 P I finance S 1
+A new branch network project needs a vision. Which input is most useful to gather first?
++ The strategic goal it serves and what its key stakeholders need from it :: A vision links organisational strategy to the people affected.
+- The detailed cost estimate for each branch that is planned to be opened or refurbished during the first year :: Cost detail comes after direction.
+- The list of software tools that the project office normally uses for planning :: Tools do not shape the aim.
+- The holiday calendar of the team members who are likely to be assigned :: This is a scheduling input.
+= Ground the vision in strategy and stakeholder need.
+~ If strategy is to serve rural customers, branch hours matter more than design.
+! Inputs to a vision
+
+# P1 P V it S 4
+A vendor and an in-house team both endorse "a seamless customer experience" for a new contact system. The vendor means one screen for agents; the team means customers never repeating themselves. What should the project manager do?
++ Have both map a customer call end to end and agree what "seamless" must achieve :: A shared walk-through reveals and resolves the two meanings.
+- Accept the vendor's meaning, since the vendor has delivered many contact systems to other organisations :: Experience elsewhere does not define this organisation's aim.
+- Accept the in-house meaning and issue it to the vendor as a contract instruction without further talk :: Instruction without shared understanding invites dispute.
+- Keep the phrase undefined so that the contract stays flexible for both the parties :: Ambiguity in a contract relationship is costly.
+= Define shared slogans together before they become contractual disputes.
+~ One screen may still leave customers repeating details after a transfer.
+! Vendor alignment
+
+# P1 P B engineering K 2
+Which is the best way to promote a project vision among stakeholders over a long period?
++ Communicate it repeatedly in forms that suit each group and connect to progress :: Varied and relevant repetition sustains understanding.
+- State it once, formally and completely, at the kickoff meeting with all of the stakeholder groups present :: A single announcement fades.
+- Include it unchanged in the header of every monthly report that is issued :: Readers soon stop noticing it.
+- Leave each group to seek it out in the project repository when they need it :: Passive availability is not promotion.
+= Promotion is sustained and tailored communication.
+~ Show a photograph of the first connected household beside the aim.
+! Sustained communication
+
+# P1 P V mining N 3
+A mine's mill upgrade vision is "process more ore". A new closure plan shortens the mine life from twelve years to five. What should the project manager do?
++ Ask the sponsor to reconsider the vision and investment case under the shorter life :: The horizon changes what outcome is worth pursuing.
+- Continue with the upgrade as designed, since more ore per hour will be useful however long the mine operates :: A shorter life may not repay the investment.
+- Cut the quality of materials so that the equipment lasts only about five years :: This changes design without deciding purpose and may add risk.
+- Accelerate the schedule so that the upgrade starts earning before closure :: Speed does not settle whether it is still worthwhile.
+= A change in the planning horizon can change the intended outcome.
+~ A smaller debottlenecking job may now give better value.
+! Changed horizon
+
+# P1 P I general S 2
+A merger integration project's vision has been announced, but staff from the smaller firm read it as "you will be absorbed". What should the project manager do?
++ Listen to their reading and work with sponsors to show what their firm contributes to the aim :: The vision must be shared, and that requires their place in it to be real.
+- Tell them that the wording was approved by both boards and therefore cannot be read in that way :: Approval does not control interpretation.
+- Ask the larger firm's managers to reassure them individually whenever the subject is raised :: Reassurance from the other side may deepen the concern.
+- Wait for the integration to finish, when staff will see that their fears were mistaken :: Good people may leave before then.
+= Check how a vision sounds to those with most to lose.
+~ Naming the smaller firm's service model as the one to adopt can matter.
+! How a vision is heard
+
+# P1 P E it S 1
+A sponsor wants a vision agreed this week. Two essential stakeholder groups cannot attend until next month, and early design will begin now. What is the best approach?
++ Agree a provisional vision, limit early design to reversible work and confirm it with the absent groups :: This allows progress while keeping their influence real.
+- Declare the vision final this week and brief the two absent groups on it after they return next month :: Their views could no longer shape it.
+- Delay every activity until next month so that no work starts without a fully confirmed vision :: Some low-risk work can proceed.
+- Ask two attendees to represent the absent groups and treat their agreement as that of the groups :: Stand-ins cannot consent for them without a mandate.
+= Where time is short, keep the vision provisional and the work reversible.
+~ Data cleansing can start; screen design can wait.
+! Provisional vision
+
+# P1 P B healthcare S 4
+A project manager finds that two stakeholders use the word "discharge" differently, one meaning the doctor's decision and the other the patient leaving. What should she do?
++ Agree a single meaning with them and record it in plain words :: A shared definition prevents further misunderstanding.
+- Use whichever meaning is found first in the hospital's older policy documents and apply it without discussion :: The old meaning may not suit the project.
+- Avoid the word altogether in all project meetings and documents from now on :: Avoidance leaves their assumptions in place.
+- Let each continue with their own meaning, since both are correct in context :: Plans and measures would conflict.
+= Agree the meaning of key terms early, before plans rest on them.
+~ Timings differ by hours between the two meanings.
+! Common terminology
+
+# P1 A I government S 2
+A team's product owner presents the vision only to developers. Testers, designers and support staff learn it second hand. What should the project manager suggest?
++ Include the whole team when the vision is presented and discussed :: Everyone who shapes the product needs the direction first hand.
+- Ask developers to write a summary of the vision for the others after each of the product owner's sessions :: Second-hand summaries lose meaning.
+- Give testers and support staff the acceptance criteria, which already reflect the vision :: Criteria do not explain purpose.
+- Let support staff hear it after release, when customers begin to contact them :: Their insight would be lost.
+= Share the vision with the whole cross-functional team.
+~ Support staff often know which user pain matters most.
+! Whole team visioning
+
+# P1 A V finance S 3
+After a year a lending app has met its original vision: applications now take minutes. The backlog keeps growing with small items. What should the team do?
++ Work with the product owner and stakeholders to set the next outcome the product should pursue :: An achieved vision no longer guides, so a new direction is needed.
+- Continue delivering the small items in order, since a full backlog shows that the product is still in demand :: Activity without direction may add little value.
+- Restate the original vision more often so that the team remains proud of what it achieved :: Pride does not give direction.
+- Disband the team, because a product whose vision is met has no further work to do :: The product may still have important outcomes to serve.
+= A vision that has been reached needs a successor or a decision to stop.
+~ The next aim may be helping borrowers avoid arrears.
+! Achieved vision
+
+# P1 A I construction S 1
+A team will design a co-working space iteratively. Future members are not yet known. How should the team shape a vision?
++ Agree a target user group with stakeholders and plan to test that assumption early :: A clear hypothesis gives direction while allowing learning.
+- Wait until the space has tenants and then write a vision that describes the people who actually came :: The design would lack direction meanwhile.
+- Write a vision that welcomes everyone equally so that no possible member is ruled out :: A vision for everyone guides no design choice.
+- Let each iteration pick a different kind of user and keep whichever design is liked best :: This wanders without intent.
+= State the vision as a testable direction when users are uncertain.
+~ Interview ten freelancers before fixing the floor plan.
+! Vision under uncertainty
+
+# P1 A E healthcare S 4
+A team building a triage tool says "safety" and means no missed emergencies. Clinic managers say "safety" and mean staff not facing angry queues. Both ask for opposite thresholds. What should the facilitator do?
++ Separate the two concerns, name each, and have the product owner and stakeholders set their priority :: One word is carrying two aims, and they can only be weighed once distinguished.
+- Set the threshold midway between the two requests so that both meanings of safety are partly satisfied :: A midpoint may serve neither aim and risks harm.
+- Adopt the team's meaning without discussion, because clinical risk always outranks every other concern :: Clinical risk may well come first, but the managers' concern still needs a voice.
+- Ask managers to use a different word so that the team's definition of safety can stand unchallenged :: Renaming does not address their need.
+= Untangle overloaded words before making trade-offs.
+~ Queue anger may be solved by better waiting information, not thresholds.
+! Overloaded terms
+
+# P1 A B mining S 3
+A product's main user group has changed from surveyors to drill operators. What should the team do with its product vision?
++ Update it with the product owner so that it reflects the new users :: A vision should describe the people the product now serves.
+- Leave it as written, because a product vision is not meant to change once sprints have begun :: A stable vision can still be revised for good reason.
+- Remove all users from it so that it will not need updating if they change again :: Without users it loses meaning.
+- Add the drill operators to the backlog as a single large story to be done later :: Users are not a backlog item.
+= Keep the vision true to the product's real audience.
+~ Large buttons and glove use become central concerns.
+! Updating for new users
+
+# P1 A I engineering S 2
+A team member shares the product vision at a trade show, adding features that were never planned. Customers now expect them. What should the project manager help put in place?
++ A short, agreed account of the vision that team members can use externally :: Consistent messaging lets enthusiasm spread without creating false promises.
+- A rule that nobody except the sponsor may ever speak about the product outside the immediate project team :: This silences useful advocates.
+- The promised features at the top of the backlog so that customers are not disappointed :: Unplanned promises should not set priority.
+- A disciplinary note on the member's file to discourage others from doing the same :: Punishment discourages promotion.
+= Equip people to promote the vision accurately.
+~ Three sentences on who it serves and what it does not do.
+! External promotion
+
+# P1 A V general S 1
+A charity's product team has strong ideas about what donors want, and wants to write the vision from them. No donor has been consulted. What should the project manager suggest?
++ Speak with a few donors and treat the draft vision as assumptions until then :: Direct input guards against a vision built on guesses.
+- Write the vision from the team's ideas, since the members have worked with donation data for many years :: Data and experience do not replace donor voices.
+- Commission a year-long market study before any vision or sprint work is allowed to begin :: This is far too heavy for a first direction.
+- Ask the charity's trustees to guess what donors want and use their view instead :: Another set of guesses adds little.
+= Involve real stakeholders early, even lightly.
+~ Five interviews can overturn a confident assumption.
+! Assumption-based vision
+
+# P1 A I it S 4
+A sprint goal says "improve search". Half the team worked on speed and half on relevance, and neither finished. What should be done in future?
++ Express goals as a user outcome that makes clear which kind of improvement is meant :: Specific outcomes remove ambiguity about intent.
+- Assign speed to one half of the team and relevance to the other half in every sprint from now on :: This divides the team and keeps goals vague.
+- Lengthen the sprint so that there is time to finish both kinds of improvement together :: More time does not clarify the goal.
+- Let each developer record their own interpretation of the goal in the team's tracker :: Recording differences does not resolve them.
+= A vague goal invites divergent work.
+~ "Find the right part within three results" is unambiguous.
+! Ambiguous sprint goals
+
+# P1 A E manufacturing S 2
+A team's vision energises developers, but the operators' union calls it "automation by stealth" and may block trials. What should the project manager do?
++ Arrange open talks with the union on the intent and on commitments, involving the sponsor :: Acceptance depends on honest dialogue backed by someone able to make commitments.
+- Move the trials to a non-union site so that the team can keep delivering while the dispute runs its course :: This avoids the concern and damages trust.
+- Soften the language in the team's materials while keeping the intended effect on jobs unspoken :: Concealment will be discovered.
+- Ask the team to pause all work until the union announces that it no longer has any objection :: Waiting passively resolves nothing.
+= Promote a vision openly to those who could be disadvantaged by it.
+~ A retraining commitment may change the union's view.
+! Dialogue with unions
+
+# P1 A B general S 1
+A team is choosing words for its product vision. Which choice is best?
++ Plain language that users and stakeholders would recognise :: Everyone must be able to understand and repeat it.
+- Technical terms that show the sophistication of the planned architecture :: These exclude many readers.
+- Internal project codes and abbreviations that the developers use every day :: Outsiders cannot follow them.
+- Broad management phrases that could apply to nearly any product or team :: Generic phrases give no direction.
+= Write the vision for its readers.
+~ "Parents see today's homework at a glance."
+! Plain language
+
+# P1 H I construction S 2
+A hybrid school campus project has a fixed building contract and agile learning technology work. Teachers attend only the technology reviews and think the building is unrelated. What should the project manager do?
++ Present both at reviews as parts of one vision for how pupils will learn :: Showing the connection helps teachers support the whole outcome.
+- Send teachers the construction contractor's monthly progress report so that they know building work is under way :: Progress data does not show the connection.
+- Keep the two separate, since teachers cannot change a building contract that is already signed :: Their understanding still matters for use.
+- Invite teachers to the contractor's site safety meetings as observers each fortnight :: Safety meetings do not convey the vision.
+= Promote the whole outcome, not only the part a group can see.
+~ Flexible rooms only work if timetabling software supports them.
+! Whole outcome
+
+# P1 H V government S 3
+A hybrid welfare project's vision was "fewer office visits". A new law requires in-person identity checks for every claimant. What should the project manager do?
++ Work with the sponsor to restate the aim in light of the law and replan both streams :: The legal change limits what success can be, affecting direction and plans.
+- Keep the vision and look for technical ways of completing the identity checks without anyone attending an office :: That may breach the new law.
+- Change only the fixed-plan office works, because the software stream adapts by itself :: Both streams depend on the aim.
+- Treat the law as a risk to be monitored until it is tested in the courts :: An enacted law is not a risk to watch.
+= Legal change can redefine the achievable future.
+~ The aim may become "one visit, then never again".
+! Legal change
+
+# P1 H I it A 1
+A hybrid data centre and application project has a steering group that wants a vision statement. Which draft is strongest?
++ "Staff can work reliably from anywhere, with no service lost during the move" :: It describes an outcome that both streams serve.
+- "Migrate 240 servers by September and deliver twelve application releases" :: These are deliverables and dates.
+- "Be a world-class technology function that embraces innovation at all levels" :: This is generic and hard to act on.
+- "Use cloud services wherever possible and follow agile methods in all teams" :: These are solution and method choices.
+= A strong vision states a concrete outcome for real people.
+~ Both server and application teams can test choices against it.
+! Comparing vision drafts
+
+# P1 H E engineering N 4
+On a hybrid vehicle project, hardware gates pass and software demos please, yet the integrated prototype disappoints the sponsor. Each team believes it met the vision. What should happen next?
++ Use the prototype with both teams and the sponsor to pinpoint where their pictures of success differ :: A tangible object lets differing expectations be located precisely.
+- Tighten the gate and demo criteria separately so that each team must meet a stricter standard next time :: Separate tightening leaves the shared picture unresolved.
+- Replace the integration lead, since passing each part shows that integration has been poorly managed :: Blame is premature and misses the likely cause.
+- Ask each team to document its reading of the vision and file the two documents with the gate records :: Filing differences does not reconcile them.
+= Use integrated results to test whether the vision is truly shared.
+~ "Quiet" may mean cabin noise to one team and alert sounds to the other.
+! Integration and shared vision
+
+# P1 H B finance S 1
+A hybrid payments project is about to start. What gives both the fixed and iterative streams a common starting point?
++ A vision agreed with key stakeholders before either stream plans in detail :: Both streams need the same direction from the start.
+- A single detailed schedule that fixes every task for both of the streams in advance :: This removes the iterative stream's flexibility.
+- A rule that the iterative stream waits until the fixed stream has finished its design :: Sequencing is not a common direction.
+- A shared software tool in which both streams record their daily progress :: A tool does not give a common aim.
+= Agree the destination before planning the routes.
+~ Both streams then judge choices against "instant, safe payment".
+! Common starting point
+
+# P1 H I healthcare S 3
+A hybrid care home project completes its building phase, and care software work continues. The building team that championed the vision is leaving. What should the project manager do?
++ Arrange for others to take up that champion role and hand over the thinking behind the aim :: A vision needs active carriers when its champions depart.
+- Assume that the written statement will carry the vision forward without any particular person promoting it :: Documents do not champion anything.
+- Ask the software team to write a new vision that suits only the remaining work :: The outcome has not changed.
+- Keep the building team on the project payroll solely so they can promote the vision :: This is disproportionate.
+= Plan succession for vision champions.
+~ Resident stories gathered by the builders can be passed on.
+! Champion succession
+
+# P1 H V mining S 4
+A hybrid water recycling project's environmental team reads "zero discharge" as no water ever leaves the site. Engineers read it as no untreated water leaves. The designs differ greatly in cost. What should happen?
++ Confirm the intended meaning with the sponsor, permit holder and affected parties, then record it :: The definition carries legal and cost consequences and needs authoritative agreement.
+- Design to the stricter reading without consulting anyone, because stricter is always the safer choice :: It may waste large sums and was possibly never intended.
+- Design to the cheaper reading and revisit the matter if the environmental team raises it again :: This leaves a known misunderstanding open.
+- Let the two teams negotiate a percentage of water that may be discharged untreated :: The teams cannot trade away permit conditions.
+= Define loaded terms with those who have authority and a stake.
+~ The permit may already set out which discharges are allowed.
+! Loaded terms
+
+# P1 H I general S 2
+A hybrid event venue project has a strong vision, but only managers hear it. Casual staff who will run events do not. What should the project manager do?
++ Build it into their shift briefings with examples from their own tasks :: Those who deliver the experience need to understand the aim.
+- Trust managers to pass on what matters if and when they judge that casual staff need to hear about it :: Uneven messages or none will result.
+- Give casual staff the full project charter to read before their first shift at the venue :: The charter is long and poorly suited.
+- Wait until casual staff become permanent before including them in such matters :: Many will run events before then.
+= Promote the vision to everyone who brings it to life.
+~ "No guest queues longer than the warm-up song."
+! Reaching casual staff
+
+# P1 H E it S 3
+A hybrid cyber security programme's vision assumed attackers mainly target servers. Evidence now shows attacks mainly target staff through phishing. Hardware purchases are half complete. What should the project manager do?
++ Review the vision and spend with the sponsor, including what remaining hardware still serves the aim :: The threat picture changed, so direction and commitments need a joint, forward-looking decision.
+- Complete all hardware purchases first so that the predictive part closes cleanly before any review begins :: Money may be spent on low-value items.
+- Move the whole budget to staff training at once, since the evidence about phishing is clear :: Reallocation needs authority and some hardware still matters.
+- Add a phishing course to the backlog and leave the programme's vision and plans as they are :: A small addition may not match the scale of the change.
+= New evidence about the problem should prompt a review of the intended solution.
+~ Some server upgrades may still close serious weaknesses.
+! Changed problem picture
+
+# P1 H B government K 2
+Which behaviour by a project manager best promotes a vision?
++ Referring to it when explaining decisions and acting consistently with it :: Consistent words and actions make a vision credible.
+- Praising the vision in speeches while rewarding work that runs against it :: This destroys credibility.
+- Keeping discussion of it to formal occasions so that it remains special :: Rare mention lets it fade.
+- Asking others to promote it while concentrating personally on schedules :: Leadership cannot be wholly handed off.
+= Actions are the strongest promotion.
+~ Declining an attractive extra because it does not serve the aim.
+! Consistent behaviour
+
+# P1 H V manufacturing S 1
+A hybrid electric bus project's city client, operator and drivers each have a stake. A workshop yields a vision that drivers' representatives call "fine words for the city". What should the project manager do?
++ Ask what is missing for drivers and revise the draft with all three present :: Reworking it together turns nominal agreement into shared ownership.
+- Record that drivers attended the workshop and proceed with the statement the majority supported :: Attendance is not endorsement.
+- Add a separate paragraph on drivers' welfare to the appendix of the project charter :: An appendix signals that their concern is secondary.
+- Let the city decide, since it is the client and is paying for the buses and chargers :: Drivers' support still affects success.
+= Test for real ownership, not merely participation.
+~ "Drivers finish each shift with charge to spare and no added stress."
+! Genuine ownership
+
+# P1 A V it S 2
+A product owner changes the way the vision is described at every review, following the latest stakeholder comment. The team is losing trust. What should the project manager do?
++ Help the product owner settle a stable statement and show how new input is weighed against it :: Consistent promotion builds trust while still allowing considered change.
+- Tell the team to pay attention only to sprint goals and to disregard what is said about the vision :: Sprint goals would lose their anchor.
+- Ask stakeholders to stop commenting at reviews until the product owner's view has become firmer :: Feedback is needed.
+- Take over presentation of the vision so that the description stays the same from review to review :: The project manager should not displace the owner.
+= A vision promoted inconsistently is not trusted.
+~ Keep a short note of why each actual revision was made.
+! Consistency of message
+
+# P1 P B general S 2
+A project manager wants the team to remember the vision. Which wording is most likely to stay with people?
++ "Every villager can reach a clinic within an hour" :: It is short, concrete and about people.
+- "Leveraging synergies to optimise integrated health access outcomes across the district" :: Jargon is hard to recall.
+- "Phase one roads, phase two bridges and phase three signage, each within budget" :: A phase list is not a vision.
+- "To do our very best for everyone involved in the project at all times" :: This is too vague to guide action.
+= Concrete and short statements are remembered and used.
+~ A driver can tell whether a design choice helps.
+! Memorability
+
+# P1 P V finance S 2
+A project manager promotes a vision of "simpler lending" while her own project requires teams to complete eleven approval forms for any small change. Staff point this out. What should she do?
++ Accept the point, simplify what she can and explain what must stay and why :: Credibility requires her own practices to reflect the vision where possible.
+- Explain that the vision applies to the product for customers and not to the way the project itself is run :: Technically true, but it ignores a fair challenge to her credibility.
+- Remove all the approval forms at once so that the project is seen to practise what it preaches :: Some controls may be necessary.
+- Ask staff to keep such comments out of meetings so that the vision is not undermined in public :: Suppressing criticism damages trust further.
+= Promoters of a vision are judged by their own conduct.
+~ Merging three forms into one shows good faith.
+! Credible promotion

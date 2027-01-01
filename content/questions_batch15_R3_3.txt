@@ -1,0 +1,220 @@
+# R3 P I finance S 1
+A finance system project's sponsor says success means closing the month in three days. The team's plan measures only go-live date and budget. What should the project manager do?
++ Add the three-day close as a measured objective and plan work that achieves it :: Success measures should reflect the intended value.
+- Keep the plan as it is, because date and budget are the measures that a project manager controls :: Controlling delivery is not enough if the purpose is missed.
+- Tell the sponsor that the speed of month end is an operational matter outside the project :: It is the reason the project exists.
+- Record the remark as an assumption and check it once the system is live :: A success measure is not an assumption.
+= Delivery constraints and value objectives both need to be planned and tracked.
+~ Reconciliations are automated first because they drive the close.
+! Success measures
+
+# R3 A V healthcare S 2
+A product owner keeps promoting small cosmetic changes because they are quick and raise the sprint's completed count. A larger item that would cut medication errors keeps slipping. What should the project manager raise?
++ That the order should reflect value and risk, and that the large item can be split into usable parts :: Splitting gets value moving without losing focus.
+- That the team should raise its velocity so that both the cosmetic and large items fit in one sprint :: Pushing velocity does not fix the ordering.
+- That cosmetic changes should be banned from the backlog for as long as the product exists :: Some may have real value.
+- That the large item should be moved to a separate project with its own budget and team :: This is slow and unnecessary.
+= A high completed count can hide low value.
+~ Start with barcode checks for one high-risk drug class.
+! Value over volume
+
+# R3 H I government S 3
+A records agency must build a secure archive, which is a long fixed-scope job, and a public search service, where needs are uncertain. How should value delivery be planned?
++ Build the archive predictively while releasing the search service in small steps as data is ready :: Each part suits its own level of uncertainty.
+- Deliver both in one final release, since the search service cannot exist without the entire archive :: It can start with the records already loaded.
+- Run both as short sprints with no long-range plan, so that the agency can change its mind on either :: Fixed archive work benefits from planning.
+- Finish every search feature first and choose the archive's design after users have tried them :: Search depends on stored records.
+= Tailor the approach to each part and connect the releases.
+~ Births from 1990 onwards become searchable first.
+! Hybrid value delivery
+
+# R3 P B engineering S 4
+Why should the business case be reviewed during a project and not only at approval?
++ Conditions change and the work may no longer be worth doing :: Justification can be lost.
+- The finance team needs practice in preparing such documents for other projects :: That is not the purpose.
+- A review always leads to more money being granted to the project team :: Reviews can reduce or stop funding.
+- The original figures are usually lost once the planning work is over :: Records are kept; relevance is the issue.
+= Continuing is a decision that should be re-tested.
+~ A fuel price fall halves the saving from a conversion.
+! Business case review
+
+# R3 H E finance N 4
+A programme can spend its last 400,000 on one of two options. Option A completes a feature set with a 60 percent chance of earning 900,000 and otherwise nothing. Option B hardens what exists and is certain to protect 500,000. Using expected value alone, which is better, and what else should be discussed?
++ A at 540,000, but discuss whether the organisation can bear a 40 percent chance of nothing :: Expected value favours A; risk appetite may not.
+- B at 500,000, since a certain amount is always larger in expected value than an uncertain one :: 0.6 times 900,000 is 540,000.
+- A at 900,000, since that is what the feature set will earn once it has been completed :: The probability must be applied.
+- B at 100,000, and nothing else, as its net gain is the only figure that matters :: A's expected value is higher at 540,000.
+= Expected value informs a choice; attitude to risk completes it.
+~ A net 140,000 expected for A against a sure 100,000 for B.
+! Expected value and appetite
+
+# R3 A I construction S 5
+A contractor's daily site log app was meant to cut disputes over what happened on site. How should its benefit be followed?
++ Track disputes and the time to settle them, compared with earlier jobs of similar size and type :: These measure the intended effect.
+- Count log entries per day, and report a rising count as a sign that disputes are being prevented :: Entries show use, not fewer disputes.
+- Ask the app developers for a monthly statement that the software is working as it was designed :: Functioning is not benefit.
+- Check at closure that every site manager has an account and has been shown how to use the app :: Accounts and training are activities.
+= Track the problem the product was meant to reduce.
+~ Disputed delay claims fall from six a year to two.
+! Benefit tracking
+
+# R3 P V government S 2
+A flood defence programme has three sites. Site one protects 2,000 homes and is hard to build. Site two protects 50 homes and is easy. Site three protects a hospital with no alternative. The council wants an early "win". What should the project manager advise?
++ Sequence by protection and risk to life, while seeking a small early step where it does not delay them :: Value leads; visibility is secondary.
+- Build site two first, because an early success will keep the council and the public confident in the work :: This leaves far greater exposure.
+- Build site one first, because the number of homes is the only measure that should count here :: The hospital's criticality matters too.
+- Start all three together on one third of the resources each, so that every community sees work :: Thin spreading delays all protection.
+= Do not trade major protection for appearances.
+~ Temporary hospital barriers go in while design of site one proceeds.
+! Sequencing by protection
+
+# R3 A B finance K 2
+What does "cost of delay" help a product owner decide?
++ Which item loses the most value if it has to wait :: It puts urgency into value terms.
+- Which team member is most often late with finished work :: It is not about individuals.
+- How much penalty a supplier owes for a late delivery :: That is a contract matter.
+- When the project's final closure report should be issued :: It does not concern reporting dates.
+= Urgency matters as much as size of value.
+~ A tax feature loses everything if it misses the filing season.
+! Urgency in priority
+
+# R3 H I it S 1
+Warehouse managers and drivers use one logistics system. The managers attend every workshop; drivers cannot leave their routes. What should the project manager do to capture what drivers value?
++ Go to them, through ride-alongs or short sessions at shift change, away from the office :: Reach users where they work.
+- Rely on the managers, who supervise the drivers and can describe their daily needs on their behalf :: Supervisors may miss real difficulties.
+- Email drivers the full requirements document and ask for written comments within the week :: Few will read or answer it.
+- Wait until the pilot, when drivers will be able to report whatever is wrong with the system :: Late discovery is costly.
+= Make participation practical for those who do the work.
+~ Drivers reveal that signing on a screen in rain is the worst step.
+! Reaching users
+
+# R3 A I engineering S 3
+A hardware team cannot release part of a physical controller to customers each month. How can it still obtain value from working in increments?
++ Show working prototypes or simulations to users and act on what they learn, before the next cycle :: Learning is value even before release.
+- Abandon increments and return to one design review held at the very end of the whole development :: This delays feedback and risk discovery.
+- Ship unsafe early units to customers so that they can report the faults that they find in them :: Safety cannot be sacrificed.
+- Release the user manual chapter by chapter so that something is delivered in every month :: Documents alone give little learning.
+= Increments can deliver knowledge and reduced risk when shipping is not possible.
+~ A 3D-printed panel shows that operators cannot reach the stop button.
+! Prototype increments
+
+# R3 P E general S 5
+A university's new timetabling system was justified by fewer clashes and less staff time. One year on, clashes have halved but staff time has risen because of extra data entry. What should the benefits review conclude?
++ One benefit is met and one is not, with actions proposed on data entry to bring staff time back down :: Each benefit is judged separately and honestly.
+- The project succeeded, because the reduction in clashes is large enough to outweigh everything else :: The trade-off has not been measured.
+- The project failed, because any benefit that is missed means that the whole investment was wasted :: Partial benefit is still real.
+- No conclusion can be drawn until staff stop complaining about the extra data entry work :: The data already support a finding.
+= Report each benefit and disbenefit against its target and act on gaps.
+~ Import enrolment data automatically to cut re-keying.
+! Benefits review
+
+# R3 H I construction S 2
+On a road project, a digital traffic model could be refined for three more months, or the worst junction could be rebuilt now using the present model. What should guide the choice?
++ Whether more modelling would plausibly change the decision enough to justify the wait it would cost :: Information has value only if it can change action.
+- The modelling team's wish to finish their work to the highest standard that they can reach :: Perfection is not the aim.
+- The rule that physical works should always begin as early as possible, whatever is unknown :: No such rule holds.
+- The amount already paid for the model, which should be used fully before any work begins :: Past spending is sunk.
+= Compare the value of more information with the cost of waiting for it.
+~ If all plausible results point to a roundabout, start building.
+! Value of information
+
+# R3 A V finance S 4
+After four releases, an investment app meets its targets for sign-ups, but users rarely return and revenue depends on repeat use. What should the project manager encourage?
++ Review the outcome goals with the product owner and direct work at why users leave after their first visit :: Sign-ups were a poor proxy for value.
+- Celebrate the target and continue with the planned features that are meant to attract more sign-ups :: More sign-ups will not fix low retention.
+- Ask marketing to raise the sign-up target so that revenue grows despite the rate of return :: Acquisition without retention wastes money.
+- Report only sign-ups to the sponsor until the team has found out how to keep users coming :: Withholding information is not acceptable.
+= Check that the measure being met is the one that creates value.
+~ Interviews show that the first deposit step is confusing.
+! Vanity metrics
+
+# R3 P I general S 1
+A library's new opening-hours project is said to deliver "social value". A councillor doubts that this can be assessed. What should the project manager propose?
++ Agree indicators such as visits by students and older residents, and survey results :: Social value can be observed through chosen indicators.
+- Drop the phrase from the business case and justify the project by ticket and fine income only :: This discards the main purpose.
+- Give it a cash figure chosen by the project team so that it can be added to the other benefits :: An arbitrary number has no credibility.
+- State that social value is a matter of opinion and needs no measurement of any kind :: Unmeasured claims cannot be defended.
+= Non-financial value can be made visible with sensible indicators.
+~ Evening study visits and reported confidence, before and after.
+! Measuring social value
+
+# R3 A I it S 2
+A backlog item is valuable but very large, and it will not fit in a sprint. What should the product owner and team do?
++ Split it into smaller pieces that each give something usable, and order those by value :: Value can then arrive in steps.
+- Lengthen the sprint to whatever duration the item needs, and return to the normal length afterwards :: A stable cadence should be kept.
+- Split it into design, build and test stories and spread those over three successive sprints :: Layered stories deliver nothing alone.
+- Leave it at the bottom of the backlog until a quieter period allows the team to take it whole :: This delays high value.
+= Split large items by user value, not by activity.
+~ Start with paying by card; add vouchers later.
+! Splitting stories
+
+# R3 P V manufacturing S 4
+A new line was approved to meet forecast demand for a product. Before equipment is ordered, marketing reports that customers are shifting to a variant the line cannot make. What should the project manager do?
++ Pause the order commitment and take the updated demand and options to the sponsor before money is committed :: The irreversible step should follow a fresh decision.
+- Place the order to protect the schedule, and adapt the line later if the shift in demand continues :: Adapting later may be costly or impossible.
+- Change the equipment specification to suit the variant without seeking any further approval :: This bypasses change control.
+- Ignore the report, because demand forecasting belongs to marketing and not to this project :: It bears directly on the justification.
+= Act on new value information before irreversible spending.
+~ Compare a flexible line at higher cost with the original.
+! Irreversible commitment
+
+# R3 H B mining K 5
+Which is an example of a disbenefit of a new access control system at a mine gate?
++ Longer queues at the gate during shift change :: It is a negative effect expected from the change.
+- A possibility that the supplier might deliver the turnstiles late :: That is a risk.
+- The cost of buying and installing the turnstiles and card readers :: That is a cost.
+- A faulty reader found during testing and then replaced :: That is a defect.
+= A disbenefit is an outcome of the change that some stakeholder sees as negative.
+~ Record it and consider a second lane.
+! Disbenefit example
+
+# R3 A E government S 1
+A policy team and a digital team share a product. Policy defines value as correct decisions; digital defines it as completed online applications. A design change would raise completions but also raise wrong awards. What should the project manager do?
++ Bring both to the sponsor to set an outcome that balances completion with accuracy :: A single shared measure stops one from harming the other.
+- Release the change, as completed applications are the measure that the digital team is judged by :: This damages the other part of value.
+- Block the change permanently, as legal correctness leaves no room for any trade-off with ease of use :: Other designs may achieve both.
+- Let each team keep its own target and deal with the wrong awards when auditors raise them :: This invites known harm.
+= Paired measures guard against gaining one kind of value by losing another.
+~ Completion rate together with error rate on awards.
+! Guardrail measures
+
+# R3 P I healthcare S 3
+A hospital's new sterilisation unit can open two of its four bays while the rest are fitted out. Surgery lists are being cancelled for lack of instruments. What should the project manager examine?
++ Whether two bays can be validated and run safely during the fit-out :: Early capacity could cut cancellations.
+- How to hold a single opening ceremony when all four bays have been completed as the plan shows :: Ceremony should not delay patient benefit.
+- Whether two bays can start without validation, given the pressure on the surgery lists :: Validation is a safety requirement.
+- How to speed up the fit-out by leaving out the infection control checks on the last bays :: This creates patient risk.
+= Release usable capacity early when it can be done safely.
+~ Dust barriers and a separate contractor route are added.
+! Partial operation
+
+# R3 A I general S 5
+A school's homework app team wants to know whether a reminder feature helps. What is the most reliable approach?
++ Give it to some classes first and compare submission rates with similar classes over the same weeks :: A comparison group isolates the effect.
+- Release it to every class and take any rise in submissions during the term as proof of its effect :: Other factors may explain a rise.
+- Ask the developer who wrote the feature how much it is likely to improve the submission rate :: Opinion is not evidence.
+- Count the reminders sent each week and report that figure as the benefit of the new feature :: Messages sent are output.
+= Compare with a similar group to see what the change itself did.
+~ Four classes with reminders, four without, for six weeks.
+! Controlled comparison
+
+# R3 H V engineering S 4
+A smart meter programme's rollout is predictive and its analytics are agile. Analytics show that the promised demand savings will only appear if customers get usage alerts, which are not in scope. What should the project manager do?
++ Take the evidence to the sponsor with a change request for alerts and its effect on value :: The benefit depends on something the scope lacks.
+- Have the analytics team add alerts quietly within their sprints, as their backlog is flexible by design :: Flexibility does not cover unapproved programme scope.
+- Complete the rollout as scoped and let the next programme deal with any shortfall in the savings :: The shortfall is foreseeable now.
+- Remove the demand savings from the business case so that the programme cannot miss that target :: This hides lost value.
+= When scope cannot deliver the benefit, change one or the other openly.
+~ A pilot group with alerts uses 6 percent less at peak.
+! Scope and benefit gap
+
+# R3 P E construction N 2
+A developer can release capital by selling units. Plan one completes all 60 flats in month 24. Plan two completes 20 flats in month 12 and 40 in month 26, at 220,000 extra cost. Buyers pay on completion, and borrowing costs 1 percent a month. Each flat sells for 200,000. Using simple interest, what is the net effect of plan two?
++ A gain of 100,000 :: Interest saved on 20 flats is 480,000, lost on 40 is 160,000, less the 220,000 cost.
+- A gain of 480,000, which is the interest saved by selling twenty flats a whole year earlier than before :: The later 40 flats and extra cost are ignored.
+- A loss of 220,000, since all sixty flats are sold in the end for the same total as under plan one :: Timing of receipts has value.
+- A gain of 260,000, being interest saved less the extra cost of building in two stages :: The two-month delay on 40 flats costs 160,000.
+= Phasing can add cost, so net the timing gains against every effect.
+~ 20 flats x 200,000 x 12 percent = 480,000; 40 x 200,000 x 2 percent = 160,000.
+! Net effect of phasing
+

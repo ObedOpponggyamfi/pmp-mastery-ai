@@ -1,0 +1,599 @@
+# P6 P I engineering S 1
+A client for a conveyor system says it must be "easy to maintain". What is the best way to establish what that means?
++ Go through the routine maintenance tasks with the client's fitters and agree access and time targets for each :: Task-based targets make the expectation testable.
+- Specify the supplier's standard maintenance package :: It may not match the fitters' tasks.
+- Ask the client's buyer to confirm the phrase in writing :: The words would still be vague.
+- Let the design team apply its usual rules of good practice :: The client's meaning is never checked.
+= Express expectations through the tasks they concern.
+~ A roller can be changed by two people within an hour.
+! Maintainability expectations
+
+# P6 A I it S 1
+A startup client describes its target users, but the team doubts the description. What is the best way to identify what users really expect?
++ Run quick interviews and prototype tests with people from the target group, then share the findings with the client :: Evidence tests the assumption and keeps the client involved.
+- Build exactly to the client's description :: An untested description may be wrong.
+- Replace the client's description with the team's own view :: Another untested assumption.
+- Wait for the usage figures after full launch :: The learning comes too late.
+= Validate assumptions about users early.
+~ Users turn out to be managers, not students.
+! Validating users
+
+# P6 H I construction S 1
+A new depot project has a fixed building shell and a fit-out that evolves. The bus company's drivers, cleaners and planners will all use it. What should be done?
++ Identify each user group's expectations early, fixing those that affect the shell and revisiting fit-out ones :: Timing follows what is costly to change.
+- Collect all expectations after the shell has been built :: Some would then be unaffordable.
+- Collect only the planners' expectations for both parts :: Other users would be missed.
+- Freeze every expectation at the start, including fit-out details :: This loses useful flexibility.
+= Gather expectations before the decisions they affect become fixed.
+~ Wash bay drainage must be known before the slab is poured.
+! Timing of elicitation
+
+# P6 P B finance S 1
+What is an external customer of a bank's project to build a new loan application service?
++ A member of the public who applies for a loan :: Applicants are outside the bank and use the service.
+- The bank's credit officer who reviews each application as it comes in :: An internal customer.
+- The bank's head of lending who sponsors and funds the development work :: An internal customer.
+- The bank's own help desk staff who will answer the applicants' calls :: Internal support staff.
+= External customers are outside the organisation and receive the value.
+~ Applicants expect a decision within a day.
+! External customer
+
+# P6 P I government S 1
+A public works client's brief omits who will clear snow from a new footbridge. The design choice affects this. What should the project manager do?
++ Raise the question with the client and its maintenance team before fixing the deck design :: Operators' expectations shape the design and should be agreed.
+- Design for manual clearing and mention it at handover :: The client may have assumed otherwise.
+- Leave maintenance matters out, as the brief is silent on them :: A foreseeable need would be missed.
+- Add heating to the deck and include it in the final account :: Unapproved cost.
+= Ask about operation and upkeep when the brief is silent.
+~ The maintenance team needs a width for its small plough.
+! Upkeep expectations
+
+# P6 A E healthcare S 1
+A product owner lists patients as the customer of a ward medication app, though nurses use it and pharmacists rely on its records. What should the project manager encourage?
++ Map each group's benefit and use, and identify what each of them expects from the app :: Value reaches several customers in different ways.
+- Keep patients as the only customer, since care is ultimately for them :: Nurses' and pharmacists' needs would be missed.
+- Make nurses the only customer, as they touch the screens :: Other expectations remain.
+- Let developers decide which group to design for each sprint :: This gives no coherent direction.
+= A product can have several customers with distinct expectations.
+~ Pharmacists need batch numbers that nurses rarely see.
+! Several customers
+
+# P6 P I manufacturing S 1
+A client wants a new mixing line to "keep up with demand". Which information is most needed to turn this into an expectation that can be met?
++ The demand forecast, its peaks and the client's allowance for growth :: Capacity expectations need numbers and a time frame.
+- The brand of the mixers used in the client's present lines :: Useful for spares, not capacity.
+- The names of the operators who will run the new mixing line :: Staffing, not demand.
+- The date on which the client's present line was first installed :: History, not demand.
+= Define capacity expectations with figures and horizons.
+~ Peak demand in December is 40 percent above average.
+! Capacity expectations
+
+# P6 H V it S 1
+A client's legal team, operations team and end users each describe "data retention" differently for a new service. What should happen?
++ Capture each meaning, settle which are legal duties, and agree the rest with the client's owner :: Obligations and preferences must be distinguished and owned.
+- Adopt the longest period mentioned, to be safe :: Keeping data too long can break the law.
+- Adopt the shortest period mentioned, to save storage :: It may breach a legal duty.
+- Leave the setting configurable and record no expectation at all :: The duty remains undefined.
+= Separate legal duties from wishes when expectations differ.
+~ Seven years for invoices; thirty days for draft notes.
+! Retention expectations
+
+# P6 P I mining S 2
+A client expects a blast monitoring report each morning. The team's plan produces it weekly, and the difference is noticed in the second month. What should the project manager do?
++ Acknowledge the gap, agree what the client needs and update the plan through the proper process :: The mismatch is corrected openly and recorded.
+- Continue weekly because the plan was approved :: The client's need stays unmet.
+- Send a daily report without assessing the effort :: Unplanned work.
+- Tell the client to read the communications plan again :: Defensive and unhelpful.
+= When a mismatch appears, resolve it and update the records.
+~ A short daily summary is added; the full report stays weekly.
+! Reporting mismatch
+
+# P6 A I government S 2
+A customer agency's priorities have changed, but the team's release goal was set three months ago. How should outcomes be kept aligned?
++ Revisit the release goal with the product owner and reorder the backlog to match :: Goals must follow current expectations.
+- Deliver the release goal as first set, then ask about the new priorities :: Effort goes to the old need.
+- Let each developer choose work that seems to fit the new priorities :: Uncoordinated.
+- Add the new priorities on top and keep all of the old scope :: Capacity does not stretch.
+= Release goals are reviewed when customer priorities move.
+~ Fraud checks move ahead of report styling.
+! Revisiting the goal
+
+# P6 H I healthcare S 2
+A clinic build has a fixed opening and an evolving booking system. Which practice keeps both matched to what the clinic expects?
++ A shared plan of milestones and demonstrations with the clinic, reviewed together each month :: One view covers both kinds of work.
+- Separate reports to different clinic staff with no common view :: Gaps between the two go unseen.
+- Demonstrations of the building and sign-off of software once :: The methods are misapplied.
+- A single review on the day before opening :: Too late to correct.
+= Give the customer one view of both streams.
+~ Booking screens are tried in the finished reception.
+! One customer view
+
+# P6 P E construction S 2
+A client's architect instructs a change on site that the client's finance lead later says she never expected to pay for. What should have been in place?
++ A stated authority for who may request changes, with costs agreed before work :: Expectations of cost depend on clear authority and approval.
+- A rule that the project manager accepts any instruction given on site by the client's team :: This causes the problem.
+- A larger contingency, so that unexpected changes need not be discussed with finance :: Hides, not aligns.
+- A monthly summary of changes sent to finance after the work had been done :: Too late to control.
+= Agree who can change expectations, and at what point cost is approved.
+~ The contract names one instructing officer.
+! Change authority
+
+# P6 A V manufacturing S 2
+A team can meet a customer's wish for faster setup either by a large rebuild or by a simpler guided checklist. What should guide the choice?
++ A test of which option reaches the setup time the customer actually needs :: The outcome, not the scale of work, decides.
+- The team's preference for the more interesting piece of engineering work :: Not a customer criterion.
+- The option with more features, because it will seem better value :: More is not necessarily better.
+- The option named first by the customer, whatever its effect on setup time :: The need matters more than the first idea.
+= Meet the expected result by the simplest means that works.
+~ The checklist cuts setup from 40 minutes to 15.
+! Simplest sufficient solution
+
+# P6 P I it S 2
+A client says during testing that a screen should work "the way we discussed". No record exists. What should the project manager do?
++ Ask the client to show what is meant, compare it with the baseline and agree the next step :: Facts are established before deciding whether it is a defect or change.
+- Insist that unrecorded discussions cannot be considered :: Damages trust.
+- Make the change at once to avoid an argument :: May be unapproved scope.
+- Ask the team to guess what was discussed and build it :: Guessing invites another miss.
+= Reconstruct the expectation before judging it.
+~ A sketch from a workshop photo settles it.
+! Unrecorded expectation
+
+# P6 A B finance S 2
+What is the product owner's main part in keeping delivered work aligned with customer expectations?
++ Ordering the backlog to reflect what customers value now :: The order steers what is built next.
+- Writing all of the program code for the highest priority items :: Developers build.
+- Approving the salaries of the members of the development team :: Not a product owner task.
+- Preparing the organisation's annual financial statements :: Unrelated.
+= The ordered backlog carries customer expectations into the work.
+~ A new payment need moves to the top.
+! Backlog ordering
+
+# P6 H V mining S 2
+A mine expects an autonomous drill rig to raise metres drilled. Early trials meet the technical specification but require frequent stops to reposition. What should the project manager do?
++ Share the trial results, estimate the real gain and agree actions or a revised expectation :: The outcome is what the customer cares about.
+- Report that the specification is met and that the trial is a success :: The expected gain is at risk.
+- Change the specification to include the stops, then report compliance :: Manipulates the measure.
+- Extend the trials without telling the mine why they continue :: Conceals the issue.
+= Meeting specification does not guarantee the expected benefit.
+~ A new survey step cuts stops by half.
+! Specification and benefit
+
+# P6 P I healthcare S 2
+A client wants to skip a scheduled design review because its staff are busy. What should the project manager do?
++ Explain what could go unnoticed and offer a shorter or differently timed review :: The purpose is kept while respecting the client's time.
+- Cancel the review and treat the design as accepted without further contact :: Acceptance is not implied.
+- Hold the review without the client and send the minutes as approval :: The client has not checked anything.
+- Insist on the full review at the original time whatever the client says :: Inflexible and likely to fail.
+= Protect the checkpoints that keep expectations aligned.
+~ A one-hour review of three key rooms replaces a full day.
+! Protecting reviews
+
+# P6 A I construction S 2
+A client likes each fit-out increment but its overall budget is being used faster than expected. What should the project manager do?
++ Show the spend trend and remaining scope and agree what to prioritise :: Satisfaction with parts must be set against the whole.
+- Keep delivering popular increments until the money runs out :: The client will be caught out.
+- Lower the quality of later increments without telling the client :: Deceptive.
+- Stop all work until more funding has been promised in writing :: Premature.
+= Keep the customer's view of cost as current as the view of product.
+~ The client defers the mezzanine.
+! Budget visibility
+
+# P6 P V government S 2
+A deliverable meets all acceptance criteria, but the criteria were copied from an older project and miss a current need. The client is unhappy. What should the project manager do?
++ Acknowledge the miss, assess the need and take the change through control with the client :: The criteria were wrong, and that should be corrected openly.
+- Point to the signed criteria and close the matter :: Technically correct but ignores the failed outcome.
+- Fix it free of charge without any record of the change :: Hides cost and cause.
+- Rewrite the old criteria afterwards so that the fix appears included :: Falsifies the record.
+= Review inherited criteria against the present need.
+~ Mobile access was never in the old template.
+! Stale criteria
+
+# P6 H I it S 2
+A security patch must be applied on a fixed date and will change a screen that users rely on. What should the project manager do?
++ Tell users ahead what will change and why, and give a way to report problems :: Expectations are prepared for an unavoidable change.
+- Apply it quietly, since security changes do not need user notice :: Users will be surprised.
+- Delay the patch until all users have agreed to the new screen :: The date is fixed.
+- Ask users to vote on whether the patch should be applied :: Not theirs to decide.
+= Prepare customers for changes they cannot choose.
+~ A short banner appears a week before.
+! Preparing users
+
+# P6 P I finance S 2
+A client's expectation of weekly updates was agreed, but two have been missed during a busy period. The client has not complained. What should the project manager do?
++ Acknowledge the lapse, send the update and restore the agreed rhythm :: Keeping small promises sustains trust.
+- Say nothing, since the silence shows that the client has not noticed :: Silence is not a safe sign.
+- Change the plan to monthly updates without asking the client :: The agreement belongs to both.
+- Wait for the client to ask before sending any further updates :: Reactive and erodes trust.
+= Honour agreed expectations, or renegotiate them openly.
+~ A named deputy sends updates in busy weeks.
+! Keeping commitments
+
+# P6 A E it S 2
+A team's definition of done omits accessibility, and the customer assumed it was covered. Three releases have shipped. What should the project manager support?
++ Tell the customer, plan the remediation and add accessibility to the definition of done :: The past gap and future work both need handling.
+- Add it to the definition of done for new work and say nothing about earlier releases :: The customer still holds a false belief.
+- Argue that it was never written down and so was not expected :: It may also be a legal duty.
+- Stop all new work permanently until every screen has been rebuilt :: Disproportionate.
+= Correct both the product and the shared standard.
+~ Keyboard navigation is fixed over two sprints.
+! Missed shared standard
+
+# P6 H E finance S 2
+A bank expects a new lending system to cut approval time. The regulated scoring engine is on plan, but the evolving workflow screens add steps that lengthen approval. What should the project manager do?
++ Present end to end timings to the customer and reprioritise the workflow to meet the goal :: The customer's outcome spans both parts.
+- Report each part as on plan, since both are meeting their own targets :: The overall expectation is failing.
+- Remove regulated checks from the scoring engine to save time :: Not permitted.
+- Wait until go-live to measure the approval time for the first time :: Too late.
+= Judge alignment on the customer's whole journey.
+~ Two duplicate entry screens are removed.
+! End to end outcome
+
+# P6 P B mining S 2
+What is the best way to show a client that a change requested and approved has been delivered?
++ Trace it to the result and demonstrate it against its criteria :: Evidence links the request to the outcome.
+- Assure the client verbally that it has been done as requested :: No evidence.
+- Include it in the total of completed tasks for the month :: Does not show the change.
+- Close the change request as soon as the work is assigned :: Assignment is not delivery.
+= Link each approved expectation to evidence of delivery.
+~ The new guard is inspected with the client.
+! Demonstrating delivery
+
+# P6 A I healthcare S 2
+A clinician's urgent suggestion at a review conflicts with what other clinicians asked for. How should the team keep the product aligned?
++ Take it to the product owner to weigh with the other needs and the goal :: One voice should not silently override others.
+- Build it immediately because it was raised in person at the review :: Others are ignored.
+- Reject it because it was not raised at the start of the project :: Learning is expected.
+- Build both behaviours without deciding which one is correct :: Adds confusion and risk.
+= Feed new requests into one ordering decision.
+~ The clinicians agree a common sequence.
+! Conflicting feedback
+
+# P6 P I manufacturing S 2
+A customer asks for delivery two weeks early "if at all possible". What should the project manager do?
++ Assess what it would take and reply with a realistic answer and conditions :: A hope should not turn into an assumed promise.
+- Reply that the team will certainly try, and leave the matter there :: May be heard as a promise.
+- Promise the early date and look for ways to meet it afterwards :: Risks a broken commitment.
+- Ignore the request, since the contract date is what counts :: Misses a need and a relationship.
+= Answer hopes with facts before they harden into expectations.
+~ Early delivery is possible if testing moves on site.
+! Handling hopes
+
+# P6 H I government S 2
+A policy client changes its view of a feature after each demonstration, while a legal deadline stays fixed. What helps most?
++ Agree a date after which the feature is settled, with later ideas queued :: Feedback stays welcome without endangering the deadline.
+- Keep changing it up to the deadline so that the client is content :: Delivery is put at risk.
+- Stop demonstrating so that the client has nothing to react to :: Loses alignment.
+- Build the first version and refuse to show it until launch :: Invites rejection.
+= Bound the feedback window when a date is fixed.
+~ Screens freeze four weeks before filing opens.
+! Feedback window
+
+# P6 A V it S 2
+A team meets its sprint goals, but the customer's expected release scope is slipping. The customer attends reviews and sees only finished items. What is missing?
++ A release forecast shown at reviews beside the finished work :: Progress on parts can hide the trend for the whole.
+- More detailed demonstrations of each finished item at reviews :: Still shows only parts.
+- A higher number of story points committed in every sprint :: Forcing output misleads.
+- A rule that the customer may attend only every third review :: Reduces visibility.
+= Show the customer the trajectory, not only the increments.
+~ A burn-up chart reveals a six-week gap.
+! Release forecast
+
+# P6 P V healthcare S 2
+A hospital expects training to be included in a system rollout. The contract mentions only "user guides". Go-live is three months away. What should the project manager do?
++ Raise the difference now and agree what support is needed and how it is funded :: Early resolution protects adoption and the relationship.
+- Supply the guides as stated and handle complaints about training after go-live :: Adoption may fail.
+- Deliver full training unasked and absorb the cost within the project :: Unapproved.
+- Tell ward managers to train their own staff from the guides provided :: Shifts the problem without agreement.
+= Resolve assumed services before they are due.
+~ Super-user sessions are added by change order.
+! Assumed services
+
+# P6 P B it K 3
+Which is an indirect indicator of customer satisfaction?
++ The rate at which users return to the product :: It infers satisfaction from behaviour.
+- A score that users give when asked how satisfied they are :: A direct measure.
+- A written comment from a user praising a feature :: Direct feedback.
+- A statement by the client in an interview about what they liked :: Direct feedback.
+= Behaviour can indicate satisfaction indirectly.
+~ Weekly return rate drops from 70 to 50 percent.
+! Indirect measures
+
+# P6 P I finance C 3
+A project targets a 90 percent on-time response to client queries. This month 68 of 80 queries were answered on time. What is the result?
++ 85 percent, which is below the target :: 68 divided by 80 is 0.85.
+- 90 percent, which meets the target exactly :: This would need 72 queries.
+- 68 percent, which is far below the target :: 68 is the count, not the percentage.
+- 95 percent, which is above the target :: This would need 76 queries.
+= Compare the actual rate with the agreed service level.
+~ Twelve late replies are reviewed by topic.
+! Response target
+
+# P6 A I it C 3
+A feedback score out of 5 over three releases reads 4.2, then 3.9, then 3.6. What is the most sensible response?
++ Treat the steady fall of 0.3 a release as a trend and look for its cause now :: The direction matters more than any single score.
+- Wait until the score drops below 3, as anything above the midpoint is acceptable :: The decline is already clear.
+- Average the three scores to 3.9 and report that satisfaction is holding :: The average hides the fall.
+- Compare only the latest score with a competitor's published rating :: Ignores the trend.
+= Read satisfaction as a trend and not as a single score.
+~ Comments point to slower loading since the first release.
+! Trend reading
+
+# P6 H I construction S 3
+A client for a mixed use block has commercial tenants who will move in by floor. How can satisfaction be monitored usefully?
++ Gather views after each floor handover and apply what is learned to the next :: Each phase offers feedback while action is still possible.
+- Survey all tenants once after the last floor has been handed over :: Early problems repeat.
+- Ask only the building owner, who speaks for the tenants :: Tenants' experience may differ.
+- Count the defects listed by the contractor on each floor :: Not a measure of satisfaction.
+= Use each phase to improve the next.
+~ Lift access during moves is changed after floor one.
+! Phase feedback
+
+# P6 P V it S 3
+A client gives high scores on surveys filled in by the contact who manages the project with you. Her executives are said to be doubtful. What should the project manager do?
++ Seek the executives' view through the sponsor or an agreed route, without bypassing her :: Broader input is needed while respecting the relationship.
+- Email the executives directly with a new survey without telling the contact :: Undermines her.
+- Rely on the contact's scores because she knows the work best :: The doubt remains.
+- Ask the contact to raise the executives' scores before the next report :: Manipulation.
+= One contact's rating may not represent the customer.
+~ A joint steering review is proposed.
+! Representativeness
+
+# P6 A B manufacturing S 3
+Which is a simple way for a team to track how customers feel after each release?
++ Ask the same short rating question each time and compare :: Consistent questions make changes visible.
+- Ask a different set of fifty questions after every release :: Results cannot be compared.
+- Count the lines of code delivered in the release :: Not a measure of feeling.
+- Wait for the annual corporate customer survey :: Too infrequent.
+= Consistent, light measures show movement.
+~ "How well did this release help your work?"
+! Consistent measure
+
+# P6 P E government S 3
+A client's satisfaction survey, run by the client, rates the project poorly on items the team does not control. What should the project manager do?
++ Analyse the items, act on those within reach and agree owners for the rest :: Concerns are addressed without ignoring or over-claiming them.
+- Dispute the survey as unfair and ask for the items to be removed :: Defensive.
+- Accept full responsibility for all of the items to show commitment :: Promises what cannot be delivered.
+- Ignore the results, since the survey was not designed by the project :: Loses the customer's signal.
+= Respond to every concern, and be honest about control.
+~ Permit delays are passed to the client's legal head.
+! Beyond control
+
+# P6 H I mining S 3
+A mine's operators are unhappy with a new dispatch screen though the fixed hardware passed all tests. What should the project team do?
++ Gather their specific difficulties and adjust the screen in the next iterations :: The adaptable part can respond to feedback.
+- Point out that the hardware passed, so the system as a whole is accepted :: The screen problem remains.
+- Replace the tested hardware in order to show that action is being taken :: Not the cause.
+- Wait for the operators to adjust to the screen over the next year :: Risks rejection.
+= Direct the response to the source of dissatisfaction.
+~ Larger buttons and fewer menus are tried.
+! Targeted response
+
+# P6 P I construction S 3
+A client complains about the slow closing of snags. What should the project manager do first?
++ Check the snag list for ages and causes, then agree target dates with the client :: Facts and commitments address the complaint.
+- Promise that all snags will be closed by the end of the week :: May not be achievable.
+- Explain that snags are normal on every construction project :: Dismissive.
+- Ask the client to stop adding snags until the current ones are closed :: Suppresses issues.
+= Respond to a complaint with facts and a dated plan.
+~ Six items wait on one supplier.
+! Snag response
+
+# P6 A E finance S 3
+An app's ratings are high among long-standing users, while new users leave within a week. The client looks only at the rating. What should the project manager recommend?
++ Measure the new users' experience separately and agree goals for first use :: Surviving users give a flattering picture.
+- Keep reporting the rating, since it is high and the client is content with it :: Leaves a serious problem hidden.
+- Prompt only long-standing users to rate, to protect the average :: Deepens the bias.
+- Redesign the whole app around the preferences of new users at once :: Premature without understanding.
+= Satisfaction among those who stay may hide those who leave.
+~ Sign-up takes eleven screens.
+! Survivor bias
+
+# P6 P I government S 3
+When should a project manager report back to a client on a concern raised about site access?
++ By the agreed time, even if only to give progress and the next date :: Reliable follow-up keeps confidence.
+- Only once the matter has been completely resolved, however long that takes :: Silence suggests neglect.
+- At project closure, with the other lessons learned from the work :: Far too late.
+- Only if the client raises the same concern a second time :: Reactive.
+= An interim reply is better than silence.
+~ "Permit applied; answer due Thursday."
+! Interim updates
+
+# P6 A I construction S 3
+During a design sprint a client seems delighted with every mock-up and offers no criticism. What should the facilitator try?
++ Offer two contrasting options and ask what each gets wrong for their work :: Comparison invites honest critique.
+- Take the delight as final approval and move to construction straight away :: Untested approval.
+- Show fewer mock-ups so that the client has less to think about :: Reduces learning.
+- Ask the client to confirm that the team has done an excellent job :: Leads the answer.
+= Invite criticism deliberately.
+~ The client notices that neither layout allows deliveries.
+! Inviting critique
+
+# P6 P V mining S 3
+A client's satisfaction falls after a safety rule, required by law, slows site access for its staff. What should the project manager do?
++ Explain the reason, and work with the client on ways to shorten the process lawfully :: The rule stays; the experience can improve.
+- Waive the rule for the client's senior staff to restore goodwill :: Unlawful and unsafe.
+- Tell the client that the rule is not the project's concern and close the matter :: Dismisses a real frustration.
+- Stop recording access complaints, as nothing can be done about the rule :: Something may be done.
+= Fixed rules can still be applied in better ways.
+~ Inductions are booked online before arrival.
+! Lawful improvement
+
+# P6 H E it S 3
+A customer rates the whole hybrid project poorly, though milestone reports are green and sprint demos go well. What should the project manager do first?
++ Ask what the rating is based on, since the measures in use may miss what matters :: The metrics and the customer's experience have diverged.
+- Send the green reports again with the demo recordings as evidence of success :: Defensive and uninformative.
+- Add more milestones so that there are more green results to report :: More of the same measures.
+- Record the rating as an outlier and wait for the next survey :: Ignores a clear signal.
+= When reports are green and the customer is not, question the measures.
+~ Integration between the two streams is the pain point.
+! Green but unhappy
+
+# P6 P I engineering S 3
+A client's engineer raises a concern about pipe supports in passing on site. What is the best practice?
++ Log it, check it and tell her the result :: Informal concerns deserve a traceable answer.
+- Wait for her to put it in a formal letter before doing anything about it :: Delays and may lose it.
+- Reassure her on the spot that the design is certainly correct :: Unchecked.
+- Change the supports immediately on the strength of her remark :: Unassessed change.
+= Capture concerns however they arrive.
+~ One support spacing is found to be wrong.
+! Informal concern
+
+# P6 A I government S 3
+A service team sees a rise in support calls after a release that users rated well. What should the team do?
++ Study what the calls are about and feed the findings into the backlog :: Call themes show unmet needs that ratings miss.
+- Trust the ratings and ask the help desk to shorten each of the calls :: Treats the symptom.
+- Hide the support number to bring the volume of calls down again :: Harms users.
+- Roll back the release without looking at what callers are asking :: Acts without diagnosis.
+= Use several signals to judge satisfaction.
+~ Most calls concern a renamed button.
+! Support signals
+
+# P6 P B finance S 3
+What is the main reason to survey a client at points during a long project, as well as at the end?
++ So that problems can be corrected while the work continues :: Early feedback allows action.
+- So that the closure report can be written well in advance of closing :: Not the purpose.
+- So that the client cannot raise any complaint at the final acceptance :: Surveys do not remove rights.
+- So that the team can be paid before the deliverables are accepted :: Unrelated.
+= Feedback is most useful while there is time to act.
+~ A mid-project survey reveals slow approvals.
+! Interim surveys
+
+# P6 H V manufacturing S 3
+A customer's enthusiasm has cooled since its champion left. Deliverables are unchanged and on time. What should the project manager do?
++ Learn the successor's expectations and show how the work serves them :: A new contact may judge success differently.
+- Carry on as before, as the deliverables and dates are unchanged :: The relationship is drifting.
+- Ask the former champion to persuade the successor from outside :: Inappropriate.
+- Offer extra features free of charge to win back enthusiasm :: Gold plating.
+= Re-establish expectations when a customer's people change.
+~ The successor cares most about energy use.
+! Lost champion
+
+# P6 A B healthcare S 3
+A user reports that a promised fix has not arrived. What should the team do?
++ Check its status and tell the user when to expect it :: An honest update restores trust.
+- Ask the user to report the same problem again as a new item :: Wastes the user's time.
+- Tell the user that no promise was made by anyone on the team :: Damages trust.
+- Delete the old item so the list no longer shows the delay :: Conceals.
+= Keep track of promises made to users and report on them.
+~ The fix is due in the next release.
+! Tracking promises
+
+# P6 P V finance S 3
+A satisfaction score is part of the project's success criteria. A team member suggests surveying only the friendliest users. What should the project manager do?
++ Refuse, agree a fair sample and use the results to improve :: Honest measurement is required and useful.
+- Accept, since the users surveyed will still be genuine users of the system :: Biased and dishonest.
+- Accept, but add one unfriendly user so that the sample looks balanced :: Still rigged.
+- Remove satisfaction from the success criteria without telling the sponsor :: Unauthorised.
+= Never manipulate how satisfaction is measured.
+~ Users are picked at random from each branch.
+! Fair sampling
+
+# P6 H I healthcare S 3
+A ward manager's concern about alarm noise is logged. The supplier can change volume settings, which are under clinical safety control. What is the right response?
++ Take it through the safety review and tell her the timing and outcome :: Responsiveness operates within the safety control.
+- Have the supplier lower the volume at once to show that she was heard :: Bypasses safety control.
+- Tell her that alarm settings can never be discussed or altered :: Untrue and closes the matter.
+- Leave the concern open in the log until the project has closed :: No response.
+= Respond promptly through the proper control.
+~ A tiered alarm tone is approved.
+! Controlled response
+
+# P6 A I mining S 3
+A survey of shift crews gets its best scores from day shift and its worst from night shift. What should the team do next?
++ Find out what differs at night and address it :: The gap points to conditions the product may not suit.
+- Report the combined figure so that neither shift is singled out for comment :: Hides the problem.
+- Survey only the day shift in future, as its response rate is higher :: Drops unhappy users.
+- Assume that night crews score lower because they are tired :: Untested.
+= Investigate differences between user groups.
+~ Screen glare and no night support are found.
+! Group differences
+
+# P6 P I it S 3
+A client asks how the team will know whether she remains satisfied. What is the best answer?
++ Agreed measures, regular check-ins and a named way to raise concerns :: Monitoring is planned and visible.
+- She will be asked at closure whether the project was satisfactory :: Too late.
+- The team will assume she is satisfied unless she escalates to the sponsor :: Reactive.
+- The team's own quality checks will show whether she is satisfied :: Internal checks do not measure her view.
+= Plan how satisfaction will be monitored.
+~ A monthly three-question check is agreed.
+! Monitoring plan
+
+# P6 P E healthcare S 3
+A client's chief pharmacist, unhappy with progress, starts contacting team members directly with demands. The agreed contact is the operations director. What should the project manager do?
++ Hear the pharmacist's concern, involve the director and reaffirm the request route :: The concern is answered and governance restored.
+- Tell team members to meet the pharmacist's demands so that she calms down :: Uncontrolled change.
+- Block the pharmacist's emails until she follows the agreed route :: Hostile.
+- Report her to the director for interfering and take no other action :: Ignores the concern.
+= Address the concern behind a breach of the route.
+~ Her worry is stock accuracy at go-live.
+! Direct demands
+
+# P6 P B government S 1
+Which question should come first when identifying internal customers of a process improvement project?
++ Who receives or relies on the output of the process :: Recipients are the customers of the work.
+- Who has the longest service in the department that runs it :: Length of service does not make a customer.
+- Who wrote the current version of the procedure document :: An author is not necessarily a user.
+- Who sits nearest to the project team in the building :: Location is irrelevant.
+= Follow the output to find the customers.
+~ Payroll relies on the monthly timesheet file.
+! Following the output
+
+# P6 A V finance S 1
+A team serving internal auditors hears only their formal requirements. Audit work is seasonal and rushed. How can unstated expectations be identified?
++ Shadow an audit during the busy period and note where they struggle :: Pressure reveals needs that calm meetings miss.
+- Ask for a longer formal requirements document from the head of audit :: More of the same kind of input.
+- Use the requirements of the accounts team, whose work is similar :: Different work and needs.
+- Wait for auditors to volunteer further needs at each sprint review :: Passive.
+= Observe customers under real working conditions.
+~ Auditors need to flag items and return to them.
+! Peak observation
+
+# P6 H I it S 1
+A hybrid programme's client has a head office and franchise shops. Head office states what the shops need. What should the project manager do?
++ Confirm those needs with a sample of shops before fixing the core design :: Relayed needs should be checked with the users.
+- Accept head office's statement as final, since head office is paying :: Shops' real needs may differ.
+- Ignore head office and design only from what the shops ask for :: Head office is also a customer.
+- Let each shop specify its own version of the core system :: Breaks the core.
+= Check second-hand expectations at their source.
+~ Shops need offline sales; head office had not said.
+! Confirming at source
+
+# P6 A I manufacturing S 2
+A stakeholder expects every item she raised to appear in the next release. Some were set aside. How should the team keep her expectations accurate?
++ Show her what is in, what is deferred and the reason for each :: Clear status prevents silent assumptions.
+- Leave the deferred items unmentioned and deliver the release :: She will discover the gap at release.
+- Tell her that all items are being considered for the release :: Keeps a false hope.
+- Remove her deferred items from the backlog without telling her :: Damages trust.
+= Make deferrals visible and explained.
+~ Two items move to the following release.
+! Visible deferrals
+
+# P6 P I government S 2
+A client's expected completion criteria differ between the contract and a later agreed change. The team works to the contract. What is the fault?
++ The approved change was not carried into the criteria the team uses :: Records must reflect current expectations.
+- Changes should never alter completion criteria once a contract is signed :: Approved changes can do so.
+- The client should restate every criterion at the end of each week :: Unnecessary.
+- The team should follow whichever document it finds easier to meet :: Not legitimate.
+= Keep criteria current with approved changes.
+~ The test plan is reissued with the new clause.
+! Current criteria
+
+# P6 H V construction S 2
+A client expects energy ratings to be met and also asks for much larger windows after the shell design is set. What should the project manager do?
++ Show the effect on the rating, cost and date before the client decides :: The client needs to see how expectations interact.
+- Fit the larger windows and report the rating only at completion :: The client cannot choose in time.
+- Refuse the windows because the shell design can never be altered :: Change is possible through control.
+- Fit smaller windows than requested and say that they are the larger ones :: Dishonest.
+= Show how a new wish affects an existing expectation.
+~ Triple glazing keeps the rating at extra cost.
+! Interacting expectations
+
+# P6 H I engineering S 2
+A control room project delivers fixed cabinets and evolving operator screens. A late screen idea from operators would need an extra cabinet. What should the project manager do?
++ Assess the effect on the fixed design and let the client decide through change control :: The wish crosses from the flexible part into the fixed one.
+- Add the idea to the next iteration, since all screen ideas are handled that way :: It also changes committed hardware.
+- Reject the idea because the cabinet design has already been approved by the client :: Change is possible if approved.
+- Order the extra cabinet at once so that operators see their idea accepted :: Unapproved spending.
+= A flexible request can carry fixed consequences that the client must weigh.
+~ The operators learn that the cabinet adds six weeks.
+! Crossing the boundary

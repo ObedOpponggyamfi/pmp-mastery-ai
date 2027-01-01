@@ -1,0 +1,579 @@
+# B1 P B general K 3
+What is an escalation threshold?
++ An agreed limit beyond which a matter must go to a higher authority :: It tells people when to raise an issue.
+- The largest number of issues the log can hold at any one time before it has to be archived and restarted :: Logs have no such limit.
+- The date on which the project must be formally closed after which it can no longer be amended :: That is a milestone.
+- The lowest score a supplier needs in order to be selected :: That is a selection criterion.
+= Thresholds make escalation objective.
+~ "Any forecast slip over two weeks goes to the sponsor."
+! Escalation threshold
+
+# B1 H I construction S 3
+On a hybrid project the agreed cost tolerance is 5 percent. The forecast now shows a 9 percent overrun, and the project manager has a recovery idea that is untested. What should she do?
++ Escalate now with the forecast, causes and recovery options :: The tolerance is breached, so the higher authority must be informed.
+- Try the recovery idea first and report only if it fails to work :: This delays a required escalation.
+- Report 5 percent this month and the rest in the following month :: Splitting the figure misleads.
+- Move costs into the next phase so the forecast stays within tolerance :: This hides the overrun.
+= A forecast breach triggers escalation, even if recovery is possible.
+~ The paper offers rephasing or added funds.
+! Forecast breach
+
+# B1 A V it S 3
+On an agile project, a risk has just become an issue that exceeds the project manager's authority. The escalation path names the sponsor, but the sponsor is on a long flight and action is needed within an hour. What should she do?
++ Use the delegate or emergency route that the escalation rules provide :: Good escalation paths cover absence.
+- Wait for the sponsor to land, whatever damage occurs in the meantime :: Delay may cause serious harm.
+- Take any action she wishes, since no one is available to approve it :: Authority does not become unlimited.
+- Go straight to the chief executive without looking at the rules :: The defined route comes first.
+= Know the alternate route before it is needed.
+~ The deputy sponsor holds delegated authority.
+! Absent sponsor
+
+# B1 A I manufacturing S 3
+A developer finds that a test rig needed for the sprint is booked by another department. The team has tried to swap slots without success. What should happen next?
++ The impediment is raised to whoever can resolve it, with the effect on the sprint goal :: Impediments beyond the team move up promptly with their impact.
+- The team drops the sprint goal quietly and picks up easier work instead and reports the sprint as a normal one :: The problem stays unresolved and hidden.
+- The developer uses the rig at night without telling the other department :: This breaches another team's booking.
+- The team waits for the retrospective before mentioning the booking clash :: Too late to save the sprint.
+= Raise impediments as soon as the team cannot remove them.
+~ A department head agrees a two day swap.
+! Impediment escalation
+
+# B1 H I healthcare S 3
+On a hybrid ward system project, a software defect and a building delay both threaten go-live. The team asks which route each should take. What should the governance define?
++ One escalation path with thresholds that apply to both streams and name the decision makers :: A shared route lets combined effects be judged.
+- Separate paths that never meet, so each stream protects its own schedule so that their delays are never confused :: Combined impact would be missed.
+- No path for software, since sprint teams resolve every problem themselves even when the problem threatens go-live :: Some problems exceed team authority.
+- A rule that only building issues go to the board because they cost more :: Significance, not type, should decide.
+= Integrate escalation across delivery streams.
+~ Any threat to go-live reaches the programme lead within a day.
+! Integrated escalation
+
+# B1 A V finance S 3
+A team member emails the chief financial officer directly about a delayed release, bypassing the project manager and sponsor. No fraud or safety concern is involved. What should the project manager do?
++ Explain the agreed path to the member and ask what made him go around it :: It restores the process and uncovers any weakness in it.
+- Remove the member from the project to show that bypassing is not tolerated :: Disproportionate and discourages concerns.
+- Tell the officer to disregard future messages from anyone on the project team :: This blocks legitimate concerns.
+- Take no action, because anyone may contact any executive about any matter :: The agreed path exists for a reason.
+= Reinforce the path while learning why it failed.
+~ He had raised it twice and heard nothing back.
+! Bypassing the path
+
+# B1 H I engineering S 3
+Which information should accompany an escalation of a design delay on a hybrid project to the sponsor?
++ The problem, its impact, options with a recommendation and the date a decision is needed :: The sponsor can act on this at once.
+- A full copy of the schedule file with every activity and resource shown :: Too much detail obscures the decision.
+- A statement that things are difficult and that help would be welcome soon :: No decision can be made from it.
+- The names of the people the project manager believes caused the delay :: Blame does not aid the decision.
+= Escalate a decision, not just a worry.
+~ "Decide by Friday or lose the crane slot."
+! Decision-ready escalation
+
+# B1 A V government S 3
+A product owner and an operations manager cannot agree whether a feature should release, and the dispute has blocked two sprints. The charter says release disputes go to the programme director. What should the project manager do?
++ Take the dispute to the programme director with both positions fairly stated :: The agreed route exists and the block has lasted long enough.
+- Decide the matter herself so that the team can start working again at once without troubling the director with it :: The authority belongs to the director.
+- Let the two argue for another sprint in the hope that one of them gives way :: The delay is already harmful.
+- Have the developers vote on whether the disputed feature should be released :: Developers do not hold that authority.
+= Use the designated route when parties cannot resolve.
+~ Both sides review the summary before it is sent.
+! Dispute route
+
+# B1 P B mining K 3
+Why are escalation thresholds set for schedule, cost and quality?
++ So that the team knows which variations it may manage and which it must raise :: Thresholds divide authority clearly.
+- So that the project can never experience any variance from its plan and no reporting of variance is needed :: Variance will still occur.
+- So that the sponsor manages each activity in the schedule directly and approves every change of task order :: Thresholds reduce such involvement.
+- So that contracts with suppliers no longer need to set any limits :: Contracts still need limits.
+= Thresholds allow management by exception.
+~ Variances under one week are handled by the team.
+! Management by exception
+
+# B1 P E manufacturing S 3
+Each of four small overruns is below the 5 percent escalation threshold, but together the forecast is 11 percent over on the whole project. What should the project manager do?
++ Escalate the cumulative overrun, since the project limit is at risk :: Thresholds protect the whole, so aggregation matters.
+- Report nothing, because no single package has crossed its own threshold :: The total breach would be concealed.
+- Wait until one package exceeds 5 percent and then mention the other three :: Delay reduces the available options.
+- Reallocate budgets between packages until each stays just under the limit :: The total overrun remains.
+= Watch cumulative variance, not only individual items.
+~ A single paper shows the four causes.
+! Cumulative variance
+
+# B1 A I government S 3
+An agile project manager has authority to accept risks scored up to 12. A new risk scores 16. What should she do?
++ Refer the risk to the authority named for that score :: It is above her acceptance limit.
+- Accept it, since the probability part of the score is fairly low :: The total score sets the limit.
+- Split it into two risks that each score 8 and accept both of them :: This manipulates the assessment.
+- Leave it off the register until its score has fallen below 12 :: Unrecorded risk is unmanaged.
+= Risk acceptance follows delegated limits.
+~ The director accepts it with a funded response.
+! Risk acceptance limit
+
+# B1 A I it S 3
+A team's agreed rule is that any production outage over 15 minutes goes to the service director. An outage reaches 20 minutes and the engineers say a fix is nearly ready. What should the project manager do?
++ Notify the director now and include the expected time of the fix :: The threshold is passed, and the notice need not slow the fix.
+- Hold the notice until the fix is confirmed, to avoid needless worry :: This ignores the agreed rule.
+- Record the outage as 14 minutes once the system has been restored :: Falsifying the record is unethical.
+- Ask the engineers to stop fixing and write a full report for the director :: Restoring service still matters most.
+= Escalate on threshold, while recovery continues.
+~ A two line message with an update time.
+! Outage threshold
+
+# B1 H V construction S 3
+A site supervisor may approve changes up to 10,000 dollars and two days. A change costs 6,000 dollars but delays a milestone by five days. Who should decide?
++ The higher authority, because one of the two limits is exceeded :: Crossing either limit removes the matter from the supervisor.
+- The supervisor, because the cost is comfortably within his limit :: The time limit is breached.
+- The supervisor, if he can recover the five days later on his own :: A hope of recovery does not restore authority.
+- Nobody, as a change with mixed results cannot be approved at all :: It can be approved at the right level.
+= Check every dimension of a delegated limit.
+~ The sponsor approves with a revised milestone.
+! Multiple limits
+
+# B1 P I healthcare S 3
+A project manager escalated a resourcing problem a week ago and has had no reply. The decision date is tomorrow. What should she do?
++ Follow up directly, restate the deadline and use the next level if still unanswered :: Escalation is complete only when a decision is obtained.
+- Assume that silence means approval and hire the extra staff this afternoon and brief the sponsor once they have started :: Silence grants nothing.
+- Record that the matter was raised and let the deadline pass without action :: Sending a note is not enough.
+- Complain to colleagues that the sponsor never reads any project papers :: This damages trust and solves nothing.
+= Track escalations to a decision.
+~ A short call secures an answer the same day.
+! Following up
+
+# B1 A V engineering S 3
+A steering committee complains that the project manager brings them every minor sprint issue. What is the best response?
++ Agree clearer thresholds so that only matters beyond her authority reach them :: It fixes the cause of over-escalation.
+- Stop escalating anything until the committee asks for information again :: Serious matters could be missed.
+- Send the minor issues by email so the committee meeting looks shorter :: The burden merely moves.
+- Keep escalating everything, since it protects her if anything goes wrong :: This abdicates her own role.
+= Escalate what exceeds authority; manage the rest.
+~ Issues under one week are handled locally.
+! Over-escalation
+
+# B1 A E finance S 3
+A scrum master is asked by a senior manager to add urgent work mid-sprint. The product owner is in charge of priorities, and the manager says this is an escalation from the board. What should the scrum master do?
++ Direct the request to the product owner, who can weigh it against the sprint goal :: Seniority does not move priority authority away from its owner.
+- Add the work at once, because anything from the board overrides team rules and explain the delay to stakeholders afterwards :: Urgency claims still go through the priority owner.
+- Refuse the request outright, since sprints can never be changed once begun and send the manager away until the next planning event :: The owner may renegotiate or cancel.
+- Ask the developers to work at weekends so that both sets of work get done :: This hides the trade-off.
+= Route priority claims to the accountable role.
+~ The owner swaps a smaller item out.
+! Priority escalation
+
+# B1 P B it K 3
+Which is the usual first level for resolving a task-level problem between two team members?
++ The team members themselves, with the project manager's help if needed :: Problems are resolved at the lowest capable level.
+- The organisation's board of directors :: Far above the need.
+- The external auditor :: Auditors do not resolve team problems.
+- The customer's legal department :: No legal matter is involved.
+= Resolve at the lowest level that has the authority.
+~ They agree a handover note.
+! Lowest capable level
+
+# B1 H I government S 3
+A hybrid project's escalation path was written for monthly boards, but sprint blockers need answers within days. What should the project manager propose?
++ A named fast route with delegated decision makers for time-critical blockers :: The path must match the speed of decisions needed.
+- Holding blockers until the monthly board so that the written path is followed :: Sprints would stall.
+- Letting developers decide every blocker whatever its cost or wider effect :: Authority limits still apply.
+- Replacing the whole board with a daily meeting of all senior executives :: Impractical and excessive.
+= Fit escalation speed to delivery cadence.
+~ Blockers get a response within 48 hours.
+! Fast escalation route
+
+# B1 P V mining S 3
+A geotechnical engineer warns that a pit wall is moving faster than the trigger level in the ground control plan. Production managers ask the project manager to wait for another day of readings. What should she do?
++ Apply the plan's trigger response and notify the named authority at once :: A safety trigger is a pre-agreed decision that does not wait.
+- Wait one more day, as a single set of readings may not show a real trend :: The trigger has already been exceeded.
+- Raise the trigger level so that the present movement falls within limits :: This defeats the control.
+- Record the concern in the risk register and review it at the weekly meeting :: Too slow for a safety trigger.
+= Safety triggers demand immediate, pre-planned action.
+~ The area is cleared while engineers assess.
+! Safety trigger
+
+# B1 P B finance S 3
+Where should the escalation path for a project be documented?
++ In the project's governance arrangements, shared with those who use it :: People need to know the route before a problem arises.
+- In a private note kept by the project manager for her own reference :: Others cannot follow what they cannot see.
+- In the final report, once the project's issues are all known :: Too late.
+- In the supplier's internal staff handbook :: The supplier's handbook does not govern the project.
+= Publish the escalation path before anyone needs to use it.
+~ A one-page diagram names each level.
+! Documented path
+
+# B1 A I engineering S 3
+Blockers raised at the daily stand-up are listed on a board but often remain for weeks. What is the best improvement?
++ Give each blocker an owner and an age limit after which it is escalated :: It turns a list into action with a trigger.
+- Stop listing blockers so that the board looks healthier to visitors and remove any that are more than a week old :: The problems remain.
+- Hold the stand-up for an hour until every blocker has been debated :: The event is not for solving everything.
+- Ask each developer to solve their own blockers whatever their nature :: Some need higher authority.
+= Age limits stop impediments going stale.
+~ Three days without progress moves it up.
+! Blocker ageing
+
+# B1 P E it S 3
+An executive who is not in the escalation path demands to be told first about every serious issue. The path names the sponsor. What should the project manager do?
++ Raise the request with the sponsor and agree whether the path should change :: The path is a governance agreement that its owner can amend.
+- Tell the executive first from now on and let the sponsor hear it later :: This bypasses the accountable person.
+- Refuse the executive and say the path can never be altered during a project :: Paths can be changed properly.
+- Send serious issues to both without telling the sponsor about the new practice :: Hidden changes damage trust.
+= Change escalation routes openly through their owner.
+~ The sponsor agrees a joint briefing.
+! Changing the path
+
+# B1 P V construction S 3
+A contractor's worker is seen without fall protection on a roof. The escalation path lists the site manager, then the sponsor. The project manager sees the worker now. What should she do first?
++ Stop the unsafe work immediately, then report it through the path :: Immediate danger is acted on before reporting.
+- Email the site manager and wait for a reply before doing anything else :: The worker is at risk now.
+- Record it in the daily diary for discussion at the weekly site meeting :: Far too slow.
+- Escalate to the sponsor first, as he has the greater authority on site :: Reporting should not delay action.
+= Protect people first; escalate second.
+~ Work resumes only after a harness is fitted.
+! Imminent danger
+
+# B1 H I manufacturing S 3
+On a hybrid rollout, a supplier delay will use all the schedule float and move a milestone that the board tracks. The project manager has authority to change tasks but not milestones. What should she do?
++ Escalate the milestone impact with options before the float runs out :: Early notice preserves choices.
+- Change the milestone date herself, as she may reorganise the tasks :: Milestones are outside her authority.
+- Wait until the milestone is missed so that the facts are beyond dispute :: Options will be gone.
+- Keep the date unchanged in reports while privately working to a later one :: This deceives the board.
+= Escalate while there is still time to act.
+~ Paying for air freight is one option.
+! Early warning
+
+# B1 H I finance S 3
+Two work streams on a payments project compete for the same security specialist, and their leads cannot agree. Neither lead reports to the other. What is the appropriate step?
++ Refer the choice to the person with authority over both streams, with each impact stated :: A shared superior can weigh the two.
+- Let whichever lead asks the specialist first keep her for as long as needed and record no reason for the order chosen :: Arrival order is not priority.
+- Split the specialist's day equally between the streams without asking anyone which gives each stream a fair share of her time :: Both may fail, and no one with authority decided.
+- Ask the specialist to choose which of the two streams she prefers to support :: This places an unfair burden on her.
+= Escalate resource conflicts to common authority.
+~ The programme manager ranks the regulatory stream first.
+! Resource escalation
+
+# B1 P B healthcare K 3
+What is a tolerance in project governance?
++ The permitted range of variation before a matter must be referred upwards :: It gives managers room to act.
+- The patience a team shows towards difficult stakeholders :: That is a behaviour.
+- The total contingency that the sponsor keeps for other projects :: That is a reserve.
+- The legal penalty applied when a milestone is missed :: That is a contract term.
+= Tolerances define the manager's freedom to act.
+~ Plus or minus two weeks on the fit-out.
+! Tolerance
+
+# B1 A E it S 3
+A team's agreement says technical disagreements go to the lead architect after two days. The architect is one of the two people disagreeing. What should the project manager do?
++ Agree another neutral decision maker for this case and fix the rule afterwards :: A party to a dispute should not judge it.
+- Let the architect rule, because the written agreement names him for disputes :: He has an interest in the outcome.
+- Decide the technical question herself, since she manages the whole project :: She may lack the expertise and authority.
+- Postpone the decision until the architect changes his mind about the design :: The work remains blocked.
+= Escalation routes need an alternative when the named person is involved.
+~ The head of engineering decides.
+! Conflicted decider
+
+# B1 P I mining S 3
+A community complaint about blasting vibration is outside the project team's authority to settle. What should the project manager do first?
++ Acknowledge it, log it and pass it to the named owner under the grievance route :: Complaints follow a defined path with a record.
+- Tell the residents that blasting is lawful and that no further step exists and that the matter is therefore closed :: This dismisses a concern.
+- Promise compensation at the gate so that the residents will go home quickly :: She lacks the authority.
+- Hold the complaint until three residents have raised the same matter :: Each complaint needs handling.
+= Use the grievance route for external concerns.
+~ Community relations visits within two days.
+! Grievance route
+
+# B1 P V government S 3
+A deputy minister informally asks the project manager to drop an issue from the escalation report because it is politically awkward. The issue exceeds the reporting threshold. What should the project manager do?
++ Keep it in the report and tell the sponsor about the request :: The threshold requires it and the pressure should be transparent.
+- Remove it, because a minister's office outranks the project's reporting rules :: An informal request does not amend the rules.
+- Keep it but describe it so vaguely that no reader can tell what it is :: This defeats the purpose of reporting.
+- Send the full report to the press so that the issue cannot be hidden :: This breaches confidentiality.
+= Do not suppress reportable issues.
+~ The sponsor handles the political discussion.
+! Reporting under pressure
+
+# B1 A I it S 3
+After an escalation, the steering committee chooses an option for the next release that the project manager advised against. The option is lawful and safe. What should she do?
++ Carry out the decision, recording the risks she had identified :: The authority decided with her advice in view.
+- Quietly follow her own option and report that the decision was done :: This is deception.
+- Escalate the same matter again every week until the committee changes :: Nothing new justifies reopening.
+- Tell the team that the committee has made a foolish choice again :: This undermines governance.
+= Respect legitimate decisions and record residual risk.
+~ The risk register gains two entries.
+! Accepting a decision
+
+# B1 A I healthcare S 3
+A team can decide the design of a screen but not changes to clinical rules. A developer proposes altering an alert limit to cut false alarms. What should happen?
++ The proposal goes to the clinical authority with the alarm data :: The change is outside the team's remit.
+- The developer makes the change since it only edits a number on a screen :: It alters a clinical rule.
+- The team votes and applies the change if most members are in favour :: Voting confers no clinical authority.
+- The change is held back for good because alert limits must never move :: They can be changed by the right people.
+= Know which decisions sit outside the team.
+~ Clinicians approve a trial on one ward.
+! Clinical decision boundary
+
+# B1 P E engineering C 3
+Tolerance is plus or minus 10 percent on the cost of a work package budgeted at 80,000 dollars. Actual cost to date is 60,000 dollars and the estimate to complete is 31,000 dollars. What is required?
++ Escalate, because the forecast of 91,000 exceeds the 88,000 limit :: 60,000 plus 31,000 is 91,000, above 80,000 plus 8,000.
+- Continue, because actual spending of 60,000 is still below the budget :: The forecast matters, not only spending to date.
+- Continue, because the forecast is within the 10 percent tolerance :: 91,000 is 13.75 percent over.
+- Escalate, because the forecast of 91,000 exceeds the 96,000 limit :: The limit is 88,000, and 91,000 does not exceed 96,000.
+= Compare forecast at completion with the tolerance limit.
+~ The overrun is about 13.75 percent.
+! Forecast against tolerance
+
+# B1 P B government K 3
+Which matter is most likely to need escalation beyond the project manager?
++ A change that would alter the approved business objectives :: Objectives belong to the sponsor and governance body.
+- The order in which two small tasks are done on a Tuesday :: This is routine management.
+- The choice of room for the weekly team meeting :: A minor logistic.
+- The file naming used for meeting notes :: A team convention.
+= Objectives-level changes belong above the project manager.
+~ Dropping a promised service goes to the board.
+! What to escalate
+
+# B1 H V manufacturing S 3
+A plant's hybrid project gives the team authority to reorder its backlog. One reorder would push back a feature that a separate construction contract depends on. What should the project manager do?
++ Treat it as beyond team authority and refer the cross-contract effect upward :: The effect reaches past the team's delegated space.
+- Allow it, because the team has full authority over the order of its backlog and let the other contract absorb the effect :: Delegation does not cover contractual consequences.
+- Forbid every future reorder so that no contract can ever be affected again whatever the effect on the team's ability to learn :: This removes adaptability.
+- Allow it and inform the contractor after the sprint has already finished :: The contractor needs a timely decision.
+= Delegated authority ends where wider commitments begin.
+~ A joint review re-sequences both.
+! Cross-boundary impact
+
+# B1 A I construction S 3
+A project manager wants her agile team to raise problems early, but members fear being blamed. What is the most effective step?
++ Respond to early warnings with help and visibly thank those who raise them :: Behaviour shows that raising issues is safe.
+- Require a written explanation of fault from anyone who reports a problem :: This deters reporting.
+- Publish a monthly list of the people whose work has caused escalations :: Public blame suppresses warnings.
+- Reward the team only in months when no issues have been reported at all :: This rewards silence.
+= A safe culture makes escalation paths work.
+~ "Good catch" opens the next meeting.
+! Safe escalation culture
+
+# B1 P V finance S 3
+A fraud control team finds signs that the project's own sponsor may be approving false invoices. The escalation path starts with the sponsor. What should the project manager do?
++ Use the independent fraud or ethics channel and preserve the evidence :: A path cannot route an allegation to the person accused.
+- Follow the path and ask the sponsor to explain the invoices to her first :: This warns the subject and risks evidence.
+- Wait until the project closes so that the delivery is not disturbed :: Losses may continue.
+- Discuss the suspicion with the whole team to see whether others agree :: This spreads an unproven allegation.
+= Ethics concerns bypass a conflicted line.
+~ Invoices and approvals are secured.
+! Conflicted escalation
+
+# B1 A V manufacturing S 3
+A release train finds that two teams' dependency cannot be resolved at their level. The delay will affect the programme's next increment. What is the right move?
++ Take it to the cross-team forum that can reprioritise both backlogs :: That forum holds authority over both.
+- Ask one team to work around the other without telling the programme :: Hidden workarounds create risk.
+- Let each team blame the other in its own sprint review to the customer :: This damages trust.
+- Delay raising it until the increment ends and the effect is certain :: The chance to act is lost.
+= Escalate dependencies to the level that spans them.
+~ One team pulls the interface forward.
+! Cross-team escalation
+
+# B1 P B general S 3
+A project manager is defining levels of escalation. Which order is most sensible?
++ Team, project manager, sponsor, then steering committee :: Authority rises step by step.
+- Steering committee, sponsor, team, then project manager :: The order is reversed and confused.
+- Sponsor first for every matter, then the team that raised it :: Most issues need not reach the sponsor.
+- External regulator, sponsor, then the project manager :: Regulators are not the first internal step.
+= Escalation rises through increasing authority.
+~ Each level has a response time.
+! Escalation levels
+
+# B1 H E mining S 3
+A hybrid plant upgrade sets a two week schedule tolerance. The software stream reports no slip because unfinished items simply move to the next sprint, while the release forecast has drifted six weeks. What should the project manager do?
++ Measure the threshold against the release forecast and escalate the drift :: Sprint carry-over hides a breach of the real commitment.
+- Accept the report, since a timeboxed sprint can never finish late by design :: The sprint is on time but the release is not.
+- Require each sprint to be extended until every planned item has been done :: Breaking the timebox does not reveal the forecast.
+- Apply the two week tolerance only to the construction work on the site :: The software affects the same commitment.
+= Apply thresholds to the commitment that matters.
+~ A burn-up chart shows the new date.
+! Hidden slippage
+
+# B1 P I healthcare S 3
+A vendor asks the project manager to approve a contract amendment that changes payment terms. Her role covers technical acceptance only. What should she do?
++ Pass the request to the person with contract authority, adding her technical view :: Only authorised people may amend contracts.
+- Sign it, because the vendor addressed the request to her by name and inform procurement after the signature :: Being addressed grants no authority.
+- Refuse to pass it on since payment terms are not her concern at all and leave the vendor to find the right person unaided :: The request still needs a decision.
+- Agree verbally now and let procurement write it down at a later date :: Verbal agreement may bind the organisation.
+= Stay within your authority and route the rest.
+~ Procurement leads the negotiation.
+! Contract authority
+
+# B1 P V it S 3
+A project manager's delegated limit allows her to approve 10 percent of the contingency per event. A supplier proposes splitting one incident's cost into three invoices. What should she do?
++ Treat it as one event and seek approval at the level its total requires :: The limit applies to the event, not the paperwork.
+- Approve the three invoices one at a time since each is within her limit :: Splitting evades the control.
+- Approve two now and hold the third until the next accounting period :: The same evasion, spread over time.
+- Ask the supplier to lower its records so that the total fits the limit :: This falsifies the cost.
+= Aggregate related costs when testing limits.
+~ The sponsor approves the full sum.
+! Invoice splitting
+
+# B1 A B general K 3
+In an agile team, who typically helps remove impediments that the developers cannot clear themselves?
++ The scrum master or team lead :: Removing impediments is part of the role.
+- The end users :: Users give feedback.
+- The accounts clerk :: Unrelated role.
+- The equipment supplier :: Only for its own equipment.
+= Someone is accountable for clearing impediments.
+~ The lead negotiates test server access.
+! Removing impediments
+
+# B1 A B engineering S 3
+An impediment raised by an agile team has been escalated and decided. What should the project manager do with the decision?
++ Record it, tell those affected and track the actions to completion :: A decision has value only when carried out.
+- File the committee minutes and assume that everyone has read them :: Minutes alone may not reach people.
+- Keep it to herself so that the team is not distracted from its work :: Affected people must know.
+- Wait for the next status report before informing anyone about it :: This delays action.
+= Close the loop after escalation.
+~ The issue log shows owner and date.
+! Closing the loop
+
+# B1 H V healthcare S 3
+A ward system sprint finds that a building inspection delay will stop staff training. The agile team has no contact with the construction manager. What should the governance have provided?
++ A named route for dependencies to pass between the streams and upward if unresolved :: Cross-stream issues need an explicit channel.
+- A rule that the software team waits silently until construction has finished and then replans its work around whatever is finished :: Delay would compound.
+- Permission for developers to direct the construction workers on site directly whenever they need to agree a date for staff training :: Developers have no authority over the contractor.
+- A yearly meeting at which the two streams exchange their written plans :: Far too infrequent.
+= Define dependency and escalation routes across streams.
+~ Weekly dependency check with both leads.
+! Dependency route
+
+# B1 P E finance S 3
+A regulator must be told within 72 hours of a certain type of breach. The project's internal path needs a steering committee decision before any external report, and the committee meets in ten days. What should the project manager do?
++ Alert the accountable compliance officer now so the legal deadline is met :: Internal procedure cannot delay a legal duty.
+- Wait for the committee, since the internal path governs all external reports :: The legal deadline would be missed.
+- Send the regulator a report herself without informing anyone in the firm :: The designated officer should act.
+- Delay recording the breach so that the 72 hours have not yet begun :: This is deliberate concealment.
+= Escalation paths must respect statutory deadlines.
+~ An emergency approval route is added afterwards.
+! Statutory deadline
+
+# B1 P I mining S 3
+A project manager cannot obtain a needed permit office appointment after repeated requests, and the critical path is at risk. Her sponsor knows the office head. What should she do?
++ Brief the sponsor on the impact and ask for help through proper contact :: Sponsors exist partly to remove such obstacles.
+- Offer the office clerk a gift voucher to move the appointment forward :: This is bribery.
+- Start the work without the permit and apply for it when a slot appears :: This breaks the law.
+- Wait patiently and show the activity as on schedule until it is refused :: Reporting would be false.
+= Use the sponsor for barriers beyond your reach.
+~ A formal letter secures a date.
+! Sponsor assistance
+
+# B1 A I government S 3
+A product owner is unsure when a scope idea must go to the funding board and not just into the backlog. What should the project manager help define?
++ Thresholds of cost or objective change above which the board decides :: Clear limits let the owner act confidently below them.
+- A rule that every new idea of any size goes to the board for approval :: This removes the owner's authority.
+- A rule that nothing ever goes to the board once funding has been given :: Major shifts need governance.
+- A list of the ideas that the product owner personally finds interesting :: Personal interest is no threshold.
+= Define where backlog authority stops.
+~ Ideas costing under one sprint stay with the owner.
+! Backlog thresholds
+
+# B1 P V engineering S 3
+A lead engineer asks the project manager not to report a design flaw to the sponsor because he can fix it within a week. The flaw affects a safety certification date. What should she do?
++ Report the flaw and the planned fix, as the certification date is at risk :: The impact exceeds team matters and the sponsor needs to know.
+- Agree to stay silent for a week since the engineer is highly experienced and avoid worrying the sponsor before then :: The threshold is about impact, not confidence.
+- Report the flaw but omit its effect on the certification date for now and add that effect only if the fix should fail :: The omitted fact is the important one.
+- Replace the engineer for asking her to hide a problem from the sponsor :: Disproportionate.
+= Report threats to key commitments even with a fix in hand.
+~ The sponsor warns the certifier early.
+! Transparent escalation
+
+# B1 H I it S 3
+A hybrid project's thresholds were set at the start. Halfway through, the remaining budget is small and the same 10 percent tolerance now seems too loose. What should the project manager do?
++ Propose tighter thresholds to the sponsor and apply them once approved :: Thresholds may be revised through governance.
+- Apply tighter thresholds privately without telling the sponsor or the team :: Unannounced rules confuse.
+- Leave them unchanged, as thresholds can never be revisited after the start :: They can be reviewed.
+- Remove the thresholds and escalate only when the money has run out :: Too late to act.
+= Review thresholds as conditions change.
+~ Tolerance drops to 5 percent.
+! Reviewing thresholds
+
+# B1 H I government S 3
+A steering board wants one page showing when each type of issue is escalated. Which content serves best?
++ Issue type, threshold, decision maker and response time :: These four let anyone act correctly.
+- Team members' names, birthdays and office extension numbers :: Not escalation content.
+- Every task in the schedule with its planned start and finish :: Schedule detail does not guide escalation.
+- A history of all issues raised on earlier projects of the office :: History does not define the route.
+= An escalation matrix states trigger, owner and timing.
+~ Safety issues: immediate, sponsor and safety head.
+! Escalation matrix
+
+# B1 P E construction S 3
+A client representative and the sponsor both sit on the escalation path. The contract gives the representative authority over design changes, the charter gives the sponsor authority over budget. A change affects both. What should the project manager do?
++ Obtain both approvals, each for the matter that person controls :: Each authority covers a different dimension.
+- Obtain the sponsor's approval only, as money matters more than design :: The contract right would be ignored.
+- Obtain the representative's approval only, since the change is a design one :: The budget authority would be ignored.
+- Choose whichever of the two is more likely to answer on the same day :: Convenience does not confer authority.
+= Some changes need more than one authority.
+~ A joint change form carries both signatures.
+! Dual authority
+
+# B1 A V it S 3
+A team keeps escalating small technical choices to the project manager, slowing delivery. What is the best long-term response?
++ Agree what the team may decide alone and coach members to use that authority :: Clear delegation and confidence cut needless escalation.
+- Answer every question quickly so that the team is never kept waiting again with whatever choice first comes to her mind :: Dependence grows.
+- Refuse to discuss any technical matter with the team from now onwards :: Support is withdrawn without clarity.
+- Require each question to be written on a form before she will consider it :: Bureaucracy adds delay.
+= Delegate clearly and build decision confidence.
+~ A short list of team-owned decisions.
+! Building team authority
+
+# B1 P B construction K 3
+What does a good escalation path prevent?
++ Problems stalling because nobody knows who can decide :: It directs each matter to an authority.
+- Any problem from ever arising on the project :: It cannot prevent problems.
+- The need for a risk register on the project :: Risk records are still needed.
+- The sponsor from receiving any bad news :: It helps bad news arrive.
+= A path connects problems to decisions.
+~ A blocked permit goes to the sponsor the same day.
+! Purpose of escalation
+
+# B1 A I government S 3
+A project manager finds an issue that another project, not hers, is causing and that will breach her release threshold. What should she do?
++ Raise it through her path and alert the other project so authority can coordinate :: Programme-level problems need a level that spans both projects.
+- Give instructions directly to the other project's team to change their plan :: She has no authority over them.
+- Absorb the delay silently, because problems elsewhere are not hers to report :: Her threshold is affected.
+- Blame the other project manager at the next all-staff meeting in public :: This damages cooperation.
+= Escalate cross-project threats to the programme level.
+~ The programme manager re-plans the shared resource.
+! Cross-project issue
+
+# B1 H E it S 3
+A programme sets an escalation threshold of any defect rated severe. Teams have begun rating serious defects as moderate to avoid board attention. What should the project manager address?
++ Objective severity criteria and why reporting draws scrutiny that teams fear :: Both the loose definition and the incentive cause the gaming.
+- A higher threshold, so that fewer defects ever reach the board at all and keep the ratings as loosely defined as before :: Serious faults would still be hidden.
+- Disciplinary action against each tester who chose a moderate rating without looking at how severity is defined or used :: Blame drives more concealment.
+- Removal of severity ratings so that no defect can be rated too low :: Triage still requires ratings.
+= Make thresholds objective and escalation safe.
+~ Severe means data loss or no workaround.
+! Gaming thresholds
+
+# B1 A B general K 3
+What should a team do with an impediment that it cannot remove itself?
++ Make it visible and take it promptly to someone who can remove it :: Hidden impediments stay unresolved.
+- Keep it private until the end of the release so that the team is not judged for it :: Delay makes the impediment more costly.
+- Add it to the definition of done so that it is checked on every finished item :: The definition of done is a quality standard, not an escalation route.
+- Give it a story point estimate and leave it at the bottom of the product backlog :: This buries an urgent obstacle.
+= Surface impediments and route them to those able to act.
+~ A missing licence is raised the same morning.
+! Surfacing impediments
+
+# B1 H V finance S 2
+A hybrid lending project is judged on approval time. The team cut it by moving identity checks to after approval, which was not agreed. What should the project manager do?
++ Raise the change in process and restate the measure to include checks completed :: The measure is being met by shifting risk.
+- Accept the faster time, since the agreed success measure is approval time alone :: The result is obtained by weakening a control.
+- Report the faster time now and raise the moved checks at project closure :: Risk accumulates in the meantime.
+- Remove approval time from the measures and track only the number of loans made :: This abandons a valid aim.
+= A measure met by weakening a control is not success.
+~ Approval time counts only for fully checked applications.
+! Measure and control
+
+# B1 A I government S 1
+An agile project's governance requires a monthly report even when nothing significant has changed. A team lead proposes skipping a quiet month. What should the project manager do?
++ Issue a brief report stating the position, and suggest a rule change if wanted :: The agreed rule applies until its owner changes it.
+- Skip the month, as a report with no news would only waste the reader's time :: Silence may be read as a missed control.
+- Repeat last month's report with the date altered so that the file is complete :: The content may no longer be true.
+- Invent several minor items so that the report looks as substantial as usual :: This misleads readers.
+= Follow agreed reporting; change rules openly.
+~ "No change to forecast; two risks closed."
+! Reporting discipline

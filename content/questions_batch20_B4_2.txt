@@ -1,0 +1,559 @@
+# B4 P I it S 2
+A data centre move is blocked because two vendors each say the other must configure the network link. What should the project manager do first?
++ Check both contracts and the interface description to establish who owns the task :: Facts about the obligation settle the argument.
+- Pay whichever vendor offers to do it first :: This may pay twice for contracted work.
+- Have the internal team configure the link and say nothing to the vendors :: Warranty and accountability suffer.
+- Let the two vendors continue by email until one of them gives way :: The delay keeps growing.
+= Use the agreements to resolve ownership disputes.
+~ The interface schedule names the second vendor.
+! Vendor interface impediment
+
+# B4 A I finance S 1
+A team says in its retrospective that approvals for test environments take a week. The product owner says this is "just how it is here". What should the scrum master do?
++ Map where the week goes and take the findings to whoever owns the approval :: Organisational impediments can often be changed once made visible.
+- Accept that view and drop the item from the list :: An obstacle is not fixed by being familiar.
+- Advise the developers to create their own environments without asking for approval :: This bypasses control.
+- Raise it at every stand-up until someone outside the team eventually takes notice :: Repetition inside the team reaches nobody who can act.
+= Servant leaders challenge organisational obstacles with evidence.
+~ Six of the seven days are spent waiting in an inbox.
+! Organisational impediment
+
+# B4 P V healthcare N 1
+A new hoist has a software fault that appears once in every few hundred lifts and stops the lift halfway. Installation is due to finish this week, and the fix takes a month. How should the impact be judged?
++ As a serious safety and handover issue, however rare the fault is :: Severity of consequence matters as well as frequency.
+- As minor, since over 99 per cent of lifts work :: A patient stranded mid-lift is not minor.
+- As a risk only, because the fault will not appear on any particular chosen lift :: The defect already exists.
+- As outside the project, since software faults belong to the maker after installation :: It affects the project's handover.
+= Judge issues by consequence and likelihood together.
+~ The hoist stays out of patient use until patched.
+! Severity versus frequency
+
+# B4 H I government S 2
+A hybrid team has raised an impediment that only the programme board can remove, and the board meets in five weeks. The block will bite in two. What should the project manager do?
++ Use the agreed out-of-cycle escalation route now, with impact and options :: The timing of the issue, not of the meeting, sets the pace.
+- Table it at the board and warn of three idle weeks :: Waiting accepts avoidable harm.
+- Decide the matter personally and report the decision to the board afterwards :: This exceeds the project manager's authority.
+- Ask the team to raise it daily so that the pressure on the board steadily grows :: The board does not hear the stand-up.
+= Escalate in time for the decision to matter.
+~ The board chair decides by email within three days.
+! Out-of-cycle escalation
+
+# B4 P B mining S 2
+Which of these open issues should normally be given the highest priority?
++ A fault that stops work on the critical path today :: It has both immediate and serious effect.
+- A formatting error in a weekly report that stakeholders have mentioned twice :: Low impact.
+- A delay on a task that has three weeks of float and no shared resources :: There is time to respond.
+- A request to improve the layout of the site office before the winter begins :: It does not threaten objectives.
+= Urgency and impact together set priority.
+~ A failed crusher motor on the commissioning path.
+! Priority by impact
+
+# B4 A V it S 3
+A team has a recurring merge conflict problem that costs each developer an hour a day. One member proposes a rule forbidding two people from editing the same module. What should the team do?
++ Look at why the conflicts arise, then trial a remedy such as smaller, more frequent merges :: Treating the cause avoids trading one bottleneck for another.
+- Adopt the rule at once, as it will certainly remove conflicts and costs nothing to apply :: It could create waiting and single points of failure.
+- Accept the lost hour, because conflicts are a normal part of writing software together :: The cost is substantial and reducible.
+- Ask the project manager to assign all merging to the most senior developer on the team :: This creates a bottleneck.
+= Choose interventions that address causes and test them.
+~ Daily integration cuts conflicts sharply within a fortnight.
+! Cause before remedy
+
+# B4 P I manufacturing S 1
+A supplier reports a fire at its factory. The parts for the next phase may or may not be in stock elsewhere. What should the project manager do first?
++ Confirm which orders are affected and when stocks run out :: Facts define the size and timing of the impact.
+- Cancel all of the orders with that supplier and look for another one :: The orders may be unaffected.
+- Announce to stakeholders that the next phase will be late by a month :: No estimate has been made.
+- Wait for the supplier to send a full written report on the fire :: Precious response time is lost.
+= Establish impact quickly before deciding or announcing.
+~ Four weeks of parts are already on site.
+! Rapid impact assessment
+
+# B4 A B general S 2
+Which tool helps an agile team make impediments visible to everyone?
++ An impediment board showing each blocker, owner and age :: Visibility prompts action.
+- A private notebook that the scrum master keeps in a desk drawer :: Nobody else can see it.
+- A burndown chart that shows only the hours of work completed :: It does not name obstacles.
+- A product roadmap listing the features planned for next year :: It is about future value.
+= What is visible is more likely to be fixed.
+~ Each card shows how many days it has been open.
+! Impediment board
+
+# B4 P E construction N 2
+A late design drawing will delay a critical wall by eight days. Crashing later work could recover five days for $24,000. Liquidated damages are $6,000 a day. What should the analysis recommend, on cost alone?
++ Crash, since it costs $24,000 to avoid $30,000 of damages :: Five days recovered x 6,000 = 30,000, a net benefit of 6,000.
+- Do not crash, as three days of delay still remain :: The remaining days do not cancel the benefit.
+- Do not crash, since $24,000 is more than the damages for the three days left :: The comparison should be with the five days saved.
+- Crash, since it costs $24,000 to avoid $48,000 of damages over eight days :: Crashing recovers only five days.
+= Compare the cost of recovery with the cost of the days actually recovered.
+~ Check that crashing adds no new critical path.
+! Recovery economics
+
+# B4 H V engineering S 4
+A hybrid team's impediment about slow hardware samples was closed when the supplier promised weekly deliveries. The first two arrived; the third is four days late. What should happen?
++ Reopen or flag the item, ask the supplier what changed and check the effect on the next cycle :: A promise is not proof that the obstacle has gone.
+- Leave it closed, as two deliveries on time show the arrangement is working well enough :: The latest evidence says otherwise.
+- Terminate the supplier at once, because it has broken the weekly promise that it made :: One slip does not justify this.
+- Start a fresh impediment with no reference to the first, so that the history stays clean :: The history shows a pattern.
+= Watch closed items whose fix depends on someone else's behaviour.
+~ The card is reviewed until a month of deliveries is on time.
+! Reassessing a closed item
+
+# B4 P I government S 3
+A translation needed for public consultation is late, and the consultation date is fixed by law. What is the best course?
++ Find further translation capacity and prioritise the legally required parts :: It protects the legal date with a targeted response.
+- Consult in one language and supply the others later :: This may make the consultation unlawful.
+- Move the consultation date and announce it later :: The date cannot simply be moved.
+- Use unchecked machine translation for everything and publish it on the fixed date :: Errors could mislead the public.
+= Shape the response around the immovable constraint.
+~ A second agency takes the summary and the form.
+! Fixed constraint intervention
+
+# B4 A E it N 5
+A team's risk "key developer may leave" has a response of pairing and documentation. She resigns today with four weeks' notice, and pairing has barely started. What should the team do?
++ Treat it as an issue: plan the four weeks around knowledge transfer and reorder work :: The event has occurred and the prepared response is incomplete.
+- Keep it as a risk until her final day, since she is still present and writing code :: The departure is now certain.
+- Record the response as completed because pairing was started before she resigned :: The knowledge is not yet shared.
+- Ask her to write all the remaining stories alone so that they are finished before she goes :: This deepens the dependency.
+= When a risk realises early, adapt the planned response to the time left.
+~ She pairs on the three least understood modules first.
+! Knowledge loss issue
+
+# B4 P B it K 5
+What is a fallback plan used for?
++ When the first risk response does not work :: It is the second line of defence.
+- When a stakeholder wants to add a new feature to the product after planning :: That calls for change control.
+- When the team has finished all work and needs to hand the product over :: That is transition planning.
+- When the project manager is on leave and someone must chair meetings :: That is delegation.
+= Prepare a second response for serious risks.
+~ If the patch fails, restore the previous version.
+! Fallback plan
+
+# B4 A V construction S 2
+On a site using short weekly plans, the same two tasks fail each week because materials arrive late. What should the project manager do with the team?
++ Check material readiness for the coming weeks before committing tasks to a plan :: Making work ready removes the cause of broken promises.
+- Commit the two tasks again and ask the crew to try harder to finish them on time :: Effort cannot replace materials.
+- Remove material-dependent tasks from the weekly plan and let them happen when they can :: They would lose all coordination.
+- Publish the names of the crew leads whose tasks were not completed as planned :: Blame hides the supply problem.
+= Screen work for constraints before promising it.
+~ A three-week look-ahead flags the missing lintels.
+! Constraint screening
+
+# B4 P V it N 2
+Three impediments: one stops one developer completely; one slows all nine by about 15%; one will stop everyone in three weeks and takes two weeks to fix. Which needs action first?
++ The future stoppage, because there is barely time left to prevent it :: Lead time to fix makes it urgent now, while the others are assigned.
+- The single developer, as a full stop always wins :: Scope of effect also matters.
+- The 15% slowdown, and leave the future stoppage until it actually happens :: It would then be too late.
+- None of them, until all three can be fixed together by the same person :: Waiting serves nobody.
+= Urgency depends on how long a fix takes, not only on when the pain starts.
+~ Start the two-week fix today and assign the other two.
+! Lead time and urgency
+
+# B4 H I healthcare S 1
+A hybrid project's nurses cannot attend testing because of a sudden staffing shortage on the wards. What should the project manager do first?
++ Talk with nursing leads about how long it will last and what testing can be done differently :: Both the duration and the alternatives need to be understood.
+- Release the software without nurse testing, as the shortage is not the project's fault :: Untested clinical software is unsafe.
+- Escalate to the hospital director with a demand that nurses be taken off the wards :: Patient care takes precedence.
+- Have developers sign off the nurse tests themselves so that the plan remains on track :: Developers cannot stand in for users.
+= Understand the constraint with its owner before choosing a response.
+~ Short sessions at shift overlap may work.
+! Resource shortage
+
+# B4 P B engineering K 2
+Who should normally own an issue?
++ One named person able to drive it to resolution :: Single ownership prevents gaps.
+- The whole team jointly, so that no individual is ever put under pressure :: Shared ownership often means none.
+- The person who reported it, whether or not that person can do anything :: Reporting does not give ability to act.
+- The sponsor, for every issue however small or technical it may be :: Most issues are handled lower down.
+= Give every open issue one named owner who can act on it.
+~ The electrical lead owns the cable fault.
+! Issue owner
+
+# B4 A I mining S 3
+A team building a dispatch app cannot test in the pit, where there is no signal on weekdays. What is the best intervention?
++ Simulate poor signal in the office and agree a scheduled pit trial window :: It restores progress now and secures real testing.
+- Release the app and let drivers report the connection faults as they find them :: This puts the failure on users.
+- Suspend development until the mine installs full coverage across the pit :: This may never happen.
+- Remove offline behaviour from the requirements so that testing is not needed :: Drivers need it.
+= Create a testable substitute and secure access to the real setting.
+~ Saturday mornings are booked for field checks.
+! Test access
+
+# B4 P I finance S 4
+An issue is due to be resolved on Friday. On Wednesday the owner says the chosen fix will not work. What should the project manager do?
++ Reassess options and impact now and tell affected people the date is at risk :: Early replanning and warning limit damage.
+- Keep Friday in the log and hope that the owner finds something on Thursday :: Hope is not a plan.
+- Give the issue to another person and keep the reason for the change private :: The problem is the fix, not the owner.
+- Mark it resolved on Friday and open a new issue for what remains to be done :: This misreports the state.
+= Reassess as soon as the planned resolution fails.
+~ A rollback and manual posting become the interim route.
+! Failed resolution
+
+# B4 H E manufacturing N 4
+A hybrid line project resolved a software stoppage by disabling an interlock check "for one sprint". Operations now runs the line daily and the check is still off. What should the project manager do?
++ Escalate at once as a live safety issue and restore the protection before further running :: A disabled safeguard in operation is an immediate hazard, whatever was agreed.
+- Add the restoration to the backlog and let the product owner order it against new features :: Safety cannot compete for backlog priority.
+- Leave it, since operations has accepted the line and now carries all responsibility for it :: The project created the exposure and must act.
+- Record a lesson learned about temporary measures and review it at the next retrospective :: Learning comes after making it safe.
+= A temporary measure that removes a safeguard needs immediate attention and authority.
+~ The line stops until the interlock is proven.
+! Unsafe workaround
+
+# B4 P V general S 1
+Several small delays trace back to slow replies from one over-committed team lead. None alone looks serious. How should the project manager treat this?
++ As one pattern, assessing the combined effect and addressing his overload :: Small effects with a common cause add up.
+- Close each small item once the reply arrives :: The cause remains.
+- As a performance matter, sending a formal complaint to the lead's manager at once :: The problem is capacity, not yet conduct.
+- As background noise that every project has and that needs no entry anywhere :: The cumulative effect may be large.
+= Look for common causes behind small issues.
+~ A deputy takes routine approvals.
+! Cumulative impediments
+
+# B4 A I healthcare S 2
+A team's only tester is ill for a week and untested stories are piling up. What should the team do?
++ Stop starting new stories and have others help test within agreed checks :: Swarming on the constraint keeps finished work flowing.
+- Keep developing at full pace and let the tester catch up after returning :: The queue and the rework risk grow.
+- Mark stories done without testing and fix whatever users later report :: This abandons the definition of done.
+- Cancel the iteration and wait for the tester before doing any further work :: Much useful work remains possible.
+= Teams flex roles to clear a constraint.
+~ Developers test each other's stories using the tester's checklist.
+! Swarming on a constraint
+
+# B4 P I construction S 1
+Neighbours' complaints about noise have led the council to limit work hours from next week. What should the project manager assess?
++ Which activities are affected and what this does to the schedule and cost :: Impact drives the response.
+- Whether the complaints were fair, since unfair complaints need no response :: The limit applies regardless.
+- How to carry on with the present hours without the council finding out :: This breaches a lawful restriction.
+- Which neighbour complained first, so that the site can avoid that property :: This does not measure impact.
+= Assess the effect of a new constraint on the plan.
+~ Concrete pours must now start an hour later.
+! New external constraint
+
+# B4 A V government S 2
+A product owner and a legal officer both say their review is the urgent blocker, and only one analyst can support them this week. How should the order be set?
++ By which delay harms the goal and obligations more, decided openly with both :: A shared view of impact makes the choice defensible.
+- By whichever of the two asks the analyst first on Monday morning each week :: This rewards speed of asking.
+- By giving the product owner priority in every case because she owns the backlog :: Legal deadlines may matter more.
+- By splitting the analyst's time exactly in half so that neither can complain :: Both may then finish too late.
+= Resolve competing blockers on impact, not on who asks.
+~ The legal date is Friday; the product review can wait.
+! Competing blockers
+
+# B4 P E finance S 4
+A payment issue was assessed as low impact in May. It is now month end, transaction volume has tripled and the manual check cannot keep up. What should the project manager do?
++ Reassess the priority and response for the current conditions and inform those affected :: Impact changes with circumstances, so the rating must too.
+- Keep the May rating, because changing priorities later makes the log look inconsistent :: Accuracy matters more than appearance.
+- Ask the checkers to sample one transaction in ten and report that the control still works :: Weakening a control needs authority and is not a quiet fix.
+- Wait until month end has passed, when the volume will fall and the problem will ease :: Harm occurs in the meantime.
+= Ratings are snapshots; revisit them when the context shifts.
+~ The item moves to high and extra reviewers are named.
+! Re-rating an issue
+
+# B4 H B general S 2
+A hybrid team has both a sprint blocker and a delayed purchase order. Where should the project manager make sure they are visible?
++ Wherever each is worked, with both feeding one overall view :: Local tools and a shared picture can coexist.
+- Only the sprint tool, as it is updated most often :: The purchase order would be missed.
+- Only in the purchasing system, since money is involved in one of them :: The blocker would be missed.
+- Nowhere in writing, provided that the project manager remembers both :: Memory is not control.
+= Keep one joined picture of obstacles.
+~ A weekly summary lists both with owners.
+! Joined visibility
+
+# B4 P I manufacturing S 5
+A risk response said that if a resin batch failed testing, a second supplier would be used. The batch has failed. The second supplier now quotes a six-week lead time. What should the project manager do?
++ Reassess the response and look for other options, since the assumption no longer holds :: A planned response is only as good as its premises.
+- Order from the second supplier anyway, because the plan must be followed exactly as written :: Six weeks may be unacceptable.
+- Use the failed batch in production to keep the line running until new resin arrives :: This breaches quality.
+- Remove the risk response from the register so that the failure does not look planned for :: The record should be updated, not erased.
+= Check that a planned response still works before relying on it.
+~ A sister plant can lend two weeks of stock.
+! Stale risk response
+
+# B4 A I it S 1
+A developer has spent three days alone on a defect and says she is "nearly there" at each stand-up. What should the scrum master do?
++ Ask what is hard about it and arrange help such as pairing :: Gentle specific inquiry exposes a hidden blocker.
+- Tell her to finish today or hand the defect to somebody more capable :: This damages safety and morale.
+- Leave her alone, since she has said more than once that it is nearly done :: The pattern suggests she is stuck.
+- Report to her line manager that her work is slower than the team expects :: This is premature and harmful.
+= Watch for hidden impediments behind optimistic updates.
+~ A colleague spots a configuration error in an hour.
+! Hidden blocker
+
+# B4 P V engineering S 3
+A design review finds a fault that can be fixed cheaply now with a partial measure, or fully with a three-week redesign. The product will operate for 20 years. What should guide the choice?
++ Whole-life consequences and risk of each option, decided with the right authority :: A quick fix may be costly over two decades.
+- The speed of the partial measure, because schedule is the project's first concern :: This ignores 20 years of effects.
+- The engineers' preference for the full redesign, as they understand the fault best :: Their view informs but does not settle trade-offs.
+- Whichever option needs the fewest documents to be revised before the review closes :: Paperwork is not a sound criterion.
+= Weigh long-term effects when selecting an intervention.
+~ The partial fix would need yearly inspections.
+! Whole-life view
+
+# B4 P B healthcare S 5
+A forecast staff strike has begun. What is the project manager's first concern for the project?
++ Put the planned response into effect and check its impact :: The event is now real.
+- Update the probability of the strike from likely to very likely :: It has already happened.
+- Open a lessons learned session to ask why the strike was not prevented :: Act first; learn later.
+- Rewrite the risk management plan so that strikes are excluded from it :: This avoids nothing.
+= When the event occurs, move to response.
+~ Training sessions switch to recorded modules.
+! Response on occurrence
+
+# B4 A E mining N 3
+A team's blocker is that a shared survey drone is rarely available. Options: book it two fixed mornings a week; buy one for the project; or use ground survey, which takes three times as long. Use is needed about three hours a week for two more months. Which is most sensible?
++ Fixed booked mornings, with ground survey as the fallback for a missed slot :: It meets the small, short-lived need at little cost.
+- Buy a drone, because owning the equipment removes every possible future wait :: Disproportionate for a brief, light need.
+- Use ground survey for everything, since it depends on no one else at all :: It triples the effort unnecessarily.
+- Wait each week until the drone is free, as its owners have the first claim on it :: Unpredictable waits continue.
+= Fit the intervention to the size and duration of the problem.
+~ Tuesday and Friday mornings are agreed with the survey office.
+! Proportionate intervention
+
+# B4 P I it S 2
+The project manager has more open issues than time to handle them. Which approach is best?
++ Handle the most severe personally and delegate others with clear owners and dates :: Focus and delegation cover the list.
+- Work longer hours until every item on the list has been dealt with personally :: This is unsustainable and slow.
+- Close the low-rated items without action so that the list becomes manageable :: Closing is not resolving.
+- Deal with whichever stakeholder complains the loudest on each particular day :: Volume of complaint is not impact.
+= Handle the gravest issues yourself and delegate the rest with dates.
+~ Two critical items stay with her; five go to leads.
+! Delegating issues
+
+# B4 A B it K 1
+In a daily stand-up, what is the best way to handle a blocker that needs a long discussion?
++ Note it and take it up afterwards with those involved :: The stand-up stays short and the blocker still gets time.
+- Solve it there and then while the whole team waits :: Most members would be idle.
+- Postpone it until the retrospective at the end of the iteration :: Too long to wait.
+- Leave it unmentioned because the meeting is only for progress :: Blockers are a key purpose.
+= Surface in the meeting, solve outside it.
+~ "Kofi and Esi stay on for ten minutes."
+! Parking a discussion
+
+# B4 P E mining S 1
+A conveyor supplier says delivery may slip "a bit". The project manager must decide whether to act. What is the most useful thing to establish?
++ A dated estimate, its confidence and the latest date that does no harm :: Comparing the two shows whether and when action is needed.
+- A written apology saying the matter is serious :: Tone does not measure impact.
+- The supplier's share price and recent publicity :: This says little about this order.
+- Whether the purchase order allows the supplier to be removed from the approved list :: Sanctions do not tell the impact.
+= Convert vague warnings into dates and thresholds.
+~ Anything after 3 August moves commissioning.
+! Quantifying a warning
+
+# B4 H I construction S 3
+A hybrid project's permit portal is down, blocking an online submission due in three days. The authority has published no alternative. What should the project manager do?
++ Contact the authority to report the fault and ask for another way to submit :: It seeks a route and creates evidence of timely effort.
+- Wait for the portal to return and submit late with no prior word to anyone :: The delay would look like neglect.
+- Start the permitted work on the due date since the fault lies with the authority :: Work without a permit is unlawful.
+- Keep refreshing the portal and plan to tell the sponsor if it fails on the last day :: This wastes the response window.
+= Act early on external blockers and keep evidence.
+~ Screenshots and an emailed submission are logged.
+! External system blocker
+
+# B4 P I government N 4
+What is the best sign that an issue has really been resolved?
++ The effect it caused has stopped and this has been checked :: Evidence of outcome is the test.
+- The owner has stated at a meeting that the action has been taken :: Action taken is not effect removed.
+- No one has mentioned it for a fortnight in any status report :: Silence is not proof.
+- The log entry has been coloured green by the project office :: Colour is only a label.
+= Close an issue on evidence that its effect has stopped.
+~ Nightly jobs have run cleanly for ten nights.
+! Closure criteria
+
+# B4 A V it S 4
+A team worked around a broken reporting tool by exporting data into a spreadsheet. The work now takes a developer half a day each week. What should the team do at its next review of impediments?
++ Compare the ongoing cost with a proper fix and choose deliberately :: A workaround has a running price that should be re-examined.
+- Leave it, since nobody has complained so far :: The cost is recurring.
+- Demand the tool be replaced whatever the price, as workarounds are never acceptable :: Some workarounds are sensible.
+- Give the weekly task to a different developer each time so that the cost is less visible :: Hiding cost does not remove it.
+= Revisit workarounds while their cost accumulates.
+~ Over a year it comes to about 25 days.
+! Cost of workarounds
+
+# B4 H V finance S 5
+A hybrid project listed "regulator may query the model" as a risk with a response plan. The regulator has sent an informal email asking one clarifying question. How should this be treated?
++ Check it against the trigger defined in the plan and respond proportionately :: The plan should say what counts as occurrence.
+- Launch the whole response plan, lawyers included :: This may be excessive for one question.
+- Ignore it until a formal letter arrives, since informal emails never count for anything :: Early answers may prevent escalation.
+- Delete the risk, as one question shows little concern :: That is an unsupported conclusion.
+= Define triggers clearly and judge early signals against them.
+~ The compliance lead replies within two days and monitors.
+! Judging a trigger
+
+# B4 P V healthcare N 2
+A fix for one issue would use the only integration engineer for a week, delaying another issue that currently has a safe but tiring manual workaround. The first issue has no workaround and blocks admissions testing. What should happen?
++ Fix the blocking issue first and watch how staff cope with the manual workaround :: The protected item can wait, provided the protection holds.
+- Fix the manual one first, as staff complain more :: Complaints do not outrank a total block.
+- Split the engineer's time evenly between the two :: Both would be delayed.
+- Hire a second integration engineer before starting work on either one of the issues :: Recruitment takes too long.
+= A sound workaround lowers urgency but must be monitored.
+~ An extra clerk shares the manual entry.
+! Urgency with workarounds
+
+# B4 P B construction S 1
+Flooding has closed the road to a site. What should the project manager assess first?
++ People's safety and the effect on work and deliveries :: Safety and objectives come first.
+- Whether the risk register predicted the flood accurately enough :: That can wait.
+- Which subcontractor is likely to claim extra payment for the delay :: Claims come later.
+- How to present the news so that the sponsor stays in a good mood :: Accuracy matters more than mood.
+= Safety first, then impact on objectives.
+~ Confirm everyone on site can leave safely.
+! First assessment
+
+# B4 A I manufacturing S 2
+An agile team's backlog has ten items blocked by "waiting for engineering drawings". What should the project manager do?
++ Treat the drawing supply as one impediment and fix it with engineering :: One systemic cause explains many blocks.
+- Chase each of the ten drawings separately as each item comes up for work :: Effort repeats and the cause stays.
+- Remove all ten items from the backlog until drawings happen to appear :: Value is lost from view.
+- Let the team sketch its own versions and build from those sketches :: Uncontrolled design creates rework.
+= Group blockers that share a cause.
+~ Engineering agrees to release drawings two iterations ahead.
+! Systemic blocker
+
+# B4 P I finance S 3
+A fee calculation error is found in testing two days before release. The error affects a rarely used account type. What options should the project manager prepare with the team?
++ Fix and retest, release without that account type, or delay, with the effects of each :: Decision makers need real alternatives.
+- Release as planned and correct the affected accounts by hand if anyone notices :: This knowingly charges wrong fees.
+- Delay the whole release by three months so that every area can be tested again :: Disproportionate without analysis.
+- Hide the account type from the test report until the release has gone through :: This is dishonest.
+= Offer options with consequences, not a single path.
+~ Disabling that account type takes an hour.
+! Option preparation
+
+# B4 H E engineering N 1
+A hybrid product team can either clear a blocker that saves a sprint's worth of rework, or one that protects a certification milestone with a small, uncertain chance of slipping. The certification slip would cost far more than the rework. Both need the same expert today. How should the project manager decide?
++ Compare likelihood, cost and timing of both, and check whether one can wait safely :: Expected consequence and reversibility matter, not headline size alone.
+- Always take certification first, because a larger possible cost outweighs any probability :: A very small chance may be outweighed.
+- Always take the rework first, because a certain cost must outrank an uncertain one :: A large exposure may matter more.
+- Ask the expert to choose whichever of the two problems she personally finds more urgent :: Priority is a project decision informed by her.
+= Weigh certainty, magnitude and time together.
+~ If certification work can start tomorrow at no added risk, do rework today.
+! Comparing exposures
+
+# B4 P V construction S 4
+A recovery plan for a late steel delivery assumed good weather for double shifts. A storm season has begun early. What should the project manager do?
++ Revisit the recovery plan and its forecast dates with the changed conditions :: The basis of the plan has shifted.
+- Keep plan and forecast until a shift is actually lost :: Foreseeable effects should be reflected.
+- Abandon recovery altogether and accept the full original delay in the schedule :: Some recovery may remain possible.
+- Order double shifts whatever the weather turns out :: This endangers people.
+= Review recovery plans against their assumptions.
+~ Wind limits on the crane reduce likely recovery to three days.
+! Recovery plan review
+
+# B4 A B general K 5
+Which is an example of an issue rather than a risk in an iteration?
++ The build server is down this morning :: It is happening now.
+- A team member might take a new job later in the year :: It is uncertain.
+- The supplier could raise its prices at the next renewal :: It is uncertain.
+- A new law may change how the data must be stored :: It has not happened.
+= Present tense facts are issues.
+~ "Is down" versus "might go down".
+! Issue or risk
+
+# B4 P I engineering S 2
+Two open issues have the same severity. One must be fixed within three days to avoid harm; the other within three months. Which should be first?
++ The three-day item, because its window closes sooner :: Urgency separates equal severity.
+- The three-month item, because a longer window allows a better fix :: There is time for it later.
+- Whichever has the shorter description in the issue log of the two :: Length is irrelevant.
+- Neither, until a further issue arrives and all three can be ranked :: Delay risks harm.
+= Use urgency to order issues of equal impact.
+~ The long-window item gets a planned date and owner.
+! Urgency
+
+# B4 H V government S 1
+A hybrid programme's vendor says an issue is "low" while the users' representative says it is "critical". It stops screen-reader users completing a form. What should the project manager do?
++ Judge it against agreed severity criteria, including legal accessibility duties :: Shared criteria settle differing opinions.
+- Accept the vendor's rating, as it knows the code :: Code knowledge does not measure user harm.
+- Average the two ratings and record it as medium :: Averaging hides the real effect.
+- Count the affected users and rate it low if they are under one in twenty of all users :: Legal duties are not a popularity measure.
+= Rate severity by effect and obligation.
+~ The criteria say a blocked legal duty is critical.
+! Severity criteria
+
+# B4 P E it N 3
+An issue can be resolved by patching (3 days, 30% chance of failing and then needing a 10-day rebuild) or rebuilding now (10 days). On expected duration alone, which is shorter?
++ Patching, at an expected 6 days :: 3 + 0.3 x 10 = 6 days, against 10 for rebuilding.
+- Rebuilding, at 10 days, because patching may take as long as 13 days :: The worst case is not the expected value.
+- Patching, at 3 days, since it is more likely than not to succeed :: This ignores the chance of rebuild.
+- Rebuilding, at an expected 7 days once the failure chance is included :: A rebuild takes 10 days with certainty.
+= Include the chance of rework when comparing fixes.
+~ Check whether a 13-day worst case is tolerable.
+! Expected duration
+
+# B4 A V manufacturing S 5
+A team's risk of a sensor shortage has receded: a new supplier now holds ample stock. The risk response included weekly calls and held buffer money. What should happen?
++ Reassess the risk, reduce the effort and close it if no exposure remains :: Reassessment removes work that no longer adds value.
+- Keep the calls and buffer to the end, to be safe :: This ties up time and money.
+- Convert the entry into an issue so that the team can record that it was dealt with :: The event never happened.
+- Delete the entry and all its history as though the team had never been concerned :: History is useful.
+= Retire risks and responses that no longer apply.
+~ The buffer is returned through the agreed route.
+! Retiring a risk
+
+# B4 P I healthcare S 4
+After an issue is resolved, what should the project manager do with the log entry?
++ Record the resolution and date, then close it :: The history supports learning and audit.
+- Delete it so that the log shows only the problems that remain open :: History is lost.
+- Leave it open indefinitely in case the problem ever comes back again :: Open items should be live.
+- Move it to the risk register as a risk with a probability of zero :: A resolved issue is not a risk.
+= Close with a record, do not erase.
+~ "Cable replaced 4 March; tests passed."
+! Closing an issue
+
+# B4 A I finance S 3
+A customer representative cannot attend reviews for a month, and the team needs decisions. What is the best way to remove this impediment?
++ Ask the customer to name a delegate with authority to decide :: It restores timely decisions.
+- Have the team guess what the customer wants and confirm after release :: Guesses cause rework.
+- Suspend all iterations until the representative is available once more :: The cost is high.
+- Ask the project manager to act permanently as the customer from now on :: She lacks the customer's knowledge.
+= Secure a stand-in who has real authority to decide.
+~ A branch supervisor attends with authority to accept.
+! Customer availability
+
+# B4 P V mining N 2
+A dashboard rates issues by cost only. A low-cost issue involving repeated near misses with vehicles sits near the bottom. What should the project manager change?
++ Rate issues on safety and other effects as well as cost :: One dimension hides serious hazards.
+- Move that one item up by hand and keep the method :: The next hazard would also be buried.
+- Wait until a collision gives the issue a cost large enough to raise its ranking :: This is unacceptable.
+- Remove safety matters from the project log and leave them to the site entirely :: Project causes still need project action.
+= Prioritisation criteria should reflect all that matters.
+~ Any near miss is rated high regardless of cost.
+! Multi-criteria priority
+
+# B4 H I it S 4
+A hybrid team finds its interim manual reconciliation is taking longer each week as data grows. What should happen?
++ Bring the trend to the review and decide whether to fund the permanent fix sooner :: Rising cost changes the balance.
+- Assign more people to the reconciliation each week as it continues to expand :: This scales the waste.
+- Reconcile only part of the data and keep the reporting wording unchanged :: Reports would mislead.
+- Leave the decision until the original date set for the permanent fix arrives :: Conditions have changed.
+= Track the trend in a workaround's cost.
+~ Four hours a week has become fourteen.
+! Growing workaround
+
+# B4 P B it S 1
+A user reports that the new system rejects valid postcodes. What should be recorded with the issue to help judge its impact?
++ Who is affected, how often and what they cannot do :: These show the size of the harm.
+- The user's opinion of the colour scheme on the entry screen :: Unrelated.
+- The number of developers who worked on the postcode field :: Does not show impact.
+- The date on which the project charter was originally signed :: Unrelated to this problem.
+= Capture the effect, not just the fault.
+~ About one customer in fifty cannot register.
+! Impact details
+
+# B4 A E government N 5
+An agile team has a risk that a partner agency may change its interface. The agency has published a draft of a new version, effective in six months with the old one kept for a further year. What should the team do?
++ Update the risk with the new facts and plan the adaptation at a suitable time :: The change is now likelier and dated, but not yet causing harm.
+- Record a critical issue and drop the current iteration goal to rebuild the interface today :: There is ample time and a draft may change.
+- Close the risk, since the old version will still be working for more than a year :: The exposure remains real.
+- Do nothing until the old version is switched off and calls begin to fail :: This wastes the notice given.
+= Reassess risks as information arrives, and act in proportion.
+~ A story to abstract the interface enters the backlog.
+! Proportionate reassessment
+
+# B4 P I manufacturing S 2
+Rework from a mis-set machine is filling the only inspection bay and blocking good product. What is the best immediate action?
++ Stop producing defects by correcting the setting, then clear the bay in order of need :: Remove the source before the backlog.
+- Hire a second inspector to work through the rework while the machine keeps running :: Defects continue to arrive.
+- Pass the good product without inspection until the bay has space for it again :: This breaks the quality control.
+- Move all of the rework into the corridor and deal with it after the project ends :: It hides and delays the problem.
+= Stop the source of a blockage before clearing it.
+~ The setting is locked once corrected.
+! Source containment

@@ -1,0 +1,149 @@
+# R4 H I government S 1
+A hybrid census project needs hundreds of temporary enumerators for three weeks. Which planning step is most important to begin early?
++ Recruitment and training timed so that enough are ready on day one :: Large temporary workforces take long to assemble.
+- Writing individual task lists for each named enumerator before any of them have applied or been selected :: Names are not yet known.
+- Booking the closure meeting and preparing the certificates of thanks :: This is not urgent.
+- Deciding which enumerator will lead the lessons session :: This comes far later.
+= Work backwards from the date people must be competent.
+~ Recruit in January, train in February, deploy in March.
+! Mass recruitment
+
+# R4 A I it S 2
+A team's only user-experience designer joins two squads. Both bring design questions at short notice. What would help most?
++ Fixed days for each squad and design work refined a sprint ahead :: Predictability reduces switching and waiting.
+- Both squads interrupting at any time, since a good designer should be able to move between them without difficulty :: Switching wastes effort.
+- One squad doing without design for the rest of the project :: Quality would suffer.
+- The designer working every evening :: This is not sustainable.
+= Make shared specialists predictable and plan their work early.
+~ Monday and Tuesday with squad one.
+! Shared designer
+
+# R4 H V engineering S 2
+A hybrid project's specialist welders are booked back to back with another site. Any slip there removes them from yours. What should the project manager do?
++ Record it as a risk, monitor the other site and prepare an alternative :: The dependency is outside the project's control.
+- Assume the booking is secure because it is written in the plan, and take no further interest in the other site :: A plan entry guarantees nothing.
+- Demand that the other site stop work early to protect your dates :: The project manager has no such authority.
+- Hire a second welding crew now without assessing the likelihood :: This may be needless cost.
+= Dependencies on others' resources are risks to manage.
+~ A second certified firm is pre-qualified.
+! Resource risk
+
+# R4 P B finance S 1
+Which is a sign that a resource management plan is incomplete?
++ It names roles but not how or when they will be obtained :: Acquisition is a core part of the plan.
+- It refers readers to the organisation's standard policy on leave rather than copying the whole of that policy into it :: Referring to policy is acceptable.
+- It is reviewed and updated at several points during the project :: Updates are good practice.
+- It includes equipment as well as people :: Both belong in it.
+= The plan should say what, how many, when, from where and how released.
+~ "Two testers" with no source or start date.
+! Plan completeness
+
+# R4 H V manufacturing S 2
+A maintenance shutdown can absorb the project's installation, but the agile software team wants its operators for testing in the same days. Operators are busiest during shutdown restart. What should the project manager do?
++ Schedule operator testing before the shutdown using a simulator or test cell :: It moves demand away from the operators' peak.
+- Keep testing in the restart days, since operators are on site then and can fit it around their restart duties :: They have no spare attention.
+- Skip operator testing and let them report problems in production :: This risks safety and quality.
+- Extend the shutdown without consulting production management :: The project manager cannot decide that.
+= Avoid loading people at their operational peak.
+~ Testing sessions run two weeks earlier.
+! Operational peaks
+
+# R4 P B construction S 2
+A store lacks space for fittings that arrive in one large delivery, and some are damaged outside. What should be changed?
++ Phase deliveries to installation and plan protected storage :: Material handling is part of resource management.
+- Order a larger share of spare fittings each time so that damaged items can be replaced without any delay :: This adds to the congestion.
+- Ask the installers to work faster than planned :: Speed does not create storage.
+- Accept some damage as unavoidable :: It can be prevented.
+= Plan receipt, storage and protection, not only purchase.
+~ Floor-by-floor call-offs into a dry room.
+! Storage planning
+
+# R4 A E it S 2
+A scaled effort has five teams. One platform specialist group is needed by all and its queue is the main cause of delay. Hiring is not possible this year. What is the best option?
++ Have the specialists enable the teams to do routine platform tasks themselves :: It shrinks demand on the constraint.
+- Require every team to raise a ticket and wait its turn, and track how quickly the specialists close each one of them :: This manages the queue without shortening it.
+- Split the specialists so that each team gets one fifth of a person's week :: Thin slices increase switching.
+- Let the loudest team go first each week :: This has no basis in value.
+= Reduce dependence on a constraint by enabling others.
+~ Self-service templates remove half of the requests.
+! Enabling teams
+
+# R4 P V government S 2
+An official wants a relative hired as the project's consultant, saying this will fill the gap quickly. What should the project manager do?
++ Follow the selection rules and declare the conflict of interest :: Resources must be obtained fairly.
+- Hire the relative on a short contract first, since the gap is urgent and the formal process can be run afterwards :: This bypasses the rules.
+- Agree if the relative's daily rate is the lowest :: Rate does not remove the conflict.
+- Leave the post empty without explaining why :: The gap still needs filling properly.
+= Urgency does not excuse an unfair appointment.
+~ Three candidates are assessed against published criteria.
+! Ethical acquisition
+
+# R4 P I healthcare C 2
+Training 180 nurses is planned in sessions of 12, and each trainer can run two sessions a day. With three trainers, how many days of training are needed?
++ Three days :: Fifteen sessions at six a day is 2.5, so three days.
+- Fifteen days, which is the number of separate training sessions that the 180 nurses will need in groups of twelve :: Six sessions run each day.
+- Eight days, using a single trainer for all of the sessions :: Three trainers are available.
+- Two days, rounding 2.5 down :: Some nurses would be untrained.
+= Find sessions needed, then divide by daily capacity and round up.
+~ 180 / 12 = 15; 15 / 6 = 2.5.
+! Training capacity
+
+# R4 H I engineering S 2
+A product's enclosure tooling follows a fixed plan while its app iterates. The industrial designer is needed for both. When is the designer's clash most likely and what should be done?
++ Before tooling freeze, so protect that period and plan app design around it :: The freeze is irreversible and time-bound.
+- After launch, so there is no need to plan the designer's time between the two streams until the product is on sale :: The pressure comes earlier.
+- At no point, since one person can always serve both :: Capacity is finite.
+- During closure, so release the designer beforehand :: Design is needed well before.
+= Anticipate peaks around irreversible milestones.
+~ App screen work is pulled forward a month.
+! Peak anticipation
+
+# R4 A V it S 2
+A manager offers a "free" intern to cover a senior tester's gap on an agile team. What should the project manager consider?
++ The supervision time needed and whether the skill gap is really filled :: A free person still consumes capacity.
+- Only that the intern costs the project nothing, which makes accepting the offer the right decision in every case :: Cost is not only salary.
+- Giving the intern sole sign-off for release testing :: This risks quality.
+- Refusing, because interns can never contribute to a project :: They can, with support.
+= Count the cost of supporting a resource as well as its price.
+~ The intern runs scripted tests under review.
+! Substitute resources
+
+# R4 A I manufacturing S 2
+At sprint planning two members will spend three days on a safety course. How should the team treat this?
++ Reduce the sprint's capacity and select less work :: Known absence should be planned.
+- Select the usual amount of work and ask the two members to complete their share during the evenings of the course :: This is unfair and unrealistic.
+- Move the course without asking anyone :: Safety training matters.
+- Lengthen the sprint by three days :: The timebox stays fixed.
+= Adjust the commitment to the people available.
+~ Commit to 22 points instead of 28.
+! Training absence
+
+# R4 P E finance N 2
+Two schedules deliver on the same date. Plan X needs 4 analysts for weeks 1 to 4 and 10 for weeks 5 to 6. Plan Y needs 6 analysts for all six weeks. Both total 36 analyst-weeks. Only 7 analysts can be obtained. What follows?
++ Plan Y is feasible and also steadier, so it should be preferred :: It stays within the limit with no peak.
+- Either plan will do, because the two of them require exactly the same number of analyst-weeks to deliver the work :: Plan X exceeds the limit in weeks 5 and 6.
+- Plan X is better, as it uses fewer analysts in the first four weeks :: Its peak cannot be staffed.
+- Neither plan is feasible with seven analysts :: Plan Y needs only six.
+= Feasibility depends on the profile, not only the total.
+~ Plan X needs three more people than can be found.
+! Resource profile
+
+# R4 P I mining S 2
+A project borrows a water cart from operations for dust control. Operations recalls it during a dry spell. What should the project manager do?
++ Arrange another means of dust control before work continues in that area :: The control must stay in place.
+- Carry on earthworks without dust control until operations can return the water cart to the project at a later date :: This harms health and visibility.
+- Refuse to hand the cart back to operations :: Operations owns it.
+- Record the recall and take no further step :: The need remains.
+= A lost resource that provides a safety control must be replaced first.
+~ A contractor's cart is hired for a fortnight.
+! Borrowed equipment
+
+# R4 A V healthcare S 2
+A team velocity comparison shows squad A at 45 points and squad B at 25. A manager wants to move people from B to A, calling A "better". What should the project manager say?
++ Points are sized by each team, so velocities cannot compare squads :: The figures are on different scales.
+- Squad A is clearly more productive, so moving people across to it will raise the total output of the programme :: The comparison is invalid.
+- Squad B should be required to use squad A's estimates from now on :: This does not make output comparable.
+- Both squads should be merged at once :: No evidence supports this.
+= Velocity is a planning aid for one team, not a ranking.
+~ Compare each squad's outcomes and flow instead.
+! Velocity misuse

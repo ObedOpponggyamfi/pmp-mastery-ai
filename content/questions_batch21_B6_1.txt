@@ -1,0 +1,619 @@
+# B6 P B construction S 1
+At the start of a library building project, what should the project manager do with lessons from earlier buildings?
++ Read them at the outset and build the relevant ones into the new plan :: Lessons have value only when they shape new work.
+- File them in the new project's folder for reference at closure :: By closure the chance to use them has gone.
+- Wait until a similar problem appears on the new site and then search through the old records for it :: Reacting late repeats the earlier harm.
+- Ignore them, because every building has its own site and its own client :: Many causes recur across projects.
+= Start each project by drawing on what earlier ones learned.
+~ An earlier roof leak points to a design check.
+! Using past lessons
+
+# B6 H B it K 1
+Which record is used to capture knowledge gained as a project proceeds?
++ The lessons learned register :: It records what happened and what to do next time.
+- The stakeholder engagement matrix :: It shows current and desired engagement.
+- The requirements traceability matrix :: It links requirements to deliverables.
+- The resource calendar :: It shows when people and equipment are available.
+= The lessons learned register is kept up to date throughout the project.
+~ Add an entry after a difficult cutover.
+! Lessons learned register
+
+# B6 P I engineering S 1
+A lesson recorded on a pump station project reads "Communication could be better." What should the project manager do?
++ Ask for the situation, its cause and a specific action to take next time :: A lesson must be specific enough to act on.
+- Accept it, since it was offered in good faith by a member of the project team :: Good intent does not make it usable.
+- Delete it, because complaints about communication appear on every project :: The concern may point to a real fault.
+- Turn it into a rule that every message must be copied to the whole team :: A remedy chosen blindly may make things worse.
+= Useful lessons state context, cause and a recommended action.
+~ "Drawing changes did not reach site; send a weekly change list."
+! Actionable lessons
+
+# B6 P I mining S 1
+A shutdown to replace a crusher ran smoothly and finished early. The team sees no need for a lessons session. What should the project manager say?
++ What went well should be captured too, so that it can be repeated :: Success has causes worth recording.
+- Lessons sessions are only for work that has failed, so none is needed :: This loses good practice.
+- A session is needed only if the sponsor asks for one to be held :: Learning does not depend on a request.
+- The time would be better saved and spent on the next shutdown's plan :: The plan would lack what was just learned.
+= Capture successes as well as problems.
+~ Pre-staging the liners saved a shift.
+! Learning from success
+
+# B6 P V healthcare S 1
+Night-shift nurses never attend the lessons sessions for a ward system rollout. Their problems differ from those of day staff. What should the project manager do?
++ Gather their experience directly, at a time and in a form that suits the night shift :: Lessons should cover all who lived the work.
+- Ask the day-shift charge nurse to report back on what she thinks the night staff would probably say about the rollout :: Second-hand guesses miss detail.
+- Record that they were invited and proceed with the views of the day staff :: An invitation that cannot be taken up gains nothing.
+- Require the night staff to attend the afternoon session on their own time :: This is unfair and breeds resentment.
+= Make it practical for every affected group to contribute.
+~ A short form and a handover huddle.
+! Inclusive lessons
+
+# B6 P I government S 1
+A permit delay has just been resolved on a road scheme. When should the lesson be recorded?
++ Now, while the facts and the reasons are still fresh :: Detail fades and people move on.
+- At project closure, together with all other lessons :: Much will be forgotten by then.
+- At the next phase gate, if the steering board asks :: Waiting for a request risks losing it.
+- After the annual audit has confirmed what happened :: An audit is not needed to note a lesson.
+= Record lessons as events happen.
+~ Note which document the authority rejected and why.
+! Timely capture
+
+# B6 P V engineering S 1
+A project manager finds that team members give only safe, bland lessons when senior managers attend the sessions. What is the best change?
++ Hold the working session without them and share agreed actions afterwards :: People speak more freely when they feel safe.
+- Ask each person to name one colleague's mistake so the discussion is concrete :: This creates fear and blame.
+- Keep the managers there and tell the team that honesty is expected of them :: An instruction does not create safety.
+- Cancel the sessions and let the project manager write the lessons herself :: The team's knowledge would be lost.
+= Honest learning depends on a safe setting.
+~ Managers receive the themes and the asks.
+! Safe lessons sessions
+
+# B6 P B general S 1
+Who should contribute to lessons learned?
++ The team and other stakeholders involved in the work :: Different people saw different things.
+- Only the project manager, who has the overall view :: One view misses much detail.
+- Only the quality staff, who are trained in audits :: Learning is not limited to audit findings.
+- Only those whose work went wrong during the period :: This turns learning into blame.
+= Lessons come from everyone who took part.
+~ A driver may explain why deliveries queued.
+! Who contributes
+
+# B6 P I finance S 1
+Lessons from a payments project are held in a long document that no one opens. Which change would make them most likely to be used?
++ Tag them by topic and build the relevant ones into the checklists used at planning :: Lessons reach people at the point of need.
+- Add a summary page at the front of the document and then email the whole thing to all of the staff once again :: It still depends on people choosing to read it.
+- Move the document to a more secure folder with restricted access for safety :: Restricting access reduces use.
+- Ask each new project manager to sign that the document has been read fully :: A signature does not ensure use.
+= Put lessons where decisions are made.
+~ The vendor checklist gains a data test step.
+! Accessible lessons
+
+# B6 P E construction S 1
+Two subcontractors give opposite accounts of why a façade was installed late, and each wants its version recorded as the lesson. What should the project manager do?
++ Work out the sequence from the site records, then record causes that both can act on :: Evidence gives a fair and useful lesson.
+- Record both accounts side by side and leave future teams to choose between them :: Readers cannot act on a dispute.
+- Record the version of the larger subcontractor, which has more experience on site :: Size is not evidence.
+- Leave the matter out of the register so that neither firm is offended by it :: A costly lesson would be lost.
+= Ground lessons in evidence and focus on causes, not fault.
+~ Delivery notes and site diaries show the dates.
+! Evidence-based lessons
+
+# B6 P I it S 1
+A new team member is about to repeat a data load error that the project solved two months ago. What does this most suggest?
++ Lessons are being recorded, but they are not reaching the people who need them :: Capture without transfer has little value.
+- The new member is careless and should be given a formal warning for this :: The system failed to inform the newcomer.
+- The original fix was wrong and the load process needs to be designed again :: Nothing says the fix failed.
+- Lessons should be recorded only at closure, once they have been confirmed :: Earlier capture is not the problem.
+= Share lessons and include them in onboarding.
+~ Walk newcomers through the top five.
+! Sharing lessons
+
+# B6 P V manufacturing S 1
+A project manager is closing a line installation. The team has already been released to other work and no lessons were recorded during the project. What is the best she can do, and change in future?
++ Reconstruct key lessons from records and brief interviews, and capture them as work proceeds next time :: Some value can be saved and the habit fixed.
+- Write that there were no significant lessons, since nobody recorded any while the work was going on :: This is untrue and helps nobody.
+- Recall the whole team for a week of workshops, even if their new projects fall behind schedule :: The cost is out of proportion.
+- Copy the lessons from a similar installation, as the two projects are likely to match :: Borrowed lessons may not be true here.
+= Recover what you can, and build capture into the routine.
+~ Call the commissioning lead for twenty minutes.
+! Late capture
+
+# B6 P E government S 1
+A lesson would show that a senior official's late decision caused most of a project's delay. Colleagues advise leaving it out. What should the project manager do?
++ Describe the decision process factually and recommend how to time such decisions :: The cause is addressed without a personal attack.
+- Omit the cause entirely and record only that the project was delayed by events :: The same delay is likely to recur.
+- Name the official and set out in detail why the late decision was a mistake :: A lesson is not a charge sheet.
+- Record it in a private file that will not be passed to any future project team :: Others cannot learn from it.
+= Be honest about process causes while treating people with respect.
+~ Propose a decision date in each gate plan.
+! Honest lessons
+
+# B6 H B healthcare K 2
+What is the usual order of the Plan-Do-Check-Act cycle when trying an improvement?
++ Plan a change, try it out, study the result, then act on it :: The result of the trial guides the next step.
+- Act on the change first, then plan how it will be measured :: Measures should be set before acting.
+- Check the result first, then plan, and try it at full scale :: There is nothing to check before a trial.
+- Do the change everywhere, then decide whether it was wanted :: This risks wide harm.
+= PDCA tests a change before it is adopted.
+~ Trial a new admission form on one ward.
+! PDCA cycle
+
+# B6 P I manufacturing S 2
+A team wants to cut defects on a new assembly station. Before changing anything, what should the project manager make sure it has?
++ A measure of the current defect rate to compare against :: Without a baseline, improvement cannot be shown.
+- A new set of tools ordered from the equipment supplier :: The remedy is not yet known.
+- A signed promise from operators to make fewer errors :: Promises do not change the process.
+- A final report describing the benefit that will result :: The benefit has not been shown.
+= Measure the starting point before improving.
+~ Record two weeks of defects by type.
+! Baseline measure
+
+# B6 P I mining S 2
+Haul trucks often wait at the loading point. The supervisor wants to buy another excavator. What should the project manager suggest first?
++ Gather data and analyse why the trucks are waiting before choosing any remedy :: The cause may lie in dispatch or road layout.
+- Buy the second excavator at once, since trucks that wait are clearly a sign that loading capacity is too small :: The diagnosis is assumed.
+- Reduce the number of trucks until no truck has to wait at any time at all :: This may cut output.
+- Ask drivers to travel more slowly so that they arrive after loading is free :: This disguises waiting as driving.
+= Understand the cause before spending on a solution.
+~ Trucks may bunch after shift change.
+! Cause before cure
+
+# B6 H B engineering K 2
+Which tool shows causes of problems ranked by how often they occur, so that effort can go to the biggest?
++ A Pareto chart :: It orders categories from largest to smallest.
+- A Gantt chart :: It shows activities against time.
+- A stakeholder map :: It shows who is affected.
+- A network diagram :: It shows dependencies between activities.
+= Pareto analysis focuses effort on the few causes with most effect.
+~ Two causes may explain most rework.
+! Pareto chart
+
+# B6 P V manufacturing S 2
+A control chart of a filling process shows points varying within limits, with no unusual pattern. A manager demands action after one slightly low reading. What should the project manager advise?
++ Treat it as normal variation; reducing it would need a change to the process :: Reacting to noise tends to add variation.
+- Adjust the machine after every low reading so that the average stays on target :: Tampering with a stable process makes it worse.
+- Stop the line until the cause of that particular reading has been identified :: There is no signal of a special cause.
+- Widen the control limits so that low readings no longer draw any attention :: Limits come from the process data.
+= Distinguish common-cause variation from special causes.
+~ Study the whole filling method if the spread is too wide.
+! Common cause variation
+
+# B6 P I healthcare S 2
+Seven points in a row on a chart of appointment waiting times lie above the average, all within the control limits. What should the team do?
++ Look for a specific cause, because a run like this is unlikely to be due to chance :: A long run on one side signals a shift.
+- Do nothing, since no point has yet crossed either of the control limits :: Patterns within limits can be signals.
+- Recalculate the average from those seven points so that they sit around it :: This hides the shift.
+- Remove the seven points as outliers before the next chart is produced :: The data are real.
+= A run of points on one side of the mean suggests a process change.
+~ A staffing change may have started that week.
+! Run on a chart
+
+# B6 P V construction S 2
+Rework on concrete finishes keeps returning although workers have been retrained twice. What should the project manager do next?
++ Trace the root cause, including materials, method and site conditions :: Repeated failure of one remedy suggests a wrong diagnosis.
+- Retrain the same workers a third time with a longer and stricter course :: Training has already failed twice.
+- Replace the finishing crew with another one and record the matter as closed :: The cause may remain.
+- Add a second inspector so that poor finishes are caught before handover :: Inspection finds defects and does not prevent them.
+= When a fix does not hold, look again for the root cause.
+~ Concrete may be arriving too wet.
+! Root cause
+
+# B6 P B it S 2
+A data entry team makes the same mistake in a date field. Which improvement is most reliable?
++ Change the form so that a wrong date cannot be entered :: Error-proofing removes reliance on memory.
+- Send a reminder email to the team each Monday morning :: Reminders soon lose their effect.
+- Put a poster about dates beside each person's screen :: Posters are quickly ignored.
+- Ask the team to take greater care with every entry :: Care alone does not stop slips.
+= Design the process so that errors are hard to make.
+~ Use a calendar picker.
+! Error-proofing
+
+# B6 P I finance S 2
+A monthly reporting task involves copying figures between five spreadsheets. The team asks to automate it. What should the project manager do first?
++ Check whether every step is needed at all, and then automate only what remains :: Automating waste only makes waste faster.
+- Automate all five of the copying steps at once, since any automation at all is bound to be an improvement :: Useless steps would be preserved.
+- Refuse, since improvements are not part of a project's delivery objectives :: Improving how work is done is legitimate.
+- Give the task to a new hire so that skilled staff no longer have to do it :: This moves the waste.
+= Simplify a process before you automate it.
+~ Two of the sheets may feed no decision.
+! Simplify first
+
+# B6 P V government S 2
+An approval step adds nine days to every change, and records show that it has rejected nothing in two years. What should the project manager do?
++ Present the data to the step's owner and propose a lighter control :: The owner can weigh cost against the protection given.
+- Skip the step from now on, since the records show that it serves no purpose :: Removing a control needs authority.
+- Keep it unchanged, because an approval step can never be a source of waste :: Controls can cost more than they protect.
+- Send changes to the approver without the details so that the step runs faster :: This defeats the control.
+= Use evidence to improve controls through those who own them.
+~ Approve low-value changes by exception.
+! Improving controls
+
+# B6 P E manufacturing S 2
+A change raises output on one machine by 20%, but the station after it cannot keep up and stock piles before it. What should the team recognise?
++ The system as a whole has not improved, and attention should move to the constraint :: Local gains upstream of a bottleneck add stock.
+- The change is a success, because the machine that was altered now produces more :: Output of the whole line matters.
+- The next station's operators are too slow and should be told to work harder :: The constraint is a capacity matter.
+- The extra stock is useful, as it proves that the first machine is never idle :: Stock ties up money and space.
+= Improve the whole flow, starting at the bottleneck.
+~ Add capacity or pace the first machine.
+! Constraint focus
+
+# B6 P I construction S 2
+A site team spends an hour each morning looking for tools. Which kind of improvement addresses this most directly?
++ Organising the store with a marked place for each tool :: Workplace organisation removes searching.
+- Buying twice as many tools so that some are always near :: This adds cost and clutter.
+- Starting work an hour earlier to make up for the search :: The waste remains.
+- Recording the search time as a normal part of each day :: This accepts the waste.
+= Order in the workplace cuts wasted time.
+~ Shadow boards show what is missing.
+! Workplace organisation
+
+# B6 P V it S 2
+A project tries a new test method on one module. Defects fall, but that module was also given the most experienced tester. What should the project manager do before adopting it widely?
++ Try it again where staffing is typical, to separate the method from the person :: A confounded result may not generalise.
+- Adopt it everywhere at once, because the defect figures have clearly fallen :: The cause of the fall is uncertain.
+- Reject the method, since the trial has been shown to be of no value at all :: The method may still help.
+- Give the experienced tester every module so that the gain is repeated :: One person cannot cover all.
+= Check what else changed before crediting a trial.
+~ Use two comparable modules.
+! Fair trial
+
+# B6 P B mining S 2
+Who is usually best placed to suggest how a daily inspection routine could be improved?
++ The people who carry out the inspection :: They see the obstacles and shortcuts daily.
+- A senior manager who reads the monthly totals :: Totals hide how the work is done.
+- An external buyer of the mine's products :: Buyers do not see the routine.
+- The finance officer who pays the wages :: Pay records say little about the method.
+= Involve those who do the work in improving it.
+~ Inspectors may ask for a better torch and form.
+! Worker involvement
+
+# B6 P I engineering S 2
+An audit finds that teams skip a design checklist because it takes too long and much of it no longer applies. What is the best response?
++ Revise the checklist together with its users so that it is short and still relevant :: A usable standard is more likely to be followed.
+- Discipline the teams that skipped the checklist and then audit each of them again during the following month :: The fault lies partly in the checklist.
+- Abolish the checklist, as teams have shown that they can work without it :: Its useful checks would be lost.
+- Add a signature box to every line so that skipping becomes harder to do :: This makes it longer still.
+= Fix standards that no longer fit the work.
+~ Remove items for a retired material.
+! Living standards
+
+# B6 H B finance K 3
+Which of these is an example of an organisational process asset that a project might update?
++ A standard template for business cases :: It is an internal asset used by later work.
+- A new banking regulation :: Regulation is an external factor.
+- The national inflation rate :: This is an environmental factor.
+- A competitor's product launch :: This is outside the organisation.
+= Process assets include templates, procedures and historical records.
+~ Add a section that past projects lacked.
+! Process assets
+
+# B6 P I government S 3
+A project has developed a much better way of consulting residents. What should the project manager do so that other departments benefit?
++ Submit it to the owner of the consultation procedure, with evidence of results :: This lets the standard be updated properly.
+- Describe it in the project's closing report and leave others to discover it there :: Few will read closing reports for methods.
+- Rewrite the departmental procedure herself and circulate it as the new rule :: She may not own that procedure.
+- Keep it within the team until every department asks to be shown how it works :: Others cannot ask about what they do not know.
+= Offer improvements to the owners of organisational standards.
+~ Attach attendance figures before and after.
+! Feeding standards
+
+# B6 P B healthcare S 3
+A project team finds an error in the organisation's standard commissioning checklist. What should the project manager do?
++ Report it to the checklist's owner and correct the project's working copy :: Both this project and later ones are protected.
+- Correct the project's copy and say nothing about it to anyone else :: Other projects would repeat the error.
+- Use the checklist as it stands, because it is the approved standard :: A known error should not be followed blindly.
+- Stop using checklists, since this one has been shown to be faulty :: One error does not void the practice.
+= Feed corrections back to the owners of process assets.
+~ A wrong test pressure is a safety matter.
+! Correcting assets
+
+# B6 P I mining S 3
+At closure, which information would most help a future project estimate a similar conveyor installation?
++ Actual durations and costs with the conditions under which they arose :: Context lets others judge relevance.
+- The original estimate alone, as approved at the start of the work :: It does not show what really happened.
+- The final total cost, without any breakdown or explanation of it :: A single figure is hard to reuse.
+- The names of everyone who attended the closing celebration :: This has no estimating value.
+= Archive actuals with their context.
+~ Note altitude, access and crew skill.
+! Historical actuals
+
+# B6 P V it S 3
+A project manager finds three conflicting versions of the organisation's test plan template in use. What should she do?
++ Raise it with the owner so that one controlled version is agreed and published :: Version control keeps assets trustworthy.
+- Pick the version she prefers and tell her own team that it is the official one :: She has no authority to declare it.
+- Merge all three into a longer template and send it to every project manager :: An unapproved fourth version adds confusion.
+- Allow each team to keep its own, since templates are only a matter of taste :: Differences harm comparison and quality.
+= Organisational assets need ownership and version control.
+~ Retire the old files.
+! Template control
+
+# B6 P B construction S 3
+What should happen to project records such as final drawings and issue logs when a project closes?
++ They are archived where later teams can find them :: Records support future planning and claims.
+- They are deleted to free storage space for new work :: Knowledge and evidence would be lost.
+- They stay on the project manager's own laptop only :: Others cannot reach them.
+- They are given to whichever team member wants them :: This is uncontrolled.
+= Archiving is part of closing and feeds organisational knowledge.
+~ Index them by site and asset.
+! Archiving
+
+# B6 P E engineering S 3
+A lesson suggests adding a two-week soil study to all building projects after one site had trouble. Most sites in the firm are on known rock. What should the project manager propose?
++ Add a screening question that calls for the study when conditions are uncertain :: The standard should respond to the condition that caused harm.
+- Add the two-week study to every project, as one bad experience justifies the cost :: Most projects would pay for little.
+- Leave the standard alone, since a single event can never justify changing it :: The risk would recur on similar sites.
+- Let each project manager decide without any guidance from the organisation :: The learning would be lost.
+= Generalise lessons with care, by stating when they apply.
+~ Made ground triggers the study.
+! Proportionate standard
+
+# B6 P V finance S 3
+The organisation's lesson library holds advice about a system that was retired two years ago. What should be done?
++ Have an owner review the library and retire entries that no longer apply :: Curation keeps the library trusted.
+- Keep every entry for ever, as deleting knowledge is never a wise decision :: Clutter hides what is useful.
+- Delete the whole library and start again with lessons from this year only :: Much advice may still be valid.
+- Leave readers to work out for themselves which entries are out of date :: Few will be able to judge.
+= Knowledge repositories need maintenance.
+~ Mark entries as superseded with a date.
+! Curating knowledge
+
+# B6 A B it K 1
+Which event gives an agile team a regular chance to inspect how it works and agree changes?
++ The retrospective :: It is held for team process improvement.
+- The iteration review :: It inspects the product with stakeholders.
+- The daily stand-up :: It plans the day's work.
+- The release demonstration :: It shows what was delivered.
+= Retrospectives drive improvement in agile teams.
+~ Agree one change for the next iteration.
+! Retrospective event
+
+# B6 A I healthcare S 1
+In a retrospective, a team says the same three things it has said for a month. What should the facilitator try?
++ Change the format and use data from the iteration to prompt new insight :: Fresh prompts and evidence break the routine.
+- Stop holding retrospectives, since the team has run out of things to improve :: Repetition suggests unresolved matters.
+- Make each member state a new complaint before the meeting is allowed to end :: Forced complaints add no value.
+- Read the three points aloud and close early so that work can carry on :: This confirms that nothing will change.
+= Vary the format and check whether earlier actions were done.
+~ Plot cycle time before discussing.
+! Refreshing retrospectives
+
+# B6 A V general S 1
+A product owner dominates the retrospective and defends every decision the team questions. What should the project manager, as facilitator, do?
++ Remind the group of its purpose and give others structured turns to speak :: Facilitation restores balance and openness.
+- Ask the product owner to stay away from all retrospectives from now onwards :: Exclusion should not be the first move.
+- Let the exchange continue, as open debate is the point of a retrospective :: One voice is not debate.
+- End the meeting and collect everyone's opinions in a survey for next month :: This loses the shared conversation.
+= Facilitate so that all can inspect the process safely.
+~ Silent notes first, then grouping.
+! Facilitating retrospectives
+
+# B6 A B engineering S 1
+A team learns something important on the second day of an iteration. What should it do?
++ Note it and act as soon as it is useful :: Learning need not wait for an event.
+- Hold it back until the final retrospective :: Value is lost while it waits.
+- Keep it to the person who discovered it :: Others may repeat the mistake.
+- Send it to the sponsor before telling the team :: The team needs it first.
+= Improve continuously, not only at set meetings.
+~ Fix the build script that same day.
+! Continuous learning
+
+# B6 A I finance S 1
+Several agile teams in one programme keep solving the same integration problem separately. What would help most?
++ A regular forum where the teams share solutions and agree common ones :: Cross-team learning avoids duplicate effort.
+- A rule that only the first team to meet a problem is allowed to solve it :: This does not spread the solution.
+- A monthly report from each team listing its story points and velocity :: Figures do not transfer know-how.
+- Merging every team into one so that all members hear everything said :: A very large team works poorly.
+= Create routes for teams to learn from each other.
+~ A community of practice for integration.
+! Cross-team learning
+
+# B6 A V manufacturing S 1
+A team's only expert on a test rig is retiring in two months. Her knowledge is mostly unwritten. What is the best approach?
++ Pair others with her on real tasks and record the key points as they arise :: Tacit knowledge transfers best through shared work.
+- Ask her to write a complete manual in her last week before she finally leaves :: A rushed manual misses judgement.
+- Buy a new test rig so that her knowledge of the old one no longer matters :: This is costly and out of proportion.
+- Record a short farewell talk and store it in the project's shared folder :: A talk cannot convey practical skill.
+= Transfer tacit knowledge through practice as well as documents.
+~ Others run the rig while she watches.
+! Tacit knowledge
+
+# B6 A I it S 2
+A team starts more stories than it finishes, and many sit half done. Which improvement should it try?
++ Limit the work in progress and finish items before starting more :: Limits expose bottlenecks and speed flow.
+- Start even more stories so that nobody is ever waiting for something to do :: This worsens the congestion.
+- Lengthen the iteration until all of the started stories can be completed :: This hides the problem.
+- Count half-done stories as partly complete in the velocity figure each time :: This flatters the figures.
+= Limiting work in progress improves flow.
+~ Allow three items in test.
+! WIP limit
+
+# B6 A V government S 2
+A team's cumulative flow diagram shows the "in review" band widening steadily. What should it do?
++ Treat review as a bottleneck and agree as a team how to help clear it :: A widening band means work arrives faster than it leaves.
+- Push more stories into development so that the other bands grow as well :: This feeds the queue.
+- Remove the review column from the board so that the band disappears :: The work still needs review.
+- Wait for the band to narrow by itself after the release has gone out :: Nothing suggests that it will.
+= Read flow diagrams to find where work is piling up.
+~ Developers take a daily review slot.
+! Cumulative flow
+
+# B6 A E it S 2
+A team's velocity has risen sharply since managers began rewarding it, while escaped defects have also risen. What should the project manager do?
++ Stop rewarding velocity, and look at measures of outcome and of quality side by side :: A measure used as a target gets distorted.
+- Celebrate the higher velocity and ask testers to work faster to catch defects :: This misses the cause.
+- Set a still higher velocity target and add a separate penalty for each defect :: More pressure invites more gaming.
+- Stop measuring anything at all, since numbers always harm a team's behaviour :: Measures used well help learning.
+= Choose measures that support learning and resist gaming.
+~ Story sizes may have quietly inflated.
+! Metric distortion
+
+# B6 A B general S 2
+At the end of a retrospective, what should each chosen improvement have?
++ An owner and a way to tell whether it worked :: Actions need accountability and a check.
+- A formal approval from the sponsor in writing :: Team process changes rarely need this.
+- A fixed budget line in the financial system :: Most changes need only time.
+- A guarantee that it will succeed at first try :: Experiments may fail and still teach.
+= Make improvements specific, owned and checkable.
+~ "Cut review wait to one day."
+! Improvement actions
+
+# B6 A I manufacturing S 2
+A team wants to change five working practices at once after a poor iteration. What should the project manager advise?
++ Pick just one or two, so that the effect of each can actually be seen :: Small changes are easier to adopt and judge.
+- Make all five at once, as the iteration showed that much needs to change :: Effects would be impossible to separate.
+- Make no changes until three more poor iterations confirm the pattern :: Waiting prolongs the harm.
+- Ask a manager outside the team to choose which practices to change :: The team should own its process.
+= Improve in small, observable steps.
+~ Start with the handover to test.
+! Small changes
+
+# B6 A V it S 2
+Cycle time has not improved although developers now code faster with new tools. Where should the team look?
++ At the waiting time between steps, such as waiting for review, test or release :: Faster coding does not shorten queues.
+- At the developers, who may not yet be using the new tools hard enough :: Coding is already faster.
+- At the number of stories, which should be raised to use the spare speed :: More work lengthens queues.
+- At the estimating scale, which should be changed to show shorter times :: Changing units changes nothing real.
+= Improve the whole flow, not only one activity.
+~ Releases may happen only monthly.
+! Flow efficiency
+
+# B6 A E finance C 2
+A work item waits and is worked on for a total of twenty days, of which four are active work. What is its flow efficiency, and what does it suggest?
++ 20%, so the biggest gain lies in reducing waiting :: Four active days out of twenty is one fifth.
+- 80%, so the people doing the work should be faster :: This is the share spent waiting.
+- 25%, so active work should be cut down first :: This divides active time by waiting time of sixteen days.
+- 400%, so the process is working better than planned :: This inverts the ratio.
+= Flow efficiency is active time divided by total elapsed time.
+~ Track where items sit idle.
+! Flow efficiency calculation
+
+# B6 A I general C 2
+A team holds an average of 12 items in progress and finishes 4 items a week. By Little's law, what is the average cycle time?
++ 3 weeks :: Work in progress of 12 divided by throughput of 4 gives 3.
+- 4 weeks :: This is the throughput figure.
+- 8 weeks :: This subtracts one figure from the other.
+- 48 weeks :: This multiplies instead of dividing.
+= Average cycle time equals work in progress divided by throughput.
+~ Halving work in progress would halve it.
+! Little's law
+
+# B6 A V engineering S 2
+A team trialled pair programming for one iteration. Defects were unchanged, though members say knowledge spread. What is a sensible decision?
++ Recall what the trial was meant to change, then keep, adjust or drop it on that basis :: A trial is judged against its aim, and one iteration may be short.
+- Drop it at once, because any practice that fails to reduce defects has no value :: It may serve another purpose.
+- Keep it for ever, because the members say that they enjoyed working in pairs :: Enjoyment alone does not settle it.
+- Double the pairing time until the defect figures begin to move downwards :: There is no evidence that more will help.
+= Define the expected benefit of an experiment before judging it.
+~ Aim: two people able to release.
+! Judging experiments
+
+# B6 A B healthcare S 2
+A team's improvement experiment fails. How should the project manager treat this?
++ As useful learning that informs the next attempt :: A failed test is cheap knowledge.
+- As a reason to stop all further experiments :: This ends improvement.
+- As a fault of whoever suggested the idea :: Blame discourages ideas.
+- As something to leave out of the records :: Others may try the same thing.
+= Safe-to-fail experiments are how teams learn.
+~ Note why the shorter stand-up did not help.
+! Learning from failure
+
+# B6 A I construction S 2
+A crew using weekly work plans completes only 55% of planned tasks. What is the most useful next step?
++ Record why each missed task was not done, and then act on the most common reasons :: Reasons for missed commitments point to fixes.
+- Plan fewer tasks each week until the completion figure reaches a full 100% :: This improves the figure and not the work.
+- Ask the crew to work longer hours until every planned task has been done :: Overtime does not remove causes.
+- Stop making weekly plans, as the crew has shown that it cannot follow them :: Planning helps expose constraints.
+= Study broken commitments to improve planning reliability.
+~ Materials not on site may top the list.
+! Plan reliability
+
+# B6 A V healthcare S 2
+A team's improvement actions all concern matters it cannot control, and morale is falling. What should the project manager do?
++ Help it act on what it can change and take the rest to those who can :: Progress within reach restores confidence and escalation handles the rest.
+- Tell the team to stop raising outside matters, as they only cause frustration :: Real impediments would be hidden.
+- Promise that every one of the outside matters will be solved within a month :: Such a promise cannot be kept.
+- Replace retrospectives with social events until the mood of the team lifts :: This avoids the problems.
+= Separate what the team controls, influences and must escalate.
+~ Team fixes its definition of ready.
+! Circle of control
+
+# B6 A E government S 2
+A leader asks for all teams to adopt the practice that made the best team fastest. The best team works on new code; others maintain old systems. What should the project manager recommend?
++ Share the practice and let each team test whether it helps in its own context :: Practices do not transfer unchanged between contexts.
+- Require every team to adopt it, since proven success should be copied without delay :: The conditions differ greatly.
+- Keep it secret from the other teams, as their work is too different to learn from it :: They may still find it useful.
+- Rank the teams by speed each month so that slower teams are pushed to copy it :: Ranking breeds gaming and resentment.
+= Spread good practice by experiment, not by mandate.
+~ Offer a visit and a trial.
+! Context matters
+
+# B6 A I it S 3
+A team has improved its definition of done. Other teams share the same product. What should happen?
++ Discuss the change with the other teams so that a common standard can be agreed :: Shared products need compatible quality standards.
+- Keep it to one team, because each team's definition of done is entirely private :: Integration would suffer.
+- Impose the new definition on the other teams by email from the project manager :: Teams should agree it.
+- Wait until the product is retired before telling anyone what was changed :: The benefit would be lost.
+= Share process improvements where work is shared.
+~ Add the security scan for everyone.
+! Shared definition of done
+
+# B6 A V finance S 3
+An agile team's useful lessons live only on sticky notes that are thrown away after each retrospective. What should change?
++ Keep a light record of key insights and decisions that others can search :: A little persistence preserves learning.
+- Require a formal twenty-page report to be signed off after every retrospective :: The burden would kill the practice.
+- Nothing, as agile teams value working products over any kind of documentation :: Useful documentation still has value.
+- Record the whole meeting on video and store each recording indefinitely :: Few would watch, and people may speak less freely.
+= Document enough to make learning reusable.
+~ A shared page with date, insight and action.
+! Light documentation
+
+# B6 A I general S 3
+A team finds that a working agreement it wrote six months ago no longer reflects how it works. What is the best course?
++ Review and update it together :: Agreements should evolve with the team.
+- Enforce the old wording until the project ends :: Outdated rules cause friction.
+- Let each person follow whichever parts suit them :: Shared expectations would vanish.
+- Delete it and manage without any agreement at all :: The team loses a useful guide.
+= Treat team agreements as living assets.
+~ Core hours changed with remote work.
+! Working agreements
+
+# B6 H B government S 1
+In a hybrid programme, how can lessons be captured from both the predictive and agile parts?
++ Use each part's natural review points and gather the results in one place :: Rhythm differs but learning should be shared.
+- Wait for programme closure and hold a single session for everyone involved :: Too much is forgotten by then.
+- Capture lessons only from the agile part, which already holds retrospectives :: Predictive work also teaches.
+- Keep two registers that are never compared with each other at any point :: Common problems would be missed.
+= Combine learning across delivery approaches.
+~ Gate reviews and retrospectives feed one register.
+! Hybrid lessons
+
+# B6 H I engineering S 1
+A hardware group finds a supplier delivers late when orders change. The software group will soon order from the same supplier. What should the project manager do?
++ Make sure the software group hears the lesson before it places its order :: A lesson applied in time prevents repeat harm.
+- Record the lesson in the hardware file, where it will be found at closure :: The order will be placed long before then.
+- Tell the software group to find out for itself how the supplier behaves :: This wastes known information.
+- Remove the supplier from the project without discussing it with procurement :: This is beyond what one lesson justifies.
+= Move lessons to where they are needed next.
+~ Freeze the order details before sending.
+! Transfer between streams
+
+# B6 H V healthcare S 1
+A project runs the same training rollout at eight clinics, one each fortnight. The first two went badly for different reasons. What should the project manager build in?
++ A short review after each clinic with changes applied to the next one :: Repeated rollouts allow rapid learning.
+- A single review after all eight, so that the lessons rest on the most data :: Six more clinics would suffer.
+- The same plan for all eight, so that the results can be compared fairly :: Known faults would be repeated.
+- A different trainer for every clinic so that no one repeats a mistake :: The lessons would not carry over.
+= Use repeated work as a chance to learn between cycles.
+~ Clinic three gets a sign-in check beforehand.
+! Wave learning
+
+# B6 H I construction S 1
+Site staff on a hybrid project will not type lessons into the office system. What is the most practical answer?
++ Gather them by voice or short notes at the daily briefing and enter them centrally :: Capture should fit how people work.
+- Make typing lessons into the system a condition of payment for each worker :: Coercion produces poor entries.
+- Leave site lessons out and rely on those recorded by the office-based team :: Key knowledge would be missed.
+- Move the daily briefing into the office so that computers are close at hand :: This disrupts site work.
+= Make contributing easy, so that people actually do it.
+~ A two-minute question at the end of the briefing.
+! Easy capture

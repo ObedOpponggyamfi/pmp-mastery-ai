@@ -1,0 +1,609 @@
+# R7 P B construction S 1
+A client asks for a warehouse floor that is "good and flat". What should the project manager do before design goes further?
++ Agree a measurable flatness tolerance and the survey method that will test it :: A requirement needs a target and a way to check it.
+- Ask the flooring contractor to use its most experienced finishing crew on the slab :: Skill helps but does not define what is acceptable.
+- Record the wording as given and let the client judge the floor at handover :: Disagreement would surface when it is costly to fix.
+- Specify the tightest flatness class on the market :: It may add cost the use does not need.
+= Turn vague wishes into measurable criteria before work is designed.
+~ Forklift aisles may need a tighter tolerance than storage bays.
+! Measurable requirements
+
+# R7 A I it S 1
+A product owner writes a story: "As a clerk, I want search to work well." The team cannot agree on how to test it. What is the best next step?
++ Write concrete acceptance criteria with the owner and a clerk, using real search examples :: Examples make the expectation testable.
+- Let each developer apply a personal view of good search and compare results at review :: This invites rework.
+- Move the story into the sprint and refine its meaning while the code is being written :: The team would build against a moving target.
+- Replace the story with a technical task for indexing :: A task does not capture what the clerk needs.
+= Acceptance criteria give a story a shared, testable meaning.
+~ A surname typed with one wrong letter still returns the customer.
+! Acceptance criteria
+
+# R7 H I healthcare S 1
+A clinic system has fixed safety rules and screens that will evolve through iterations. Nurses say the screens must be "easy". How should the project manager capture this?
++ Set usability measures with nurses, such as time and errors for key tasks :: Observable measures can be tested in each iteration.
+- Add the word "user-friendly" to the signed requirements document and baseline it :: The phrase cannot be verified.
+- Leave usability out of the requirements altogether because the screens are bound to change anyway :: Changing designs still need a target.
+- Ask the safety officer to decide alone what nurses are likely to find easy to use :: The people who use it should shape the measure.
+= Non-functional needs can be measured even when the design is not fixed.
+~ A nurse records vital signs in under one minute with no wrong-patient entries.
+! Usability requirements
+
+# R7 P V manufacturing S 1
+Marketing wants a kettle that boils faster, while service data show customers complain mostly about leaking lids. The charter mentions "improved quality". What should the project manager do?
++ Present the complaint data to stakeholders and agree which quality attributes come first :: Priorities should rest on evidence and agreement.
+- Design for faster boiling, since marketing speaks for what will sell in the next season :: One voice may miss the main problem.
+- Treat the leaking lids as a service matter outside this project :: The data bear directly on product quality.
+- Add both features at full strength and let engineering absorb the cost :: It avoids a priority decision and may break constraints.
+= "Quality" must be defined by which attributes matter to customers.
+~ Lid leaks may account for most returns.
+! Prioritising quality attributes
+
+# R7 P B general K 1
+Which statement correctly separates quality from grade?
++ Quality is meeting requirements; grade is a category of features or materials :: A low-grade item can still be of high quality.
+- Quality means using premium materials; grade means the score given at inspection :: Premium materials relate to grade.
+- Quality and grade are two names for the same property of a finished deliverable :: They measure different things.
+- Quality is set by the price paid, while grade is set by how many defects remain after testing :: Price does not define quality.
+= Low grade may be acceptable, but low quality is a problem.
+~ A basic phone that never fails is low grade and high quality.
+! Quality and grade
+
+# R7 A B it S 1
+A team building a booking app has no users on hand and guesses what "reliable" means to travellers. What is the most useful action?
++ Put a thin working version in front of real travellers and learn what failures matter :: Early feedback reveals actual expectations.
+- Write a long reliability specification from the team's own experience of other apps :: It remains a guess.
+- Wait until launch and collect complaints :: Learning comes too late.
+- Ask the developers to vote on the definition and hold to it for the whole project :: Developers are not the travellers.
+= Learn quality expectations from users early and often.
+~ Losing a saved booking may matter far more than a slow photo.
+! Early user feedback
+
+# R7 H V government S 1
+Two agencies will share a permit platform. One defines a complete application as all fields filled; the other also requires verified documents. What should the project manager do first?
++ Bring both agencies to one agreed definition, noting any legal differences that must remain :: A shared platform needs a shared acceptance rule.
+- Build to the stricter definition for everyone without telling the less strict agency :: It changes their process without consent.
+- Build two separate validation engines so neither agency has to change how it works :: It adds cost before the difference is understood.
+- Let the developers choose whichever rule is simpler :: Convenience is not a basis for quality criteria.
+= Resolve conflicting acceptance definitions with the owners of the requirements.
+~ One agency may accept verification after submission.
+! Shared acceptance definition
+
+# R7 P I engineering S 1
+A requirement states that a pump shall deliver 400 litres per minute. The user also expects it to do so when the water carries fine sand, but this was never written. What should the project manager do?
++ Record the operating condition as a requirement and assess its effect on the design :: Unstated conditions decide fitness for use.
+- Test with clean water, since that satisfies the wording of the written requirement :: The pump may fail in service.
+- Tell the user that anything unwritten cannot be considered :: This ignores fitness for purpose.
+- Quietly fit a heavier pump without recording why :: Untracked changes weaken control of scope and cost.
+= Requirements include the conditions in which performance is needed.
+~ Seals and impeller material may need to change.
+! Fitness for use
+
+# R7 A V finance S 1
+A payments team meets every story's acceptance criteria, yet the sum of small delays makes checkout slow. What should the team add?
++ A performance threshold in the definition of done that every increment must meet :: Cross-cutting qualities apply to all items.
+- A single performance story placed at the end of the backlog for the final sprint :: Late tuning is costly and risky.
+- A longer sprint so that developers can polish each story :: Time alone sets no performance target.
+- An acceptance criterion on the next story only, telling that one developer to optimise it :: The problem is cumulative across stories.
+= Put qualities that apply everywhere into the definition of done.
+~ No change may push checkout response above two seconds.
+! Non-functional requirements
+
+# R7 P E mining S 1
+A conveyor upgrade must reach an availability target. Operations counts planned maintenance as downtime; the supplier's contract does not. Nobody has noticed. What is the best action?
++ Define availability and its calculation in writing and reconcile the contract with operations' need :: The same number means different things to each party.
+- Keep the percentage as written, because both parties have already agreed to the figure :: They agreed a figure, not a meaning.
+- Accept the supplier's formula, since it drafted the clause :: It may not serve operations.
+- Wait for the first monthly report and settle the formula if the result is disputed :: A dispute is then likely and leverage is lower.
+= A metric is not defined until its formula and exclusions are.
+~ Ten hours of planned shutdown can decide pass or fail.
+! Operational definitions
+
+# R7 H I construction S 1
+Tenants of a new office block say comfort matters most. The design brief lists only floor area and budget. What should the project manager do?
++ Work with tenants to express comfort as targets for temperature, noise and daylight :: Targets let designers design and testers test.
+- Keep to area and budget, since comfort is personal and cannot be written as a requirement :: Much of comfort can be measured.
+- Promise the tenants that the architect will make the building feel comfortable :: A promise gives no criterion.
+- Add a costly cooling system as a precaution :: One system does not define comfort.
+= Translate stakeholder values into measurable quality requirements.
+~ Meeting rooms may need a stated maximum background noise.
+! Comfort criteria
+
+# R7 P B it K 1
+Which tool links each requirement to the tests that prove it has been met?
++ A requirements traceability matrix :: It connects requirements to deliverables and tests.
+- A responsibility assignment matrix for the team :: It shows who does what.
+- A probability and impact matrix :: It ranks risks.
+- A stakeholder engagement assessment matrix :: It compares current and desired engagement.
+= Traceability shows that every requirement is verified.
+~ Requirement 14 points to test cases 31 and 32.
+! Traceability
+
+# R7 A I healthcare S 1
+A team has drafted a definition of done that lists "tested" and nothing else. Testers and developers read it differently. What should the team do?
++ State which tests must pass, what review is needed and what records are kept :: A checklist removes differences of reading.
+- Have the testers keep their own private checklist and reject work that fails it :: Hidden criteria cause conflict and rework.
+- Remove the definition of done and rely on the product owner to spot problems :: Quality would rest on one late check.
+- Ask the project manager to judge each item :: This makes a bottleneck and no shared standard.
+= A definition of done must be explicit enough to check.
+~ "Reviewed by a second developer; unit and privacy tests pass."
+! Definition of done
+
+# R7 P V government S 1
+A records project gathers quality requirements only from managers. Archive clerks, who will scan 2 million pages, were not asked. What is the greatest risk?
++ The scans may meet management targets yet be unusable for the work clerks do :: Those who use outputs know what makes them fit.
+- The clerks may ask for overtime once scanning begins, which would raise the project cost :: Possible, but not the main quality risk.
+- Managers may feel that their authority was questioned :: No one has challenged them.
+- The schedule baseline may need a new milestone :: This does not address quality.
+= Elicit quality needs from those who do the work.
+~ Faint pencil notes may vanish at the chosen scan setting.
+! Missing users
+
+# R7 H E finance S 1
+A regulator requires reports to be "accurate and timely". The team's agile squads have interpreted this three ways. The compliance lead says the regulator gives no numbers. What should the project manager do?
++ Agree internal thresholds with compliance, record the reasoning and apply them to all squads :: A documented, consistent reading can be tested and defended.
+- Let each squad keep its reading, since none of the three has been ruled wrong so far :: Inconsistency is itself a compliance risk.
+- Demand numbers from the regulator and stop all reporting work until they arrive :: The team can act on a reasoned interpretation.
+- Adopt the loosest reading to protect the release :: It exposes the organisation.
+= Where rules are qualitative, set and justify measurable internal criteria.
+~ Totals reconcile to the ledger within one day.
+! Interpreting qualitative rules
+
+# R7 P I manufacturing S 1
+A buyer's drawing gives a shaft diameter with no tolerance. The workshop is ready to cut. What should the project manager do?
++ Obtain the tolerance from the design authority before parts are made :: Without it, no part can be judged good or bad.
+- Let the machinist apply the workshop's usual tolerance and note nothing on the drawing :: The usual value may not suit the fit.
+- Make the parts as close to the nominal size as the best machine in the shop allows :: This can waste effort and still not fit.
+- Cut one batch and see if it assembles :: Trial and error risks scrap.
+= A dimension without a tolerance is an incomplete requirement.
+~ A bearing fit may need a few hundredths of a millimetre.
+! Tolerances
+
+# R7 A V government S 1
+Users of a benefits portal praise a demo, but many cannot use it on old phones with weak signal. The backlog says nothing about devices. What should happen?
++ Add device and connection conditions to the quality criteria and test on them each sprint :: The conditions of real use are part of quality.
+- Advise citizens to borrow a newer phone when they need to submit a claim to the portal :: It shifts the failure to users.
+- Record the complaint and deal with old phones in a separate project next year :: Current releases would keep excluding people.
+- Keep testing on office laptops, which gives stable results :: Stable results would miss the problem.
+= Test under the conditions that users actually face.
+~ A claim page loads on a five-year-old phone on a slow network.
+! Conditions of use
+
+# R7 P I healthcare S 1
+Which is the best way to learn the quality needs of surgeons who cannot attend long workshops?
++ Observe a few procedures and confirm the findings in short follow-up sessions :: Observation fits their time and reveals tacit needs.
+- Send a forty-page draft specification and assume agreement if no comments come back :: Silence is not validation.
+- Ask the hospital purchasing officer to describe what surgeons want from the equipment :: A proxy may miss clinical detail.
+- Copy the requirements from a different hospital's tender :: Their practice may differ.
+= Choose elicitation methods that suit the stakeholders.
+~ Watching reveals that gloves make small buttons unusable.
+! Observation
+
+# R7 H B mining S 1
+A new shift-report tool must work for supervisors underground. What is the most suitable source for its quality requirements?
++ Supervisors who will use it, together with site safety and records rules :: Users and rules define what is fit.
+- The software vendor's brochure, which describes features that other sites like :: Marketing is not a site requirement.
+- The head office IT team alone, as it will host and maintain the tool :: Hosting staff do not know underground use.
+- The project manager's own memory of similar tools :: One memory is a weak basis.
+= Quality requirements come from users, standards and regulators.
+~ Large buttons and offline saving may be essential.
+! Sources of requirements
+
+# R7 P V it S 1
+A contract requires "no critical defects at acceptance" but does not say what is critical. Testing starts next week. What should the project manager do?
++ Agree severity definitions with the client in writing before testing begins :: Neutral definitions are easier to agree before defects exist.
+- Classify defects as they appear and negotiate each one with the client at acceptance :: Every case would become a dispute.
+- Let the test lead decide severity, without involving the client in the definitions :: The client may reject those judgements.
+- Treat a defect as critical only if the whole system stops working and cannot be restarted :: Serious data errors could pass.
+= Define pass and fail terms before results arrive.
+~ Wrong tax calculation counts as critical even if nothing crashes.
+! Severity definitions
+
+# R7 A I manufacturing S 1
+During a design sprint, a customer keeps adding finishes it would "like to see". The team is unsure which are needed for acceptance. What is the best action?
++ Have the product owner separate acceptance conditions from wishes and order the wishes :: The team needs a clear bar and a visible list.
+- Build every finish mentioned, because satisfying the customer is the measure of quality :: This risks gold plating.
+- Ignore all comments until the final review so that the sprint is not disturbed :: Useful requirements would be lost.
+- Ask the developers to choose favourites :: Priority belongs to the product owner.
+= Distinguish what must be met from what would be nice.
+~ Scratch resistance is required; a second colour is a wish.
+! Must and nice to have
+
+# R7 H V engineering S 1
+A bridge monitoring system has certified sensors and an agile dashboard. The client signs off sensor accuracy but says dashboard quality will be "known when seen". What should the project manager do?
++ Use frequent demonstrations to turn reactions into written criteria for each increment :: Criteria can emerge while staying testable.
+- Insist on a complete dashboard specification before any screen is shown to the client :: The client cannot yet describe it.
+- Skip criteria for the dashboard and treat client sign-off at the end as enough :: Late rejection would be costly.
+- Apply the sensor accuracy standard to the dashboard :: It measures something different.
+= When needs emerge, capture criteria progressively.
+~ Alarm colours become a rule after the second demonstration.
+! Emerging criteria
+
+# R7 P E construction S 1
+A hospital wing's specification calls for one air-change rate; a referenced clinical standard, named in the contract, calls for a higher one. What should the project manager do?
++ Raise the conflict formally with the designer and client and obtain a written decision :: Conflicting requirements need an authorised resolution.
+- Build to the specification figure, since it is more specific than the referenced standard :: Order of precedence should not be assumed.
+- Build to the higher rate and claim the extra cost after the wing is handed over :: Acting without instruction risks dispute.
+- Let the mechanical subcontractor select the figure it can meet :: Capability does not settle the requirement.
+= Resolve conflicts between requirements before building to either.
+~ Duct sizes depend on the chosen rate.
+! Conflicting requirements
+
+# R7 A B general K 1
+In an agile team, what do acceptance criteria describe?
++ The conditions one backlog item must meet to be accepted :: They are specific to the item.
+- The checklist that applies equally to every item the team completes :: That is the definition of done.
+- The conditions an item must meet before the team can start it :: That is the definition of ready.
+- The measures in the business case that judge the whole product :: Those are broader outcomes.
+= Acceptance criteria are item-specific; the definition of done is general.
+~ "A reset link expires after thirty minutes."
+! Item criteria
+
+# R7 P I finance S 1
+A sponsor says a new ledger must be "as accurate as the old one". Nobody knows how accurate the old one is. What should the project manager do?
++ Measure the current error rate and use it to agree a target :: A baseline gives the comparison meaning.
+- Promise zero errors, which is safely better than whatever the old system achieves today :: The promise may be unachievable and costly.
+- Drop the comparison and let testers decide what level of accuracy is reasonable :: The sponsor's need would be lost.
+- Accept the statement and compare the two systems informally after launch :: It cannot guide design or testing.
+= Measure the present before promising to match or beat it.
+~ Last quarter shows three posting errors per thousand entries.
+! Baseline measurement
+
+# R7 H I government S 1
+A public kiosk project has many accessibility needs that the team does not fully understand. What should the project manager do to gather them?
++ Involve people with different disabilities in testing early versions :: Direct experience reveals barriers that lists miss.
+- Rely on the developers to imagine how a person with a disability would use the kiosk :: Imagination is a poor substitute.
+- Add accessibility after the first full release, when there will be time to study it :: Retrofitting costs more and excludes users.
+- Ask the kiosk supplier to confirm that the cabinet is accessible and stop there :: It covers only part of the experience.
+= Include affected users when defining and checking quality.
+~ A wheelchair user finds the card slot out of reach.
+! Inclusive requirements
+
+# R7 P B engineering S 1
+After quality requirements are agreed for a generator, where should the project manager record how each will be checked and who will check it?
++ In the quality management plan and its linked metrics :: The plan sets methods and responsibilities.
+- In the stakeholder register, next to the name of the customer's main contact :: The register records stakeholders.
+- In the risk register, under a general entry for the chance of poor quality :: Planned checks are not risks.
+- In the project charter, which the sponsor signed at the start :: The charter is high level.
+= The quality plan turns requirements into planned checks.
+~ Load test at full rating, witnessed by the client's engineer.
+! Quality management plan
+
+# R7 A E it S 1
+A team's stories pass their criteria, but users abandon the sign-up flow that the stories form together. What should the project manager encourage?
++ Define and test quality for the whole user journey, not only each separate story :: Items can each pass while the experience fails.
+- Make each story's criteria far more detailed, so that no single screen can be faulted :: The gap lies between the screens.
+- Ask users to finish a training course before they are allowed to sign up for the service :: It hides a design failure.
+- Raise the velocity target so the flow is replaced sooner :: Speed does not reveal the cause.
+= Check quality at the level where users experience it.
+~ Five screens each pass, but together ask for the address twice.
+! End-to-end quality
+
+# R7 H V manufacturing S 1
+A medical device's housing has fixed regulatory limits, and its companion app is developed in sprints. Where should quality requirements be kept so both stay consistent?
++ In one traceable set that marks which items are fixed and which may be refined :: A single source prevents drift while allowing change.
+- In two unrelated documents, each maintained by its own team without cross-reference :: Interface requirements would diverge.
+- Only in the app backlog, because it is the list that changes most often :: Fixed regulatory items need control.
+- In meeting minutes :: Minutes are not a managed requirement set.
+= Hybrid projects need one view of requirements with different change rules.
+~ The battery alert limit is fixed; its wording on screen is not.
+! Traceable requirement set
+
+# R7 P V mining S 1
+A lab in a new processing plant will report gold grades. Managers ask for "precise" results. A trial shows readings that agree closely but are all high. What should the project manager record as a requirement?
++ Limits for both precision and accuracy, checked against reference samples :: Close agreement does not prove correctness.
+- A tighter precision limit, so the readings agree even more closely with one another :: The bias would remain.
+- A rule that the average of more readings be reported for every sample :: Averaging does not remove a constant bias.
+- A note that the analyst should subtract an estimate :: An uncontrolled correction is unreliable.
+= Precision is repeatability; accuracy is closeness to the true value.
+~ Certified reference material exposes the bias.
+! Accuracy and precision
+
+# R7 A I construction S 1
+A fit-out team works in two-week cycles. The client changes its view of finish quality at every walk-through. What would help most?
++ Agree a mock-up room as the physical standard for later cycles :: A sample gives a shared reference.
+- Stop inviting the client to walk-throughs until all rooms are completely finished :: Disagreement would surface too late.
+- Accept each new view and rework earlier rooms to match it at no charge :: Rework would never end.
+- Refer the client to the drawings, which set out the layout but not the finish :: They cannot settle finish quality.
+= A physical sample can define quality where words fail.
+~ Paint, joints and fittings are approved in one room.
+! Reference sample
+
+# R7 P B government K 1
+Which of these is a quality metric for a help line?
++ The percentage of calls answered within thirty seconds :: It is a measurable attribute with a clear method.
+- A commitment to treat every caller with the greatest possible care and respect :: It is a value, not a measure.
+- The intention to train staff before the help line opens to the public :: It is an activity.
+- The name of the manager who owns quality for the help line :: It is a responsibility.
+= A metric states what is measured and how.
+~ Target: at least 90 per cent, measured weekly.
+! Quality metrics
+
+# R7 H E it S 1
+A migration project promises "no data loss". Testers compare record counts, which match, yet users later find truncated addresses. How should the requirement have been stated?
++ As field-level reconciliation rules with sampling of content, not only counts :: Completeness of rows does not show integrity of values.
+- As a larger number of record count checks run at more points during the migration :: Counts would still match.
+- As a requirement that users report any loss within a week of the system going live :: Detection would fall to users after harm.
+- As a promise from the migration tool vendor :: A promise verifies nothing.
+= Define integrity in terms that the check can actually detect.
+~ Compare lengths and checksums for address fields.
+! Data integrity criteria
+
+# R7 P I general S 1
+Stakeholders give conflicting quality expectations for a training course: brevity, depth and hands-on practice. What should the project manager do?
++ Facilitate a trade-off with them and record the agreed priorities :: The people affected should settle competing needs.
+- Satisfy whichever stakeholder replied first, since the others had the same chance to do so :: Timing is not a priority rule.
+- Design a course that promises all three in full within the same two hours :: The promise cannot be kept.
+- Leave the trainer to decide on the day of the course what should be left out :: Quality would be unplanned.
+= Make quality trade-offs openly with stakeholders.
+~ Practice is ranked first and theory moves to pre-reading.
+! Trade-offs
+
+# R7 A V healthcare S 1
+A product owner accepts a story although the security criterion was not checked, saying it can be checked later. The team's definition of done includes the check. What should the project manager do?
++ Help the owner and team keep the item open until the definition of done is met :: The shared standard applies to every item.
+- Accept the owner's decision, because the owner alone decides what quality means :: The owner does not override the team's done standard.
+- Quietly ask a tester to run the check after release and say nothing if it passes :: It hides an unmet standard.
+- Delete the security criterion from the definition so that the item complies :: Weakening the standard removes protection.
+= Done means every agreed check has been passed.
+~ The story returns to the backlog until the scan is clean.
+! Upholding done
+
+# R7 P V engineering S 1
+A customer asks for a battery pack that lasts "a long time". Engineering proposes "2,000 cycles". What is still missing for a sound requirement?
++ The test conditions and the capacity that must remain at 2,000 cycles :: Cycle life depends on how it is measured.
+- The names of the engineers who will be responsible for assembling each of the battery packs :: Assignment does not define performance.
+- A more impressive cycle number, so that the customer is reassured about durability :: A bigger figure is still undefined.
+- A statement that the packs are of high grade :: Grade is not a test criterion.
+= A target needs conditions and a pass level.
+~ At least 80 per cent capacity at 25 degrees after 2,000 cycles.
+! Complete requirements
+
+# R7 P B general K 2
+Which tool records how often each type of defect occurs as inspectors work?
++ A check sheet :: It is a structured form for tallying data.
+- A scatter diagram of two variables :: It shows a relationship.
+- A responsibility matrix :: It assigns roles.
+- A context diagram of the system :: It shows boundaries and interfaces.
+= Collect reliable data before analysing it.
+~ Tick marks for scratches, dents and missing screws.
+! Check sheet
+
+# R7 P I manufacturing S 2
+A run of 10,000 fuses must be checked, and testing a fuse destroys it. What should the quality plan specify?
++ A statistically based sample size and acceptance rule for each lot :: Sampling is necessary when testing destroys the item.
+- Testing of every fuse, so that no defective unit can possibly reach a customer :: No fuses would remain to sell.
+- Testing only the first fuse of the run, since all later ones use the same process :: Processes can drift.
+- Skip testing the fuses altogether and rely on the checks made by the supplier of the wire :: The finished product would be unverified.
+= Use sampling where full inspection is impossible or wasteful.
+~ Draw fuses at random from each lot.
+! Statistical sampling
+
+# R7 A I it S 2
+A team finds most defects during a hurried test phase at the end of each sprint. How should it change its quality approach?
++ Write tests alongside or before the code and run them at every integration :: Early, repeated testing finds defects when they are cheap.
+- Lengthen the final test phase by taking development days from the start of the next sprint :: It keeps testing late.
+- Move all testing to a separate team that receives work after the sprint ends :: Feedback becomes slower.
+- Ask developers to be more careful :: Exhortation changes no process.
+= Build testing into the work rather than after it.
+~ A failing test is written before each fix.
+! Test early
+
+# R7 H I construction S 2
+A hybrid rail station project needs concrete pours verified and passenger information screens tuned. How should quality checks be planned?
++ Use formal hold points for pours and short feedback loops for the screens :: Each kind of work gets a fitting control.
+- Use hold points for both, so that every screen change waits for a signed inspection :: It slows work that can safely evolve.
+- Use sprint reviews for both, letting pours proceed and be discussed afterwards :: Concrete cannot be cheaply changed.
+- Leave both to handover :: Defects would be buried or late.
+= Tailor quality control to the cost of reversing an error.
+~ Reinforcement is signed off before concrete arrives.
+! Tailored controls
+
+# R7 P V engineering S 2
+A team wants to know which mix of temperature, pressure and time gives the strongest bond, and there are many combinations. Which technique should the quality plan include?
++ Design of experiments :: It varies several factors efficiently and shows interactions.
+- A Pareto analysis of the bond failures recorded last year :: It ranks categories, not factor settings.
+- A control chart of current bond strength :: It monitors stability.
+- A flowchart of the bonding process from start to finish :: It shows steps, not optimum settings.
+= Use designed experiments to optimise several factors together.
+~ Eight planned runs replace dozens of one-at-a-time trials.
+! Design of experiments
+
+# R7 P B construction K 2
+What is a hold point in an inspection and test plan?
++ A stage that work must not pass until the named party has checked and released it :: It is a mandatory stop.
+- A stage where the named party may watch, but work continues if it does not attend :: That is a witness point.
+- A period in which the site stops work because materials have not yet arrived :: That is a supply delay.
+- A sum of money kept back until defects are fixed :: That is retention.
+= Hold points stop work; witness points only invite attendance.
+~ No backfilling until the pipe pressure test is signed.
+! Hold point
+
+# R7 A V manufacturing S 2
+A cell assembling gearboxes in weekly cycles sometimes fits a seal backwards. Training has not stopped it. What is the most effective measure to plan?
++ Redesign the jig so that the seal can only be fitted the correct way :: Mistake-proofing removes the opportunity for error.
+- Add a second inspector at the end of the line to look at the seal on each finished gearbox :: Inspection detects but does not prevent.
+- Post a larger warning notice beside the station and remind staff at each shift :: Reminders rely on attention.
+- Record who made each error and review it at appraisal time :: Blame hides causes.
+= Prefer mistake-proofing to vigilance.
+~ An asymmetric guide pin blocks a reversed seal.
+! Mistake-proofing
+
+# R7 H V healthcare S 2
+A lab automation project plans one final validation of analysers and software together, two weeks before go-live. What is the best improvement to the plan?
++ Stage verification of components and interfaces earlier, keeping final validation :: Early checks leave time to correct faults.
+- Move the single final validation one week later so more development can be finished :: It leaves even less time to react.
+- Replace final validation with supplier certificates :: Certificates cannot show that the whole works in use.
+- Double the number of people running the final validation in the same two weeks :: Late discovery remains.
+= Spread quality checks so defects surface while they can be fixed.
+~ Test the barcode interface in the third month.
+! Progressive verification
+
+# R7 P I it S 2
+What should the project manager do to make sure quality activities are not squeezed out when the schedule is built?
++ Include reviews, tests and rework allowance as scheduled work with resources :: Planned work is visible and protected.
+- Assume that each developer will find time for testing within their development estimate :: Hidden work is the first to be cut.
+- Keep quality activities off the schedule so that they can be fitted in when convenient :: They may never happen.
+- Plan testing activities only if the budget still has money left once development is costed :: Quality becomes optional.
+= Quality work needs time and people in the plan.
+~ A two-day design review appears before build starts.
+! Scheduling quality work
+
+# R7 P E manufacturing D 2
+A process has specification limits of 20 and 30 mm. It is centred at 25 mm with a standard deviation of 2.5 mm. What does this tell the quality planner?
++ Even when centred, it will often produce parts outside specification :: Limits lie only two standard deviations from the mean, so about 5 per cent fall outside.
+- It is highly capable, because the process mean sits exactly in the middle of the limits :: Centring does not offset wide variation.
+- It needs only less frequent sampling, since its average meets the nominal value :: The spread is the problem.
+- It will never exceed the limits while no point is outside control limits :: Control limits are not specification limits.
+= Capability depends on spread as well as centring.
+~ Here Cp is 10 divided by 15, about 0.67.
+! Process capability
+
+# R7 A B it S 2
+A team wants quick warning when new code breaks existing features. What should it plan?
++ An automated regression test suite run on each change :: It gives fast, repeatable feedback.
+- A manual retest of every feature by one person just before each major yearly release :: Feedback would be far too slow.
+- A rule that developers must not alter any code written in an earlier sprint :: It blocks necessary change.
+- A monthly meeting to ask whether anyone has noticed a problem :: It is slow and unreliable.
+= Automate repeated checks to protect what already works.
+~ Each commit triggers the login and payment tests.
+! Regression testing
+
+# R7 H B general K 2
+What is the main purpose of a quality audit?
++ To check whether agreed processes are followed and are effective :: Audits examine how work is done.
+- To accept or reject each finished item against its specification :: That is inspection.
+- To find out which team member should be blamed for defects :: Audits are not for blame.
+- To approve the project budget :: That is a funding decision.
+= Audits look at processes; inspections look at products.
+~ An auditor samples change records against the procedure.
+! Quality audit
+
+# R7 P V government S 2
+A road agency's quality plan relies on inspecting the asphalt after it has cooled and been rolled. What should the project manager add?
++ Checks of mix and laying temperature while the work is under way :: In-process checks prevent defects that cannot be undone cheaply.
+- A second inspector to repeat the cooled-surface inspection and confirm the first one's results :: Both checks come too late.
+- A larger repair budget, so failed sections can be replaced without approval delay :: It funds failure.
+- A longer defects liability period written into the paving contractor's agreement :: It helps recovery, not prevention.
+= Check the process while it can still be corrected.
+~ Loads arriving too cold are turned away.
+! In-process control
+
+# R7 A I engineering S 2
+Two developers disagree on whether code reviews are worth the time. Escaped defects are concentrated in unreviewed modules. What should the team do?
++ Agree a working rule that changes are reviewed, then watch the defect trend :: Evidence and a team agreement guide the practice.
+- Let each developer choose whether to seek a review, since the team is self-organising :: The data show a gap that choice leaves open.
+- Have the project manager review all code personally before it can be merged each day :: It creates a bottleneck.
+- Stop doing code reviews, since they are causing disagreement and slowing both developers :: The evidence supports them.
+= Self-organising teams adopt practices that the data support.
+~ Keep reviews small, under a few hundred lines.
+! Peer review
+
+# R7 P I mining S 2
+A contractor will supply liners for a mill. Failure in service would stop the plant for days. What should the quality plan include before delivery?
++ Inspection and material certificates at the foundry at agreed stages :: Problems are found before the parts reach site.
+- A visual count of the liners on arrival, followed by installation as soon as possible :: A count does not show material quality.
+- A penalty clause, with no checks until the liners have failed in service :: Money does not restore lost production in time.
+- The supplier's standard brochure on file :: It verifies nothing about these parts.
+= Match supplier verification to the cost of failure.
+~ Hardness is tested on sample castings.
+! Source inspection
+
+# R7 H E engineering S 2
+A turbine retrofit mixes one-off fabrication with iterative control software. The plan proposes one defect target for both: fewer than five open defects. What should the project manager do?
++ Set separate measures and thresholds suited to the severity and nature of each stream :: One count treats unlike defects as equal.
+- Keep the single target, because one simple number is easiest for the sponsor to follow :: Simplicity can hide serious faults.
+- Lower the target to zero defects of any kind for both streams until final handover :: It ignores severity and cost.
+- Drop software defects from the measure, as they can be patched :: Control faults may be safety critical.
+= Quality measures should reflect consequences, not just counts.
+~ One cracked weld outweighs five misaligned labels.
+! Fit-for-purpose measures
+
+# R7 P V finance S 2
+A statement-printing project plans to inspect 100 per cent of 500,000 statements by eye. What should the project manager recommend?
++ Validate the print process and use automated checks with risk-based sampling :: Manual full inspection is slow and error-prone.
+- Keep the full visual inspection, because only checking everything can guarantee quality :: Tired inspectors miss defects.
+- Inspect nothing once the first statement prints correctly on the production printer :: Later runs may fail.
+- Ask customers to report errors and correct them next month :: Harm reaches customers first.
+= Choose checks that are effective, not merely exhaustive.
+~ Software matches each envelope to its account.
+! Risk-based inspection
+
+# R7 A B general K 2
+In the plan-do-check-act cycle, what happens in the "check" step?
++ Results of the trial are compared with what was expected :: Checking tests the change against its aim.
+- The successful change is adopted as the new standard way of working :: That is the act step.
+- A small change is carried out, usually on a limited scale first :: That is the do step.
+- A problem is chosen, analysed and given a target for improvement :: That is the plan step.
+= Improve in small, measured cycles.
+~ Compare defect counts before and after the new checklist.
+! PDCA
+
+# R7 P I healthcare S 2
+A hospital wants to understand where errors could enter the path of a blood sample from ward to laboratory. Which tool should the team use first?
++ A flowchart of the process :: It exposes each step and hand-off where errors can arise.
+- A histogram of the ages of patients whose blood samples were taken :: Age does not show the process.
+- A control chart of the laboratory's monthly running costs :: Cost data do not map hand-offs.
+- A burndown chart of the project work :: It tracks remaining work.
+= Map the process before trying to control it.
+~ Two manual relabelling steps become visible.
+! Flowchart
+
+# R7 H I it S 2
+A team's inspection tool passes units that users later reject. What should the project manager have the team check first?
++ Whether the tool is calibrated and measures what users actually care about :: A check is only as good as its measurement.
+- Whether the inspectors are working quickly enough to examine the planned number of units :: Speed does not explain false passes.
+- Whether users can be persuaded that units passing the tool are acceptable :: It dismisses the evidence.
+- Whether the tool's report layout is clear :: Layout does not affect the result.
+= Verify the measurement system before trusting its results.
+~ Reference parts with known faults should fail.
+! Measurement system
+
+# R7 P E construction S 2
+A precast supplier offers to inspect its own panels and send certificates, saving an inspector's travel. Early panels had cover defects. What should the project manager do?
++ Increase independent checks now and reduce them as the supplier's results prove reliable :: Oversight should follow demonstrated performance.
+- Accept self-certification, since the supplier is contractually responsible for any defects :: Responsibility does not prevent them.
+- Reject self-certification permanently and station an inspector at the works for every panel :: It ignores possible improvement and cost.
+- Inspect panels only after erection :: Removal then is very costly.
+= Adjust inspection intensity to evidence and risk.
+~ Check every panel until ten in a row pass.
+! Graduated inspection
+
+# R7 A V government S 2
+A team ships small releases to a tax portal. A fault in one release could affect millions. Which approach should the quality plan add?
++ Release to a small group first, monitor defined signals and keep a quick rollback :: It limits harm from faults that testing misses.
+- Replace the small releases with one large yearly release that is tested for longer :: Big releases raise risk and delay feedback.
+- Release to everyone at once at night, and check for complaints the following week :: Detection is slow and exposure total.
+- Rely on the unit tests alone :: They cannot cover all live conditions.
+= Limit the blast radius of each release.
+~ One region receives the change for two days.
+! Staged release
+
+# R7 P B engineering K 2
+Which document would state that a welder must be qualified and that each weld is examined before painting?
++ The inspection and test plan :: It sets checks, criteria and timing for work.
+- The communications management plan :: It covers information flow.
+- The stakeholder engagement plan :: It covers involvement.
+- The benefits management plan :: It covers when and how benefits are realised.
+= Inspection plans define what is checked, when and by whom.
+~ Visual check of all welds before coating.
+! Inspection and test plan
+
+# R7 H V finance S 2
+A bank's new onboarding service has a fixed compliance review and iterative screens. The review team offers only one slot, at the end. What should the project manager do?
++ Agree short compliance check-ins during iterations, keeping the formal review :: Early input prevents late rejection.
+- Accept the single slot and hope that the screens built so far will pass without change :: Late findings would cause major rework.
+- Tell the developers to skip the formal review because each sprint is tested anyway :: The required review cannot be skipped.
+- Delay all screen work until the review has taken place :: There would be nothing to review.
+= Bring specialist checkers in early and often.
+~ A half-hour look at each new data field.
+! Early assurance
+
+# R7 P V it S 2
+A quality plan lists many metrics, but no one is named to collect them and no threshold triggers action. What is the most important fix?
++ Give each metric an owner, a threshold and an agreed response :: A measure matters only if someone acts on it.
+- Add several more metrics so that no aspect of the product can possibly be overlooked :: More unused data does not help.
+- Move the metrics into the appendix of the status report sent to the steering committee :: Reporting alone triggers nothing.
+- Review the whole list of metrics once, during the closure of the project :: It is too late to act.
+= Plan the action along with the measure.
+~ More than three severe defects pauses the release.
+! Actionable metrics

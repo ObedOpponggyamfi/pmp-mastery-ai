@@ -1,0 +1,429 @@
+# R7 P I engineering S 2
+A water treatment project must choose how tightly to inspect hundreds of routine pipe supports and a few pressure vessels. What is the best planning approach?
++ Set inspection depth by consequence of failure, concentrating effort on the vessels :: Effort should follow risk.
+- Inspect every support and vessel to the same depth so that none is treated unfairly :: It wastes effort on low-risk items.
+- Inspect the supports heavily, since there are many more of them than vessels :: Number does not equal consequence.
+- Leave inspection depth to each inspector on the day :: Coverage would be inconsistent.
+= Plan quality control in proportion to risk.
+~ Vessels get hold points; supports get sampling.
+! Risk-based quality planning
+
+# R7 A I government S 2
+A team building a grants portal wants to catch integration faults between its work and a legacy payment system. What should it set up early?
++ A test environment that mirrors the payment interface and is used from the first iteration :: Early integration exposes faults while they are cheap.
+- A single integration exercise scheduled for the week before the portal is launched to applicants :: Faults would surface with no time to fix them.
+- A written assurance from the legacy system's owner about how the interface behaves :: Documents do not test behaviour.
+- A rule that developers test only their own components, leaving the interface to operations after release :: It leaves the riskiest join unverified.
+= Make integration testing possible from the start.
+~ A stub returns realistic rejections as well as successes.
+! Early integration
+
+# R7 H V construction S 2
+A modular housing project builds bathroom pods in a factory while groundworks proceed on site. Where should the quality plan place its main check on pod fit?
++ At a trial fit of the first pod against as-built interface dimensions :: It tests the join before volume production.
+- At final handover, when every pod has already been installed in the completed building :: Rework would then be repeated many times.
+- In the factory only, against the factory drawings, since pods are made under controlled conditions :: The site may differ from the drawings.
+- On site as each pod arrives :: Late for the whole batch already made.
+= Verify interfaces on the first unit before repeating it.
+~ A drain position is 30 mm out and is fixed in pod one.
+! First article check
+
+# R7 P B it K 2
+What does a scatter diagram help a team examine?
++ Whether two variables appear to be related :: Plotting pairs shows the direction and strength of association.
+- Which defect category occurs most often :: A Pareto chart does that.
+- Whether a process is stable over a period :: A control chart does that.
+- How a set of measurements is distributed :: A histogram does that.
+= Association on a scatter diagram does not by itself prove cause.
+~ Plot module size against defects found.
+! Scatter diagram
+
+# R7 A V it S 2
+A team plans to demonstrate each increment to users and treat their approval as its only test. The product calculates pension entitlements. What should the project manager advise?
++ Add verification against known calculation cases, keeping the demonstrations :: Users cannot spot every wrong figure on screen.
+- Rely on the demonstrations, because approval from real users is the strongest evidence of quality :: Approval does not verify calculations.
+- Replace the demonstrations with automated tests, since software accuracy is all that matters here :: Fitness for use would go unchecked.
+- Have users sign each demonstration so that later errors become theirs :: Signatures do not find errors.
+= Validation and verification answer different questions.
+~ Thirty actuarial examples run on every build.
+! Verification and validation
+
+# R7 H E manufacturing S 2
+A pilot line will be tuned in iterations before a fixed validation run. Engineers want to apply statistical control limits from the first day. What should the project manager advise?
++ Gather data while tuning and set control limits once the process has settled :: Limits from a changing process describe nothing stable.
+- Set limits on day one from the customer's specification and treat them as the control limits :: Specification limits are not control limits.
+- Avoid collecting any data until the validation run, since early results are bound to be poor :: Learning data would be lost.
+- Fix limits from day one and recalculate them after every single part so that none fall outside :: Moving limits hide signals.
+= Control limits belong to a reasonably stable process.
+~ Limits are set after twenty-five stable subgroups.
+! Control limit timing
+
+# R7 P V mining S 2
+A survey team will verify an excavation's levels. The plan names the instrument but not how readings are checked. What is the most important addition?
++ Calibration intervals and checks against a known benchmark :: Measurements need traceable accuracy.
+- The purchase price of the instrument and the name of the company that originally sold it :: Neither affects accuracy.
+- A requirement that the most senior surveyor on the site takes every reading personally :: Seniority does not remove instrument error.
+- A rule that readings are recorded on paper as well :: Duplicates repeat the same error.
+= Plan calibration for any measurement that decides acceptance.
+~ Check the level against a fixed peg each morning.
+! Calibration
+
+# R7 A I finance S 2
+A squad's quality practices differ by who happens to be working on a story. What should the project manager suggest?
++ That the team write down its shared practices and revisit them at retrospectives :: Agreed, visible habits give consistency and can improve.
+- That the most experienced developer dictate and enforce the practices :: Imposed rules gain little commitment.
+- That the organisation's full quality manual be printed and placed at every desk in the area :: A manual does not create team habits.
+- That differences are left alone, because self-organisation means everyone chooses their own way :: Self-organisation still needs shared agreements.
+= Consistent quality comes from agreed and visible working practices.
+~ "Pair on changes that touch money."
+! Team working agreements
+
+# R7 P I healthcare S 2
+A hospital kitchen refit needs assurance that refrigeration holds safe temperatures. What should the quality plan specify for acceptance?
++ A logged temperature test under load for a stated period with pass limits :: It verifies performance in realistic conditions.
+- A visual check that each refrigeration unit is switched on and shows a number on its display :: A display does not prove stability.
+- The installer's verbal confirmation that the units are cold enough to be handed to the kitchen :: It leaves no record or criterion.
+- A copy of each unit's manual in the handover file :: Manuals do not test anything.
+= Acceptance tests state conditions, duration and limits.
+~ Between 1 and 5 degrees for 48 hours with doors cycled.
+! Performance test
+
+# R7 H B general K 2
+Which is an example of prevention rather than inspection?
++ Training installers on the method before work starts :: It stops defects from being made.
+- Measuring each installed unit against the drawing :: That is inspection after the work.
+- Testing the finished system before handover :: That detects defects.
+- Reviewing a batch of completed forms for errors :: That finds errors already made.
+= Prevention acts before a defect can occur.
+~ A clear template prevents missing fields.
+! Prevention and inspection
+
+# R7 P V government S 3
+A school project is designed to last year's fire code. A revised code takes effect before the permit application will be filed. What should the project manager do?
++ Have the design checked against the revised code and raise any change through change control :: The permit will be judged under the new rules.
+- Continue with the old code, because design began while that code was still the one in force :: Filing date may govern which code applies.
+- Wait to see whether the permit officer notices the difference before spending on any redesign :: It risks rejection and delay.
+- Redesign immediately without checking whether transitional rules apply to this project :: It may create needless work.
+= Track regulatory changes and assess their effect on approved designs.
+~ Confirm any transition clause with the authority.
+! Changing regulation
+
+# R7 A E finance S 3
+A regulator requires evidence that every production change was independently reviewed. An agile team deploys many small changes a day and says documents would stop it. What is the best response?
++ Capture review evidence automatically in the delivery pipeline and confirm it satisfies compliance :: Controls can be built into fast flow.
+- Reduce releases to one a quarter so that a review document can be written for each by hand :: It sacrifices flow without need.
+- Keep deploying without evidence, since small changes carry too little risk to interest a regulator :: The requirement applies regardless.
+- Ask one developer to write all the review records from memory at the end of each month :: Such records are unreliable and misleading.
+= Compliance evidence can be a by-product of well-designed work.
+~ A merge is blocked until a second person approves.
+! Built-in compliance
+
+# R7 P I construction S 3
+A contractor wants to substitute a cheaper insulation that it says is "just as good". Building rules set a fire classification. What should the project manager require?
++ Certified test evidence of the classification and formal approval before any use :: Compliance must be shown, not asserted.
+- A written statement from the contractor accepting all liability if the material is later rejected :: Liability does not make it compliant.
+- Installation in one area first, so that its behaviour can be observed during the project :: Fire performance cannot be judged by watching.
+- Agreement from the client that the saving will be shared :: Cost does not settle compliance.
+= Substitutions need verified compliance and approval.
+~ The data sheet must match the classification required.
+! Material compliance
+
+# R7 H V healthcare S 3
+A patient-monitoring project iterates on software that a regulator treats as a medical device. A developer proposes tidying the design records just before submission. What should the project manager do?
++ Require design records to be kept as each change is made, as part of done :: Regulators expect evidence of controlled development.
+- Agree, since records written at the end will be neater and avoid slowing down each iteration :: Reconstructed records may fail audit and miss facts.
+- Stop iterating and move the whole project to a single predictive phase to satisfy the regulator :: Iteration is compatible with controlled records.
+- Ask the regulator to accept the source code in place of any design records at all :: Code alone does not show design control.
+= Create compliance evidence at the time of the work.
+~ Each story links requirement, risk, test and approval.
+! Design records
+
+# R7 P B mining S 3
+Who decides whether a deliverable that fails a statutory safety requirement may be put into use?
++ Nobody on the project can waive it; only lawful compliance or a formal exemption will do :: Statutory requirements are not project choices.
+- The project manager, provided that the decision is recorded in the issue log with reasons :: Recording does not make it lawful.
+- The sponsor, since the sponsor provides the funding and accepts risks on its behalf :: A sponsor cannot accept away the law.
+- The end users, if they agree in writing that they understand the shortfall :: Users cannot waive statute.
+= Legal requirements cannot be traded off by the project.
+~ A hoist without its required certification stays idle.
+! Statutory limits
+
+# R7 P V manufacturing S 3
+Goods made to the customer's drawing will be sold in a second country. Its labelling and substance rules were not considered. What should the project manager do first?
++ Identify the destination's requirements with compliance specialists and assess the gap :: The impact must be known before deciding changes.
+- Ship to the drawing, since the customer supplied it and therefore carries every obligation :: The maker may also have legal duties.
+- Add both countries' labels to every product without checking what either actually requires :: It may breach both rules.
+- Cancel the export order to remove the compliance risk altogether from the project :: It is premature.
+= Rules depend on where the product is used or sold.
+~ A restricted solder may need replacing.
+! Market regulations
+
+# R7 A I healthcare S 3
+A team's sprint backlog has no item for a privacy assessment that law requires before processing patient data. What should the project manager do?
++ Help the team add it to the backlog, ordered so that it precedes any processing :: Legal work must be visible and sequenced.
+- Leave it to the legal department to raise, since compliance work does not belong in a backlog :: It may be missed entirely.
+- Schedule it after the first live release, when there will be real data to assess properly :: Processing would precede the assessment.
+- Treat it as optional technical debt that can be deferred :: Legal duties cannot be deferred at will.
+= Make mandatory compliance work explicit.
+~ The assessment is done before the test uses real records.
+! Compliance in the backlog
+
+# R7 H E engineering S 3
+A lift installation has a statutory inspection that only an external body may perform, and its diary fills months ahead. The team's software work is iterative. What should the project manager do?
++ Book the inspection early and work back to what must be ready for it :: An external mandatory check is a fixed milestone.
+- Wait until all the software is finished before contacting the body for a date :: Months could be lost.
+- Let the team's own testers carry out the inspection and have the body endorse it later :: Only the authorised body may perform it.
+- Open the lift to users on the planned date and fit the inspection in when a slot appears :: It would be unlawful and unsafe.
+= Plan around fixed external compliance events.
+~ Readiness reviews are set two sprints before the visit.
+! Statutory inspection
+
+# R7 P I it S 3
+A client's contract requires conformity with a recognised information security standard. What should the project manager do to make this workable?
++ Map the applicable clauses to requirements, owners and verification activities :: A broad standard must become specific actions.
+- Add a sentence to the scope statement saying that the product will comply with the standard :: A statement alone gets nothing done.
+- Buy the standard and give a copy to each developer to interpret as they write their code :: Interpretations would differ.
+- Audit after delivery and deal with whatever is then found :: Late findings are expensive.
+= Translate standards into traceable work.
+~ An access-control clause maps to three test cases.
+! Standards mapping
+
+# R7 A V government S 3
+A policy team says accessibility law applies to "the finished service", so early releases to the public need not comply. What is the sound position?
++ Check with legal advisers, and plan each public release to meet the duties that apply :: Real users of early releases have real rights.
+- Accept the view, since an increment is by definition unfinished and outside any legal duty :: The assumption is unsafe and unverified.
+- Release to the public and fix barriers only when a formal complaint is received :: It excludes people and invites action.
+- Avoid all early releases until the whole service has been built and audited :: Learning would be lost unnecessarily.
+= Do not assume increments are exempt from law.
+~ A public beta with forms a screen reader can use.
+! Accessibility duty
+
+# R7 P V engineering S 3
+A certificate for delivered structural steel does not match the heat number stamped on two beams. Erection is due tomorrow. What should the project manager do?
++ Hold the two beams until their material can be traced or tested :: Unverified material cannot be accepted as compliant.
+- Erect all the beams on schedule and request corrected paperwork from the mill afterwards :: Removal later would be costly and unsafe.
+- Accept them, since the other beams in the delivery have certificates that match correctly :: Other items prove nothing about these.
+- Alter the site record so that the numbers agree and erection can proceed as planned :: This falsifies records.
+= Traceability is part of material compliance.
+~ Erection continues with the verified beams.
+! Material traceability
+
+# R7 P B healthcare K 3
+Why might a project keep signed inspection and test records after handover?
++ To show later that required checks were done and passed :: Records are evidence for regulators and owners.
+- To prove that the project manager personally carried out every one of the checks :: Records show who checked, not the manager.
+- To replace the operating and maintenance instructions :: They serve a different purpose.
+- To reset the warranty period for the equipment :: Records do not alter warranty terms.
+= Compliance must often be demonstrable years later.
+~ An auditor asks for the pressure test of a gas line.
+! Quality records
+
+# R7 A I manufacturing S 3
+A team iterating on a toy design finds that a small part in the latest prototype could detach, breaching a child safety rule. The demonstration is tomorrow. What should happen?
++ Treat the item as not done, show the issue openly and fix it before acceptance :: A safety breach cannot count as complete.
+- Demonstrate it as finished and fix the part quietly in a later iteration if anyone asks :: It misleads stakeholders.
+- Accept the item with a warning label drafted by the developers during the demonstration :: A label may not satisfy the rule.
+- Cancel the demonstration and say nothing until a perfect prototype is ready :: Transparency would be lost.
+= Regulatory compliance is part of done.
+~ The part is moulded into the body in the next prototype.
+! Safety in done
+
+# R7 H I government S 3
+A records system must delete personal files after a legal retention period, a rule the users find inconvenient. What should the project manager ensure?
++ That deletion is designed, tested and evidenced as a requirement of the system :: The legal rule must be built in and verified.
+- That users can switch off deletion for any file that they would prefer to keep indefinitely :: It would breach the retention rule.
+- That deletion is left as a manual task for whoever has spare time after go-live :: It is unreliable and unverifiable.
+- That files are only hidden from view, so that both users and the law are satisfied :: Hidden files still exist.
+= Legal constraints shape functional requirements.
+~ A test confirms that expired files are gone from backups as the policy requires.
+! Retention compliance
+
+# R7 P E finance S 3
+A payment terminal rollout spans four countries with different certification rules. The plan lists one generic "certification" task at the end. What is the best correction?
++ Plan certification per country with lead times and link each to its release date :: Each approval is a separate constraint.
+- Lengthen the single task and keep it at the end so that all countries are certified together :: The slowest would delay all.
+- Certify in the strictest country and assume that the other three will accept the same result :: Recognition cannot be assumed.
+- Drop the task and let sales staff seek approvals after shipping :: Uncertified devices may be unlawful.
+= Treat each jurisdiction's approval as its own deliverable.
+~ One country needs a local test laboratory.
+! Multiple jurisdictions
+
+# R7 A B finance K 3
+How does an agile team usually make sure a standing regulatory rule is applied to every relevant item?
++ By including it in the definition of done :: The shared checklist applies to each item.
+- By reminding the team of it at the final release review :: That is too late.
+- By writing it once in the product vision statement :: A vision is not a check.
+- By asking the scrum master to approve each item :: That is not the role.
+= Recurring rules belong in the definition of done.
+~ "Personal data fields are encrypted."
+! Standing rules
+
+# R7 P I general S 3
+An inspector from a public authority finds a breach on your project. You believe the inspector has misread the rule. What should the project manager do?
++ Secure the affected work and challenge the finding through the proper process :: Respect the authority while contesting correctly.
+- Continue the work as before, since the project's own interpretation of the rule is correct :: Ignoring a finding risks penalties.
+- Offer the inspector a site tour and a meal in the hope that the finding is then dropped :: This may be seen as improper influence.
+- Accept the finding and rebuild everything without ever raising the difference of reading :: It may waste money needlessly.
+= Handle regulatory disagreement formally and lawfully.
+~ Submit the rule text and drawings in an appeal.
+! Disputing a finding
+
+# R7 H V mining S 3
+An autonomous haul road trial uses iterative software. No regulation yet covers this technology at the site. What should the project manager do about compliance?
++ Engage the regulator early and apply existing safety duties while rules develop :: General duties still apply to new technology.
+- Proceed freely, because an activity with no specific rule has no compliance requirements :: General safety law remains.
+- Suspend the trial until a dedicated regulation has been written and brought into force :: That may never come and is rarely needed.
+- Copy the rules of another country and declare the trial compliant on that basis :: Foreign rules do not establish compliance.
+= Absence of specific rules does not remove general obligations.
+~ Share the hazard study before the first run.
+! Emerging regulation
+
+# R7 P I engineering S 3
+A design passes the client's specification, but an engineer believes it does not meet the electrical code. The client says the specification is what it pays for. What should the project manager do?
++ Confirm the code position with a qualified person and do not release a non-compliant design :: A contract cannot override the code.
+- Build to the specification as written, since meeting the contract fully discharges all duties :: Legal duties go beyond the contract.
+- Change the design privately to meet the code without telling the client about the reason :: The client must know and approve changes.
+- Record the engineer's concern in the lessons learned register and proceed to construction :: It defers a present compliance problem.
+= Codes apply even where specifications fall short of them.
+~ Propose a compliant alternative with its cost.
+! Code over specification
+
+# R7 A V it S 3
+A product uses several open-source libraries. Release is near and nobody has checked their licence terms against how the product will be sold. What should the project manager arrange?
++ A licence check now, and an automated scan in the pipeline for later changes :: Fix the current gap and prevent recurrence.
+- A release as planned, as open-source software may be used in any way without conditions :: Many licences carry obligations.
+- A removal of every open-source library on the night before release, as a precaution :: It is drastic and likely to break the product.
+- A note in the release documents that customers accept any licensing risk themselves :: The seller's duty is not transferred.
+= Licensing is a compliance requirement to verify.
+~ One library's terms would require publishing source code.
+! Licence compliance
+
+# R7 P V healthcare S 3
+A regulator's approval was granted for a device made with a particular adhesive. The supplier discontinues it. What is the correct action?
++ Assess whether the change needs regulatory notification or approval before using a substitute :: Approved configurations may not change freely.
+- Use a similar adhesive at once, provided that the workshop finds it bonds just as strongly :: Strength alone does not settle approval.
+- Keep making devices with expired adhesive stock until the remaining supply has run out :: Expired material is not compliant.
+- Substitute the adhesive and mention it at the next routine inspection if it comes up :: It risks unapproved product in use.
+= Changes to approved products may reopen approval.
+~ Biocompatibility tests may be required.
+! Approved configuration
+
+# R7 H I construction S 3
+Dust and noise limits are set by the site's permit. Iterative fit-out crews change tasks weekly. How should compliance be kept?
++ Include the limits in each week's work planning and monitor readings during the work :: Conditions change with the tasks.
+- Measure once at the start of fit-out and file the result for the rest of the project :: One reading does not cover later tasks.
+- Monitor only after a neighbour complains to the council about the site's noise or dust :: Breaches would already have occurred.
+- Leave permit limits to the main contractor's head office to think about once a year :: Daily control is needed.
+= Plan compliance checks at the rhythm of the work.
+~ Cutting is moved indoors with extraction.
+! Permit conditions
+
+# R7 P B government K 3
+What is the difference between a standard and a regulation?
++ A regulation is mandatory by law; a standard is often voluntary unless a law or contract requires it :: Their force differs.
+- A standard is mandatory by law, while a regulation is only advice issued by a trade body :: This reverses them.
+- A regulation applies only to products, while a standard applies only to the people making them :: Neither is limited that way.
+- There is no difference, since both are written by the project team for its own use :: Neither is written by the team.
+= Know which requirements are binding and why.
+~ A contract can make a voluntary standard binding.
+! Standards and regulations
+
+# R7 A E healthcare S 3
+A team's automated tests for a dosing calculator pass, but the regulator also expects the tool used for testing to be shown reliable. The team has never validated it. What should happen?
++ Validate the test tool for its intended use and assess earlier results that relied on it :: Evidence is only as good as the tool producing it.
+- Carry on, since a widely used testing tool needs no further evidence from any team that uses it :: Intended use still needs validation.
+- Replace all automated tests with manual ones and discard the results recorded so far :: It is disproportionate and still unproven.
+- State in the submission that the tool was validated and complete the work afterwards :: That would be a false declaration.
+= Regulated work may require validating the tools themselves.
+~ Seeded faults confirm that the tool reports failures.
+! Tool validation
+
+# R7 P V it S 3
+A vendor says its cloud service is certified, so your system built on it is compliant too. What should the project manager do?
++ Check what the certificate covers and which duties remain with your organisation :: Responsibility is usually shared.
+- Accept the claim, because a certified platform makes everything built on top of it certified :: Certification has a defined scope.
+- Reject the vendor, since any certified service must be hiding weaknesses from its customers :: There is no basis for this.
+- File the certificate and close the compliance risk as resolved :: Your own controls remain unchecked.
+= Certification of a component does not certify the whole.
+~ Access rights remain your team's responsibility.
+! Shared responsibility
+
+# R7 H V manufacturing S 3
+During a prototype iteration, an engineer finds that the planned paint process would exceed the plant's emission permit at full volume. Production is months away. What should the project manager do?
++ Raise it now and evaluate compliant processes while changes are still cheap :: Early action keeps options open.
+- Wait until full-volume production starts, when real emission figures will be available :: A breach and redesign would follow.
+- Continue with the design and apply for a larger permit only after a breach is reported :: That is unlawful practice.
+- Reduce the prototype quantities so that the permit question never needs to be answered :: Full volume will still exceed it.
+= Look ahead to compliance at operating scale.
+~ A water-based coating is trialled next iteration.
+! Future compliance
+
+# R7 P I mining S 3
+The mine's environmental licence requires discharge water to meet stated limits. The new plant's design review covers only throughput. What should the project manager add?
++ Discharge limits as acceptance criteria, with sampling during commissioning :: Licence conditions are quality requirements.
+- A higher throughput target, so that the plant earns enough to pay any penalty for discharge :: It plans to breach the licence.
+- A note asking operations to look at water quality after the plant has been handed over :: The design may then be unable to comply.
+- Nothing, because environmental matters belong to the site and not to a capital project :: The project's output must comply.
+= Include environmental conditions in design and acceptance.
+~ Weekly samples begin at first water.
+! Licence conditions
+
+# R7 P V government N 4
+A design option for a clinic is cheaper to build but needs roof replacement every eight years. The sponsor's budget covers construction only. What should the project manager present?
++ Whole-life cost and disruption of both options to those who will own the building :: A capital budget can hide larger later costs.
+- Only the cheaper option, since the sponsor's budget is the constraint that the project must meet :: Decision makers would lack key facts.
+- Only the durable option, ordered at once without asking anyone to approve the extra spend :: It exceeds authority.
+- A promise that maintenance staff will find savings to pay for the replacements :: It is unsupported.
+= Weigh sustainability and cost over the product's life.
+~ Two roof replacements may outweigh the initial saving.
+! Whole-life cost
+
+# R7 A B general K 4
+Which is an appraisal cost?
++ Testing a batch to find out whether it meets requirements :: Appraisal pays to evaluate quality.
+- Reworking units that failed before they left the plant :: That is internal failure.
+- Replacing goods that failed after delivery to customers :: That is external failure.
+- Training workers so that mistakes are not made :: That is prevention.
+= Cost of quality: prevention, appraisal, internal and external failure.
+~ Laboratory testing of samples.
+! Appraisal cost
+
+# R7 P B manufacturing K 4
+Units are found defective at final inspection and reworked before shipping. Which cost category is the rework?
++ Internal failure :: The defect was caught before the customer received it.
+- External failure :: That applies after delivery.
+- Appraisal :: The inspection is appraisal; the rework is not.
+- Prevention :: Prevention stops defects arising.
+= Where a defect is found sets its failure category.
+~ Replacing a scratched casing before packing.
+! Internal failure
+
+# R7 P V finance C 4
+A team can spend 12,000 on a design review that should cut expected rework from 40,000 to 15,000. What is the expected net saving?
++ 13,000 :: Rework falls by 25,000; less the 12,000 review gives 13,000.
+- 25,000 :: This ignores the cost of the review.
+- 3,000 :: This subtracts the review from the remaining rework.
+- 28,000 :: This subtracts the review from the original rework.
+= Net saving is failure cost avoided minus the prevention spend.
+~ 40,000 minus 15,000 minus 12,000.
+! Cost of quality calculation
+
+# R7 A V it C 4
+Each escaped defect costs about 900 to fix. A practice costing 4,500 a month would cut escapes from 14 to 6 a month. What is the monthly net effect?
++ A net saving of 2,700 :: Eight fewer defects save 7,200; less 4,500 gives 2,700.
+- A net saving of 7,200 :: This ignores what the practice costs.
+- A net loss of 900 :: This compares only the remaining 6 defects with the cost.
+- A net saving of 8,100 :: This subtracts the cost from the original 12,600.
+= Compare the change in failure cost with the added cost.
+~ 8 times 900 is 7,200.
+! Quality investment
+
+# R7 H I construction S 4
+A sponsor wants to cut the inspection budget to save money on a hybrid hospital project. What should the project manager show?
++ The likely failure costs that each proposed inspection cut would expose :: A trade-off needs both sides.
+- A statement that quality is priceless and that inspection budgets are therefore never reduced :: It gives no basis for decision.
+- Other projects' inspection budgets, to show this one is modest :: Comparisons do not show the risk here.
+- A revised plan with the inspections removed, so that the sponsor sees the saving at once :: It omits the consequences.
+= Use cost of quality to inform budget decisions.
+~ A missed fire-stopping check may mean reopening ceilings.
+! Cost of quality case

@@ -1,0 +1,489 @@
+# B8 P V engineering S 2
+A new edition of a design code is published, with a two-year transition in which either edition may be used. Your design is 70% complete. What should you recommend?
++ Compare finishing under the old edition with adopting the new one, including later effects :: A transition gives a real choice that should rest on cost, risk and asset life.
+- Adopt the new edition at once and redo the completed design, whatever the cost and delay that this may bring to the client :: Not required during transition.
+- Stay with the old edition and do not mention the new one :: The client should know.
+- Wait until the transition ends before finishing the design :: This delays the project by years for nothing.
+= A transition period creates options to evaluate.
+~ The old edition is kept, with two new checks added voluntarily.
+! Transition period
+
+# B8 A I it S 3
+App store rules now require users to be able to delete their accounts inside the app. Your next release is due for review by the store in five weeks. What should the product owner do?
++ Put account deletion into that release and move lower items out :: Without it the release may be rejected.
+- Submit the release as planned and deal with account deletion only if the store's reviewers actually reject it :: Rejection would delay all items.
+- Add a help page asking users to email support :: The rule requires it inside the app.
+- Keep the backlog order and ask for an exemption :: An exemption is unlikely and unplanned.
+= Platform rules can be hard gates for release.
+~ A reporting screen moves to the following release.
+! Store rules
+
+# B8 H V construction S 2
+A river near your site has flooded twice this year, although the project's risk study rated flooding as rare. The works have not yet been damaged. What should you do?
++ Have the flood likelihood reassessed and revisit site protection and programme :: New evidence challenges the original rating.
+- Keep the rating, because the study was carried out by qualified specialists before work began :: Their data may be out of date.
+- Wait until water reaches the works, then claim the repair cost from the project's insurers :: Damage and delay are avoidable.
+- Move the building to higher ground :: Far too drastic before reassessment.
+= Update ratings when the evidence changes.
+~ Fuel and cement are stored above the new flood level.
+! Flood evidence
+
+# B8 P I finance N 2
+A new levy is 0.5% of transaction value. Your platform expects 40 million in transactions a year, and the business case shows an annual net benefit of 900,000. What is the revised benefit if the firm absorbs the levy?
++ 700,000 a year after the levy :: 0.5% of 40 million is 200,000, and 900,000 less 200,000 is 700,000.
+- 880,000 a year after allowing for the new levy on all of the transactions :: This treats the levy as 20,000.
+- 400,000 a year after the levy :: This treats the rate as 1.25%.
+- 895,500 a year, found by taking 0.5% off the present net benefit of the platform :: The levy applies to transaction value.
+= Apply a new charge to its correct base.
+~ The firm also models passing half to customers.
+! Levy effect
+
+# B8 A V government S 2
+Midway through your digital grants project, a public scandal about a similar system elsewhere leads citizens to distrust automated decisions. Your next release automates approvals. What should the product owner do?
++ Review with stakeholders whether to add human review and clear reasons before release :: Public expectations have changed what an acceptable product looks like.
+- Release as planned, as your system was built by a different team and does not share the other system's faults :: Trust concerns may still apply.
+- Cancel automation from the roadmap for good :: Too broad a reaction.
+- Delay any mention of automation until after launch :: Concealment worsens distrust.
+= Public trust is part of the external environment.
+~ Refusals are routed to an officer with reasons shown.
+! Public trust
+
+# B8 H E manufacturing S 3
+A trade dispute may block your main export market next year. Your line is designed for that market's format. A flexible line would cost 12% more and equipment orders are due next month. What should you do?
++ Put scenarios for both designs to the sponsor before orders are placed :: The order date is the last point at which flexibility is cheap.
+- Order the single-format line now, since no block has been announced and flexibility would raise the capital cost :: This ignores a material scenario.
+- Order the flexible line without approval :: The spend exceeds the baseline.
+- Delay all orders until the dispute has ended :: The end is unknown and the schedule suffers.
+= Value flexibility before commitment removes it.
+~ Flexibility pays if the chance of a block exceeds one in four.
+! Scenario options
+
+# B8 P I healthcare S 3
+A national drug agency withdraws a medicine that your new dispensing system treats as a default. The system is in testing. What should happen?
++ Remove the default urgently and retest the related functions :: A live clinical hazard must be fixed before release.
+- Leave the default in place and mention in the user guide that the medicine concerned has now been withdrawn :: Defaults drive behaviour more than guides.
+- Log it for the first update after go-live :: The hazard would reach patients.
+- Stop testing of the whole system indefinitely :: Other functions can be tested.
+= Safety-related external changes need prompt action.
+~ Pharmacy confirms the replacement before retest.
+! Drug withdrawal
+
+# B8 A I engineering S 4
+A drone survey team's product depends on aviation rules that are being revised in several stages. How should the team stay current?
++ Track each stage with an owner and review the backlog when one is published :: Staged change needs continual review.
+- Read only the first stage and assume that later stages will follow the same approach in every important respect :: Later stages may differ.
+- Wait for the final stage before doing anything :: Earlier stages may bind first.
+- Ask customers to tell the team about rules :: The team owns its product's compliance.
+= Follow a changing regime stage by stage.
+~ Stage two adds remote identification.
+! Staged regulation
+
+# B8 H I general S 2
+A key supplier is bought by your organisation's main competitor. Your project is sharing design data with that supplier. What should you do first?
++ Review with legal what data is shared and what protections apply :: The ownership change alters the confidentiality risk.
+- Send the supplier a notice ending the contract with immediate effect, before any advice has been obtained from anyone :: This risks breach and disruption.
+- Carry on sharing as the contract is unchanged :: The risk has changed.
+- Ask the supplier for the competitor's plans :: Improper.
+= Ownership changes outside can create new risks.
+~ Sensitive drawings are paused pending assurances.
+! Ownership change
+
+# B8 A V finance S 2
+A neobank launches instant account opening, and your sponsor asks for the same. Your research shows your business customers care more about payment approvals. What should the product owner do?
++ Share the evidence and propose an order that serves your own customers first :: A competitor move matters only as far as it affects your users and goals.
+- Build instant opening immediately, because any feature that a new entrant launches must be matched by established firms :: Imitation is not strategy.
+- Refuse to discuss the competitor at all :: The sponsor's concern deserves evidence.
+- Build both in parallel with the same people :: Both would slip.
+= Judge competitor moves through your own users.
+~ Opening speed is improved later for new firms.
+! Competitor relevance
+
+# B8 P V it S 4
+A data transfer agreement between two regions, which your cloud design relies on, is under court challenge. The ruling date is unknown. What is the sound approach?
++ Keep it under review and prepare a workable fallback for transfers :: A fallback limits disruption if the agreement falls.
+- Treat the agreement as already struck down and rebuild the whole design around a single region straight away :: Premature and costly.
+- Assume it will stand, as courts rarely overturn agreements :: Unsupported assumption.
+- Stop transferring data now and suspend testing :: It remains valid today.
+= Prepare for legal outcomes without prejudging them.
+~ Alternative contract clauses are drafted.
+! Court challenge
+
+# B8 H V mining S 2
+The government announces it may require a larger local share of mine contracts. Your plant project is about to award a major package to a foreign firm. No law has been drafted. What should you do?
++ Raise it before award and consider terms that could raise local participation later :: Building in flexibility now is cheaper than renegotiating.
+- Award exactly as planned and say nothing, because an announcement without a draft law cannot affect a contract :: This ignores a signalled change.
+- Cancel the tender and restart it for local firms only :: Premature and may be unfair to bidders.
+- Delay the award until a law is passed :: The wait is open-ended.
+= Act on signals in proportion, especially before commitments.
+~ A clause allows local subcontracting to grow.
+! Local content
+
+# B8 P B general K 1
+Which of these is a political factor in the external environment?
++ A shift in government spending priorities :: It arises from political decisions.
+- A new type of sensor that can measure vibration without touching the machine :: This is technological.
+- A fall in household incomes :: This is economic.
+- A change in the average age of the population :: This is social.
+= Knowing the categories helps assign watchers.
+~ Rail funding moves to road building.
+! Political factor
+
+# B8 A I healthcare S 2
+Patient groups now expect to see their own test results online, and a rival clinic offers this. Your portal backlog has it near the bottom. What should the product owner do?
++ Gauge its value with patients and clinicians and move it up if confirmed :: Rising expectations are tested and then reflected in the order.
+- Move it to the top immediately and release raw results without any clinical advice on how they should be shown :: Unsafe presentation can harm patients.
+- Keep it at the bottom :: This ignores a shift.
+- Remove it, as the rival already offers it :: Rivalry raises its importance.
+= Expectations change backlog value.
+~ Normal results appear at once; others follow a consultation.
+! Rising expectations
+
+# B8 H E it S 3
+A new law on automated decisions takes effect in a year. It is unclear whether your scoring product is covered. Rewriting to be safe costs a third of the remaining budget. What should you recommend?
++ Seek a legal view and regulator guidance while doing low-regret work such as decision logging :: It reduces uncertainty without committing the large sum too early.
+- Rewrite the product immediately, because any doubt about coverage must always be settled by full compliance work :: May waste a third of the budget.
+- Assume you are not covered until told otherwise :: Risky.
+- Cancel the product before the law takes effect :: Disproportionate.
+= Under legal ambiguity, clarify and take low-regret steps.
+~ Explanations and logs are built first.
+! Low-regret action
+
+# B8 P B construction S 1
+Which is the most useful way to learn early of roadworks that may disrupt site access?
++ Keep regular contact with the local highways office :: The office plans the works and knows of them first.
+- Ask delivery drivers to report any road closures that they happen to meet on their way to the site each morning :: This is after the closure starts.
+- Check the site diary at the end of each month :: It records the past.
+- Rely on the map used when the site was first chosen :: It is out of date.
+= Build relationships with sources of change.
+~ A resurfacing plan is learned four months ahead.
+! Authority liaison
+
+# B8 A V manufacturing S 3
+A new right-to-repair law will require spare parts for seven years. Your product team's design uses a sealed, glued unit. Launch is a year after the law starts. What should happen?
++ Make repairability a requirement now and re-plan the design work around it :: The law affects the launched product and design is still open.
+- Launch the sealed unit and offer a free replacement instead of spare parts to any customer who complains about a fault :: This may not satisfy the law.
+- Keep the design and change the warranty wording :: Wording does not meet the duty.
+- Wait to see how rivals respond :: The launch date is fixed by your plan.
+= Reflect product laws while design choices are open.
+~ Screws replace glue in the next prototype.
+! Right to repair
+
+# B8 H I finance S 4
+A programme's external review is done by the same three people using the same sources each time. What risk does this create?
++ Shared blind spots that go unnoticed :: A narrow group tends to see the same things.
+- The review will take much longer each month than it did when the programme first started work :: Familiarity usually speeds it up.
+- The sources may object :: Not a realistic risk.
+- The programme will lose the right to change its plan :: Review does not affect that right.
+= Refresh viewpoints and sources.
+~ A customer-facing lead joins twice a year.
+! Blind spots
+
+# B8 P E government N 3
+A new rule adds a 15-day public comment period before your project can award a contract. The award has 6 days of float. Running design review in parallel can recover 4 days. What is the net delay to the finish?
++ 5 days :: 15 less 6 of float leaves 9, and recovering 4 leaves 5.
+- 11 days, found by subtracting only the 4 days of recovery from the full 15 days of the new period :: This ignores float.
+- 9 days :: This ignores the 4 days recovered.
+- 13 days, found by taking the 15 days and adding 4 then subtracting the 6 days of float :: Recovery reduces delay.
+= Apply float and recovery in turn.
+~ The sponsor is told of a 5-day slip.
+! Net delay
+
+# B8 A I it S 3
+A messaging service your product uses will be banned in one country you serve. Other countries are unaffected. What is the best option to explore?
++ An alternative channel for users in that country only :: The response matches the scope of the change.
+- Replacing the messaging service for every country at once so that only one version ever needs to be maintained :: This may be far more than needed.
+- Keeping the service and hiding its use there :: Unlawful.
+- Withdrawing the product from all countries :: Disproportionate.
+= Scope the response to where the change applies.
+~ Text messages are offered in that market.
+! Local ban
+
+# B8 H V healthcare S 4
+Your project's response to a new waste rule was agreed and built. The regulator now reports that many firms have misread it and issues a clarification. What should you do?
++ Check your solution against the clarification and correct any gap through change control :: Continual review catches differences in interpretation.
+- Assume that your reading was among the correct ones, since the work has already passed its acceptance tests :: Tests reflected your reading.
+- Wait for an inspection to find any problem :: Avoidable exposure.
+- Remove the feature until the rule is rewritten :: No rewrite is indicated.
+= Revisit compliance when interpretation changes.
+~ One container label needs a change.
+! Clarified rule
+
+# B8 P V mining S 2
+Lithium prices rise sharply, and your sponsor wants to expand the processing project at once. The design is sized for the original volume. What should you do?
++ Assess the expansion case, including how long the price may hold and what it would cost :: An opportunity needs the same disciplined assessment as a threat.
+- Enlarge the equipment orders immediately so that the higher price can be captured before it has a chance to fall :: Volatile prices make this risky.
+- Refuse, because the scope is baselined and cannot change :: Baselines can change with approval.
+- Promise double output within the present budget :: Unsupported.
+= Treat sudden opportunities with analysis.
+~ Space is left for a second mill.
+! Price surge
+
+# B8 A E finance S 4
+Your team's review finds three changes: a minor fee rise, a likely new reporting rule in two years, and a rival's outage today. The team has limited time. How should they be handled?
++ Handle each by urgency and effect: note the fee, plan for the rule and check your own resilience :: Each signal gets a response proportionate to its timing and impact.
+- Give all three the same amount of backlog work in the next iteration so that none is seen to be neglected by the team :: Equal shares ignore priority.
+- Act only on the rule, since rules outrank everything :: The outage may reveal a present weakness.
+- Ignore all three until the next quarterly review :: The outage is time-sensitive.
+= Triage signals by urgency and effect.
+~ A failover test is run this sprint.
+! Signal triage
+
+# B8 H I manufacturing S 2
+A chemical your process uses is added to a list of substances under review for restriction. What should you do now?
++ Log the risk and begin looking at substitutes while following the review :: Early preparation is cheap and the decision is pending.
+- Replace the chemical throughout the design this week, before the review has reached any conclusion on its use :: Premature.
+- Buy ten years of stock :: Restriction could strand the stock.
+- Take no action until it is banned :: Substitutes take time to qualify.
+= Prepare for likely restrictions early.
+~ Two substitutes enter lab trials.
+! Substance review
+
+# B8 P B it S 3
+Who normally decides whether a project changes direction because of a major external change?
++ The sponsor or governance body :: They own the business case and authority.
+- Whichever team member first noticed the change, since that person has the most information about it :: Noticing gives no authority.
+- The supplier with the largest contract :: Suppliers advise but do not decide.
+- The journalist who reported it :: Outsiders do not govern projects.
+= The project manager advises and governance decides.
+~ A board paper sets out two options.
+! Decision authority
+
+# B8 A I general S 2
+Your product's users in one region have switched to a new payment method. Usage of your card-only checkout there is falling. What is the best next step?
++ Confirm the cause with data and users, then weigh adding the method :: The trend is checked and then turned into a backlog choice.
+- Remove card payments everywhere and replace them with the new method so that the checkout stays as simple as possible :: Other users still need cards.
+- Offer the region a discount on card fees :: This does not address the change.
+- Wait for the users to return to cards :: The trend may continue.
+= Validate external trends, then adjust the backlog.
+~ Eight in ten lost users cite the missing method.
+! Payment trend
+
+# B8 H V government S 3
+An international agreement commits your country to emissions cuts. No national rules exist yet. Your depot project is choosing between diesel and electric vehicle bays. What should you recommend?
++ Show how likely future rules affect whole-life value and keep electric upgrade cheap :: Direction is clear although details are not.
+- Choose diesel bays only, since an international agreement has no effect on a project until national law is passed :: The asset will outlast the gap.
+- Build electric bays only, whatever the cost :: Not yet justified.
+- Delay the depot until national rules exist :: The wait is open-ended.
+= Read policy direction into long-life choices.
+~ Ducts and power capacity are installed now.
+! Policy direction in design
+
+# B8 P I healthcare S 2
+A new data standard for hospital records takes effect during your project. Analysis shows it affects two of nine interfaces. What should you do next?
++ Estimate the change to those two and seek approval :: The response is sized to the analysed effect.
+- Redesign all nine interfaces to the new standard so that the project is consistent throughout, whatever the added cost :: Seven are unaffected.
+- Record the analysis and take no further step :: Two interfaces would fail the standard.
+- Start recoding the two interfaces before telling anyone :: Approval is needed.
+= Let analysis bound the change.
+~ The estimate is three weeks for both.
+! Bounded change
+
+# B8 A V it S 3
+A competitor shuts down its product, and its users are moving to yours. Demand for import tools surges for a few months. Your sprint goal is about reporting. What should the product owner do?
++ Weigh the short window and, if justified, bring a simple import item forward :: A time-limited opportunity may outrank planned work.
+- Keep the roadmap completely unchanged, because reacting to events outside the plan always harms a team's focus on delivery :: Too rigid.
+- Replace the whole roadmap with features copied from the closed product :: Unvalidated.
+- Tell developers to build import tools in their own time :: This bypasses prioritisation.
+= Opportunities can be time-boxed.
+~ A file import ships in two weeks.
+! Competitor exit
+
+# B8 H E engineering S 2
+A new cyber security law covers "critical infrastructure". Your water pumping upgrade may be included from next year. Adding controls after commissioning costs far more. Legal advice is divided. What should you do?
++ Set out both readings, costs and timing, and ask the accountable owner to decide the risk to accept :: The choice involves risk appetite that belongs to the asset owner.
+- Follow whichever legal opinion is cheaper to carry out, since both come from advisers who are properly qualified to give them :: Cost does not settle legal risk.
+- Add every available control without approval :: This exceeds authority.
+- Commission first and revisit if an auditor objects :: The costliest route.
+= Escalate unresolved legal risk with clear options.
+~ Network separation is designed in now.
+! Divided advice
+
+# B8 P V general N 2
+A sponsor asks for the expected cost of a possible tariff. It has a 40% chance and would add 75,000. Buying early for 20,000 extra would avoid it completely. Which choice has the lower expected cost?
++ Buy early, as 20,000 is below 30,000 :: The expected cost of waiting is 40% of 75,000, which is 30,000.
+- Wait, because there is a 60% chance that the tariff will not be introduced and so the cost of waiting would then be nothing :: Expected value weighs both outcomes.
+- Wait, because 20,000 is certain to be spent :: Certainty does not make it larger than 30,000.
+- Buy early, as 20,000 is below 75,000 :: Right choice, wrong comparison.
+= Compare a certain cost with an expected value.
+~ Risk appetite is also considered.
+! Expected value
+
+# B8 A I construction S 4
+A design team reviews outside changes only when a design stage ends, every six months. Iterations run fortnightly. What should improve?
++ Bring short environment checks into the iteration planning :: The check rhythm should match the delivery rhythm.
+- Lengthen the iterations to six months so that they match the existing dates of the design stage reviews :: This loses agility.
+- Drop the stage reviews altogether :: They still serve governance.
+- Review changes only after handover :: Too late.
+= Review external change often enough for the team to act on it.
+~ A code change is caught within two weeks.
+! Review frequency
+
+# B8 H B general S 1
+What is the best sign that an organisation's external scanning is working?
++ Relevant changes are spotted in time to act :: Timely action is the purpose.
+- The scanning report grows longer each month and is sent to a larger number of people than before :: Volume is not effectiveness.
+- Nobody ever raises an external risk :: This suggests it is not working.
+- The same items appear in every review :: Static lists suggest weak scanning.
+= Measure scanning by useful lead time.
+~ A rule change is known a year before it applies.
+! Useful lead time
+
+# B8 A V healthcare S 3
+A telehealth rule relaxation used during an emergency will end in four months. A third of your product's new features rely on it. What should the product owner do?
++ Re-plan now: adapt or retire those features and tell users what will change :: The end date is known, so the transition can be managed.
+- Keep developing the features in the hope that the relaxation will be extended again at the last moment by the regulator :: Hope is not a plan.
+- Remove them today, although they are still lawful :: Users lose four months of value.
+- Leave them running after the date :: This would break the rule.
+= Temporary rules need an exit plan.
+~ One feature gains identity checks and stays.
+! Expiring rule
+
+# B8 P I finance S 3
+A new auditing standard asks for evidence your new ledger does not capture. Go-live is in eight months. What should you recommend?
++ Add the evidence capture through change control before go-live :: The requirement is cheaper to meet before live data builds up.
+- Go live without it and reconstruct the evidence by hand whenever the auditors ask for it at each year end in the future :: Costly and unreliable.
+- Ask the auditors to use the old standard :: They cannot choose to.
+- Delete transactions that lack the evidence :: Unlawful.
+= Capture required data from the start.
+~ An approval timestamp is added.
+! Audit evidence
+
+# B8 H V engineering S 4
+Six months ago you judged a new hydrogen technology too immature and left it out. A major customer now says it will require it in three years. What should you do?
++ Reopen the assessment with the new demand and present options to the sponsor :: An earlier judgement should be revisited when facts change.
+- Hold to the earlier decision, because reopening decisions that were properly made weakens the project's governance :: Governance exists to respond.
+- Redesign for hydrogen at once without approval :: Exceeds authority.
+- Wait for the customer's formal order in three years :: Too late to adapt.
+= Earlier assessments have a shelf life.
+~ A modular tank bay keeps the option open.
+! Reassessment
+
+# B8 P B construction S 1
+Which is an example of an economic factor that a building project should watch?
++ A sharp rise in the price of cement :: It is a market price change affecting cost.
+- A change to the sequence in which the project's own team has decided to carry out the site works :: This is an internal decision.
+- A new designer joins :: Internal resourcing.
+- A change to the project's report template :: Internal process.
+= Economic factors include prices, rates and demand.
+~ Cement rises 18% in a quarter.
+! Economic factor
+
+# B8 A I engineering S 2
+A new open communication protocol is quickly becoming expected by buyers of your sensor. Your backlog supports only a proprietary one. What should happen next?
++ Confirm buyer demand and size support for the protocol in the backlog :: Market adoption is checked, then weighed against other items.
+- Drop the proprietary protocol at once, even though the existing customers' installed systems still depend on it to work :: This harms current users.
+- Keep only the proprietary protocol to lock buyers in :: Buyers may go elsewhere.
+- Wait for the protocol to become law :: Market expectation is enough to assess.
+= Technology adoption shifts backlog priority.
+~ A bridge option ships first.
+! Protocol shift
+
+# B8 H I healthcare S 3
+Nursing pay rates in your region rise sharply, changing the sums in your automation project's business case. What should you do?
++ Update the case with the new rates and report the effect on value :: Favourable or not, material changes belong in the business case.
+- Leave the case alone, as a rise in pay can only make automation look better and so nobody needs to be told about it :: Other assumptions may shift too.
+- Expand the scope to automate more wards :: Needs analysis and approval.
+- Treat it as an operations matter outside the project :: Benefits are the project's concern.
+= Keep benefit assumptions current.
+~ Payback shortens by five months.
+! Labour cost
+
+# B8 P B it S 1
+Your team wants warning of new threats to the software it builds. Which source is most useful?
++ Security advisories for the components used :: They report flaws in what the product depends on.
+- The defect list from a product that the organisation retired some years ago :: It says little about current components.
+- The minutes of the team's last retrospective on working practices :: These look inward.
+- The annual staff survey :: It measures engagement.
+= Watch sources tied to your own dependencies.
+~ An advisory arrives for a logging library.
+! Security advisories
+
+# B8 A V government S 3
+A neighbouring agency launches a free service that covers half of your project's planned users. What should you recommend?
++ Analyse the overlap and unmet needs, then give options :: The decision depends on what value remains for whom.
+- Continue with the full scope, because your project was approved before the other service appeared :: Value may now be duplicated.
+- Halve the remaining budget at once, as half of the users now have another service available :: Cost and value do not scale so simply.
+- Ask them to close it :: Not a sound response.
+= Reassess value when others meet the same need.
+~ The unmet half need offline access.
+! Overlapping service
+
+# B8 H E finance S 3
+A regulator's draft rule would ban a fee that provides most of your project's forecast benefit. The consultation is open for six weeks. What should you do?
++ Model the loss, and help the business decide on a response :: It informs both the project decision and any input to the consultation.
+- Submit the project manager's own objection to the regulator in the organisation's name without approval :: This is outside your authority.
+- Keep the benefit figures unchanged until the final rule is published, since drafts are often altered :: Decision makers need to know the exposure.
+- Cancel the project today :: The rule is only a draft.
+= Use consultation time to prepare.
+~ A subscription model is costed as an alternative.
+! Draft rule
+
+# B8 P I engineering N 2
+Steel for your frame costs 400,000 in the budget. An index-linked contract passes on any rise above 5%. The index rises 12%. How much extra do you pay?
++ 28,000 above the budgeted figure :: The rise above 5% is 7%, and 7% of 400,000 is 28,000.
+- 48,000 above the budgeted figure, being the full rise of the index applied to the steel :: Only the part above 5% passes on.
+- 20,000 above the budgeted figure, being the first five percent of the rise in the index :: That part is absorbed by the supplier.
+- 68,000 in extra cost :: This adds 48,000 and 20,000.
+= Read the threshold before applying an index.
+~ The supplier bears the first 20,000.
+! Index clause
+
+# B8 A I manufacturing C 1
+A product team relies on the sales director to report market changes. The director shares only wins. What should the team add?
++ Direct signals, including lost bids and user feedback :: Balanced evidence shows threats as well as successes.
+- A longer monthly presentation from the sales director covering each new customer in detail :: This adds more of the same.
+- A rule that the product owner may not speak to anyone in sales about the market again :: Sales remains a useful source.
+- A larger backlog :: This does not add information.
+= Seek unfiltered evidence from several routes.
+~ Three lost bids cite a missing certification.
+! Balanced signals
+
+# B8 H V mining S 3
+A global insurer stops covering the type of tailings facility in your design. No law has changed. What should you do?
++ Assess insurability and design options, then escalate :: A market change can make a lawful design unworkable.
+- Continue the design unchanged, because only a change in the law can affect what may be built :: Financing and insurance also constrain.
+- Proceed without insurance and record the saving in premiums as a benefit of the project :: This takes on unapproved risk.
+- Hide the notice from lenders :: Dishonest.
+= Market conditions can constrain as firmly as law.
+~ A dry-stacking option is studied.
+! Insurability
+
+# B8 P B healthcare S 3
+A new rule affects your hospital project. Which two things should a recommendation compare for each option?
++ Effect on compliance and on project objectives :: Options must meet the rule and preserve value.
+- The number of pages in the rule and the date on which the team first read through it carefully :: These do not compare options.
+- The names of the people proposing each option and the length of time they have worked there :: Merit does not depend on this.
+- The font and the layout :: Presentation is not the point.
+= Compare options on what matters to the decision.
+~ Option A complies sooner but costs more.
+! Comparing options
+
+# B8 A V it S 4
+A team set an alert for any competitor price change. Dozens arrive weekly, and members now ignore them all. What should happen?
++ Tune alerts to changes that would alter a decision :: Useful signals are those that could change what the team does.
+- Require every member to acknowledge each alert in writing before starting any development work :: This adds burden without value.
+- Send the alerts to a second channel as well, so that there are two chances of seeing each one :: Duplication increases noise.
+- Delete all of the alerts :: Monitoring would stop.
+= Design monitoring around decisions.
+~ Only changes above 10% by direct rivals remain.
+! Alert fatigue
+
+# B8 H E government C 2
+A new ruling may make part of your programme unlawful. The legal team needs a month. Suppliers are working on that part now. What should you do?
++ Seek interim advice and limit further spend on that part :: It reduces exposure while protecting work that is clearly unaffected.
+- Let the suppliers continue at full pace, since the legal position has not yet been finally confirmed :: Exposure grows during the month.
+- Terminate the supplier contracts for the whole programme immediately, without reading their terms :: Disproportionate and risky.
+- Say nothing for a month :: Suppliers and sponsor need direction.
+= Limit exposure while the position is clarified.
+~ Design continues; build on that part pauses.
+! Interim measures
+
+# B8 P B general S 4
+A project phase is ending. What should be done about external factors before the next phase is approved?
++ Confirm that assumptions and the business case still hold :: A phase boundary is a natural point to check the outside world.
+- Copy the external review from the start of the project into the new phase plan without any changes :: Conditions may have changed.
+- Remove the external risks from the register so that the new phase can begin with a clean record :: Live risks must be carried forward.
+- Wait for the next phase to end :: The check would come too late.
+= Use phase gates to re-test assumptions.
+~ A demand forecast is refreshed at the gate.
+! Phase gate review

@@ -1,0 +1,379 @@
+# B7 P V general S 2
+Your project assumed that an internal print unit would produce all user guides. The company has just announced that the unit will close before your launch. What should you do first?
++ Confirm the closure date and work out which of your deliverables depend on the unit :: Knowing the exposure comes before choosing another supplier.
+- Order all the user guides from an outside printer today, paying from the project's reserve :: This commits money before the need and terms are known.
+- Ask the chief executive to keep the unit open until your project has finished :: One project is unlikely to justify reversing the decision.
+- Drop the printed guides from scope, as most users can read on a screen :: Scope cannot be removed on an assumption.
+= Trace the dependencies an organisational decision touches.
+~ Guides are due two weeks after the unit closes.
+! Internal dependency
+
+# B7 A I government A 1
+Staff in an agency have seen many projects abandoned and now greet new ones with a shrug. Which approach is most likely to win them over?
++ Deliver a small improvement they asked for early, and keep the promise visibly :: Evidence of follow-through counters learned doubt.
+- Promise that this project will certainly be completed whatever happens to the budget :: Nobody can honestly promise that.
+- Launch a large campaign with posters and a slogan before any work is delivered :: Campaigns sound like earlier empty starts.
+- Ignore their doubt, since attitudes will change once the final system is in place :: Without engagement the system may never be used.
+= Cynicism yields to delivered results more than to words.
+~ A slow search screen is fixed in the first release.
+! Change fatigue
+
+# B7 H V construction S 3
+A project to move design approvals online is ready. Approvers say they will use it, yet none has changed their diary to review items daily, and drawings now wait unseen. What should you address?
++ The approvers' routine, agreeing when reviews happen and who covers absences :: The new tool needs a new habit to deliver its benefit.
+- The tool's colour scheme, so that waiting drawings attract more attention on screen :: Appearance is unlikely to create a routine.
+- The designers' habits, asking them to send printed copies along with each upload :: This brings back the old process.
+- The supplier contract, seeking a penalty for the delay in approving drawings :: The delay is not the supplier's.
+= A change is adopted when daily routines change.
+~ Approvers block twenty minutes each morning.
+! New routines
+
+# B7 P B it K 1
+What does a cultural assessment aim to find out before a change?
++ The shared habits and beliefs that will help or hinder it :: These shape how people respond.
+- The legal ownership of the software that the organisation uses :: This is a licensing question.
+- The exact salary of each person who will be affected :: Pay details are not culture.
+- The order in which the product's screens should be built :: This is a delivery matter.
+= Culture influences which change approach will work.
+~ Decisions turn out to need wide consultation.
+! Culture assessment
+
+# B7 A V healthcare C 3
+Your triage product moves the first patient decision from doctors to nurses. Nurses are keen, but the indemnity and grading policy has not changed. What should happen?
++ Raise the policy gap with clinical leaders before live use and plan the release around it :: A new responsibility needs the organisation's formal backing.
+- Release it, because enthusiastic nurses can take on the duty informally until policy follows :: This exposes patients and staff.
+- Remove the triage advice from the product so that no role needs to change at all :: This drops the value without seeking a solution.
+- Ask doctors to countersign every decision for ever so that the policy can stay as it is :: A permanent workaround defeats the purpose.
+= A product can change accountability, which policy must match.
+~ The first release runs as advice only until the grading is agreed.
+! Accountability change
+
+# B7 H I engineering S 3
+A maintenance project will schedule work by equipment condition instead of by calendar. Planners must now make judgements they have not made before. What should the project provide?
++ Decision rules, worked examples and coaching during the first months :: The change is in judgement, which needs guided practice.
+- A one-page note that says condition data will be shown on a new screen :: A note does not build judgement.
+- A password for each planner and a link to the login page of the system :: Access is not capability.
+- A copy of the project charter signed by the sponsor and department head :: The charter does not teach the task.
+= Match support to the kind of change in the work.
+~ Planners review three real cases together each week.
+! Building capability
+
+# B7 P E finance S 2
+Your project's approvals depend on a risk committee. The company is replacing it with two committees, and the split of duties is not yet settled. Your next approval is due in six weeks. What should you do?
++ Ask the sponsor to confirm an interim route for your approval, and plan for either committee :: It secures a decision path while allowing for the uncertainty.
+- Submit the paper to the old committee's address and treat the lack of any reply as your approval :: A lack of reply is not approval.
+- Delay the project until both new committees have published terms of reference :: Waiting may stall the project needlessly.
+- Submit the same paper to both committees and act on whichever answers first :: Conflicting decisions could result.
+= Protect key approvals during governance changes.
+~ The outgoing chair agrees to hear it before handing over.
+! Committee change
+
+# B7 A I manufacturing S 3
+Operators can now reorder parts through your product instead of asking a storekeeper. The storekeeper also used to spot unusual usage. What should the team consider?
++ How that watching role will be covered, perhaps with alerts for unusual orders :: An informal safeguard is about to disappear.
+- Nothing further, since faster ordering was the only aim of the product :: Side effects on the organisation still matter.
+- Making operators ask the storekeeper before every order in the product :: This removes the benefit.
+- Removing the reorder function from the product until operators have had a year of training :: This is far more than needed.
+= Map the informal duties that a process performs.
+~ An alert flags orders at twice the usual rate.
+! Informal duties
+
+# B7 H B general S 3
+Which item belongs in a change management plan?
++ Who is affected, how they will be supported and how adoption is checked :: These are the core of planning a change.
+- The detailed design of every database table that the new system will hold :: This belongs to technical design.
+- The daily rate agreed with each contractor who is working on the project :: Rates belong in contracts.
+- The supplier's internal plan for training its own newly hired staff :: This is not the client's change.
+= A change plan deals with people and adoption.
+~ Warehouse leads are trained first and then coach others.
+! Change plan
+
+# B7 P I mining S 2
+A mine changes from two 12-hour shifts to three 8-hour shifts while your equipment project is running. Which part of your plan is most directly affected?
++ The training and commissioning schedule that relies on shift patterns :: Both depend on when crews are on site.
+- The warranty period that was agreed with the equipment manufacturer :: Warranty terms do not follow shift patterns.
+- The accounting treatment of the equipment once it has been delivered :: This is unaffected.
+- The technical specification for the lifting capacity of the equipment :: Capacity does not depend on shifts.
+= Find which plan assumptions an operational change breaks.
+~ Three crews now need training where two were planned.
+! Shift change
+
+# B7 A E general A 1
+Your team's open, challenging style has made delivery fast. The wider company values courtesy and private disagreement, and leaders now call the team rude. What should you do?
++ Keep candour inside the team and agree with it how to raise matters with others :: It protects what works while respecting the wider culture.
+- Tell leaders that their culture is outdated and should follow the team's example :: This damages relationships.
+- Require the team to stop all disagreement, both inside the team and outside it :: Delivery quality would suffer.
+- Move the team to another building so that leaders no longer see how it talks :: Distance does not solve how they work with others.
+= A team culture must work within its host culture.
+~ Concerns about other units go first to their leads privately.
+! Team and host culture
+
+# B7 H V it S 2
+Your product is being built for a business unit that has just been put up for sale. The sale may take a year. What should you recommend?
++ Review with the sponsor which work still pays back and what a buyer would need :: The sale changes the value and risk of each part.
+- Finish everything as planned, since no sale is certain until contracts are signed :: Ignoring a likely sale wastes money.
+- Stop work at once and release the team to other projects across the company :: Closure is a sponsor decision needing analysis.
+- Speed up spending so that the product is complete before any buyer is chosen :: Haste may build things nobody wants.
+= A planned divestment calls for a fresh value review.
+~ Compliance features continue; long-term extras stop.
+! Divestment
+
+# B7 P I healthcare N 2
+A hospital trains 20 nurses a week in groups. There are 150 nurses, and a new rule releases only 10 a week from April. Training starts on 1 April. How many extra weeks will it take?
++ About 7 extra weeks compared with the plan :: At 20 a week it takes 8 weeks, at 10 it takes 15, which is 7 more.
+- About 15 extra weeks compared with the plan :: 15 is the total new duration, not the extra.
+- About 8 extra weeks compared with the plan :: 8 is the original duration rounded up.
+- About 5 extra weeks compared with the plan :: 5 does not match either duration.
+= Recalculate when an organisational rule changes capacity.
+~ Go-live is moved or extra weekend sessions are funded.
+! Training capacity
+
+# B7 A I finance C 1
+A bank's teams keep work private until it is polished, because early drafts have been mocked. You want to use a shared board. What should come first?
++ Agree team rules on how unfinished work is discussed :: People need safety before they will expose drafts.
+- Put every person's current task on a large screen in the main office :: Public exposure increases fear.
+- Require each card to be updated every hour by the person who owns it :: Frequent updates do not create safety.
+- Praise the team member whose work is most polished when it is shown :: This reinforces the habit of hiding drafts.
+= Transparency practices rest on trust.
+~ Comments must name the work's strength first.
+! Safe transparency
+
+# B7 H I government A 3
+A project will close public counters on two days a week and move work online. Which group is most easily overlooked in the impact assessment?
++ People who help the public informally, such as community advisers :: Their workload changes though they are outside the organisation.
+- The project sponsor who approved the business case for the change :: The sponsor is closely involved.
+- The team that builds and tests the new online service for the public :: The team is fully aware.
+- The finance officers who pay the invoices from the system supplier :: Their work barely changes.
+= Look beyond direct users for affected groups.
+~ Library staff receive more requests for help with forms.
+! Indirect impact
+
+# B7 P V manufacturing C 2
+Your project needs 30% of a process engineer. The company has just started a rule that engineers support only projects ranked in the top ten, and yours is eleventh. What should you do?
++ Give the sponsor the effect of losing the engineer and let priorities be decided properly :: Portfolio ranking is a governance decision that the sponsor can take up.
+- Ask the engineer to help quietly, booking the time against another project :: This breaks the rule and falsifies records.
+- Rewrite the business case with larger benefits so that the project ranks higher :: Inflating benefits is dishonest.
+- Remove every task that needs engineering judgement and carry on with the rest :: The product may then fail.
+= Work through portfolio governance, with honest facts.
+~ The delay and cost of an outside engineer are shown side by side.
+! Portfolio ranking
+
+# B7 A I construction S 2
+Your client merges its estates and health and safety teams. Both now attend your reviews and give conflicting feedback. What should you ask for?
++ One person with authority to settle priorities for the merged team :: The product owner needs a single clear voice.
+- Two separate reviews so that each former team can keep its own list :: The conflict would remain.
+- A vote among everyone who attends each review to settle every point :: Numbers should not decide ownership.
+- That neither former team comment until the merger has fully bedded in :: Feedback would be lost for months.
+= A merged customer group still needs one decision route.
+~ The new facilities head names a delegate.
+! Single voice
+
+# B7 H E it S 1
+Two previous attempts to standardise a firm's ticketing failed. Regional leads agreed in meetings each time, then kept local tools. What should you examine before the third attempt?
++ What the leads gain and lose under a standard, and how past agreement was obtained :: It explains why stated agreement did not become action.
+- Whether a newer tool with a more modern screen is available on the market today :: Tool choice was probably not the cause.
+- Whether a firmer written instruction from head office was sent to all regions :: Instructions can be agreed to and ignored.
+- How long each regional lead has been employed in the present position :: Tenure alone explains little.
+= Nominal agreement can hide incentives to keep the old way.
+~ Local tools feed a bonus measure that the standard drops.
+! Nominal agreement
+
+# B7 P B construction S 2
+Who should decide whether a project changes its baseline after a company reorganisation?
++ The body with change authority under the project's governance :: Baseline changes go through the agreed control.
+- Any manager from the new structure who hears about the project first :: Hearing of it does not confer authority.
+- The project team member with the longest service in the organisation :: Service length gives no authority.
+- The main contractor, since it carries out most of the physical work :: The contractor does not own the client's baseline.
+= Reorganisation may move authority, but changes still need control.
+~ The new steering group takes over change approval.
+! Change authority
+
+# B7 A V mining S 3
+A mine's new dispatch tool ranks haul routes. Dispatchers fear it will make their skill worthless, and two have asked to transfer. What should the project manager do with the team?
++ Redefine the role with operations around exceptions and judgement, and show it in the next release :: People see a credible future in which their skill still matters.
+- Tell dispatchers that the tool is only a small helper and will never change their work :: This is probably untrue and erodes trust.
+- Speed up the release so that the tool is working before any other dispatcher can leave :: Speed does not address the fear.
+- Remove route ranking so that the dispatchers continue to work exactly as before :: The value would be lost.
+= Give people a credible part in the changed work.
+~ Dispatchers can override and annotate a route.
+! Skill and identity
+
+# B7 H I finance S 3
+A project will ask staff to follow a new fraud checking step. Leaders skip it themselves when busy. What should the project manager do?
++ Raise it with the sponsor and ask leaders to follow the step visibly :: Staff copy what leaders do more than what they say.
+- Remove the step for senior people so that the rule matches their behaviour :: This weakens the control.
+- Remind junior staff that the step applies to them whatever others may do :: Unequal rules breed resentment.
+- Record leaders' omissions and publish the list on the company intranet :: Public shaming damages relationships.
+= Change sticks when leaders are seen to practise it themselves.
+~ The sponsor completes the check in a team demonstration.
+! Leading by example
+
+# B7 P I engineering S 3
+Your project will retire an old design server. Which action is needed so that the organisation is not harmed by the retirement?
++ Find every process that still reads from it and agree what replaces each one :: Hidden dependencies cause failures after retirement.
+- Switch it off on a Friday evening and wait to see which users report a problem next week :: This tests by causing harm.
+- Keep it running without any owner in case somebody needs it one day :: An unowned server is a risk.
+- Copy the server's user list into the project's final closure report :: A list alone does not protect processes.
+= Check dependencies before removing anything.
+~ A costing sheet was pulling part numbers each night.
+! Retiring systems
+
+# B7 A B healthcare K 2
+A hospital announces a new patient safety priority. What should a product owner do with it?
++ Consider it when ordering the backlog :: Organisational priorities guide what delivers value.
+- File the announcement and keep the order of the backlog exactly as before :: New priorities may change value.
+- Add the words patient safety to the title of every item in the backlog :: Labels do not change value.
+- Ask the developers to vote on whether the priority is a sensible one :: The team does not set strategy.
+= Backlog order reflects current organisational aims.
+~ An allergy alert moves ahead of a reporting screen.
+! Strategic priorities
+
+# B7 H V manufacturing C 2
+A company adopts a four-day week during your project, with no cut in pay. Several milestones assume five working days. What should you do?
++ Model the new calendar against the critical path and agree any recovery or new dates :: The effect depends on which activities are critical.
+- Move every milestone back by a fifth without looking at the network of activities :: A flat shift may be wrong in both directions.
+- Ask the team to work five days until the project closes and offer no extra pay :: This withdraws a company benefit without authority.
+- Keep the baseline and record the shorter week only when the first milestone is missed :: Late reporting removes options.
+= Calendar changes need schedule analysis.
+~ Curing time is unaffected, but testing slips a week.
+! Working calendar
+
+# B7 P E government S 2
+A restructure will transfer your product's users to a private operator in 14 months. Your project ends in 10 months. Data, contracts and support were planned around public staff. What should you do first?
++ Identify with legal and the sponsor what the transfer changes for data, contracts and support :: The assumptions behind several plan elements may no longer hold.
+- Finish as planned, since the transfer happens four months after your project ends :: Decisions made now will bind the later operator.
+- Send the private operator your design files so that it can start preparing early :: Sharing needs authority and may breach rules.
+- Cancel the training element, as the private operator will train its own people :: That is an assumption needing agreement.
+= A future transfer affects decisions made today.
+~ Licences are renegotiated to be transferable.
+! Outsourcing transfer
+
+# B7 A I it S 3
+A team's product will let users fix their own account problems. What should the team agree with the support group before release?
++ Which problems move to self-service and what support will still handle :: Both groups need a clear new division of work.
+- That support staff will no longer answer calls about any account matter :: Some users will still need help.
+- That the release date stays secret from support until the day it happens :: Support needs to prepare.
+- That support will test the product alone while the team starts other work :: Quality remains with the team.
+= Agree how work shifts between groups.
+~ Locked accounts move to self-service; fraud cases do not.
+! Work shift
+
+# B7 H E mining C 3
+A contractor workforce and employees will use the same new permit system. Employees are consulted through their union, but contractors have no forum and make most permit errors. What should the project manager do?
++ Create a contractor channel through their firms and supervisors, with time to take part :: A group central to the benefit needs a real voice and support.
+- Rely on the union to pass on what it hears from contractors working on the site :: The union may not represent them.
+- Require contractor firms to accept the system as a condition of their next renewal :: A condition does not find the causes of errors.
+- Train employees well and expect contractors to learn from working beside them :: Informal learning may spread errors.
+= Every affected group needs a way to be heard.
+~ Contractor leads join fortnightly trials.
+! Contractor voice
+
+# B7 P B it S 3
+Which approach reduces risk when 40 branches must move to a new till system and support staff are few?
++ Move them in waves sized to the support available, learning between waves :: It matches the pace of change to the capacity to help.
+- Move all 40 on one night so that the support period is as short as it can be :: Demand would swamp support.
+- Let each branch choose its own date at any time during the next three years :: This prolongs two systems.
+- Move the busiest branches first so that the hardest problems appear at once :: Early failures would be the most costly.
+= Pace rollout to support capacity.
+~ Five branches a fortnight, starting with a quiet one.
+! Wave rollout
+
+# B7 A V general K 2
+An organisation says it is agile but keeps annual budgets, fixed scope approvals and quarterly change boards. Your team struggles. What should the project manager do?
++ Show leaders specific delays these cause and propose one change to trial :: Evidence and a small trial are likely to move an established system.
+- Ignore the budget and approval rules, since agile teams should decide for themselves :: This breaches governance.
+- Stop using iterations and return to a single plan without discussing it with anyone :: This gives up without trying.
+- Tell the team that nothing can change and that it should stop raising the matter :: This damages morale and learning.
+= Improve the organisational system step by step with evidence.
+~ A delegated limit for small changes is trialled.
+! Organisational friction
+
+# B7 H I healthcare S 2
+A new privacy officer is appointed with authority over all patient systems. Your project's design was approved before the post existed. What should you do?
++ Invite the officer to review the design early and plan for any changes :: Early review limits rework and respects the new role.
+- Wait to see whether the officer asks about your project before mentioning it :: Late findings are costlier.
+- Rely on the earlier approval, which cannot be reopened by a later appointment :: The new authority covers all patient systems.
+- Send the officer the product only once it has been released to the wards :: A problem would then affect patients.
+= Bring in a new approving authority while changes are still cheap.
+~ An audit log requirement is added before build ends.
+! New authority
+
+# B7 P B finance K 2
+Which of these is most likely to be an impact of an organisational change on a project?
++ A change in who sponsors and funds it :: Restructures often move ownership.
+- A rise in the world price of copper :: This is an external market event.
+- A new ruling by a national court :: This is an external legal event.
+- A storm that closes the local port :: This is an external environmental event.
+= Organisational changes come from inside the organisation.
+~ Funding moves from one division to another.
+! Organisational impact
+
+# B7 A V finance S 2
+A bank introduces a rule that every team must have the same two-week sprint. Your team works by flow with no sprints and releases daily. What is the best response?
++ Ask what the rule is meant to achieve and propose a way to meet that aim :: Meeting the purpose may avoid harming a working method.
+- Adopt fortnightly releases and stop daily delivery from next Monday without comment :: Value would be delayed without exploring options.
+- Report invented sprint figures to the office while carrying on exactly as before :: This is dishonest.
+- Refuse to take part, as self-organising teams choose every aspect of their work :: Autonomy has organisational limits.
+= Engage with the intent of organisational standards.
+~ Fortnightly planning data is reported while releases stay daily.
+! Standard cadence
+
+# B7 H V construction S 3
+A site adopts prefabricated wall panels in your project. Bricklayers, a long-standing local crew, will have far less work. The client also promised local employment. What should you raise?
++ The effect on the promise, with retraining or other work as options :: The change touches a commitment and a community.
+- Nothing, since choice of method is a technical matter for the engineers alone :: The impact goes beyond technique.
+- A plan to tell the crew only when the panels have arrived on the site :: Late notice is unfair and risky.
+- A statement that local hiring targets no longer apply to prefabricated work :: The project cannot rewrite the promise.
+= Method changes can break social commitments.
+~ The crew is trained in panel fitting.
+! Community effect
+
+# B7 P V healthcare S 2
+Your clinic system project follows a hybrid plan. Midway, the organisation decides all clinics will share one appointment policy, not yet written. Your booking module is next. What should you do?
++ Build the parts unaffected by policy first and set a date by which rules are needed :: Work continues while the dependency is managed openly.
+- Build the module on one clinic's rules and expect the policy to follow them :: Rework is likely.
+- Suspend the whole project until the appointment policy has been published :: Unaffected work can proceed.
+- Write the policy yourself and configure the module to enforce it on all clinics :: Policy is not the project's to set.
+= Sequence work around an unsettled organisational decision.
+~ Reminders are built while booking rules are awaited.
+! Pending policy
+
+# B7 A I engineering C 1
+Engineers in your organisation trust data and peers far more than management announcements. How should a new testing practice be introduced?
++ Let respected engineers trial it and share measured results :: Evidence from peers carries weight in this culture.
+- Have the chief executive announce it as a firm requirement for all engineers :: Announcements are distrusted here.
+- Present it with marketing material that stresses how modern the practice is :: Style without data is unpersuasive.
+- Add it to every job description before anyone has had a chance to try it :: Compulsion precedes belief.
+= Use the influence routes a culture trusts.
+~ Escaped defects fall by a third on the trial team.
+! Peer evidence
+
+# B7 H I mining S 2
+A mine's safety department is reorganised, and incident reports will now be approved by shift managers. Your reporting project routes them to safety officers. What should you do?
++ Confirm the new process with safety leaders and assess the workflow changes :: The product must follow the real process.
+- Leave the routing as designed and let shift managers forward items by email :: This creates a workaround at launch.
+- Change the routing tonight from what a colleague mentioned in the canteen :: Informal news needs confirmation.
+- Remove approval from the product so that it suits either version of the process :: A required control would be lost.
+= Confirm organisational changes before redesigning.
+~ An approval step for shift managers is added.
+! Process ownership
+
+# B7 P B general K 3
+Which is an example of reinforcement after a change has gone live?
++ Recognising teams that use the new way well :: Recognition helps the behaviour last.
+- Announcing that a change is going to happen next year :: This builds awareness.
+- Explaining why the old process is no longer adequate :: This builds awareness and desire.
+- Booking the first training course for new users :: This builds knowledge.
+= Without reinforcement people drift back.
+~ A monthly note praises error-free depots.
+! Reinforcement
+
+# B7 A E government C 3
+Your product will show citizens' cases to all caseworkers, ending informal ownership of "my clients". Quality depends on that personal care. What should the team do with the business?
++ Keep a named lead per case within shared access and measure continuity :: It gains shared visibility without destroying a source of quality.
+- Remove every sign of ownership so that any caseworker takes any case at any time :: Continuity of care may be lost.
+- Let each caseworker lock their own cases so that no colleague can ever open them :: This defeats sharing.
+- Release as designed and count complaints for a year before considering the matter :: Harm would occur before action.
+= Preserve what is valuable in current practice.
+~ A lead's name appears on each case, with cover rules.
+! Preserving value

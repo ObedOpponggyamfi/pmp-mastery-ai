@@ -1,0 +1,439 @@
+# R9 P I construction S 3
+A change to the façade was approved last month. The cost plan was updated, but the schedule and the procurement list were not. How could this best have been prevented?
++ A change implementation checklist naming each affected artifact, closed only when all are updated :: It makes follow-through visible and complete.
+- A larger change control board, with more members present to approve each change request that arrives :: Approval was not the weak point.
+- A ban on further changes to the façade once any related procurement activity has already started :: This blocks legitimate change without fixing follow-through.
+- A monthly reminder to all team leads that project documents should be kept properly up to date :: A general reminder assigns no specific action.
+= Approval is not complete until the artifacts reflect it.
+~ Checklist: cost, schedule, orders, drawings.
+! Change follow-through
+
+# R9 A I it S 1
+A team wants to improve how quickly customer requests are delivered. Which starting measure set is most useful?
++ Lead time from request to delivery, split into waiting and working time :: It shows where time goes and therefore where to improve.
+- Number of hours each developer books against customer requests in each week :: Booked hours do not show delay.
+- Number of requests received from customers over the whole of the past year :: Demand volume alone does not show speed.
+- Velocity of the team compared with that of other teams in the department :: Velocity is not comparable across teams.
+= Measure the flow the customer experiences.
+~ 20 days in total, only 3 being worked on.
+! Lead time
+
+# R9 H V finance N 4
+A core banking programme shows green for schedule, cost and scope. Staff turnover has doubled, key decisions wait three weeks and the integration environment is often down. What should the project manager report?
++ The current green measures together with these conditions as threats to future performance :: Lagging measures look sound while leading signals deteriorate.
+- Green in all areas, since the agreed measures of schedule, cost and scope are still on target :: This ignores visible threats.
+- Red in all areas, so that senior management pays immediate attention to the programme :: Current performance does not support that.
+- Nothing about turnover or decisions, as these are management matters rather than project status :: They directly affect delivery.
+= Status should include what is likely to happen next.
+~ "Green today; decision delay now 15 days."
+! Leading signals
+
+# R9 P B general K 4
+In earned value management, what does a cost performance index below 1.0 indicate?
++ Less value has been earned than the money spent :: CPI is earned value divided by actual cost.
+- Less work has been done than was planned by now :: That is shown by SPI below 1.0.
+- The project will certainly finish later than was originally planned :: CPI concerns cost, not dates.
+- The remaining budget is larger than was expected :: Overspending reduces what remains.
+= CPI below one means cost inefficiency.
+~ CPI 0.8: 80 of value per 100 spent.
+! Cost performance index
+
+# R9 P V mining C 4
+A shaft lining activity has BAC 800,000, EV 480,000 and AC 600,000. The cause of the overrun has been fixed and the rest of the work is expected to cost as originally budgeted. What is the estimate at completion?
++ 920,000 :: AC of 600,000 plus the remaining 320,000 at budget is 920,000.
+- 1,000,000 :: This assumes that the current CPI of 0.8 will continue.
+- 800,000 :: This ignores the overrun already incurred.
+- 720,000 :: This subtracts the overrun from the budget instead of adding it.
+= For a one-off variance, EAC = AC + (BAC - EV).
+~ 600,000 + 320,000.
+! Atypical variance
+
+# R9 A B government S 2
+A team new to agile asks which artifact shows all the work that might be done on the product, in order of importance. What is it?
++ The product backlog :: It is the ordered list of work for the product.
+- The iteration backlog :: It holds only the work chosen for one iteration.
+- The impediment list :: It records obstacles to progress.
+- The release burndown chart :: It shows remaining work over time, not the items in order.
+= The product backlog is ordered and evolving.
+~ The top items are refined; lower ones are rough.
+! Product backlog
+
+# R9 P I manufacturing S 3
+A quality manager cannot tell which inspection records belong to which batch of components. Records are complete but filed by inspector name. What should change?
++ Index records by batch and part identifiers so they can be traced to the items :: Records are useful only if they can be retrieved by what they evidence.
+- Ask inspectors to write longer notes on each inspection record that they complete :: Longer notes do not solve retrieval.
+- File the records by the date on which the quality manager happened to receive them :: Receipt date does not link to batches.
+- Keep only the records for batches in which an inspection found a defect :: Passing records are also required evidence.
+= Organise artifacts around how they will be used.
+~ Batch 0417 opens all its test sheets.
+! Traceable records
+
+# R9 H I it S 4
+A sponsor joins a hybrid project midway and asks for "the current position". What is the best thing to give her first?
++ A short view of objectives, progress against them, forecast, top risks and pending decisions :: It orients her quickly and shows where she is needed.
+- The complete project archive, including every report issued since the project first began :: She would have to construct the position herself.
+- The original business case, which explains what the project was first intended to achieve :: It does not describe the present.
+- The team's latest iteration board, showing all the tasks that are in progress this week :: Too narrow for a sponsor.
+= Give a new reader the whole picture concisely.
+~ Two pages and a 30-minute walkthrough.
+! Status overview
+
+# R9 A V manufacturing N 4
+A team completes an average of 12 items a week and has 60 items in progress. Using Little's Law, what should the project manager point out?
++ A new item can expect to take about five weeks, so limiting work in progress would shorten this :: Average cycle time equals 60 divided by 12.
+- A new item can expect to take about one week, since 12 items are finished in every week :: Throughput is a rate, not the time one item takes.
+- The team needs 60 more people, so that each item in progress has somebody working on it :: Adding people does not follow from the law.
+- Starting more items now will raise the number finished each week in the same proportion :: Extra work in progress mainly lengthens waits.
+= Cycle time equals work in progress divided by throughput.
+~ 60 / 12 = 5 weeks.
+! Little's Law
+
+# R9 P V healthcare S 2
+An imaging suite project must satisfy regulators, clinicians and a lender, each asking for evidence. The team is producing three overlapping document sets. What is the best way to reduce the effort?
++ Map each requirement to shared source records and generate audience views from them :: One set of facts, presented differently, removes duplication and conflict.
+- Produce only the regulator's set, since legal duties outrank the other two audiences :: Clinician and lender needs would go unmet.
+- Give all three audiences every document and let each find what it needs inside :: This shifts effort to the readers and confuses.
+- Assign a separate person to maintain each of the three sets from start to finish :: Duplication and inconsistency remain.
+= Maintain information once and reuse it.
+~ One test record serves all three.
+! Single source, many views
+
+# R9 A I engineering S 4
+A product owner asks whether the team will finish everything planned for a release. Velocity has varied between 18 and 30 points, and 120 points remain. What is the most honest answer?
++ Between about four and seven more iterations, most likely around five :: 120 divided by 30 is 4, and by 18 is nearly 7.
+- Exactly five more iterations, because the average velocity is 24 points :: A single figure hides the variation.
+- Four more iterations, as the team has shown that it can reach 30 points :: This assumes the best case every time.
+- No estimate can be given until the velocity becomes completely stable :: A range is still useful.
+= Express a forecast as a range when performance varies.
+~ 4 at best, 7 at worst.
+! Velocity range
+
+# R9 P I finance S 2
+An internal audit requires evidence that each payment to suppliers on the project was for accepted work. Which set of artifacts provides it?
++ Signed acceptance records matched to the contract payment schedule and invoices :: The chain links delivery, acceptance and payment.
+- The supplier's weekly progress emails together with the project's current risk register :: Supplier claims are not acceptance.
+- The project schedule showing the planned completion dates of each of the deliverables :: Planned dates do not prove completion.
+- The minutes of all the meetings at which the supplier's performance was discussed :: Discussion is not formal acceptance.
+= Keep artifacts that form a verifiable chain.
+~ Certificate 7 supports invoice 7.
+! Evidence chain
+
+# R9 H I construction N 4
+A modular building project reports factory modules 90% complete and site foundations 40% complete. Modules cannot be stored. What should the status report emphasise?
++ The mismatch between the streams and its effect on delivery and installation :: The connection between the streams drives the real risk.
+- The average of 65% complete, which shows that the project is well over halfway :: Averaging hides a dangerous mismatch.
+- The factory's strong performance, as it is ahead of the rest of the project :: Early modules are a problem here.
+- The foundation figure alone, because only site work affects the handover date :: The factory position matters too.
+= Report interdependencies, not only stream totals.
+~ Modules due out in week 20; bases ready week 27.
+! Dependency status
+
+# R9 P I government S 1
+A programme's objective is to cut permit processing from 30 days to 10. Its current measures cover only deliverables completed. When should a processing-time baseline be captured?
++ Before the changes are introduced, so that improvement can be demonstrated :: Without a starting value the effect cannot be shown.
+- After the new system has been running for a year and the results have settled :: The original position would be lost.
+- Only if stakeholders later question whether the system has made any difference :: Reconstructed baselines are unreliable.
+- At the moment of go-live, using the figures from the first week of the new system :: That measures the new way, not the old.
+= Measure the starting point before changing it.
+~ Sample of 200 permits: 31 days.
+! Baseline measurement
+
+# R9 A V healthcare S 3
+A hospital app team keeps refinement notes, decisions and test evidence in chat threads. An auditor can find little of it. The team fears heavy documentation. What should the project manager do?
++ Agree with the team which records must last and capture them within their normal tools :: This meets the need with the least added effort.
+- Require a formal document for every chat thread in which the product has been discussed :: Most chat does not need to be preserved.
+- Export the whole chat history just before the audit and hand it over as the project record :: Raw chat is not usable evidence.
+- Accept the gap, because a team working in an agile way is not expected to keep records :: Audit duties still apply.
+= Decide what is a record and make capture easy.
+~ Test results attach to stories automatically.
+! Lightweight records
+
+# R9 P B mining S 4
+A dewatering project's planned value to date is 250,000 and its earned value is 225,000. The sponsor asks what that means in plain words. What is the best answer?
++ About 90% of the work scheduled by now has been accomplished :: SPI is 225 over 250, which is 0.90.
+- About 90% of the whole project has now been completed by the team :: The ratio compares with planned work to date only.
+- The project is running 25,000 over its approved budget at this point :: PV and EV alone say nothing about spend.
+- The project will finish 10% later than the date in the schedule :: The index does not convert directly into a finish date.
+= Translate indices into plain statements.
+~ "Nine tenths of the planned work is done."
+! Plain-language metrics
+
+# R9 H E government N 1
+A digitisation programme measures scanned pages per day. Output has soared since the target was introduced, but rescans requested by archivists have also risen sharply. What should the project manager change?
++ Count a page only once it passes an agreed quality check and report rework alongside :: The target rewarded speed at the expense of usable results.
+- Raise the daily page target, so that the extra volume makes up for the pages rescanned :: This strengthens the harmful incentive.
+- Stop measuring output altogether and ask operators to do whatever they think is best :: Measurement is still needed.
+- Keep the measure and record rescans separately in a file that the archivists maintain :: Separation hides the trade-off from operators.
+= Design measures that cannot be met by lowering quality.
+~ 900 good pages beat 1,300 with rework.
+! Quality-adjusted output
+
+# R9 P I it S 3
+A project manager finds that the schedule in the shared store differs from the one the team leads are using. What should be done first?
++ Establish which version reflects approved changes and restore one current copy :: The authoritative version must be determined before work continues from it.
+- Merge the two by taking the later of the two dates shown for every activity :: An arbitrary merge creates a third unapproved version.
+- Let each team lead keep using their own copy until the next phase gate review :: Divergence would grow.
+- Delete the shared copy, since the team leads are closer to the actual work :: The leads' copy may include unapproved edits.
+= Reconcile versions against approval records.
+~ Check change log entries since the baseline.
+! Version reconciliation
+
+# R9 A I construction S 1
+A site team using weekly work plans wants to know how reliable its promises are. Which measure fits?
++ Percentage of tasks promised for the week that were completed :: It measures reliability of commitments directly.
+- Total number of people on site each day compared with the plan :: Headcount does not show promises kept.
+- Amount of material delivered to the site during the course of the week :: Deliveries do not equal completed tasks.
+- Number of weekly planning meetings that were held in the last month :: Meeting counts show activity only.
+= Measure how many of the promised tasks are actually finished.
+~ 14 of 20 promised tasks done: 70%.
+! Commitment reliability
+
+# R9 P V engineering N 4
+A design contract pays on percentage complete. The consultant reports 80%, while the project manager's count of issued and reviewed drawings gives 55%. What should the project manager do?
++ Apply the agreed measurement rules, share the drawing evidence and resolve the gap before paying :: Payment should rest on verifiable progress under the contract.
+- Pay on the average of the two figures, to keep the relationship with the consultant in good order :: An average has no contractual basis.
+- Accept the consultant's figure, since the consultant knows most about the state of its own work :: Unverified claims should not drive payment.
+- Withhold all payment until every drawing has been issued, reviewed and finally approved :: This may breach the contract.
+= Reconcile differing progress figures with evidence.
+~ Drawing register reviewed line by line.
+! Progress reconciliation
+
+# R9 H I healthcare S 2
+A laboratory automation project is predictive for equipment and agile for software. Which artifact choice is most sensible?
++ A WBS and schedule for equipment, a backlog for software and one shared risk register :: Each stream gets suitable tools while shared concerns stay joined.
+- A single detailed Gantt chart listing every software story for the whole project :: Software detail cannot be fixed that far ahead.
+- A backlog for all of the work, including the ordering of long-lead equipment :: Procurement dates need schedule logic.
+- Two entirely separate sets of documents with no artifacts held in common :: Interface risks could be missed.
+= Hybrid tailoring keeps shared artifacts for shared concerns.
+~ One register, owners from both streams.
+! Hybrid artifact set
+
+# R9 P I finance S 3
+The risk register on a treasury system project was created at planning and shows no changes in six months, though several events have occurred. What should the project manager do?
++ Hold a review to update entries, owners and responses, then set a regular cycle :: The register must be brought current and kept that way.
+- Archive the register and rely on the issue log, as the risks are now actually happening :: Future risks still need management.
+- Leave the register alone so that it preserves the original planning assumptions :: It is a working tool, not a historical snapshot.
+- Add the events to the final lessons learned when the project reaches closure :: That does not manage current exposure.
+= Artifacts lose value when not maintained.
+~ Review added to the fortnightly agenda.
+! Register upkeep
+
+# R9 A E it S 4
+A programme office insists that every agile team report earned value. Teams reply that it does not fit. The office's real concern is forecasting spend. What should the project manager propose?
++ A forecast built from burn rate, throughput and remaining backlog, tested with the office :: It meets the underlying need with data that suits the way of working.
+- Filling in earned value figures each month using story points chosen to show an index near one :: Contrived figures deceive.
+- Refusing the request on the ground that the programme office does not understand agile work :: This leaves a legitimate need unmet.
+- Returning the teams to detailed task schedules so that earned value can be calculated fully :: This changes delivery to suit a report.
+= Serve the information need, not the named technique.
+~ "Funds last to August; scope likely 80%."
+! Fit-for-purpose forecasting
+
+# R9 P B it K 1
+Which of these is a measure of product quality rather than of schedule or cost?
++ Defect density per unit of delivered work :: It describes how sound the product is.
+- Number of days of float on the critical path :: This concerns schedule.
+- Cost performance index for the current period :: This concerns cost efficiency.
+- Percentage of milestones achieved by their dates :: This concerns schedule performance.
+= Choose measures that match the dimension being judged.
+~ 0.4 defects per function delivered.
+! Quality measure
+
+# R9 H V mining S 3
+A contractor on a hybrid haulage project updates its schedule in a different tool and sends a picture of it each month. The integrated plan is always out of step. What should the project manager do?
++ Agree data fields, format and cut-off dates so that updates load into the integrated plan :: Structured exchange keeps the combined artifact accurate.
+- Retype the contractor's dates by hand from the picture whenever there is time to do it :: Manual copying is slow and error prone.
+- Drop the contractor's work from the integrated plan and track it in the monthly meeting :: Dependencies would become invisible.
+- Require the contractor to abandon its own tool at once and adopt the owner's software :: This may be unnecessary and beyond the contract.
+= Agree how artifacts exchange data.
+~ Monthly file by the 25th with activity IDs.
+! Data interchange
+
+# R9 P I construction S 4
+A client asks why the monthly report compares against the March baseline when the team works to a newer forecast. What is the best explanation?
++ The baseline measures performance against commitment, and the forecast shows the expected outcome :: Both are needed and serve different purposes.
+- The forecast is unofficial guesswork that ought not to be shown to clients in any formal report :: Forecasts are a normal part of reporting.
+- The baseline will be overwritten by each new forecast, so the difference will soon disappear :: Baselines change only by approval.
+- The March dates are shown because the report template has not yet been brought up to date :: The comparison is deliberate.
+= Show baseline, actual and forecast together.
+~ Baseline 1 Oct; forecast 20 Oct.
+! Baseline and forecast
+
+# R9 A I finance S 3
+A team's working agreement says the backlog is refined weekly. Items now reach planning with no acceptance criteria. What should the project manager help the team do?
++ Examine why refinement is not producing ready items and adjust the practice :: The artifact process itself needs inspection and adaptation.
+- Write all the missing acceptance criteria personally before each planning session :: This takes ownership from the team.
+- Begin the work anyway and define the criteria once the items have been built :: Rework and disputes are likely.
+- Add a second planning meeting in each iteration to absorb the unready items :: This adds overhead without fixing the source.
+= Check whether artifacts are fit when needed.
+~ A simple "ready" checklist is agreed.
+! Backlog readiness
+
+# R9 P V government S 4
+A stakeholder receives the project's detailed report and then forwards selected figures to the press, out of context. How should the project manager respond?
++ Agree with the sponsor on release rules and provide a clear public version of status :: Controlled, audience-appropriate communication addresses the cause.
+- Stop sending that stakeholder any information for the remainder of the whole project :: The stakeholder may have a legitimate right to it.
+- Remove all figures from internal reports so that nothing sensitive can ever be passed on :: This damages decision making.
+- Alter the figures slightly in that stakeholder's copy so that any leaks can be identified :: Falsifying information is unethical.
+= Manage who receives what and how it may be used.
+~ Reports marked; public summary issued.
+! Release of status
+
+# R9 H I engineering S 1
+A smart-grid project must show both that field units are installed and that the control software delivers value. Which pairing is best?
++ Units commissioned against plan, and fault response time achieved with released features :: One tracks physical delivery and the other an outcome.
+- Units ordered against plan, and number of software developers assigned to the work :: Orders and headcount are inputs.
+- Hours booked by installers, and number of lines of code written by developers :: Neither shows delivery or value.
+- Number of site visits made, and number of software meetings held each month :: These count activity only.
+= Choose measures suited to each kind of work.
+~ 120 units live; faults found in 4 minutes.
+! Paired measures
+
+# R9 P E mining N 4
+Month nine of a processing plant shows CPI 0.85 after 75% of the work. The team forecasts finishing exactly on budget. What should the project manager do with that forecast?
++ Test it against the required future efficiency and ask what specifically will change :: Finishing on budget now needs performance far above that achieved.
+- Accept it, because the people who are doing the work are best placed to know what remains :: Their view needs evidence.
+- Replace it without discussion with the budget divided by the current index :: The formula may not suit what remains.
+- Report both figures to the sponsor without saying which is the more credible :: The sponsor needs a reasoned assessment.
+= Challenge forecasts that assume unexplained improvement.
+~ Remaining work would need CPI near 1.6.
+! Forecast credibility
+
+# R9 A I healthcare S 1
+A team wants to know whether its new appointment reminder reduces missed appointments. What should it do before releasing it widely?
++ Record the current missed rate and plan how to compare it after release :: A baseline and comparison make the effect measurable.
+- Estimate the story points needed to build further kinds of reminder message :: This does not test the effect.
+- Ask the developers how confident they feel that patients will like the reminder :: Confidence is not evidence.
+- Count the reminders sent each day once the feature is in use everywhere :: Messages sent do not show attendance.
+= Decide how to test value before release.
+~ Missed rate now 12%.
+! Hypothesis measurement
+
+# R9 P B government C 1
+A survey project planned 400 parcels by now at 50 each. It has surveyed 360 parcels. What is the earned value?
++ 18,000 :: 360 parcels at a budgeted 50 each is 18,000.
+- 20,000 :: This is the planned value for 400 parcels.
+- 2,000 :: This is the size of the schedule variance.
+- 22,000 :: This adds the variance to the planned value.
+= Earned value is the budgeted value of completed work.
+~ 360 x 50.
+! Earned value
+
+# R9 H I manufacturing S 3
+A hybrid product launch has its tooling schedule owned by engineering and its app backlog by a product owner. Nobody updates the shared interface list. What should the project manager do?
++ Assign an owner for the interface list and set when both sides must update it :: Shared artifacts need explicit accountability.
+- Let each side add entries whenever it remembers, with no particular owner :: Shared without ownership means neglected.
+- Remove the interface list, since both sides already keep their own records :: Neither record covers the joins.
+- Update the list alone from informal conversations held in the corridor :: This is incomplete and creates one weak point.
+= Every artifact needs an accountable owner.
+~ Updated after each weekly sync by J. Boateng.
+! Artifact ownership
+
+# R9 P V it S 4
+A project manager inherits a dashboard of 45 indicators. Steering meetings are spent discussing definitions. What is the best action?
++ Agree the few indicators that drive the committee's decisions, each with a clear definition :: Focus and shared definitions restore usefulness.
+- Add a glossary of all 45 indicators to the dashboard so that the members can look each one up :: The overload remains.
+- Keep all 45 indicators, as removing any could later be criticised as hiding information :: Caution here defeats the purpose.
+- Stop showing indicators and give a verbal account of progress at each steering meeting :: Decisions then lack evidence.
+= Fewer, well-defined measures inform better.
+~ Seven indicators with owners.
+! Indicator selection
+
+# R9 A V government N 1
+An agile programme's measure of success is "features released". Usage data shows most new features are barely opened. What should the project manager promote?
++ Measures of use and task success, reviewed when deciding what to build next :: Feedback on value should shape the backlog.
+- A faster release cadence, so that many more features reach users in each quarter :: More unused features add cost.
+- A requirement that all staff open each new feature at least once in every month :: Forced opening games the measure.
+- Dropping usage data from reports, as the team has no control over user behaviour :: The team controls what it builds.
+= Output counts should give way to evidence of value.
+~ Only 3 of 14 features are used weekly.
+! Value measures
+
+# R9 P I engineering S 2
+A small survey task within a large project has no written description, and two firms each think the other will do it. Which artifact should resolve this?
++ A responsibility assignment matrix linked to the work package :: It shows who is responsible and accountable for each piece of work.
+- A stakeholder engagement assessment matrix covering the two survey firms :: It shows engagement levels, not work duties.
+- A probability and impact matrix that covers the survey task :: It rates risks.
+- A resource histogram showing the surveyor numbers by month :: It shows quantities over time.
+= Responsibility matrices remove gaps and overlaps.
+~ Firm A is R; the design lead is A.
+! Responsibility matrix
+
+# R9 H V finance S 4
+A hybrid compliance project's two leads give the sponsor different accounts of progress in separate conversations. The sponsor has lost confidence. What should the project manager do?
++ Agree common definitions and one jointly prepared status that both leads stand behind :: A single reconciled account restores trust.
+- Ask the sponsor to hear only one of the two leads for the rest of the project :: Half the picture would be lost.
+- Tell both leads to stop speaking to the sponsor about the project in any circumstances :: Blanket silence is impractical and damaging.
+- Send both accounts to the sponsor in writing so that she can compare them in detail :: The contradiction remains unresolved.
+= Give the sponsor one reconciled account of progress.
+~ "Ready" means tested and signed off for both.
+! One status account
+
+# R9 P B manufacturing S 1
+A bottling line upgrade is meant to cut unplanned stoppages. Which measure should be tracked after installation?
++ Hours of unplanned stoppage per week compared with before :: It tests the benefit the upgrade was meant to bring.
+- Percentage of the project budget that was spent on installation :: Spend does not show reliability.
+- Number of new components fitted to the line during the upgrade :: Components are outputs.
+- Days taken by the contractor to complete the installation :: This measures the project, not the benefit.
+= Benefit measures continue beyond delivery.
+~ 11 hours a week down to 4.
+! Benefit measure
+
+# R9 A I mining S 4
+An iteration burndown for a mine reporting tool rises on day four. What is the most likely explanation?
++ Work was added or re-estimated upwards during the iteration :: Remaining work can increase even while items are completed.
+- The team stopped working altogether for the whole of the day :: That would give a flat line.
+- Finished items were counted twice by mistake at the start of the iteration :: This would not naturally raise the line on day four.
+- The iteration was shortened by several days without notice :: Shortening does not raise remaining work.
+= A rising burndown signals growth in remaining work.
+~ A new regulatory field added 8 points.
+! Burndown reading
+
+# R9 P V construction N 4
+A monthly report shows safety incidents at zero for a year. Site walks reveal that workers do not report minor injuries because bonuses depend on a zero record. What should the project manager do?
++ Change the incentive and encourage reporting, explaining that earlier figures are unreliable :: The measure suppresses the information needed to protect people.
+- Continue to report zero, since no incident at all has been formally entered into the system :: Knowingly reporting false assurance is unacceptable.
+- Warn workers that anyone found to have hidden an injury will be removed from the site at once :: Fear further suppresses reporting.
+- Move safety figures out of the project report and leave the contractors to deal with them :: The project cannot ignore safety status.
+= Incentives can corrupt the data behind a metric.
+~ Reports rise first, then injuries fall.
+! Perverse incentives
+
+# R9 H I it S 3
+Deployment steps for a hybrid project are known only to one administrator. The plan says go-live is in a month. What artifact action is most important now?
++ Write and rehearse a runbook that another person can follow :: It captures critical knowledge and proves that it works.
+- Add the administrator's telephone number to the communications plan :: Contact details do not transfer knowledge.
+- Record go-live as a milestone on the integrated roadmap :: A date does not describe the steps.
+- Ask the administrator to promise to be present on the day :: Availability cannot be guaranteed.
+= Critical procedures must be written and tested.
+~ A colleague performs a dry run from the document.
+! Runbook
+
+# R9 P B healthcare S 2
+A ventilation replacement must record every deviation from the design agreed on site. Which artifact serves this purpose?
++ As-built drawings updated with approved deviations :: They show what was actually installed.
+- The original tender drawings kept without any alteration :: They show what was intended at tender.
+- The resource management plan for the installation crew :: It concerns people and equipment.
+- The communications plan for ward managers and staff :: It does not record technical changes.
+= Keep the record of what was built, not only what was designed.
+~ Duct rerouted round a beam, drawn and signed.
+! As-built record
+
+# R9 A E manufacturing S 2
+A regulated device team wants to replace its 80-page design document with models, automated tests and short records. The quality manager fears losing compliance. What should the project manager do?
++ Trace each regulatory need to the new evidence, pilot it and obtain quality approval :: Change of artifact form is safe when every obligation is shown to be met.
+- Adopt the new approach at once and deal with any audit findings only after they have arrived :: This risks non-compliance.
+- Keep the 80-page document for ever, because regulators will only ever accept long documents :: Regulators require evidence, not length.
+- Produce both the long document and the new set of records for every release from now on :: Permanent duplication wastes effort.
+= Tailor form while proving that obligations remain covered.
+~ Matrix: clause 5.3 met by test suite T2.
+! Compliant tailoring
+
+# R9 P B general S 4
+A project report states that testing is "progressing well". Which revision makes it most useful?
++ "62 of 80 tests passed, 5 failed and 13 not yet run, against 70 planned passes" :: It gives measured status against plan.
+- "Testing is progressing very well and the whole team is confident about the end date" :: Stronger adjectives add nothing measurable.
+- "Testing began on schedule and several people have been working very hard on it" :: Start date and effort do not show position.
+- "Testing is an important phase that receives the team's closest possible attention" :: It says nothing about status.
+= State status in facts compared with plan.
+~ Eight passes short of plan.
+! Factual status

@@ -1,0 +1,419 @@
+# P3 P I construction S 2
+A site engineer on a school extension must wait for the project manager's approval to swap between two approved brands of the same fixing. The project manager is often off site. What should she do?
++ Let the engineer choose between approved equivalents and record it :: The choice is low risk and already bounded by the approval list.
+- Arrange for the engineer to phone her for a verbal approval whenever the preferred brand is out of stock on site :: It keeps an approval step that adds no value.
+- Pre-order large quantities of one brand so that the question of swapping never has to arise on this job :: This ties up money and storage to avoid a small decision.
+- Ask the design consultant to review and approve each proposed swap of brands instead :: This moves the queue to another person.
+= Delegate decisions whose options are already safe and bounded.
+~ The swap is noted in the site diary.
+! Delegated choice
+
+# P3 A I it S 3
+A team's releases keep failing on a configuration step. The developer who makes the step each time is embarrassed and says she will be more careful. What should the project manager suggest?
++ Have the team examine why the step can go wrong and remove or automate it :: Fixing the process works better than relying on care.
+- Accept her assurance and ask her to report back after the next three releases have been made :: It leaves the weakness in the process.
+- Move the step to another developer who has a reputation for paying closer attention to detail :: Anyone can make the same slip.
+- Add her name to a list of people linked to recurring issues and review it at each retrospective :: Naming her turns a process problem into blame.
+= Solve the system problem rather than asking people to try harder.
+~ A script now sets the values from one source.
+! Process over blame
+
+# P3 H V mining S 4
+A mine's maintenance crew believes a new planning system doubles their paperwork. The operations manager says the crew simply dislikes change and asks the project manager to confirm it. What should the project manager do?
++ Check the crew's claim by timing the tasks with them, then report to the manager exactly what is found :: Representing the team means testing and conveying its concern honestly.
+- Confirm the manager's view, because resistance to a new system is normal and usually fades with time :: It dismisses the concern without evidence.
+- Back the crew publicly and demand that the system be withdrawn until it has been fully redesigned :: Advocacy should rest on facts, not loyalty alone.
+- Decline to comment and suggest that the manager ask the crew directly :: The project manager should not leave the team unrepresented.
+= Advocate with evidence, not with assumption.
+~ Two duplicate entries explain most of the extra time.
+! Evidence-based advocacy
+
+# P3 A V general S 5
+A team member with a stammer contributes thoughtful written comments but is often talked over in fast verbal planning sessions. What should the project manager do?
++ Agree with him how he prefers to contribute and build that into how sessions run :: Inclusion starts by asking the person and adapting the process.
+- Announce to the team that he has a stammer and needs extra patience whenever he is speaking :: This discloses something personal without consent.
+- Speak for him in sessions by reading his comments aloud as your own suggestions :: It removes his voice and credit.
+- Excuse him from planning and send him the results :: This excludes him from decisions.
+= Ask, do not assume, what helps someone take part fully.
+~ Items are posted a day ahead and rounds are used.
+! Accessible participation
+
+# P3 P B general K 2
+What does empowering a team member require besides giving them responsibility?
++ Matching authority, resources and support :: Responsibility without the means to act is not empowerment.
+- A guarantee that the member's decisions will never be questioned or reviewed by anyone :: Accountability remains.
+- A formal promotion and pay rise that reflect the larger scope of the role :: Empowerment does not depend on grade.
+- A detailed script that sets out how each decision should be made in advance :: A script removes judgement.
+= Responsibility, authority and support should move together.
+~ A lead who must deliver testing can also book the test rig.
+! Authority and responsibility
+
+# P3 P E engineering S 6
+A project manager leads a design review board of senior specialists who are highly skilled but divided, and the decision is needed within two weeks. Which approach suits best?
++ Facilitate a structured comparison against agreed criteria, stating in advance who decides if they remain split :: It uses expertise while guaranteeing a timely outcome.
+- Delegate the decision entirely to the board and wait, since specialists should not be directed by anyone :: Delegation without a fallback risks the date.
+- Decide alone after reading their written positions, to avoid any further argument between them :: It wastes the expertise and reduces commitment.
+- Let the longest-serving specialist choose :: Length of service is not a decision criterion.
+= Facilitative leadership works for experts when the decision rule is clear.
+~ Cost of ownership and reliability carry the most weight.
+! Facilitative leadership
+
+# P3 A I healthcare S 1
+A team building a triage tool includes clinicians who have never worked in sprints. They expect to give requirements once and return at the end. What should the project manager do?
++ Agree with them how often they will be needed and why their feedback each sprint matters :: Their expectations of the role must be reset openly.
+- Let them return at the end and have a business analyst guess their likely feedback in the meantime :: Guessed feedback invites rework.
+- Send them the sprint calendar and assume that the invitations make the commitment clear enough :: Invitations do not explain the expectation.
+- Ask their manager to order them to attend every daily stand-up and planning session from now on :: This demands the wrong involvement.
+= Set clear expectations about participation, especially for newcomers to a way of working.
+~ They commit to one hour at each review.
+! Participation expectations
+
+# P3 P I finance S 3
+Two months into a ledger migration, the team discovers that some source records have no owner who can confirm them. Work is stuck. What should the project manager do?
++ Help the team size the issue, identify options and get a data owner appointed to decide :: It combines analysis with removal of the blocker.
+- Tell the team to delete the unowned records so that migration can continue on time :: Deleting financial records is not the team's call.
+- Migrate every unowned record as it stands and deal with complaints if they arise after go-live :: This carries an unmanaged risk into the new ledger.
+- Wait for someone in the business to notice and volunteer :: Passive waiting does not solve it.
+= Problems outside the team's authority need a named decision maker.
+~ A finance controller accepts ownership of the orphan accounts.
+! Blocker removal
+
+# P3 A E manufacturing S 2
+A cell team was given authority to rearrange its workstation layout. Its first change lowers output for a week, and the plant manager asks the project manager to take the authority back. What should the project manager do?
++ Review the result with the team against agreed measures and limits before any change to its authority :: One dip is evidence to learn from, within agreed boundaries.
+- Withdraw the authority at once, since a fall in output shows that the team was not yet ready for it :: This punishes a normal learning curve.
+- Defend the change as untouchable, because an empowered team must never be questioned on its choices :: Empowerment includes accountability.
+- Reverse the layout quietly on the night shift and say nothing :: Acting in secret destroys trust.
+= Judge empowered decisions against agreed limits and results over a fair period.
+~ Output recovers and exceeds the old rate by week three.
+! Accountable autonomy
+
+# P3 P E government S 5
+A census systems project mixes permanent civil servants with contractors. Contractors are left out of planning, although several know the legacy system best. What should the project manager do?
++ Include the people with the knowledge in planning, respecting any contractual limits :: Contribution should follow expertise within legitimate boundaries.
+- Keep planning to permanent staff and ask contractors for written answers when specific questions arise :: It misses issues that nobody knows to ask about.
+- Invite all contractors to every meeting, including those that discuss staff appraisals and pay :: Some matters are properly restricted.
+- Move all of the legacy knowledge to permanent staff first and begin planning only afterwards :: Planning cannot wait for a full transfer.
+= Draw on the whole team's experience, whatever the employment type.
+~ Two contractors flag an undocumented overnight batch job.
+! Blended teams
+
+# P3 H B it K 6
+Which description best fits servant leadership?
++ Putting the team's needs and growth first so that it can deliver :: The leader serves by enabling others.
+- Doing the team's hardest tasks personally so that members are spared difficulty and can rest :: This limits growth and is not the idea.
+- Following whatever the team requests, including changes to the agreed project objectives :: Serving the team does not mean abandoning goals.
+- Directing each task closely so that the team is protected from mistakes :: This is a controlling style.
+= Servant leaders remove obstacles, coach and support.
+~ The lead spends the morning getting the team a test environment.
+! Servant leadership
+
+# P3 P B mining S 1
+A shutdown team will work twelve-hour shifts with three handovers a day. Last time, faults were lost between shifts. What should the project manager establish before the shutdown starts?
++ What each handover must cover and who confirms it :: A stated handover expectation closes the gap.
+- A rule that every worker stays an extra hour unpaid so that the shifts can overlap in full :: This is unfair and may be unlawful.
+- A single supervisor who remains on site for the whole shutdown period without being relieved :: Fatigue makes this unsafe.
+- A reward for the shift that reports the fewest faults at the end of each week :: It encourages under-reporting.
+= Define team expectations for recurring hand-offs.
+~ Open faults are walked through at the equipment with both leads.
+! Handover standards
+
+# P3 A V engineering S 3
+A prototype keeps overheating. The team has spent two sprints trying fixes one after another without recording results, and morale is low. What should the project manager recommend?
++ State the likely causes, then test them one at a time and log each result :: Disciplined testing builds knowledge and restores progress.
+- Bring in an external consultant to take over the whole problem while the team moves to other work :: It may help later but abandons the team's learning.
+- Try several fixes at the same moment in the next sprint so that one of them is likely to succeed :: The effective change cannot then be identified.
+- Raise the temperature limit in the acceptance criteria so that the present prototype passes :: Changing the target does not solve the fault.
+= Structured experimentation beats repeated guessing.
+~ The log shows heat rises only when the radio transmits.
+! Hypothesis testing
+
+# P3 P I it S 4
+A network team has asked three times for a test lab. The request keeps dropping from the steering agenda behind larger items. What should the project manager do?
++ Present the request with the risk it addresses and the cost of delay, and ask for a decision by a set date :: Persistent, well-framed advocacy gets the team's need decided.
+- Tell the team that the committee is clearly not interested and that they should stop asking about it :: This abandons a legitimate need.
+- Buy the lab from the contingency reserve without approval so that the team can proceed with testing :: Reserve use needs proper authority.
+- Mention the lab again in passing at the next meeting if time allows :: A passing mention has already failed.
+= Frame the team's needs in terms decision makers act on.
+~ One avoided outage would pay for the lab.
+! Escalating team needs
+
+# P3 A I general S 6
+A scrum master notices that the daily stand-up has turned into each member reporting to her. What should she do?
++ Step back and prompt members to talk to one another about progress towards the sprint goal :: The event belongs to the team.
+- Ask for longer individual reports so that she can spot problems earlier and assign help herself :: This deepens the reporting pattern.
+- Cancel the stand-up and collect written status from each member every evening instead :: Collaboration would be lost.
+- Take each update and then decide who should help whom that day :: It keeps her at the centre.
+= Lead in a way that moves the team towards managing itself.
+~ She sits outside the circle and the talk turns to the board.
+! Facilitating self-management
+
+# P3 P V healthcare S 2
+A pharmacy automation project's lead technician is competent to configure the dispensing rules but keeps asking the project manager to confirm them. The project manager has no clinical training. What should she do?
++ Make clear the technician's authority and arrange clinical verification from the pharmacist :: Decisions sit with those qualified, with the right safety check.
+- Confirm the rules herself so that the technician feels supported and the work keeps moving :: She is not qualified to verify clinical rules.
+- Tell the technician to stop asking and to apply whatever seems sensible without any further check :: Safety-critical rules need verification.
+- Ask the vendor to set all rules using its default settings :: Defaults may not suit local practice.
+= Empower with the right safeguards and the right reviewer.
+~ The pharmacist signs off each rule set before release.
+! Qualified authority
+
+# P3 H E construction S 5
+A hybrid campus project has a design team used to iteration and a civil crew used to fixed drawings. Late design refinements keep upsetting the crew. What should the project manager do?
++ Have both agree freeze points after which changes follow change control :: It respects how each works and protects the build.
+- Ban design refinement from the start of construction so that the crew has complete certainty :: It discards useful iteration on items not yet built.
+- Ask the crew to adopt the design team's habit of accepting daily changes to the drawings :: Built work is costly to change.
+- Let the designers send their changes to site whenever each refinement happens to be ready :: This continues the disruption.
+= Bridge different working experiences with agreed interfaces.
+~ Foundation details freeze four weeks before the pour.
+! Decision freeze points
+
+# P3 P B general S 3
+What should a project team do first when it meets a complex problem?
++ Agree a clear statement of the problem :: A shared definition guides the analysis.
+- Gather a long list of solutions from as many people as possible before anything else :: Solutions may then address different problems.
+- Escalate the matter to the sponsor so that the team is not blamed for the outcome :: Escalation is not the first step in analysis.
+- Assign it to whoever has the most spare time that week :: Availability does not match skill.
+= Define before you analyse, and analyse before you solve.
+~ "Orders over a set size fail to sync overnight."
+! Problem statement
+
+# P3 A E finance S 4
+A product owner tells executives that the team can double its output next quarter. The team was not consulted and knows that it cannot. What should the scrum master do?
++ Raise it with the product owner, share the team's delivery data and help correct the forecast :: The team's capacity must be represented truthfully.
+- Ask the team to shrink its definition of done so that the promised output can be reached somehow :: It trades quality for a false number.
+- Email the executives directly to say that the product owner's statement is completely wrong :: Going around the product owner first damages trust.
+- Let the quarter run and show the shortfall at the end :: Delay makes the damage worse.
+= Correct unrealistic commitments early and with data.
+~ Recent velocity supports a rise of about a tenth.
+! Realistic forecasting
+
+# P3 P I engineering S 1
+A project manager's team includes members on loan from four functional managers. Members are unsure whose priorities come first on project days. What should she do?
++ Agree the split of time and priority rules with the managers and tell the team :: Expectations must be consistent from everyone who directs the members.
+- Tell the team that the project always comes first, whatever their functional managers may say :: This creates conflicting orders.
+- Let each member decide each morning which manager's request appears the most urgent to them :: It leaves individuals exposed.
+- Wait until a clash actually occurs and then settle that one case with the manager concerned :: The confusion will recur.
+= In a matrix, agree expectations with resource owners.
+~ Tuesdays and Thursdays are protected project days.
+! Matrix expectations
+
+# P3 A I manufacturing S 5
+A team improving a bottling line includes two apprentices who notice odd things but assume that experienced staff already know. What should the project manager encourage?
++ A regular slot where anyone can raise observations, with each one followed up :: Visible follow-up shows that fresh eyes are valued.
+- Having apprentices write observations in a notebook that their supervisor reads at the year end :: It is too late to be useful.
+- Asking apprentices to watch quietly for six months before they offer any comment at all :: This loses their fresh view.
+- Pairing the apprentices together so that they can check each other's ideas privately :: Their ideas still do not reach the team.
+= New members often see what others have stopped noticing.
+~ An apprentice spots a guide rail vibrating at high speed.
+! Fresh perspectives
+
+# P3 H V government S 6
+A traffic system project manager must get a demoralised team through a politically visible deadline after two public setbacks. Which leadership behaviour helps most?
++ Give a clear near-term focus, absorb the external pressure and mark each real gain as the team makes it :: Direction and protection rebuild confidence.
+- Hold daily all-team reviews of the setbacks so that nobody forgets what is at stake for them :: This reinforces fear.
+- Delegate the whole recovery to the team and avoid involvement until the deadline has passed :: The team needs visible support now.
+- Promise bonuses that have not been approved, to lift spirits :: False promises destroy trust.
+= A struggling team needs direction, cover and evidence of progress.
+~ The first target is a clean demonstration of one junction.
+! Leading through setbacks
+
+# P3 P V it S 2
+A project manager delegated vendor testing to a team lead but still joins every vendor call and answers questions first. The lead now says little. What should the project manager do?
++ Agree what the lead decides, then let her run the calls and debrief afterwards :: Delegation needs room to act plus a way to support.
+- Keep attending and ask the lead in front of the vendor to speak up more often during the calls :: This embarrasses her and keeps the pattern.
+- Stop attending and ask to hear about the vendor testing only if something goes badly wrong :: Abrupt withdrawal removes support and oversight.
+- Take the task back for the rest of the project, as the lead seems unwilling to carry it out :: The behaviour caused the silence.
+= Delegation fails when the delegator keeps doing the work.
+~ A fifteen-minute debrief follows each call.
+! Genuine delegation
+
+# P3 A B general K 3
+Which technique helps a team explore a problem by repeatedly asking why it happened?
++ The five whys :: It follows a chain of causes towards a root cause.
+- A burn-up chart showing completed work against the total scope of the release :: This tracks progress.
+- A responsibility assignment matrix listing who performs and who approves each task :: This clarifies roles.
+- A stakeholder grid plotting power against interest :: This analyses stakeholders.
+= Asking why in sequence looks past the symptom.
+~ Why did the build fail? A library changed. Why was that not caught?
+! Five whys
+
+# P3 P I construction S 4
+Steel erectors tell their project manager that the delivery sequence forces them to double-handle beams. The procurement team says the sequence suits the supplier. What should the project manager do?
++ Bring the erectors' cost of rehandling into the decision and seek a better sequence :: The team's operational reality must reach those who plan deliveries.
+- Support procurement, since the supplier's convenience protects the agreed price of the steel order :: The total cost is not being considered.
+- Tell the erectors to raise their complaint with the supplier's drivers when the next load arrives :: Drivers cannot change the sequence.
+- Ask the erectors to work faster and longer so that the time lost to rehandling is made up :: It ignores the cause.
+= Carry frontline evidence into upstream decisions.
+~ The supplier agrees to load in erection order.
+! Frontline voice
+
+# P3 A E it S 1
+A team's working agreement says that anyone may stop the line on a security concern. A new developer did so, delaying a demonstration, and was mocked by two colleagues. What should the project manager do?
++ Back the stop openly and reaffirm the agreement with the team, including the two colleagues :: Expectations hold only if they are upheld when inconvenient.
+- Advise the developer to check with a senior colleague before using the right to stop again :: It quietly weakens the agreed expectation.
+- Let the mockery pass, as teasing is a normal way for a team to absorb a new member :: It teaches people not to speak up.
+- Remove the stop rule until the demonstration season is over :: Security concerns do not pause.
+= A norm that is punished when used no longer exists.
+~ The team thanks the developer and fixes the flaw.
+! Upholding norms
+
+# P3 P I government S 5
+A library digitisation project has members of several ages. Some prefer phone calls and others chat messages, and requests are being missed. What should the project manager do?
++ Have the team agree which channel is used for which kind of request :: Shared rules accommodate preferences without losing work.
+- Require everyone to use chat only, since it is newer and keeps a searchable written record :: Imposing one habit ignores real needs.
+- Group the members by age so that each group can use the channel that it likes the most :: This divides the team on a stereotype.
+- Act as the relay yourself and pass every request on to the right member personally :: It creates a bottleneck.
+= Agree norms by purpose rather than by assumption about people.
+~ Urgent faults are phoned; other requests go on the board.
+! Channel agreements
+
+# P3 H I healthcare S 2
+A hybrid programme's clinical workstream lead wants to change the order of her training sessions. The change affects no other stream, cost or date. What should the project manager say?
++ It is your decision, and you need only tell me if anything beyond your own stream turns out to be affected :: The change sits inside her authority.
+- Please submit a formal change request so that the change control board can consider the new order :: No baseline is affected.
+- Keep the original order, as the plan was approved and should not be altered in any respect now :: Plans need not freeze internal sequencing.
+- Let me take it to the sponsor and come back to you next week :: Escalation is unnecessary.
+= Do not pull decisions upward when they stay within someone's remit.
+~ She moves night staff training earlier.
+! Local authority
+
+# P3 A V mining S 3
+A survey drone team's data arrives late every week. Each specialist reports that their own step takes only a few hours. What should the project manager help the team do?
++ Map the whole flow and measure the waiting between steps :: Delay often sits in the queues between tasks.
+- Ask each specialist to cut the time taken on their own step by a fifth before next week :: Step time is not where the delay lies.
+- Add another drone operator so that raw data is collected faster at the start of the week :: More input may lengthen the queues.
+- Set an earlier internal deadline and remind everyone of it daily :: Pressure does not show the cause.
+= Look at the whole value stream, not only the busy steps.
+~ Files wait three days for a manual upload.
+! Value stream mapping
+
+# P3 P V finance S 6
+An insurer's claims project manager has a team member who is capable but has lost confidence after a costly error. Which approach is best for the next assignment?
++ Give a meaningful task with agreed checkpoints and support that tapers as confidence returns :: It rebuilds confidence through supported success.
+- Assign only trivial work until the end of the project so that no further errors can occur :: This confirms the loss of confidence.
+- Hand over the most critical task at once with no check, to prove that the error is forgotten :: Too much exposure too soon is risky.
+- Pair the member permanently with a senior colleague who signs off all work :: Permanent oversight blocks recovery.
+= Adjust support to confidence as well as competence.
+~ Reviews move from daily to weekly over a month.
+! Rebuilding confidence
+
+# P3 A I general S 4
+A team wants to spend part of the next iteration reducing technical debt. The product owner hesitates. How can the project manager best help the team's case?
++ Help the team show how the debt is slowing features and what repayment would gain :: It translates the concern into value the product owner weighs.
+- Tell the product owner that engineers alone decide what goes into each iteration from now on :: Priorities are not the team's alone to set.
+- Suggest that the team do the clean-up without telling anyone and record it as feature work :: Hiding work breaks trust.
+- Advise the team to drop the request and raise it again next year :: The cost continues to grow.
+= Make the team's concern meaningful to the decision maker.
+~ Defect fixes in one module take twice as long as elsewhere.
+! Technical debt case
+
+# P3 P B manufacturing S 1
+A project manager finds that her team is unsure whether they may talk directly to the equipment vendor. Some do and some do not. What should she do?
++ State which contact with the vendor is allowed and what must go through procurement :: A clear boundary protects the contract and the work.
+- Forbid all contact with the vendor by anyone except herself for the remainder of the whole project :: It is too restrictive and creates a bottleneck.
+- Leave the matter alone, since the more contact there is with a vendor the better the result :: Informal talk can create unintended commitments.
+- Ask the vendor to decide which team members it will deal with :: The project should set its own rules.
+= Expectations about external contact should be explicit.
+~ Technical queries are direct; price and scope go through procurement.
+! Vendor contact rules
+
+# P3 H E it S 3
+A cloud migration team has solved the same permissions problem four times in different subprojects, each unaware of the others. What is the best response?
++ Create a shared, searchable record of solved problems and make checking it part of the routine :: It turns repeated solving into reuse.
+- Ask the strongest engineer to solve all permissions problems for every subproject from now on :: This creates a single point of failure.
+- Hold a long meeting of all subprojects each week to discuss every problem that anyone has met :: The cost outweighs the benefit.
+- Record the issue in the final lessons learned report :: The benefit comes too late.
+= Share solutions while the project can still use them.
+~ A tagged entry gives the exact policy change.
+! Shared solutions
+
+# P3 A V construction S 2
+A last planner session is meant to let trade foremen commit to the week's work, but the site manager fills in the board beforehand. Promises are often missed. What should the project manager do?
++ Have the foremen make their own commitments, checking beforehand what each of them needs :: People keep promises that they themselves make.
+- Keep the pre-filled board and record which foreman misses the most promises each week :: It measures failure that the process causes.
+- Ask the site manager to fill in the board earlier so that foremen have more time to read it :: The foremen still do not commit.
+- Replace the session with a weekly instruction sheet :: This removes the foremen's voice entirely.
+= Reliable commitments come from those doing the work.
+~ A foreman declines a task until access is cleared.
+! Owned commitments
+
+# P3 P B engineering S 5
+Why is it useful for a project team to include people with different professional backgrounds?
++ They can notice different risks and options :: Varied perspectives widen what the team can see.
+- They will always agree more quickly, which shortens every meeting and decision on the project :: Difference may slow agreement at first.
+- They remove the need for team working agreements, since each follows their own profession's code :: Shared norms are still needed.
+- They allow the project manager to stop coordinating between disciplines :: Coordination becomes more important.
+= Diversity of experience improves problem solving when it is well led.
+~ A maintainer spots an access issue that designers missed.
+! Diverse perspectives
+
+# P3 A I finance S 6
+A new team member on an agile team asks for close direction, while the rest prefer to organise themselves. What should the scrum master do?
++ Coach the newcomer and arrange pairing while leaving the team's self-organisation in place :: Support is tailored to one person without changing the team.
+- Begin assigning daily tasks to every member so that the newcomer does not feel singled out :: It takes autonomy from those who are ready.
+- Tell the newcomer that agile teams receive no direction and that they must work it out :: This abandons someone who needs help.
+- Ask for the newcomer to be moved to a waterfall project :: Needing support is normal.
+= Lead individuals according to their needs.
+~ A buddy helps them pick tasks for two sprints.
+! Individual support
+
+# P3 P V mining S 4
+A blasting crew has safety concerns about a new schedule. The mine manager has said that he will not hear "any more complaints". What should the project manager do?
++ Present the specific safety concern and its evidence through the proper safety channel :: Safety concerns must be carried forward despite reluctance.
+- Keep the concern within the crew until the manager is in a better mood to listen to it :: Delay may leave people at risk.
+- Tell the crew that the manager has decided and that they should carry on with the schedule :: It suppresses a safety concern.
+- Log it as a general morale issue in the weekly report :: This disguises the real risk.
+= Representing the team includes raising unwelcome safety information.
+~ The concern cites re-entry time after blasting.
+! Safety voice
+
+# P3 A I engineering S 3
+A team's integration tests fail at random, and developers have started rerunning them until they pass. What should the project manager encourage the team to do?
++ Set aside time in the plan to find out why the tests are unreliable and then fix them :: Flaky tests hide real faults until the cause is removed.
+- Allow three reruns as a standard step and count a single pass as success for the release :: It builds the workaround into the process.
+- Delete the failing tests, since a test that fails at random cannot tell the team anything useful :: Coverage would be lost.
+- Run the tests only before major releases from now on :: Faults would surface later.
+= Do not normalise a workaround for an unreliable control.
+~ A timing dependency between two services is found.
+! Unreliable tests
+
+# P3 P E healthcare S 6
+A project manager's consultative habit is praised by her own team, but a new team on an emergency decontamination facility says decisions take too long during live contamination drills. What should she do?
++ Decide in advance which situations she will call directly and which the team will shape, and tell them :: Agreeing when each style applies gives speed and participation.
+- Keep consulting on everything, because a leader's style should stay the same for every team she leads :: Consistency of style is not the goal.
+- Switch to directing every decision from now on, including training design and shift rotas :: This overcorrects.
+- Let the loudest member call decisions during drills :: Authority should be deliberate.
+= State which decisions are directive and which are shared.
+~ During drills she calls containment; afterwards the team reviews.
+! Situational clarity
+
+# P3 H I general S 1
+A team combines predictive and agile workstreams, and each assumes that the other reports progress the same way. Dependencies are being missed. What should the project manager set up?
++ Agreed points where both streams share dependencies in a common form :: Explicit expectations join the two rhythms.
+- One weekly report written in agile terms that the predictive stream must learn to read unaided :: It imposes one language.
+- Separate reporting lines to the sponsor so that neither stream has to consider the other at all :: Dependencies would remain hidden.
+- A rule that the streams speak only when a dependency has failed :: This is too late.
+= Hybrid teams need explicit interface expectations.
+~ A shared dependency board is reviewed fortnightly.
+! Hybrid interfaces
+
+# P3 A V healthcare S 5
+Designers on a patient app have built for fluent readers. A team member from community outreach says many patients will struggle, but offers no data. What should the project manager do?
++ Arrange early testing with representative patients and include the outreach member :: It tests a valuable perspective with real users.
+- Ask the member to produce a formal literacy study before the team spends any time on the point :: This blocks a credible concern.
+- Proceed with the design and plan to add a simpler version if complaints arrive after launch :: Harm and rework may follow.
+- Rewrite every screen at once on the member's word :: Change should follow evidence from users.
+= Act on a lived-experience concern by testing it.
+~ Five patients cannot find the repeat prescription button.
+! User perspective
+
+# P3 P I government S 2
+A project manager wants a work package lead to handle small risks without referring them to her. What should she give the lead?
++ Clear thresholds for what can be handled and what must be escalated :: Thresholds make delegated authority usable and safe.
+- A general assurance that the lead should use common sense and that she trusts them completely :: Without limits, the lead cannot know where authority ends.
+- A copy of the full risk register with no guidance, so that the lead can learn from past entries :: Information is not authority.
+- A requirement to copy her into every risk email :: This keeps the referral habit.
+= Delegation works when limits are stated.
+~ Risks under a set cost and two days' delay stay with the lead.
+! Escalation thresholds

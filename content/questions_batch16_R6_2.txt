@@ -1,0 +1,469 @@
+# R6 P B engineering K 1
+Which is an example of an indirect cost to a project?
++ A share of the organisation's head office rent and services :: It supports many projects and is allocated among them.
+- Steel bought for the project's frame :: This can be traced directly to the project.
+- Wages of welders booked to the project :: These are direct labour.
+- Hire of a crane for this site only :: This is a direct cost.
+= Direct costs trace to one project; indirect costs are shared and allocated.
+~ Check which overhead rate finance applies before estimating.
+! Direct and indirect costs
+
+# R6 P B it K 1
+Which cost usually stays the same whether a system serves ten users or ten thousand, within its capacity?
++ A fixed annual licence for the platform :: It does not move with volume in that range.
+- A charge for each message sent :: This varies with use.
+- A fee for each new user account :: This rises with user numbers.
+- A storage charge per gigabyte held :: This grows with data.
+= Fixed costs do not vary with volume; variable costs do.
+~ The difference shapes how cost grows as adoption rises.
+! Fixed and variable costs
+
+# R6 P B engineering C 1
+A cost item has an optimistic value of 40,000 and a pessimistic value of 100,000. Using the beta approximation, what is its standard deviation?
++ 10,000 :: (100,000 - 40,000) / 6 = 10,000.
+- 60,000 :: This is the full range, not the standard deviation.
+- 70,000 :: This is the midpoint of the two values.
+- 20,000 :: This divides the range by three instead of six.
+= The beta approximation of spread is (pessimistic - optimistic) / 6; a wider range means less certainty.
+~ A wide spread argues for more analysis before fixing the budget.
+! Estimate spread
+
+# R6 H V mining S 1
+An estimate was built from a similar project done five years ago in a different region. What should the project manager do before relying on it?
++ Adjust it for price changes, location and differences in scope, and record how :: An analogy is only as good as the adjustments made to it.
+- Use it unchanged, since a figure from a real completed project cannot be improved upon :: Conditions have changed.
+- Add a flat half to the figure to cover anything that may be different this time :: An arbitrary uplift hides the reasoning.
+- Discard it entirely, as no past project can ever tell anything about a new one :: It is still useful evidence.
+= Normalise historical data before using it.
+~ Labour rates and haul distance are both revised.
+! Adjusting past data
+
+# R6 H I manufacturing S 1
+A programme needs money for a factory extension with firm drawings and for control software that will evolve. How should the budget be presented?
++ A detailed estimate for the extension and a capacity-based range for the software, with assumptions :: Each part is estimated in a way that suits how well it is known.
+- One precise total built from detailed tasks for both parts over the whole duration :: The software tasks would be invented.
+- One rough range for both parts, so that they can be compared on an equal footing :: Good detail on the extension would be thrown away.
+- The extension only, with the software funded from whatever happens to remain :: The software need would be unplanned.
+= Match estimating method to certainty and show the basis.
+~ The range narrows after the first releases.
+! Mixed estimating
+
+# R6 H V healthcare S 1
+A sponsor cuts the budget estimate by 20 percent to get approval and asks the project manager to keep the scope. What should the project manager do?
++ Show what the lower figure can deliver and the risks, and ask for a scope or funding choice :: The sponsor decides with honest information.
+- Accept the figure and hope that productivity turns out much better than estimated :: Hope is not a basis for a baseline.
+- Accept it and remove testing and training from the plan without telling anyone :: Hidden cuts damage the result.
+- Refuse to continue with the project until the original estimate is restored in full :: Options have not been discussed.
+= Do not change an estimate without changing what underlies it.
+~ Two wards now, the third in a later phase.
+! Imposed budget cut
+
+# R6 A I it S 1
+A new adaptive product has no history. Leaders want some control over spend while the idea is proved. What funding approach suits?
++ Fund a first small stage and release more as evidence of value appears :: Money at risk grows with confidence.
+- Fund the whole five-year vision at once so that the team never needs to report progress :: All the money is at risk before learning.
+- Fund nothing until the full design and every feature price have been agreed :: The learning needed to price them cannot happen.
+- Fund it from other projects' reserves without recording the transfers anywhere :: This breaks governance.
+= Incremental funding limits exposure under uncertainty.
+~ Three months to test demand, then a decision.
+! Incremental funding
+
+# R6 P I construction C 2
+A schedule-based budget plans spending of 100,000, 300,000, 400,000 and 200,000 in quarters one to four. Funding arrives as 250,000 each quarter. In which quarter does cumulative need first exceed cumulative funding?
++ Quarter three :: By then need is 800,000 against 750,000 of funding.
+- Quarter one :: Need of 100,000 is covered by 250,000.
+- Quarter two :: Need of 400,000 is covered by 500,000.
+- Quarter four :: Totals are equal at 1,000,000 by then, after the earlier gap.
+= Compare cumulative, not single-period, figures.
+~ Either rephase work or bring funding forward.
+! Funding limit reconciliation
+
+# R6 P V government S 2
+Funding limits mean planned spending in year one exceeds what will be released. What should the project manager do?
++ Rephase the work within the limit and show the effect on dates and total cost :: The plan must be affordable as well as logical.
+- Keep the plan and pay suppliers late until the second year's money arrives :: This breaches contracts.
+- Keep the plan and book the excess costs to another department's budget line :: This is improper.
+- Cut quality checks in year one so that the same work fits the smaller sum :: This creates hidden risk.
+= Reconcile spending plans with funding limits and show consequences.
+~ Landscaping moves to year two; structure stays.
+! Rephasing to funding
+
+# R6 H I finance S 2
+A project pays suppliers before the client pays the project's milestones. What should the project manager plan for?
++ The timing gap in cash, and how it will be financed or reduced :: A profitable project can still run short of cash.
+- Nothing, because the client will eventually pay more than the project has spent :: Timing matters as well as totals.
+- A larger management reserve, which is meant to cover late client payments :: Reserves are not working capital.
+- Lower quality materials, so that less cash leaves before the first milestone :: This harms the result.
+= Forecast cash flow, not only cost.
+~ Milestones are renegotiated to include an early payment.
+! Cash flow planning
+
+# R6 A V general S 2
+A team's estimate for a release is a single number. The product owner wants to know how much to hold back. What is the most informative approach?
++ Forecast a range from the team's velocity variation and set the buffer from that spread :: The buffer reflects observed uncertainty.
+- Add the same fixed percentage that the organisation adds to every other piece of work :: It ignores this team's data.
+- Hold nothing back, since iterations allow the scope to change whenever money is short :: Some goals may be firm.
+- Hold back the whole estimate again, so that the release can be funded twice over :: This ties up money without reason.
+= Use empirical variation to size buffers.
+~ Velocity between 24 and 36 gives 10 to 15 iterations.
+! Range forecasting
+
+# R6 P B it C 2
+A risk has a 25 percent chance of costing 60,000. A response costing 6,000 would cut the chance to 5 percent. What is the net benefit of the response, in expected value?
++ 6,000 :: Exposure falls from 15,000 to 3,000, a saving of 12,000, less the 6,000 cost.
+- 12,000 :: This forgets the cost of the response.
+- 9,000 :: This subtracts the cost from the original exposure only.
+- 54,000 :: This assumes the risk certainly occurs and is removed.
+= Net benefit = reduction in expected value - cost of response.
+~ A positive figure supports the response on cost grounds.
+! Value of a risk response
+
+# R6 H V construction S 2
+A hybrid project has one contingency fund, and the software team draws from it freely for ordinary rework. Site risks remain open. What should the project manager do?
++ Set rules for what may draw on it, and show remaining cover against open risks :: Reserve is for identified risks, with visible use.
+- Let the draws continue, as both teams belong to the same project and share its money :: Site risks could be left unfunded.
+- Forbid the software team from ever using reserve, whatever risks it has recorded :: Its identified risks are also valid claims.
+- Raise the contingency each month by whatever amount has recently been drawn :: This removes all control.
+= Govern reserve use so that it stays available for its purpose.
+~ Each draw cites a risk number.
+! Reserve rules
+
+# R6 P B healthcare K 2
+Who typically controls the management reserve?
++ Management or the sponsor, above the project manager's authority :: Its use needs approval under governance.
+- Each work package owner, who spends it as the need is felt :: It is not delegated that far.
+- The supplier with the largest contract :: Suppliers do not control project reserves.
+- The team, by voting during planning :: It is not a team decision.
+= Management reserve covers unforeseen work and is released by higher authority.
+~ A request form states the event and the sum.
+! Reserve authority
+
+# R6 P I mining S 3
+Timesheets arrive three weeks late, so the monthly cost report is always understated. What should the project manager introduce?
++ Weekly time capture and an accrual for work done but not yet booked :: Reports then reflect the work actually performed.
+- A note on each report saying that the real figures are probably rather higher :: It gives no usable number.
+- A rule that work with late timesheets will not be counted as a cost at all :: The cost is still incurred.
+- A longer reporting period, so that late entries fall inside the same quarter :: Control would be even slower.
+= Timely and complete actuals underpin cost control.
+~ Missing entries are chased each Friday.
+! Timely actuals
+
+# R6 A V it S 3
+A team's people are shared between the product and support work, but all their cost is charged to the product. What should the project manager do?
++ Agree a simple, honest way to split the time and apply it consistently :: Cost per outcome is meaningless if unrelated effort is included.
+- Leave it, since the people appear in the product's budget and that settles the matter :: The product looks costlier than it is.
+- Move all the cost to support whenever the product's spend looks likely to be high :: This manipulates the figures.
+- Ask each person to log every minute against hundreds of separate task codes :: The burden outweighs the value.
+= Allocation should be fair, light and consistent.
+~ Support is measured at about one day a week.
+! Cost allocation
+
+# R6 H I government S 3
+At planning, a hybrid programme must decide how it will know each month where money stands. What is most important to define?
++ Data sources, measures, cut-off dates, owners and thresholds for action :: Agreed rules make the figures comparable and useful.
+- The colour scheme of the dashboard that will be shown to the steering group :: Presentation comes after substance.
+- A rule that each team may report in whatever way it finds the most convenient :: Figures could not be combined.
+- A single annual review at which all the spending will be examined together :: This is too late to steer.
+= Plan spend tracking before spending starts.
+~ Cut-off is the last working day; 5% variance triggers review.
+! Tracking plan
+
+# R6 P V manufacturing S 3
+Earned value reports rest on team leads' guesses, and many packages sit at "90 percent complete" for weeks. What should the project manager change?
++ Use objective earning rules, such as milestones or units completed :: Progress is then earned on evidence.
+- Ask the leads to report in steps of one percent, so that movement can be seen :: Finer guessing is still guessing.
+- Record any package at 90 percent as complete, so that the reports can move on :: This overstates earned value.
+- Remove earned value altogether and report only the money that has been spent :: Performance would be invisible.
+= Choose measurement rules that resist optimism.
+~ A unit counts only when it passes test.
+! Objective progress rules
+
+# R6 P B finance K 4
+What does a negative cost variance indicate?
++ The work done has cost more than its budget :: Actual cost exceeds earned value.
+- Less work has been done than was planned :: That is a negative schedule variance.
+- The project has money left over :: This would suggest a positive variance.
+- The estimate at completion is below budget :: The variance points the other way.
+= CV = EV - AC; negative is unfavourable.
+~ EV of 50 against AC of 60 gives -10.
+! Cost variance sign
+
+# R6 P B general C 4
+Planned value is 120,000, earned value is 135,000 and actual cost is 150,000. Which describes the project?
++ Ahead of schedule and over budget :: SV is +15,000 and CV is -15,000.
+- Behind schedule and over budget :: Earned value exceeds planned value, so it is not behind.
+- Ahead of schedule and under budget :: Actual cost exceeds earned value.
+- Behind schedule and under budget :: Both readings are reversed.
+= Compare earned value with planned value for schedule, and with actual cost for budget.
+~ Check whether overtime is buying the speed.
+! Reading the variances
+
+# R6 P V it N 4
+Cumulative CPI is 1.02, but monthly CPI has been 0.95, 0.90 and 0.84. What should the project manager do?
++ Investigate the downward trend now and revise the forecast if it will persist :: The cumulative figure hides recent decline.
+- Report the project as under budget and take no action while the total is above 1 :: The trend will soon pull it below.
+- Replace the monthly figures with the cumulative one so the report is consistent :: This removes the warning.
+- Rebaseline at once so that the next month's index starts again from 1.00 :: Rebaselining does not fix the cause.
+= Watch period trends as well as cumulative values.
+~ Rework began to rise three months ago.
+! Trend in CPI
+
+# R6 P B construction C 4
+A job is to lay 2,000 metres of pipe for 200,000. By now 1,000 metres were planned, 800 have been laid and 88,000 spent. What are CV and SV?
++ CV -8,000 and SV -20,000 :: EV is 80,000, so CV = 80,000 - 88,000 and SV = 80,000 - 100,000.
+- CV +12,000 and SV -20,000 :: This takes cost variance against planned value.
+- CV -8,000 and SV +20,000 :: The schedule variance sign is reversed.
+- CV -20,000 and SV -8,000 :: The two variances are swapped.
+= Earned value = units done x budget per unit.
+~ The rate per metre here is 100.
+! Units completed method
+
+# R6 P V engineering C 4
+Two control accounts report EV of 100,000 and 300,000, with AC of 125,000 and 285,000. What is the combined CPI, to two decimal places?
++ 0.98 :: Total EV 400,000 / total AC 410,000 = 0.98.
+- 0.93 :: This averages the two indices, ignoring their size.
+- 1.05 :: This is the second account's index alone.
+- 1.03 :: This inverts the combined ratio.
+= Sum the values first, then divide.
+~ A large healthy account can mask a small weak one.
+! Aggregating CPI
+
+# R6 P E it C 4
+A year-long job is budgeted at 480,000, spread evenly. At the end of month five, 45 percent of the work is done and 230,000 has been spent. What is the SPI, to two decimal places?
++ 1.08 :: EV is 216,000 and PV is 200,000, so 216,000 / 200,000 = 1.08.
+- 0.94 :: This is the CPI, 216,000 / 230,000.
+- 0.87 :: This divides planned value by actual cost.
+- 0.93 :: This inverts the schedule index.
+= Derive PV from the time-phased plan and EV from progress.
+~ Ahead on work, yet a little over on cost.
+! SPI from a time-phased plan
+
+# R6 P V manufacturing N 4
+Which of these four accounts needs attention first? A: CPI 0.97 on a budget of 2,000,000. B: CPI 0.80 on 50,000. C: CPI 1.10 on 900,000. D: CPI 0.99 on 300,000. Judge by the likely money overrun.
++ A, whose forecast overrun is about 62,000 :: 2,000,000 / 0.97 - 2,000,000 is about 61,900, far above B's 12,500.
+- B, whose index is the lowest of the four :: The low index applies to a small budget.
+- C, whose index is the furthest above one :: It is forecast to underspend.
+- D, whose index is closest to one :: Its forecast overrun is only about 3,000.
+= Weigh the size of the account as well as the index.
+~ Also check why B's rate is so poor.
+! Materiality of variances
+
+# R6 A B it C 4
+A release of 20 similar-sized features is budgeted at 200,000. After spending 90,000, 8 features are accepted. What is the cost performance index, to two decimal places?
++ 0.89 :: EV is 8 x 10,000 = 80,000, and 80,000 / 90,000 = 0.89.
+- 1.13 :: This inverts the ratio.
+- 0.40 :: This is the proportion of features accepted.
+- 0.45 :: This is the proportion of budget spent.
+= Accepted work sets earned value, even in adaptive delivery.
+~ Partly done features earn nothing.
+! Agile earned value
+
+# R6 A V it S 4
+A burn chart shows 60 percent of the budget spent and 35 percent of the planned value delivered. What should the project manager do?
++ Show the product owner and sponsor the gap and the options for scope or funding :: They can steer while money remains.
+- Wait until the budget reaches 90 percent, when the picture will be much clearer :: Choices will be few by then.
+- Ask the team to raise its estimates so that more points appear to be delivered :: This fabricates progress.
+- Stop reporting value delivered and show only the money that has been used :: The warning would be removed.
+= Put spend and value side by side and act early.
+~ The lowest ranked third is reconsidered.
+! Spend against value
+
+# R6 P I government S 4
+Who most needs the detailed variance of each control account every month?
++ The control account managers, who can act on those details :: Detail goes to those who manage the work.
+- The public, who should see each line of every account as soon as it is closed :: This is not the normal audience.
+- The suppliers, so that they can price later changes to suit what is left :: It would weaken the buyer's position.
+- The executive board, which prefers line detail to any summary of the position :: Boards need the summary and exceptions.
+= Layer reports by level of responsibility.
+~ The board sees totals and exceptions only.
+! Reporting levels
+
+# R6 H V healthcare S 4
+The sponsor asks the project manager to leave a likely overrun out of the funder's report until a new grant is confirmed. What should the project manager do?
++ Explain the duty to report accurately and include the forecast with its actions :: Withholding material facts misleads the funder.
+- Leave it out as asked, since the sponsor is senior and carries the responsibility :: Seniority does not make it honest.
+- Include it in small print in an appendix that is unlikely to be read closely :: Burying it is still misleading.
+- Send the funder a private note without telling the sponsor what has been done :: Raise it openly with the sponsor first.
+= Financial reporting must be truthful and complete.
+~ The report states the forecast and the recovery options.
+! Transparent reporting
+
+# R6 P I engineering S 5
+A design in progress will probably add inspection costs that no one has estimated. Reports currently show the project on budget. What should the project manager do?
++ Estimate the likely effect and include it in the forecast as a noted item :: A forecast should contain what is reasonably expected.
+- Wait until the inspection invoices arrive, then record them as an unexpected cost :: The sponsor loses time to respond.
+- Add the sum to actual cost now, so that it cannot be overlooked later on :: It has not yet been incurred.
+- Remove other inspections so that the new ones fit within the present budget :: This risks quality without a decision.
+= Forecasts look forward; actuals look back.
+~ Trend log entry: about 45,000 of extra testing.
+! Forecasting trends
+
+# R6 H V construction S 5
+A project spans three years, and estimates for years two and three were made at year one prices with no allowance for rises. What should the project manager do?
++ Add a stated escalation assumption, show its effect and seek approval for the change :: The known gap is corrected openly.
+- Keep the figures and use contingency later to absorb whatever inflation occurs :: Contingency is for identified risks, not a known omission.
+- Buy all three years of materials now without comparing storage or cash costs :: This may cost more than inflation.
+- Keep the figures and report inflation as poor performance by suppliers :: It is not their performance.
+= Put price escalation into the estimate, with its assumption.
+~ Three percent a year is applied to labour and materials.
+! Escalation assumption
+
+# R6 A E finance S 5
+An adaptive product will need costly regulatory testing before launch, months away. Quarterly funding covers only team cost. What should the project manager do now?
++ Forecast the testing cost and timing and get it into the funding plan early :: A large lumpy cost must not surprise a capacity budget.
+- Wait for the quarter in which testing falls and request it at short notice :: Funds may not be available in time.
+- Spread the testing thinly by hiding its cost inside each iteration's team cost :: It is a separate external spend.
+- Launch without the testing if the money is not there when the time arrives :: This breaks the law.
+= Capacity funding still needs foresight for one-off costs.
+~ The sponsor reserves 150,000 in the third quarter.
+! Lumpy future costs
+
+# R6 H V healthcare S 5
+The project will end this year, but licences and support will be paid by operations for years. Operations has not budgeted for them. What should the project manager do?
++ Agree the running costs and owner with operations and finance before handover :: The benefit depends on funding that outlives the project.
+- Pay the first year from project reserve and leave later years for someone to find :: This only postpones the gap.
+- Say nothing, since costs after closure do not belong to the project manager :: The product may be unusable.
+- Remove the licences from the final scope so that no running cost arises :: The system would not work.
+= Plan the financial handover as well as the technical one.
+~ Operations adds the cost to next year's budget request.
+! Operating cost handover
+
+# R6 P I it S 6
+A project's spending is 2 percent over plan. The agreed tolerance is 5 percent and the cause is understood. What should the project manager do?
++ Manage it within the project, record it and keep watching the trend :: It is inside delegated authority.
+- Call an emergency steering meeting to ask how the variance should be handled :: The tolerance exists to avoid this.
+- Rebaseline the budget to the new spend so that the variance shows as zero :: Small variances do not justify it.
+- Leave it off the report, since anything within tolerance need not be recorded :: It should still be visible.
+= Act within tolerance and escalate beyond it.
+~ A short note appears in the monthly report.
+! Working within tolerance
+
+# R6 P V mining S 6
+After a major approved redesign, the old cost baseline no longer means anything. What should the project manager propose?
++ A formal rebaseline, approved through governance, keeping the history of the old one :: Performance can again be measured, without erasing the record.
+- Keeping the old baseline and explaining every variance as due to the redesign :: The measures would remain useless.
+- Quietly replacing the baseline in the spreadsheet so that the reports look clean :: Baselines need authorisation.
+- Ending cost measurement for the remainder of the project as it is now redesigned :: Control is still required.
+= Rebaseline for real, approved change, and retain traceability.
+~ Version 2 is dated and signed.
+! Rebaselining
+
+# R6 H I finance S 6
+An auditor asks for evidence that a large payment was properly authorised. What should the project manager be able to produce?
++ The approval record, contract, acceptance evidence and invoice, linked together :: These show authority, obligation, delivery and payment.
+- A statement from memory that the payment seemed reasonable when it was made :: Memory is not evidence.
+- The project schedule, showing that some work was planned for that month :: A plan does not show approval or delivery.
+- The supplier's brochure and a list of its other satisfied customers :: Neither concerns this payment.
+= Keep an audit trail for financial decisions.
+~ Each payment file carries four documents.
+! Audit trail
+
+# R6 P E government S 6
+A project manager notices that a supplier's invoices are consistently just below the level that needs a second approval. What should the project manager do?
++ Raise the pattern through the proper financial or audit channel with the facts :: Possible control avoidance needs independent review.
+- Confront the supplier with an accusation of fraud at the next progress meeting :: Nothing is yet proven and evidence may be lost.
+- Ignore it, since every one of the invoices is within the approver's authority :: The pattern itself is the concern.
+- Raise the approval limit so that the invoices no longer sit close to it :: This weakens the control.
+= Report suspicious patterns; let the right people investigate.
+~ Several invoices cover one job split in parts.
+! Invoice splitting
+
+# R6 A I construction S 6
+A product owner approves spending on a spike that will use money set aside for feature work. What should the project manager make sure of?
++ The choice is within the owner's authority and its effect on the forecast is visible :: Trade-offs are legitimate when authorised and open.
+- The spike is cancelled, since research may never use money set aside for features :: Learning can be a good use of capacity.
+- The spike's cost is hidden inside the features so that the plan appears unchanged :: The forecast would mislead.
+- The sponsor signs each hour of the spike before any work on it can be done :: This removes sensible delegation.
+= Delegated trade-offs still need transparency.
+~ The forecast shows one feature moving out.
+! Delegated spending choices
+
+# R6 P I engineering C 5
+BAC is 240,000 and the project is 25 percent complete with actual cost of 75,000. If current efficiency continues, what is the estimate at completion?
++ 300,000 :: EV is 60,000, CPI is 0.8, and 240,000 / 0.8 = 300,000.
+- 255,000 :: This adds only the present overrun of 15,000.
+- 315,000 :: This adds the whole spend to the budget.
+- 192,000 :: This multiplies the budget by the index.
+= When efficiency will continue, EAC = BAC / CPI.
+~ A 25 percent overrun rate applies to all remaining work.
+! Typical variance forecast
+
+# R6 P V it C 5
+AC is 420,000 and a fresh bottom-up estimate for the remaining work is 380,000. BAC is 750,000. What is the variance at completion?
++ -50,000 :: EAC is 800,000 and VAC = 750,000 - 800,000.
+- +370,000 :: This subtracts the remaining estimate from the budget.
+- +330,000 :: This is the budget less the spend so far.
+- -800,000 :: This is the estimate at completion with a wrong sign.
+= EAC = AC + bottom-up ETC; VAC = BAC - EAC.
+~ An overrun of about 7 percent is forecast.
+! Bottom-up variance forecast
+
+# R6 P E construction C 4
+BAC is 400,000, CPI is 0.80 and the work is half complete. What is the actual cost to date?
++ 250,000 :: EV is 200,000, and AC = EV / CPI = 250,000.
+- 160,000 :: This multiplies earned value by the index.
+- 200,000 :: This is the earned value.
+- 500,000 :: This is the estimate at completion.
+= Since CPI = EV / AC, actual cost is earned value divided by CPI.
+~ So 250,000 has bought 200,000 of planned work.
+! Deriving actual cost
+
+# R6 P I manufacturing C 5
+A project's BAC is 360,000 and CPI is 0.90. If this efficiency holds, how much more money is needed to finish, given that 180,000 has been spent?
++ 220,000 :: EAC is 400,000, and 400,000 - 180,000 = 220,000.
+- 180,000 :: This is the budget less the spend, ignoring efficiency.
+- 400,000 :: This is the estimate at completion.
+- 198,000 :: This is what has been spent plus a tenth.
+= The estimate to complete is the estimate at completion less actual cost.
+~ The sponsor needs to find 40,000 above the budget.
+! Funds to finish
+
+# R6 P I healthcare C 1
+A nurse training plan needs 40 sessions of 6 hours, with a trainer at 55 an hour and 200 of materials per session. What is the estimate?
++ 21,200 :: 40 x 6 x 55 = 13,200, plus 40 x 200 = 8,000.
+- 13,200 :: This leaves out the materials.
+- 13,400 :: This adds materials for one session only.
+- 10,200 :: This counts the trainer for only one hour a session.
+= Build the estimate from quantity, rate and other resources.
+~ State whether trainer preparation time is included.
+! Bottom-up cost
+
+# R6 H I it S 1
+A hybrid project's first phase will be estimated in detail now and later phases only roughly. What is this approach called, and why use it?
++ Rolling wave estimating, because detail is added as later work becomes clearer :: Effort goes where information exists.
+- Crashing, because it shortens the later phases by adding more people to them :: Crashing is schedule compression.
+- Funding limit reconciliation, because it matches spend to the yearly budget :: That is about funding caps.
+- Analogous estimating, because later phases are copied from earlier ones :: The description is of progressive detail.
+= Progressive elaboration applies to cost as well as scope.
+~ Phase two is refined a month before it starts.
+! Rolling wave estimating
+
+# R6 H V general S 1
+An estimator offers a figure with no notes on what it includes. Why should the project manager ask for the basis of estimates?
++ So that assumptions, exclusions and confidence can be checked and updated :: A number without its basis cannot be managed.
+- So that the estimator can be blamed personally if the final cost is different :: Blame is not the purpose.
+- So that the figure can never be changed after it has once been written down :: Estimates are refined.
+- So that the sponsor can be told the estimate is certain to be correct :: No estimate is certain.
+= Record what the estimate assumes and excludes.
+~ "Excludes taxes; assumes day-shift access."
+! Basis of estimates
+
+# R6 P I mining S 2
+A fuel price rise is a recognised risk for a haulage project. How should its contingency be sized?
++ From the likely price movements and the litres exposed to them :: The sum follows the actual exposure.
+- As the whole annual fuel budget again, in case the price should double :: This is far beyond the likely exposure.
+- From whatever money is left after every other line has been filled in :: Leftovers bear no relation to risk.
+- At zero, since no one can know exactly what the future price of fuel will be :: Uncertainty is why reserve is held.
+= Size reserve from probability, impact and exposure.
+~ A 10 percent rise on 500,000 litres is modelled.
+! Sizing contingency
+
+# R6 A V manufacturing S 5
+A team's cost forecast assumes stable membership, but two senior developers are likely to leave. What should the project manager do?
++ Revise the forecast range for replacement cost and slower delivery, and flag it :: Team stability is a key assumption in capacity forecasts.
+- Keep the forecast, since the team's cost per iteration falls when people leave :: Output is likely to fall too.
+- Keep the forecast and expect the others to work longer until replacements arrive :: This is unsustainable.
+- Stop forecasting until the team's membership has been stable for a full year :: Decisions still need a view.
+= Revisit forecasts when their assumptions change.
+~ Velocity is assumed lower for three iterations.
+! Forecast assumptions

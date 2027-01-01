@@ -1,0 +1,369 @@
+# R7 P I healthcare S 4
+A sterile supply project may choose reusable instrument trays or cheaper disposable ones. Volumes are high and the hospital has a waste reduction policy. What should the project manager arrange?
++ A lifetime comparison of cost, waste, cleaning needs and infection risk for both options :: All material effects belong in the choice.
+- Selection of disposable trays, since purchase price is the lowest for the first order :: Later costs and waste are ignored.
+- Selection of reusable trays on policy alone, without checking cleaning capacity :: They may not be workable.
+- A trial of neither, leaving each ward to buy whichever tray it happens to like :: It abandons a project decision.
+= Compare options over their life, including safety.
+~ Reusable trays need washer capacity.
+! Reusable or disposable
+
+# R7 H V it S 4
+An organisation wants its new platform to be greener, and the team has no energy target. Infrastructure is fixed by contract, while application code changes every sprint. What is a sensible step?
++ Measure current resource use per transaction and set an improvement aim for the code :: A measured baseline makes progress visible.
+- State in the product vision that the platform is green and make no further change :: A claim is not an improvement.
+- Renegotiate the whole infrastructure contract before any measurement has been made :: Action should follow evidence.
+- Ask developers to write shorter source files, which always uses less energy :: File length does not determine energy use.
+= Measure before setting sustainability improvements.
+~ An inefficient query is found and rewritten.
+! Measuring resource use
+
+# R7 A V finance N 4
+A team spends two days each sprint manually rechecking reports. Automating the checks would take eight days once and half a day per sprint after. After how many sprints is the effort repaid?
++ After the sixth sprint :: Each sprint saves 1.5 days, and 8 divided by 1.5 is about 5.3.
+- After the fourth sprint :: This divides 8 by 2 and ignores upkeep.
+- After the sixteenth sprint :: This divides 8 by 0.5.
+- After the second sprint :: Only 3 days would have been saved.
+= Break-even compares one-off effort with the net saving per period.
+~ By sprint six the saving is 9 days against 8 spent.
+! Automation break-even
+
+# R7 P I construction S 4
+A client wants to cut cost by reducing roof insulation to the legal minimum. The building will be occupied by the client for thirty years. What should the project manager provide?
++ A comparison of the saving now with the extra energy cost over the years of use :: The owner bears both.
+- A refusal, since a project manager may never reduce any material on grounds of cost :: The client may decide with information.
+- The reduced design at once, since it still meets the law and the client asked for it :: Lifetime effect would be unseen.
+- A thinner roof covering as well, to increase the saving that the client is seeking :: It adds unrequested change.
+= Legal minimum is not automatically best value.
+~ Payback on the thicker layer may be six years.
+! Value over occupancy
+
+# R7 H I government S 4
+Volunteers will maintain a community water point after handover. A sophisticated pump performs best, but spare parts must be imported. What quality consideration matters most?
++ Whether local people can maintain it and obtain parts over its life :: Fitness for use includes upkeep.
+- Whether it has the highest flow rate of any pump available to the project :: Peak performance may go unused.
+- Whether it looks modern enough to impress the officials at the opening :: Appearance does not sustain service.
+- Whether the installer can finish the work one week sooner with it :: Speed of fitting is minor here.
+= Sustainable quality fits the people who must keep it working.
+~ A simpler hand pump with local parts stays in service.
+! Maintainability
+
+# R7 P B general K 4
+Which statement about the cost of quality is correct?
++ It includes both the money spent to prevent and find defects and the money lost through them :: Both sides make up the total.
+- It is only the salary cost of the people who work in the quality department :: Many others spend on quality.
+- It is the extra price paid for choosing a higher grade of material :: That relates to grade.
+- It is counted only after a deliverable has been rejected by the customer :: Prevention is spent much earlier.
+= Cost of conformance plus cost of nonconformance.
+~ Training, testing, rework and claims all count.
+! Cost of quality
+
+# R7 A I mining S 4
+A product team building a maintenance app can stream high-resolution video from every truck continuously. Technicians need a short clip only when a fault occurs. What should the team do?
++ Capture clips on fault events, which meets the need with far less data and power :: Build what the use requires.
+- Stream everything continuously, in case somebody one day wants to watch it :: It wastes resources.
+- Remove video altogether, so that the app uses the least data of any design :: The technicians' need is lost.
+- Let each truck driver decide when the camera should be switched on :: Fault evidence may be missed.
+= Meet the real need without wasteful excess.
+~ A thirty-second clip around each alarm.
+! Fit without waste
+
+# R7 A I manufacturing S 5
+A team's daily board shows the same assembly test failing for the third day, and each morning someone simply reruns it. What should change?
++ Treat the failure as a problem to solve now, finding and fixing its cause :: Rerunning hides an unstable process.
+- Mark the test as optional so that it no longer blocks the daily build :: It removes the warning.
+- Rerun it twice each morning to raise the chance of at least one pass :: A lucky pass is not quality.
+- Leave it until the end of the release, when all failures are reviewed :: The cause becomes harder to find.
+= Stop and fix recurring failures early.
+~ A loose fixture gives random readings.
+! Stop and fix
+
+# R7 P V construction S 5
+Site inspections record many small defects, and the contractor closes each within a week. The monthly total has not fallen in six months. What should the project manager do?
++ Group the defects by cause and act on the most frequent causes with the contractor :: Closing items does not prevent new ones.
+- Praise the contractor for closing defects quickly and keep the process as it is :: Recurrence continues.
+- Shorten the closing time to two days so that the open list stays smaller :: Speed does not cut creation.
+- Inspect less often, which will reduce the total number recorded each month :: It hides defects.
+= Trend data should drive prevention, not only correction.
+~ Most scratches come from unprotected finished floors.
+! Acting on trends
+
+# R7 H E healthcare S 5
+After go-live, a clinic system meets every specified test, yet nurses keep a paper list alongside it. What should the project manager do?
++ Observe why the paper is used and treat the gap as a quality finding to resolve :: Workarounds reveal unmet needs.
+- Ban paper lists, since the system has passed every test in the specification :: It suppresses the evidence.
+- Close the project, as meeting the specification proves that quality was achieved :: Fitness for use is unproven.
+- Add more training on the screens without first asking the nurses about the list :: It assumes the cause.
+= Passing tests does not guarantee fitness for use.
+~ The screen cannot show all bed alerts at once.
+! Workarounds as signals
+
+# R7 A B general K 5
+What is the main quality purpose of a sprint review?
++ To inspect the increment with stakeholders and gather feedback :: Feedback shapes what is built next.
+- To examine how the team worked together and choose improvements :: That is the retrospective.
+- To estimate the items for the following sprint in detail :: That belongs to refinement and planning.
+- To report each person's hours to the management team :: That is not its purpose.
+= Review the product at the review and the process at the retrospective.
+~ Users try the new search and comment.
+! Sprint review
+
+# R7 P I it S 5
+A lessons log from a previous rollout shows that data migration errors appeared because rehearsals were skipped. A new rollout is being planned. What should the project manager do?
++ Build migration rehearsals into the plan with pass criteria for each :: Past lessons should change the new plan.
+- Circulate the old lessons log to the team and rely on them to remember it :: Reading alone changes no plan.
+- Assume the errors will not recur because different people are doing the work :: The process cause remains.
+- Add a contingency sum for fixing migration errors after the system is live :: It accepts the failure.
+= Turn lessons into planned activities.
+~ Two rehearsals, each reconciled to the source.
+! Applying lessons
+
+# R7 A V it S 5
+A team added a second approval step after a production fault. Lead time doubled, and the fault rate did not change. What should the team do?
++ Review the evidence and replace the step with a check aimed at the actual cause :: Improvements must be tested for effect.
+- Keep the step, because any additional approval must make the product safer :: The data show no gain.
+- Add a third approval step, since two have not yet been enough to lower faults :: It adds delay without a cause.
+- Remove all checks, as the experience shows that checking never helps quality :: It overgeneralises.
+= Inspect the effect of process changes and drop those that do not work.
+~ An automated check of configuration replaces sign-off.
+! Testing improvements
+
+# R7 P I engineering D 5
+Of 200 recorded faults in control cabinets, 90 are loose terminals, 60 wrong labels, 30 damaged paint and 20 other. Which causes should be tackled to cover three quarters of the faults?
++ Loose terminals and wrong labels :: Together they make 150 of 200, which is 75 per cent.
+- Loose terminals alone, the largest single category :: It covers only 45 per cent.
+- Damaged paint and the other group :: Together they cover only 25 per cent.
+- Wrong labels, damaged paint and the other group :: Together they cover 55 per cent.
+= Rank categories and take the vital few.
+~ Torque checks and printed labels come first.
+! Pareto analysis
+
+# R7 H I manufacturing S 5
+A pilot shows that a new work instruction halves assembly errors on one shift. What should happen before the project closes the improvement?
++ Standardise it, train all shifts and monitor that the gain is maintained :: Gains fade unless embedded.
+- File the pilot result and let other shifts adopt the method if they choose to :: Variation would persist.
+- Keep piloting indefinitely until the error rate on that shift reaches zero :: It delays the benefit.
+- Reward the pilot shift and make no change to the written procedures :: The method would not spread.
+= Standardise and hold proven improvements.
+~ Photographs are added to the instruction.
+! Standardising gains
+
+# R7 P V government S 5
+A quality review finds that forms are correct but only because two clerks quietly fix them before submission. What should the project manager conclude?
++ The process still produces defects, and their cause should be removed :: Hidden rework masks poor quality.
+- The process is sound, since the forms that reach submission contain no errors :: Rework cost and risk remain.
+- The two clerks should be told to stop checking so that errors become visible to customers :: It exposes users to harm.
+- A third clerk should be added so that the fixing can be done more quickly :: It institutionalises rework.
+= Count the hidden rework when judging process quality.
+~ An unclear field causes most corrections.
+! Hidden rework
+
+# R7 A I construction S 5
+A crew fitting out identical hotel rooms finds snags on every floor. They finish ten floors before anyone inspects. What is a better arrangement?
++ Inspect each room soon after completion and apply findings to the next :: Short feedback loops stop repeats.
+- Inspect all floors together at the end to save the inspector repeated visits :: Errors would be copied everywhere.
+- Inspect only the top floor, since the crew will be most skilled by then :: Earlier faults stay unfound.
+- Ask the crew to inspect nothing and let the hotel report faults after opening :: It pushes failure to the client.
+= Small batches make defects cheap to find and fix.
+~ A door clearance error is fixed after room three.
+! Short feedback loops
+
+# R7 H V it S 5
+A hybrid rollout reports 98 per cent of tests passed. The 2 per cent failing all concern month-end payroll. What should the project manager report?
++ That a critical function is failing and release readiness depends on fixing it :: The distribution of failures matters.
+- That quality is high, since 98 per cent is above the usual pass figure :: An average hides critical failures.
+- That testing is complete and the failures can be handled as normal support calls :: Payroll would be wrong.
+- That the pass rate will be recalculated without the payroll tests included :: It conceals the problem.
+= Report what fails, not only how much passes.
+~ Release waits until month-end cases pass.
+! Honest quality reporting
+
+# R7 P B general K 5
+What is the purpose of root cause analysis?
++ To find the underlying reason for a problem so that it can be prevented :: Removing the cause stops recurrence.
+- To count the number of defects found during a given period :: Counting does not explain.
+- To decide which person should be disciplined for a mistake :: It is not about blame.
+- To approve a deliverable for release to the customer :: That is acceptance.
+= Treat causes, not only symptoms.
+~ Asking "why" repeatedly about a late delivery.
+! Root cause analysis
+
+# R7 A V government S 5
+A team's done items are reopened often because users find problems. The team proposes a stricter definition of done with twenty new checks. What should the project manager encourage first?
++ Analyse why items reopen and add only the checks that address those reasons :: Targeted changes beat bulk rules.
+- Adopt all twenty checks at once, as more checks always mean fewer reopened items :: Overhead rises and may miss the cause.
+- Reject any change, since the definition of done should stay fixed for the project :: It is meant to evolve.
+- Stop recording reopened items so that the trend no longer worries the sponsor :: It hides quality data.
+= Evolve the definition of done from evidence.
+~ Most reopenings trace to untested mobile layouts.
+! Evolving done
+
+# R7 P V mining S 5
+A crusher upgrade passed acceptance, but throughput is drifting down over six weeks while still above the contract minimum. What should the project manager do before handover?
++ Investigate the trend and its cause while the supplier is still engaged :: A drift may breach the limit later.
+- Hand over at once, since every reading so far is above the contract minimum :: The trend is a warning.
+- Raise the contract minimum so that the supplier is forced to respond to the fall :: It is not a lawful unilateral step.
+- Average the six weeks of readings and report only that figure to operations :: Averaging hides the drift.
+= Trends matter even while results are within limits.
+~ Liner wear may be faster than designed.
+! Trend analysis
+
+# R7 H I finance S 5
+Customers report errors that internal testers never see. Testers use clean sample data. What should the project manager have the team change?
++ Add the messy cases found in real use to the test data, suitably anonymised :: Tests should reflect reality.
+- Ask customers to tidy their data so that it resembles the samples used in testing :: It shifts the burden.
+- Increase the number of clean samples until errors start to appear in testing :: More clean data misses the cases.
+- Treat customer errors as user mistakes and leave the test data as it is :: Defects would persist.
+= Feed real-world failures back into tests.
+~ Names with apostrophes and old account formats.
+! Realistic test data
+
+# R7 A I it S 5
+After a release, support tickets show users repeatedly choosing the wrong button. No test failed. What should the team do?
++ Add the usability finding to the backlog and test a clearer design with users :: Real use is a source of improvement.
+- Close the tickets as user error, because every automated test passed :: Tests do not cover usability fully.
+- Write a longer user manual and leave the buttons as they are :: It does not remove the confusion.
+- Disable the second button permanently without asking anyone what it is for :: It may remove a needed function.
+= Use operational feedback to improve quality.
+~ Two similar labels are renamed.
+! Learning from use
+
+# R7 P I manufacturing S 5
+A corrective action was logged for a recurring leak, and the team marked it closed once the new gasket was fitted. What should the project manager require before closure?
++ Evidence from later testing that the leak no longer recurs :: Closure needs proof of effect.
+- A signature from the fitter saying that the new gasket was installed :: Installation does not prove success.
+- A copy of the purchase order for the replacement gaskets :: It shows buying, not effect.
+- A note in the status report that the action has been completed :: Reporting is not verification.
+= Verify that a corrective action worked.
+~ Fifty units are pressure-tested.
+! Verifying corrective action
+
+# R7 H I general S 5
+A project runs workshops in repeated rounds. Feedback scores average well, but comments show the same complaint about handouts each time. What should the project manager do?
++ Fix the handouts before the next round and check whether the complaint stops :: Repeated comments point to a clear improvement.
+- Leave the handouts alone, since the average feedback score remains good :: Averages hide a persistent fault.
+- Remove the comment box so that the scores alone are reported to the sponsor :: It discards useful data.
+- Save all changes for a review after the final round has been delivered :: Later rounds would repeat it.
+= Improve between iterations using all the feedback.
+~ Larger print and page numbers are added.
+! Iterative improvement
+
+# R7 P E it S 5
+An audit shows that a team skips a code-scanning step when deadlines are close. The process requires it and defects rise after those releases. What should the project manager do?
++ Find why the step is dropped and make it quick and automatic within the pipeline :: Fix the conditions that cause skipping.
+- Reissue the process document and remind everyone that the step is mandatory :: Reminders did not work under pressure.
+- Remove the step from the process so that the audit no longer reports a breach :: Defects would remain.
+- Record each breach against the developer concerned for the annual appraisal :: It breeds concealment.
+= Make the right way the easy way.
+~ The scan runs on every commit in minutes.
+! Process adherence
+
+# R7 A E engineering S 5
+A hardware team holds its only design review after prototypes are built. Each time, several changes force a new prototype. What is the best improvement?
++ Review designs in small pieces early, using simulations before building :: Earlier, lighter reviews cut costly rebuilds.
+- Build two prototypes each time so that one spare exists when changes arrive :: It doubles waste.
+- Skip the review, since its findings are what force the extra prototypes :: The problems would reach users.
+- Lengthen the one review to a full week with every department attending :: It is still too late.
+= Move feedback to where change is cheap.
+~ Thermal simulation finds a hot spot first.
+! Early design review
+
+# R7 P I construction S 5
+A concrete cube test fails at seven days, though the specification judges strength at twenty-eight days. What should the project manager do?
++ Have the engineer assess the early result and agree actions while awaiting the later test :: An early warning should be evaluated.
+- Order the element demolished immediately, before any engineering assessment :: It may be needless.
+- Ignore the result entirely, since only the twenty-eight day figure has any meaning :: The warning could save later work.
+- Discard the failed cube record and take a new sample from a different pour :: It falsifies the evidence.
+= Act proportionately on early indicators.
+~ Further loading of the slab is held.
+! Early indicators
+
+# R7 A B healthcare S 5
+A retrospective produces one agreed change to how test data are prepared. How can the team make sure it is carried out?
++ Give it an owner, put it in the next sprint and check the result :: Visible, owned work gets done.
+- Record it in the minutes and trust everyone to remember it :: Minutes rarely drive action.
+- Ask the sponsor to enforce it through a formal written instruction :: The team can own it.
+- Save it until the project ends and include it in the closing report :: The team gains nothing now.
+= Treat agreed improvements as planned work.
+~ The card sits at the top of the sprint backlog.
+! Improvement actions
+
+# R7 H V manufacturing D 5
+A histogram of part lengths shows two separate peaks, although all parts come from one drawing. What should the team do first?
++ Separate the data by machine, shift or material to find two differing sources :: Two peaks suggest mixed populations.
+- Adjust every machine towards the middle value between the two peaks :: It may worsen both groups.
+- Report the overall average, which falls neatly inside the specification :: The average may describe no real part.
+- Widen the specification so that both peaks sit comfortably within it :: It ignores the cause.
+= Stratify data when a distribution looks mixed.
+~ Two suppliers' bar stock behaves differently.
+! Stratification
+
+# R7 P V healthcare S 5
+Quality control finds that 3 per cent of patient wristbands are unreadable. The contract tolerance is 5 per cent, yet any unreadable band risks misidentification. What should the project manager do?
++ Raise the safety concern and seek improvement and a tighter agreed tolerance :: A tolerance may not match the real risk.
+- Accept the bands and take no further action, as the result is within tolerance :: Patient risk remains.
+- Reject the whole delivery as failed, although it meets the contract terms :: It breaches the agreement.
+- Reprint only those bands that a nurse later reports as unreadable on a ward :: It detects too late.
+= Challenge a tolerance that does not protect users.
+~ Each band is scanned before use meanwhile.
+! Tolerance and risk
+
+# R7 A I finance S 5
+Defects found by a team fell sharply after it began rewarding testers for each bug reported, then duplicate and trivial reports surged. What should the project manager recommend?
++ Replace the reward with shared outcome measures such as escaped serious defects :: Incentives on counts distort behaviour.
+- Double the reward so that testers look harder for the important defects :: It worsens the distortion.
+- Reward developers for each report that they manage to reject as invalid :: It sets roles against each other.
+- Keep the scheme, as a larger number of reports proves that quality has risen :: Volume is not quality.
+= Choose measures that do not invite gaming.
+~ The whole team tracks faults reaching customers.
+! Measure distortion
+
+# R7 P I government S 5
+Before a ministry accepts a translated website, reviewers find errors in a sample of pages from one of four translators. What is the best response?
++ Extend checking of that translator's pages and correct the source of the errors :: Findings should target further checks.
+- Accept the site, since pages from the other three translators passed the sample :: Known errors remain.
+- Reject all the translations and start again with four different translators :: It is disproportionate.
+- Correct only the sampled pages and present the website as fully checked :: Unsampled errors would remain.
+= Use sample results to direct follow-up.
+~ All of that translator's legal pages are rechecked.
+! Sample follow-up
+
+# R7 H I mining S 5
+A survey drone's iterative software now passes tests, but field crews report poor results in dusty conditions. What should happen next?
++ Reproduce the dusty conditions and add them to the acceptance tests :: Tests must include the operating environment.
+- Tell crews to fly only on clear days so that the software remains acceptable :: It limits the intended use.
+- Mark the reports as outside scope because the laboratory tests all passed :: Fitness for use is at stake.
+- Replace the drone supplier before checking what causes the poor results :: Premature without diagnosis.
+= Extend tests to match real conditions.
+~ A dust chamber test is added.
+! Environmental testing
+
+# R7 P B engineering K 5
+Which is an example of corrective action?
++ Changing a method to stop a defect that has occurred from recurring :: It addresses the cause of an existing problem.
+- Adding a check to avoid a defect that has never yet happened :: That is preventive action.
+- Repairing one faulty unit so that it meets its requirement :: That is defect repair.
+- Approving a wider tolerance after discussion with the customer :: That is a change to requirements.
+= Corrective action tackles the cause to stop recurrence.
+~ A new storage rule after damp materials failed.
+! Corrective action
+
+# R7 A V engineering S 5
+A team reports zero defects for three sprints, while the product owner keeps logging complaints as "new features". What should the project manager do?
++ Agree what counts as a defect and reclassify the items so the trend is truthful :: Labels must not hide quality problems.
+- Celebrate the record, as the official defect count is what stakeholders see :: The measure is misleading.
+- Count every backlog item as a defect from now on to be completely safe :: It destroys the measure.
+- Ask the product owner to stop logging complaints until the release is over :: Feedback would be lost.
+= Honest classification is needed for useful quality data.
+~ "Export drops rows" is a defect, not a feature.
+! Defect classification
+
+# R7 H V government S 5
+A hybrid programme's quarterly review shows that software defects fall each sprint while defects in installed cabinets rise. What should the project manager do?
++ Help the installation teams adopt short inspection and learning cycles that fit their work :: Useful practice can transfer across streams.
+- Move installers into two-week sprints identical to those of the software developers :: Copying the form may not help.
+- Report the combined defect total, which shows the programme improving overall :: It hides a worsening stream.
+- Leave the installers alone, since physical work cannot be improved in cycles :: Physical work can improve iteratively.
+= Apply improvement cycles to every stream in a fitting form.
+~ Each cabinet batch is reviewed before the next.
+! Cross-stream learning

@@ -1,0 +1,539 @@
+# R8 P I construction C 3
+A takes 4 days. B (after A) takes 7 and C (after A) takes 5. D (after B) takes 3 and E (after C) takes 8. F (after D and E) takes 2. How long is the project?
++ 19 days :: The longest path is A, C, E, F: 4 + 5 + 8 + 2.
+- 16 days :: This is the shorter path A, B, D, F.
+- 29 days :: This adds every activity as if none overlapped.
+- 17 days :: This leaves out activity F from the longest path.
+= The critical path is the longest path through the network.
+~ Check each route from start to finish.
+! Critical path
+
+# R8 P I engineering C 3
+A takes 4 days. B (after A) takes 7 and C (after A) takes 5. D (after B) takes 3 and E (after C) takes 8. F (after D and E) takes 2. What is the total float of activity B?
++ 3 days :: Path A, B, D, F is 16 days against a 19-day project.
+- 0 days :: B is not on the longest path.
+- 5 days :: This compares the duration of E with that of D.
+- 2 days :: This subtracts the duration of C from that of B.
+= Float on a single non-critical branch equals the difference between path lengths.
+~ B and D share the same three days.
+! Total float
+
+# R8 P B manufacturing C 3
+An activity is estimated at 5 days optimistic, 8 most likely and 17 pessimistic. What is the expected duration using the beta (PERT) formula?
++ 9 days :: (5 + 4 × 8 + 17) divided by 6 is 54 divided by 6.
+- 10 days :: This is the triangular average of the three values.
+- 8 days :: This is only the most likely value.
+- 11 days :: This is the midpoint of the two extremes.
+= PERT gives the most likely value four times the weight.
+~ The long pessimistic tail lifts the estimate above 8.
+! PERT estimate
+
+# R8 P I it C 3
+An activity has estimates of 10 days optimistic and 28 days pessimistic. Using the usual PERT approximation, what is its standard deviation?
++ 3 days :: (28 minus 10) divided by 6.
+- 18 days :: This is the range, not the standard deviation.
+- 6 days :: This divides the range by 3.
+- 19 days :: This is the midpoint of the two estimates.
+= A wider range means more uncertainty.
+~ Compare two activities with the same mean but different spread.
+! Standard deviation
+
+# R8 P E mining C 3
+Two sequential critical activities are independent. Their standard deviations are 3 days and 4 days. What is the standard deviation of the pair?
++ 5 days :: Add the variances, 9 and 16, then take the square root of 25.
+- 7 days :: Standard deviations do not add directly.
+- 3.5 days :: Averaging them has no statistical basis here.
+- 25 days :: This is the combined variance.
+= Variances of independent activities add; standard deviations do not.
+~ Uncertainty of a path is less than the sum of its parts.
+! Path uncertainty
+
+# R8 P V government C 3
+A path has an expected duration of 40 days and a standard deviation of 3 days. Assuming a normal distribution, which range gives about 95 per cent confidence?
++ 34 to 46 days :: Two standard deviations either side of 40.
+- 37 to 43 days :: One standard deviation gives about 68 per cent.
+- 31 to 49 days :: Three standard deviations give about 99.7 per cent.
+- 40 to 46 days :: This counts only the upper side.
+= State estimates as ranges with confidence.
+~ Quote "34 to 46 days" and explain the assumption.
+! Confidence range
+
+# R8 P I engineering C 3
+A crew lays 30 metres of cable a day. There are 450 metres to lay and three identical crews can work without hindering each other. What duration should be estimated?
++ 5 days :: Three crews lay 90 metres a day, and 450 divided by 90 is 5.
+- 15 days :: This assumes only one crew works.
+- 45 days :: This multiplies the single-crew duration by three.
+- 150 days :: This multiplies 450 by 3 and divides by 9.
+= Parametric estimates use quantity and a productivity rate.
+~ Check whether the crews really can work apart.
+! Parametric estimating
+
+# R8 P I healthcare C 3
+A task needs 120 person-days of effort. Four people are assigned, each available for three quarters of their time. How many working days will it take?
++ 40 days :: Four people at 75 per cent give 3 full-time equivalents; 120 divided by 3 is 40.
+- 30 days :: This assumes all four are full time.
+- 90 days :: This takes three quarters of the effort and ignores team size.
+- 160 days :: This divides the effort by 0.75 only.
+= Duration depends on effort and real availability.
+~ Meetings and other duties reduce capacity.
+! Effort and duration
+
+# R8 P B general C 3
+Activity K can start only when activity G finishes on day 12 and activity H finishes on day 15. K lasts 6 days. Using end-of-day counting, what is its early finish?
++ Day 21 :: The later predecessor, day 15, plus 6.
+- Day 18 :: This uses the earlier predecessor.
+- Day 33 :: This adds all three figures.
+- Day 27 :: This adds the two predecessor finishes only.
+= In the forward pass, take the latest early finish where paths meet.
+~ K waits for H even though G is done.
+! Forward pass
+
+# R8 P I construction C 3
+Activity M lasts 7 days. Its two successors have late starts of day 20 and day 24. Using end-of-day counting, what is the late start of M?
++ Day 13 :: The late finish is the earlier late start, 20; 20 minus 7 is 13.
+- Day 17 :: This uses the later successor.
+- Day 27 :: This adds the duration instead of subtracting it.
+- Day 20 :: This is the late finish of M, not its late start.
+= In the backward pass, take the earliest late start where paths split.
+~ M must end in time for its most urgent successor.
+! Backward pass
+
+# R8 P V manufacturing C 3
+An activity has an early start of day 5 and an early finish of day 9. Its only successor has an early start of day 12. Using end-of-day counting, what is its free float?
++ 3 days :: The successor's early start, 12, minus the early finish, 9.
+- 7 days :: This measures from the early start of the activity.
+- 4 days :: This is the duration between the two early dates of the activity.
+- 0 days :: The activity can slip without moving its successor.
+= Free float is slack that does not delay any successor's early start.
+~ A short slip here goes unnoticed downstream.
+! Free float
+
+# R8 P B engineering C 3
+A screed takes 6 days, then must dry for 3 days before tiling, which takes 4 days. Nothing else is involved. How long is the sequence?
++ 13 days :: 6 plus a 3-day lag plus 4.
+- 10 days :: This omits the drying lag.
+- 9 days :: This omits the tiling.
+- 7 days :: This subtracts the lag instead of adding it.
+= A lag adds waiting time between linked activities.
+~ Curing needs time but no crew.
+! Lag
+
+# R8 P V it C 3
+Writing a manual takes 10 days. Its translation takes 8 days and may start 3 days before the writing finishes. What is the shortest total duration?
++ 15 days :: Translation starts after day 7 and ends after day 15.
+- 18 days :: This ignores the lead.
+- 21 days :: This treats the lead as a lag.
+- 10 days :: Translation does not finish within the writing period.
+= A lead overlaps a successor with its predecessor.
+~ Overlap adds the risk of retranslating late changes.
+! Lead
+
+# R8 P E construction C 3
+Activity P takes 10 days. Activity Q takes 6 days and may start 2 days after P starts. The project ends when both are complete. How long does it take?
++ 10 days :: Q ends after day 8, so P still determines the finish.
+- 8 days :: This is when Q ends, not the project.
+- 18 days :: This treats the link as finish-to-start.
+- 12 days :: This adds the lag to the duration of P.
+= With start-to-start links, check every activity's finish.
+~ Q has two days of float here.
+! Start-to-start link
+
+# R8 A B it C 3
+A team finishes about 6 similar-sized items a week. There are 45 items left. How many full weeks should the forecast show?
++ 8 weeks :: 45 divided by 6 is 7.5, which needs an eighth week.
+- 7 weeks :: Only 42 items would be complete.
+- 6 weeks :: Only 36 items would be complete.
+- 39 weeks :: This subtracts 6 from 45.
+= Throughput gives a simple forecast for similar items.
+~ Show a range if throughput varies.
+! Throughput forecast
+
+# R8 A V finance C 3
+A service team has 12 items in progress on average and completes 4 a week. On average, how long does an item take from start to finish?
++ 3 weeks :: Work in progress divided by throughput: 12 divided by 4.
+- 48 weeks :: This multiplies the two figures.
+- 8 weeks :: This subtracts throughput from work in progress.
+- 4 weeks :: This quotes the weekly completion figure.
+= Little's law links work in progress, throughput and cycle time.
+~ Halving work in progress would roughly halve the wait.
+! Little's law
+
+# R8 P V government C 3
+Two critical activities in sequence have estimates of 2, 5 and 8 days and of 4, 7 and 16 days (optimistic, most likely, pessimistic). What is their combined PERT expected duration?
++ 13 days :: The first is 30 divided by 6, or 5; the second 48 divided by 6, or 8.
+- 12 days :: This adds only the most likely values.
+- 14 days :: This adds the two triangular averages.
+- 24 days :: This adds the two pessimistic values.
+= Expected durations along a path can be added.
+~ Variance is combined separately.
+! Path estimate
+
+# R8 P B healthcare K 3
+Which estimating method uses the actual duration of a similar past project as its starting point?
++ Analogous estimating :: It scales from comparable experience.
+- Bottom-up estimating :: It totals detailed activity estimates.
+- Three-point estimating :: It combines optimistic, likely and pessimistic values.
+- Resource levelling :: It is not an estimating method.
+= Analogous estimates are quick but rest on similarity.
+~ Last year's clinic fit-out took 14 weeks.
+! Analogous estimating
+
+# R8 H I it S 3
+A sponsor needs a rough duration this week for a proposal with very little detail. A comparable project exists. What should the project manager provide?
++ A top-down estimate from the comparable project, stated as a range with assumptions :: It matches the information available.
+- A bottom-up estimate of every task, delaying the proposal until all are defined :: The detail does not yet exist.
+- A single exact date chosen to sound confident to the sponsor and the client :: False precision misleads.
+- No estimate at all until the design has been completed and approved :: A rough view is still useful.
+= Match estimate precision to available information.
+~ "Between five and eight months, assuming one vendor."
+! Rough order estimate
+
+# R8 A I it S 3
+In planning poker, one developer gives 3 points and another 13 for the same story. What should happen next?
++ Let both explain their reasoning, then estimate again :: The gap usually reveals a hidden assumption.
+- Average the two figures and record 8 points without any further talk :: The misunderstanding remains.
+- Take the higher figure, because caution is always the safer choice :: It skips the learning.
+- Let the project manager choose the figure that best suits the plan :: The team owns its estimates.
+= Differences in estimates are information.
+~ One knew about a legacy interface.
+! Planning poker
+
+# R8 H V engineering S 3
+Estimators quietly add a safety margin to every task, yet the project still runs late. What is a better way to handle uncertainty?
++ Estimate tasks realistically and hold visible reserve managed against the risks :: Buffers can then be tracked and used well.
+- Ask everyone to double their margins so that each task is certain to be on time :: Hidden padding tends to be consumed.
+- Cut every estimate by a fifth to force the padding out of the schedule :: It creates distrust and false dates.
+- Ban any mention of uncertainty in estimates so that dates look firm :: The risk remains.
+= Show reserves openly and manage them against risks.
+~ A buffer is shown before the integration milestone.
+! Schedule reserve
+
+# R8 H I manufacturing S 3
+A manager dictates that a mould trial will take five days. The toolmakers say similar trials took nine to twelve. What should the project manager do?
++ Present the history and the toolmakers' basis, then agree an estimate or change the approach :: Dates should rest on evidence.
+- Enter five days, because a manager's figure overrides the views of the workers :: The plan would be unrealistic.
+- Enter five days and privately plan for twelve without telling the manager :: It hides a known conflict.
+- Enter twelve days and remove the manager from future estimate reviews :: It avoids the discussion.
+= Challenge imposed estimates with evidence.
+~ A five-day trial might be possible with a spare insert ready.
+! Imposed estimates
+
+# R8 A V government S 3
+A director wants to compare teams by the story points each completes. What should the project manager explain?
++ Points are relative to each team, so they do not compare productivity :: Each team calibrates its own scale.
+- Points are equal to hours, so the comparison can be made exactly :: Points are not hours.
+- Points compare fairly as long as sprints have the same length :: Scales still differ.
+- Points should be inflated by slower teams to close the visible gap :: It destroys their value.
+= Use story points for a team's own forecasting.
+~ One team's 5 may be another's 13.
+! Relative estimates
+
+# R8 P V mining S 3
+An estimate for a first-of-a-kind installation has a very wide spread. The sponsor wants one number. What should the project manager offer?
++ A figure at an agreed confidence level, with the range and main drivers :: One number can be given without hiding risk.
+- The optimistic figure, as it gives the project the best chance of approval :: It is likely to be missed.
+- The pessimistic figure presented as the expected one, to avoid any blame :: It misstates the forecast.
+- A refusal to give a number until the installation has been completed :: Decisions need a forecast.
+= Attach confidence to any single figure.
+~ "80 per cent likely within 26 weeks."
+! Confidence level
+
+# R8 A B healthcare S 3
+A large item in the backlog is estimated at 100 points and is wanted next sprint. What should the team do?
++ Split it into small valuable slices and estimate those :: Large items carry hidden uncertainty.
+- Accept it whole and plan to carry the unfinished part into later sprints :: Progress cannot be judged.
+- Divide the 100 points evenly among the developers before starting it :: It does not reduce uncertainty.
+- Lower the estimate to 20 so that the item appears to fit the sprint :: The work is unchanged.
+= Break large items down before committing.
+~ "View results" comes before "export results".
+! Splitting items
+
+# R8 H B manufacturing K 3
+Who is usually best placed to estimate the duration of a task?
++ The people who will do the work, informed by data :: They know the work and its difficulties.
+- The sponsor, who is paying for the project as a whole :: Funding gives no task knowledge.
+- The most senior manager available at the time :: Seniority is not expertise.
+- The procurement officer who orders the materials :: That role covers purchasing.
+= Estimates are best made close to the work.
+~ Fitters estimate the line changeover.
+! Who estimates
+
+# R8 H V construction S 3
+A hybrid depot project has fixed building milestones and an adaptive yard-management tool. The team wants a milestone for the tool. Which is most useful?
++ A date by which a defined usable capability is demonstrated in the depot :: It measures working outcome, not activity.
+- A date by which every backlog item written today will have been completed :: The backlog will change.
+- A date by which the developers will have used half of their total budget :: Spending is not achievement.
+- A date by which the tool will be described as nearly finished by its team :: It cannot be verified.
+= Milestones should be objectively verifiable.
+~ "Gate check-in works for ten live trucks."
+! Verifiable milestones
+
+# R8 P V finance S 3
+A bottom-up estimate for a ledger change totals 30 weeks of work in a chain. The team omitted reviews, approvals and defect fixing. What should the project manager do?
++ Add the missing activities and re-estimate before any date is committed :: Completeness matters as much as precision.
+- Keep 30 weeks, since bottom-up estimates are the most accurate kind there is :: Omitted work makes it wrong.
+- Keep 30 weeks and absorb the missing work through weekend overtime later :: It plans an overrun.
+- Replace the whole estimate with the sponsor's preferred completion date :: A date is not an estimate.
+= A detailed estimate is only as good as its activity list.
+~ Approvals alone add four weeks.
+! Missing activities
+
+# R8 A I manufacturing S 4
+A team's estimates are consistently about half the actual time for tasks involving a legacy controller. What should it do?
++ Use the recorded actuals for such work and examine why it takes longer :: Feedback should recalibrate estimates.
+- Continue estimating as before, since estimates are only guesses in any case :: Known bias should be corrected.
+- Have developers work longer until actuals match estimates :: It does not fix estimating.
+- Double every estimate for all work, including tasks away from the controller :: The bias is specific.
+= Compare estimates with actuals and learn.
+~ A spike maps the controller's undocumented functions.
+! Calibrating estimates
+
+# R8 H I government S 3
+A team cannot estimate an integration because nobody knows how the other system behaves. What is the best step?
++ Timebox a short investigation, then estimate with what is learned :: It buys down uncertainty cheaply.
+- Give a confident figure anyway so that the plan can be completed today :: It has no basis.
+- Leave integration out of the schedule until the system is better understood :: Known work must be visible.
+- Wait for the other system to be replaced before planning any integration :: It delays needlessly.
+= Investigate before estimating the unknown.
+~ A three-day spike calls the test interface.
+! Spike
+
+# R8 H I general S 3
+Why should an estimate be recorded with its assumptions?
++ So it can be revisited when an assumption proves wrong :: The basis shows when the figure no longer holds.
+- So the estimator can never be questioned about the figure again :: Assumptions invite review.
+- So the schedule can avoid ever being updated after approval :: Updates remain necessary.
+- So the risk register can be removed from the project files :: Assumptions may feed risks.
+= A basis of estimate makes figures testable.
+~ "Assumes two installers and site access from 7 am."
+! Basis of estimate
+
+# R8 P I construction S 4
+A project manager has productivity records from three past masonry jobs. One was built in an unusually mild season with an expert crew. How should the records be used?
++ Adjust for the differences in conditions before applying any rate :: History helps only when made comparable.
+- Use the fastest rate, as it shows what the work can achieve :: It reflects unusual conditions.
+- Average all three without looking at how the jobs differed :: Bias would carry through.
+- Ignore all three records and rely on a fresh guess instead :: Useful evidence would be lost.
+= Normalise historical data before reuse.
+~ Apply a wet-season factor to the mild-season rate.
+! Comparable history
+
+# R8 P I it S 4
+A vendor says its software is "typically installed in six weeks". Your organisation has complex approvals and old data. What should the project manager do with the figure?
++ Ask for the conditions behind it and compare them with yours before planning :: A benchmark needs a matching context.
+- Put six weeks in the schedule, since the vendor knows its own product best :: Your conditions may differ greatly.
+- Discard it and assume that the installation will take a full year instead :: That has no basis either.
+- Add a contract clause obliging your own approvers to finish in six weeks :: It does not make them faster.
+= Test benchmarks against your circumstances.
+~ The six weeks exclude data cleansing.
+! Vendor benchmark
+
+# R8 A I finance S 4
+A new team has no velocity history and is asked for a release forecast. What should the project manager advise?
++ Give a wide provisional range and narrow it after a few sprints of real data :: Early evidence quickly improves forecasts.
+- Borrow another team's velocity and state the date as a firm commitment :: Scales and contexts differ.
+- Refuse any forecast until the team has worked together for a full year :: Stakeholders need a view sooner.
+- Assume each developer delivers one point a day and fix the release date :: Points do not convert that way.
+= Forecasts firm up as a team builds its own history.
+~ After three sprints the range halves.
+! New team forecast
+
+# R8 P E government S 4
+Every past office move in your organisation has overrun by about 30 per cent, though each plan looked sound. The new team is sure this one will not. What should the project manager do?
++ Use the overrun record to adjust the forecast unless a real difference is shown :: Outside evidence counters optimism.
+- Trust the new team's confidence, as they know the details of this move :: Earlier teams were confident too.
+- Add 30 per cent to each task secretly and present the plan as unpadded :: Reserves should be transparent.
+- Ignore past moves, because every project is unique and cannot be compared :: The pattern is informative.
+= Reference data from similar projects correct optimism bias.
+~ Show the reserve and the history behind it.
+! Reference class forecasting
+
+# R8 H V healthcare S 4
+Past data show that device validation at your hospital takes 10 to 16 weeks. A plan with sprinting software allows six. What should the project manager do first?
++ Check what would make this case different before keeping the six weeks :: A large departure from history needs a reason.
+- Keep six weeks, since sprints make every later activity faster as well :: Sprints may not affect validation.
+- Change it to sixteen weeks without asking why the planner chose six :: There may be a real difference.
+- Drop validation from the schedule and treat it as part of the sprints :: It would hide the effort.
+= Use history as a sense check on estimates.
+~ Perhaps only a minor change needs revalidation.
+! Sense-checking estimates
+
+# R8 A V it S 4
+A team's weekly throughput over 20 weeks ranged from 3 to 11 items. How should a delivery forecast for 70 items be expressed?
++ As likelihoods of finishing by different dates, based on the actual spread :: It keeps the variation visible.
+- As one date calculated from the best week, which the team has shown it can do :: One week is not typical.
+- As one date calculated from the worst week, presented as the expected one :: It is unduly pessimistic.
+- As no forecast, because variation makes history useless for planning :: Variation can be modelled.
+= Sample past throughput to forecast with probabilities.
+~ 85 per cent likely within 13 weeks.
+! Probabilistic forecast
+
+# R8 H B engineering K 4
+Where would a project manager most likely find actual durations from earlier projects in the organisation?
++ In the organisation's historical project records :: These are part of organisational process assets.
+- In the charter of the project now being planned :: It authorises the new project only.
+- In the current stakeholder register :: It records people and interests.
+- In the communications plan for this project :: It covers information flow.
+= Past records are a resource for estimating.
+~ Closed-project schedules in the PMO library.
+! Historical information
+
+# R8 H I mining S 4
+An industry benchmark gives shaft-lining progress of 3 metres a day. The records are fifteen years old and the equipment has changed. What is the best use of it?
++ Treat it as a rough cross-check and seek recent data from comparable work :: Age limits its value.
+- Apply it exactly, because published benchmarks are more reliable than local data :: Publication does not make it current.
+- Double it automatically to allow for fifteen years of better equipment :: The factor is invented.
+- Avoid every kind of benchmark on all future estimates as unreliable :: Recent ones remain useful.
+= Check the age and relevance of benchmarks.
+~ A contractor shares last year's rates.
+! Benchmark currency
+
+# R8 H I manufacturing S 4
+Past projects show that software defects found at factory acceptance usually add three weeks. This plan allows no time after acceptance. What should the project manager do?
++ Add an evidence-based allowance and seek ways to find defects earlier :: History shows a foreseeable need.
+- Leave the plan unchanged, since this team intends to write no defects :: Intention is not evidence.
+- Move acceptance to the last day so that no time is visible after it :: It hides the risk.
+- Tell the customer that acceptance testing will be skipped this time :: It removes a key check.
+= Plan for what history shows is likely.
+~ A pre-acceptance test runs a month early.
+! Historical allowance
+
+# R8 A B general K 4
+What is "yesterday's weather" in agile planning?
++ Planning roughly as much as was completed last time :: Recent actuals are a sound guide.
+- Delaying outdoor work until the forecast improves :: It is not about weather.
+- Committing to double the last sprint's result :: That ignores capacity.
+- Using the average of other teams' past results :: It uses the team's own data.
+= Recent actual performance is a practical predictor.
+~ Last sprint 24 points, so plan about 24.
+! Yesterday's weather
+
+# R8 P V construction S 4
+A schedule assumes that concrete floors take five days each, the rate achieved on a simple rectangular block. This building has irregular floors. What should the project manager do?
++ Seek data from comparably complex buildings or revise the rate with the crews :: The analogy is weak.
+- Keep five days, as the same contractor and the same concrete are being used :: Geometry affects productivity.
+- Use four days for the later floors to offset any early slowness in advance :: It assumes gains without evidence.
+- Remove floor durations and schedule only the date the roof is to be finished :: Control would be lost.
+= An analogy is only as good as the similarity.
+~ Curved edges add formwork time.
+! Weak analogy
+
+# R8 H I healthcare S 4
+A lessons register says that ethics approval took four months, not the planned one, on the last two studies. A new study plan allows one month. What is the best action?
++ Revise the duration, or show what has changed to justify one month :: Repeated evidence should not be ignored.
+- Keep one month, since that is the period stated on the committee's website :: Actual experience differs.
+- Keep one month and start the study work before approval is received :: It may be unethical and unlawful.
+- Delete the lessons entries so that the new plan is not questioned :: It destroys knowledge.
+= Apply recorded lessons to new estimates.
+~ Submit earlier and prepare answers to common queries.
+! Lessons in estimates
+
+# R8 A V government S 4
+A team's velocity fell after two members left and one new person joined. The release forecast still uses the old average. What should the project manager do?
++ Reforecast with a cautious capacity view and update it as new data arrive :: Past data apply to the past team.
+- Keep the old average, because velocity belongs to the project, not the people :: Team change affects velocity.
+- Require the remaining members to maintain the old figure through overtime :: It is unsustainable.
+- Stop forecasting until the team has been stable for the rest of the release :: Stakeholders still need information.
+= History is weaker when the team changes.
+~ Use the last two sprints as the new guide.
+! Team change and velocity
+
+# R8 H V finance S 4
+Your analogous estimate says nine months and your bottom-up estimate says fourteen. What should the project manager do?
++ Compare the assumptions of both to find the cause of the gap :: The difference reveals missing or mismatched scope.
+- Take the average of eleven and a half months and move on :: It hides the reason.
+- Choose nine months because the sponsor will find it easier to accept :: Convenience is not evidence.
+- Choose fourteen months because detailed figures are never wrong :: Detail can also contain errors.
+= Use one method to challenge another.
+~ The old project had no data migration.
+! Cross-checking estimates
+
+# R8 H V it S 4
+A programme wants a common benchmark for "feature delivery time". Teams start the clock at different points. What should be done before comparing?
++ Agree one definition of start and finish and restate the data :: Like must be compared with like.
+- Rank the teams on current figures and correct the definitions next year :: The ranking would be misleading.
+- Use the shortest figure as the target for every team from next month :: It may reflect a later start.
+- Average all figures, which cancels the differences in definition :: Averaging does not align them.
+= Define measures consistently before benchmarking.
+~ One team counts from idea, another from coding.
+! Consistent measures
+
+# R8 P B manufacturing K 4
+What is the main weakness of analogous estimating?
++ Its accuracy depends on how similar the past work really is :: A poor match gives a poor figure.
+- It takes longer than estimating every activity in detail :: It is usually quicker.
+- It cannot be used during the early stages of a project :: It is often used then.
+- It requires three estimates for every single activity :: That is three-point estimating.
+= Judge similarity before relying on an analogy.
+~ Same plant, different product family.
+! Analogy limits
+
+# R8 A I construction S 4
+Crews record how long each repeated apartment fit-out takes. The first five took 12 days, the last five 9. How should the remaining units be forecast?
++ Use recent results and watch whether the learning trend levels off :: Recent data reflect current capability.
+- Use the average of all ten units for each of the units still to be built :: It ignores learning.
+- Assume that times will keep falling by the same amount until almost nothing :: Learning tapers.
+- Use the original estimate, as actual results should not alter a plan :: Forecasts should use evidence.
+= Update forecasts as repeated work shows a trend.
+~ Plan nine days and review every five units.
+! Learning trend
+
+# R8 H V engineering S 4
+A database holds durations for past substation projects but not their scope or conditions. A planner wants to use the average. What should the project manager advise?
++ Find the context behind the records before relying on them :: A number without context can mislead.
+- Use the average, since a large database cancels all differences out :: Differences may be systematic.
+- Use the longest record, which is sure to cover any circumstance :: It may be unrepresentative.
+- Delete the database, because incomplete records have no value at all :: Context may be recoverable.
+= Data need context to serve as benchmarks.
+~ Ask former project managers about the outliers.
+! Data context
+
+# R8 H I general S 4
+After each delivery stage, actual durations differ from estimates. What habit will most improve later estimates?
++ Record actuals with reasons and review them before estimating the next stage :: Learning needs a feedback loop.
+- Change the old estimates to match the actuals so that the records look accurate :: The lesson would be erased.
+- Keep actuals private so that estimators do not feel judged by the results :: Nobody can learn.
+- Wait until closure to collect all the actual durations from memory :: Memory is unreliable.
+= Capture actuals while they are fresh.
+~ "Network design took 50 per cent longer due to late surveys."
+! Recording actuals
+
+# R8 A I healthcare S 4
+A sponsor cites a press article saying similar apps are built "in eight weeks" and asks why yours needs twenty. What should the project manager do?
++ Compare scope, regulation and integration, and show the team's data :: The difference can be explained with evidence.
+- Agree to eight weeks, since other organisations have clearly managed it :: The comparison is unverified.
+- Tell the sponsor that articles are never relevant to project planning :: It dismisses a fair question.
+- Reduce testing to nothing so that the eight-week figure can be met :: It creates serious risk.
+= Examine what an outside claim actually includes.
+~ The article's app held no patient data.
+! Challenging comparisons
+
+# R8 H I it S 4
+A migration plan allows one night to move records. A trial moved 2 million records in five hours on similar equipment; there are 6 million. What should the project manager conclude?
++ About fifteen hours may be needed, so the one-night plan should be revised :: Three times the volume suggests three times the time.
+- Five hours will be enough, since the equipment is the same as in the trial :: Volume has tripled.
+- One night will be enough if the team is told the deadline is firm :: Motivation does not change throughput.
+- The trial is irrelevant, as real migrations cannot be estimated at all :: It is directly relevant.
+= Use trial results to test duration assumptions.
+~ Split the move or add parallel loading, then trial again.
+! Trial data
+
+# R8 H V mining S 4
+A contractor's bid schedule assumes tunnel advance well above anything achieved at your mine. What should the project manager do?
++ Ask for the basis of the rate and compare it with local ground records :: Optimistic rates need justification.
+- Accept it, since the contractor bears the consequences of missing it :: Your project also suffers.
+- Reject the bid at once without letting the contractor explain the rate :: There may be new equipment.
+- Replace the rate with your own figure without telling the contractor :: The plan would lack agreement.
+= Question rates that exceed local history.
+~ A new machine may explain part of the gain.
+! Testing bid schedules
+
+# R8 P E manufacturing S 4
+Setup time on a new line is estimated from a mature line where operators have years of practice. What is the most important adjustment?
++ Allow for the learning period and reduce the allowance as data arrive :: New operations start slower.
+- Use the mature figure, because the machines on the two lines are identical :: Skill affects setup.
+- Use half the mature figure, since newer lines are always much faster :: It is unsupported.
+- Leave setup time out until the new operators become fully experienced :: The work still happens.
+= Benchmarks from mature operations can flatter new ones.
+~ Plan 90 minutes at start, aiming for 40.
+! Maturity of benchmark

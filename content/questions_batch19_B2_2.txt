@@ -1,0 +1,549 @@
+# B2 H I construction S 2
+A project manager wants to identify threats to compliance on a hybrid bridge repair and monitoring project before work begins. Which approach is most useful?
++ Walk through planned activities with specialists, asking where each obligation could be broken :: It links threats to real work and rules.
+- Wait for the first inspection report and build the threat list from its findings, if any :: Threats would surface after breaches.
+- Copy the threat list from a software project, since compliance threats are much alike everywhere :: Bridge work has its own hazards and rules.
+- Ask only the finance team, which sees any fines that the organisation has paid in the past :: Past fines are a narrow view.
+= Identify compliance threats by tracing obligations through the planned work.
+~ Night work near water raises a discharge threat.
+! Threat identification
+
+# B2 A I it S 3
+Developers sometimes copy live personal data into their own laptops to reproduce bugs. The project manager wants to remove this threat. What is the most effective measure?
++ Provide masked test data sets and block copies of live data from leaving the secure system :: It removes both the need and the means.
+- Send a yearly email reminding developers that personal data should be handled with great care :: Reminders alone rarely change practice.
+- Ask each developer to delete the copies once the bug has been fixed, trusting them to remember :: Copies may persist and be lost.
+- Record the practice as an accepted risk, because bugs must be reproduced as quickly as possible :: This accepts a likely breach.
+= Prefer controls that make the breach difficult over reminders.
+~ A synthetic customer set covers common cases.
+! Preventive control
+
+# B2 H V construction S 3
+A hybrid fit-out uses weekly site walks for safety and sprint reviews for the booking software. A near miss occurs where installers of both meet. What should the project manager do to strengthen compliance methods?
++ Add a joint hazard check for work where the two streams share space :: The gap lies at the interface.
+- Move all safety checks into the sprint review so that one meeting covers everything :: Site hazards need checks on site.
+- Keep the methods separate, since each stream already complies in its own area :: The near miss shows an unmanaged interface.
+- Ask the software installers to stay off the site until the fit-out has finished :: This may be impractical and avoids the control.
+= Check compliance at interfaces between work streams.
+~ Cable runs under a working scaffold.
+! Interface hazards
+
+# B2 P B general K 3
+What does a compliance checklist mainly help a team to do?
++ Confirm consistently that required steps have been completed :: It reduces omissions.
+- Guarantee that no regulation will ever change during the project :: A checklist cannot control external change.
+- Replace the expert judgement needed for unusual situations on site :: It supports judgement.
+- Decide how much budget each department receives every year :: Unrelated purpose.
+= Checklists reduce omissions in repeated work.
+~ A pre-pour list includes the permit number.
+! Compliance checklist
+
+# B2 P B healthcare S 3
+A clinic project requires all staff entering treatment areas to hold current vaccination evidence. Contractors arrive daily. Which method best supports compliance?
++ Check evidence at site induction and issue access only when it is confirmed before anyone is let in :: The control acts before entry.
+- Ask contractors to confirm aloud at the door that their records are all up to date :: Unverified statements are weak.
+- Audit the records at project closure and report any contractor who lacked them :: Exposure would already have happened.
+- Put the rule in the contract and assume that every contractor firm will follow it :: A clause needs checking.
+= Use gate controls for conditions of entry.
+~ Passes expire with the certificate.
+! Access control
+
+# B2 P V engineering S 2
+A lead designer is also the only person who checks that designs meet the safety code. What threat does this create, and what should the project manager do?
++ Errors may go unseen, so arrange independent checking by someone who did not produce the design :: Self-review weakens assurance.
+- No threat exists, because the designer knows the drawings better than anyone else could :: Familiarity can hide errors.
+- The threat is delay only, so ask the designer to check the drawings more quickly :: Speed is not the main concern.
+- The threat is cost, so stop checking any drawing that resembles an earlier one :: This removes assurance.
+= Separate doing from checking for important obligations.
+~ A second chartered engineer signs the calculations.
+! Independent checking
+
+# B2 A V finance S 3
+A team releases many times a day. A manual compliance review of each change cannot keep pace, and some changes go out unreviewed. What should the project manager help introduce?
++ Automated checks in the release pipeline, with human review for higher-risk changes :: Controls match the pace and the risk.
+- A single monthly review at which every change of the past month is examined together :: Breaches would be live for weeks.
+- A slower release cycle of once a quarter so that manual review can keep up with it :: This gives up agility when better controls exist.
+- A rule that developers declare their own changes compliant with a tick in the ticket :: Self-declaration is weak assurance.
+= Automate repeatable checks and focus people where risk is high.
+~ A change to fee logic needs a named reviewer.
+! Compliance automation
+
+# B2 H I manufacturing S 2
+A hybrid production upgrade depends on one person who knows the chemical reporting rules. She plans to retire mid-project. What should the project manager do?
++ Record this as a compliance threat and arrange knowledge transfer and a successor now, while she can still teach it :: Loss of knowledge could cause missed duties.
+- Wait until she has left and then ask her replacement to find out what the rules are :: Knowledge would be lost.
+- Ask her to sign all of next year's reports in advance before her leaving date arrives :: Signing unseen reports is improper.
+- Nothing, since reporting rules are public and anyone can read them whenever required :: Applying them takes knowledge.
+= Treat dependency on one expert as a threat.
+~ A deputy shadows two reporting cycles.
+! Key person threat
+
+# B2 A V government S 3
+A grant-funded agile project must spend within approved cost categories. Staff often book travel to the equipment line. Which method would best prevent this?
++ Restrict each code's allowed expense types in the booking system and train staff on what each one may be used for :: It stops errors at entry.
+- Correct the mistakes in one large adjustment shortly before the funder's final audit :: Late correction hides control weakness.
+- Ask the funder to merge all categories so that the booking errors no longer matter :: The grant terms are set.
+- Remind staff at the closing meeting that travel should not be booked to equipment :: Too late to prevent errors.
+= Design controls that prevent error at source.
+~ Travel cannot be entered against equipment.
+! System control
+
+# B2 H I mining S 2
+A mine's hybrid project introduces autonomous water pumps. Which of these is a threat to environmental compliance that the team should assess?
++ A control fault that lets discharge exceed the permitted volume unnoticed :: It links a failure mode to a binding limit.
+- A preference among operators for the manual pumps that they used before :: Adoption issue, not an environmental threat.
+- A delay in choosing the paint colour for the new pump station doors :: Immaterial to compliance.
+- A change in the format of the monthly progress report to the sponsor :: Reporting format is not the threat.
+= State threats as ways an obligation could be broken.
+~ A flow alarm and automatic shut-off are added.
+! Environmental threat
+
+# B2 P B it K 3
+Which of these is a preventive compliance control?
++ Requiring two-factor sign-in before access to sensitive records :: It stops unauthorised access in advance.
+- Reviewing access logs after a complaint has been received :: That is detective.
+- Restoring deleted files from a backup after an incident :: That is corrective.
+- Writing a report on a breach that has already happened :: That is after the event.
+= Preventive controls act before a breach.
+~ A stolen password alone is not enough.
+! Control types
+
+# B2 P B engineering S 3
+A welding programme must show that every welder is qualified for the procedure used. What is the best method?
++ Keep a qualification matrix checked before any welding work is assigned :: Only qualified people are allocated.
+- Ask welders at the end of each month which procedures they believe they are qualified for :: Belief is not evidence.
+- Inspect a sample of welds and infer that the welders must therefore hold qualifications :: Weld quality does not prove certification.
+- Rely on the labour agency's general statement that all of its welders are competent :: General statements are not specific evidence.
+= Verify competence before assigning regulated work.
+~ An expired ticket blocks the allocation.
+! Qualification matrix
+
+# B2 A I healthcare S 3
+An agile team must keep evidence for a medical software regulator. Developers fear heavy paperwork. What approach fits best?
++ Generate traceability from the backlog, tests and builds as the work is done :: Evidence arises from normal work.
+- Write all of the regulatory documents from memory in the month before submission :: Reconstructed records are unreliable.
+- Argue to the regulator that working software is evidence enough of safety :: Regulators require specific records.
+- Assign the documents to one junior member who takes no part in the development :: Detached records drift from reality.
+= Produce compliance evidence as a by-product of disciplined work.
+~ Each requirement links to its passing test.
+! Traceability evidence
+
+# B2 P V construction S 2
+A main contractor's subcontractor chain is four deep. The project manager worries that labour law duties are not met on site. Which threat response is most effective?
++ Require visibility of every tier and verify worker records through site checks against pay and identity records :: It tests reality beyond the paper chain.
+- Obtain a signed declaration from the first tier and treat the deeper tiers as its concern :: Accountability and reputation remain exposed.
+- Include a clause forbidding lawbreaking and take no further action unless it is reported :: A clause without checks is weak.
+- Remove all subcontractors and have the project team perform the specialist work itself :: Impractical and likely unsafe.
+= Verify compliance down the supply chain.
+~ Random checks match badges to payroll records.
+! Supply chain assurance
+
+# B2 H E finance S 2
+A bank's hybrid project depends on a vendor's cloud service. The vendor now plans to add a processing site in another country, which the contract permits with notice. Notice arrived today. What should the project manager do?
++ Have the transfer assessed against data rules within the notice period and respond before the window for objection closes :: Contract permission does not settle legality.
+- Take no action, since the contract permits the move and the vendor has given proper notice :: The bank's own legal duties remain.
+- Terminate the vendor contract immediately, before any assessment of the change has been made :: Premature and potentially costly.
+- Record the notice in the monthly report and examine it after the new site is in use :: The chance to object would pass.
+= A contract right for a supplier does not remove your regulatory duty.
+~ An objection is lodged pending safeguards.
+! Supplier change notice
+
+# B2 P I government S 3
+A records digitisation project destroys paper originals after scanning. The law allows this only if images meet set quality and integrity tests. What method should be in place?
++ Check images against the tests and hold originals until each batch passes :: Destruction is irreversible, so verification comes first.
+- Destroy originals daily to save space and rescan any image later found to be poor :: Rescanning is impossible after destruction.
+- Check one batch at the start of the project and assume the scanner stays accurate :: Quality can drift.
+- Ask scanning staff to discard any original whose image looks acceptable to them :: Unverified personal judgement.
+= Verify before any irreversible step.
+~ Batch 14 is rescanned before shredding.
+! Verify before destroying
+
+# B2 P V general N 3
+A project's compliance issues are mostly found by external inspectors, and rarely by the team. What does this most suggest?
++ Internal checks are weak or absent and should be strengthened :: Detection comes too late.
+- The inspectors are stricter than the law and their findings can safely be disregarded :: Nothing shows that.
+- The team complies well, since inspectors would otherwise find far more problems than now :: The pattern shows missed detection.
+- Inspections should be discouraged so that fewer findings are recorded against the project :: This hides the problem.
+= Find your own gaps before others do.
+~ A weekly self-inspection is introduced.
+! Internal assurance
+
+# B2 A V manufacturing S 2
+A team's product changes every iteration, but its electromagnetic compatibility test is costly and run once. What is the main compliance threat and a suitable response?
++ Later changes may void the result, so assess each change for retest need before it is relied on :: Certification applies to what was tested.
+- The test may be too strict, so lower the requirement for each new version of the product :: The team cannot lower a legal limit.
+- The lab may be busy, so skip retesting whenever a booking is not readily available :: Availability does not waive the rule.
+- No threat exists, since one pass covers any product that keeps the same name :: Design changes can alter emissions.
+= Keep certification valid as the design evolves.
+~ A new power board triggers a retest.
+! Change impact on certification
+
+# B2 P B mining S 3
+A blasting contractor's permit expires next month, midway through the excavation. What should the project manager do?
++ Add renewal to the schedule with an owner and track it well ahead of expiry :: Lapsing permits stop lawful work.
+- Wait until the permit has expired and then ask the contractor how long renewal takes :: Work would stop.
+- Let blasting continue for a short while on the old permit while renewal is processed :: An expired permit does not authorise work.
+- Ignore the date, since permit renewal is solely the contractor's private affair :: The project depends on it.
+= Monitor expiry dates of permits and licences.
+~ A 60 day reminder is set.
+! Permit expiry
+
+# B2 H V healthcare S 2
+A hybrid project runs a pilot of new software on one ward while construction continues next door. Dust barriers are required, but developers prop the barrier door open to carry equipment. What should the project manager do?
++ Stop the practice, and give equipment a controlled route that keeps the barrier intact :: It fixes the breach and removes its cause.
+- Allow it for short periods, as developers are not part of the construction contract :: The rule protects patients whoever opens the door.
+- Post a sign on the door and rely on it without changing how equipment is moved :: The underlying need remains.
+- Move the dust barrier further from the ward so that the door is used less often :: Moving controls needs infection specialists.
+= Remove the practical reason for bypassing a control.
+~ Deliveries go through the service lift.
+! Control bypass
+
+# B2 A V it S 3
+The same person in an agile product team can create a supplier record and approve its payments. What should the project manager do?
++ Split the two duties between different people in the system so that neither one person can do both :: Segregation reduces fraud threat.
+- Keep it, as one person handling both steps avoids delays in paying the suppliers :: Speed does not outweigh the control.
+- Ask the person to sign a pledge of honesty and continue the arrangement unchanged :: A pledge is not a control.
+- Review the payments once at project closure to see whether any appear unusual :: Detection would be late.
+= Segregate duties that would let one person commit and hide fraud.
+~ A second approver releases every payment.
+! Segregation of duties
+
+# B2 P I construction S 3
+Toolbox talks on excavation safety are given, but incidents continue among workers who speak another language. What should the project manager arrange?
++ Deliver training and signs in languages workers understand, and check understanding :: Communication must reach the people at risk.
+- Repeat the same talk more often and ask workers to sign that they have attended it :: Signatures do not show understanding.
+- Replace the affected workers with others who speak the language used on site :: Discriminatory and unnecessary.
+- Give the written safety manual to each worker to study in personal time at home :: It remains incomprehensible.
+= A control only works if people understand it.
+~ Workers demonstrate the shoring check.
+! Accessible training
+
+# B2 A I government S 2
+A team wants to add a website analytics script offered free by an outside firm. What compliance threat should be examined first?
++ Whether visitors' data is sent to the firm without a lawful basis or notice about what is collected :: Third-party scripts can collect personal data.
+- Whether the script's colour scheme fits the public body's visual identity guide :: The script has no visible design concern.
+- Whether the firm will offer a paid version with more charts in the following year :: A commercial question.
+- Whether developers prefer it to the tool they used on their previous project :: Preference is not compliance.
+= Examine data flows introduced by third parties.
+~ A self-hosted alternative is chosen.
+! Third-party data threat
+
+# B2 P E manufacturing C 2
+Two compliance threats are assessed. Threat A has a 40 percent chance of a 50,000 dollar fine. Threat B has a 5 percent chance of a 300,000 dollar fine and would also suspend the operating licence. Which statement is best?
++ A has the higher expected fine, but B needs priority attention for the licence loss :: A is 20,000 and B 15,000 dollars, yet suspension is severe.
+- A should take all the attention, since its expected fine of 20,000 dollars is the larger :: This ignores the licence consequence.
+- B has the higher expected fine, at 30,000 dollars against 20,000 dollars for threat A :: B's expected fine is 15,000 dollars.
+- Both may be ignored, because neither expected fine exceeds the cost of a single control :: No control cost is given, and licence loss matters.
+= Expected monetary value does not capture every consequence.
+~ B receives a dedicated control and owner.
+! Beyond expected value
+
+# B2 A I finance S 3
+An agile project must keep approvals for seven years. Approvals currently arrive in personal chat messages. What method should the project manager introduce?
++ Capture approvals in a controlled repository with retention settings and access rules set for them :: Records stay complete and retrievable.
+- Ask each approver not to delete any chat message for the next seven years or more :: Personal devices are not reliable records.
+- Print the chat messages at closure and place them in a box in the project office :: Gaps and losses are likely.
+- Keep approvals in memory and reconstruct them if an auditor should ever ask :: That is not a record.
+= Route records to a system that enforces retention.
+~ An approval form feeds the archive.
+! Record retention control
+
+# B2 H I manufacturing S 3
+A hybrid line project wants to verify that emergency stops work after each software iteration. What is the best method?
++ Include a physical stop test in the acceptance of every iteration on the line :: Safety function is proven after each change.
+- Test the stops once at installation and rely on that for all later software versions :: Software changes can affect them.
+- Accept a developer's statement that the stop logic was not touched in the iteration :: Unintended effects need testing.
+- Ask operators to report if a stop ever fails to work during normal production :: That discovers failure in a dangerous way.
+= Re-verify safety functions after change.
+~ Each station's button is pressed and timed.
+! Safety regression test
+
+# B2 A V government S 2
+An election of new officials is expected to bring stricter data rules midway through an agile project. Nothing is yet law. How should the project manager handle this?
++ Log it as an external threat, monitor it and keep the design easy to adapt :: Preparation without premature rework is proportionate.
+- Redesign the system at once to satisfy every proposal that any candidate has mentioned :: Costly work on uncertain rules.
+- Ignore it entirely until the new law has been passed and has already taken effect :: There may be too little time then.
+- Stop the project until the election is over and all future policy has been settled :: Disproportionate.
+= Watch emerging regulation and stay adaptable.
+~ Retention periods are made configurable.
+! Horizon scanning
+
+# B2 P B healthcare K 3
+What is the purpose of a site safety induction?
++ To ensure people know the hazards and rules before they start work :: It is a preventive control.
+- To record the opinions of workers on the project's schedule dates :: Not the purpose of induction.
+- To transfer all legal responsibility for accidents to the workers :: Induction does not transfer duties.
+- To replace supervision on site for the rest of the project's duration :: Supervision continues.
+= Inform people before exposing them to hazards.
+~ Visitors watch a short briefing and sign in.
+! Safety induction
+
+# B2 A I it S 3
+An agile support team uses one shared administrator password. An auditor will require actions to be traceable to individuals. What should the project manager arrange?
++ Give each person a named account with only the access the role needs :: Actions become attributable.
+- Change the shared password every week and pass the new one round in the team chat :: Sharing still prevents attribution.
+- Ask the team to write their initials on a paper sheet whenever they sign in :: Easy to omit or falsify.
+- Limit the shared password to the two most senior members of the support team :: Actions remain indistinguishable.
+= Individual accounts make accountability possible.
+~ Logs now show who reset a record.
+! Named accounts
+
+# B2 A V mining S 3
+A self-managing maintenance team wants to skip the equipment isolation check on "simple jobs" to meet its iteration goal. What should the team's facilitator or project manager do?
++ Make clear that isolation is not negotiable and re-plan the work that fits safely within the iteration :: Safety rules are outside team discretion.
+- Let the team decide, since self-management covers how its members choose to work :: It does not extend to mandatory safety rules.
+- Allow the exception for experienced members who have never had an isolation incident :: Experience does not waive the rule.
+- Permit it for this iteration and raise the matter at the following retrospective :: Exposure continues meanwhile.
+= Self-organisation never extends to bypassing mandatory controls.
+~ The goal is reduced by one job.
+! Non-negotiable controls
+
+# B2 H E construction S 2
+A schedule compression plan adds a night shift to recover two weeks on a hybrid project. The plan has been costed and approved in principle. Which compliance threat is most likely to have been overlooked?
++ Breaches of working hour, noise and supervision conditions created by night work :: Compression can create new obligations and risks.
+- A fall in the team's enthusiasm for the weekly progress meeting held on Mondays :: Not a compliance matter.
+- An increase in the number of pages in the schedule that the sponsor has to read :: Immaterial.
+- A change to the order in which the invoices from suppliers are filed by finance :: Unrelated to night work.
+= Check compliance effects of schedule compression.
+~ The permit bars piling after 7 pm.
+! Compression threats
+
+# B2 P I healthcare S 3
+A study collects consent forms from participants. Several forms are found unsigned after data was taken. Which control would best prevent a repeat?
++ Block data entry for a participant until signed consent is recorded :: The control enforces order.
+- Collect the missing signatures at the end of the study when participants may be available :: Consent must precede collection.
+- Remind staff by email each month that consent is an important part of the study :: Reminders may be missed.
+- Let staff sign for participants who agreed aloud during their first visit :: That is falsification.
+= Make the required sequence unavoidable.
+~ The system field is mandatory.
+! Consent gate
+
+# B2 H V engineering S 3
+A hybrid rail signalling project finds that the agile team's tool versions are not recorded, although the safety standard requires reproducible builds. Delivery is on schedule. What should the project manager do?
++ Put tool versions under configuration control now and assess earlier builds for anything already delivered from them :: It closes the gap and addresses past exposure.
+- Start recording versions from the final release, which is the only one that goes live :: Earlier evidence is also needed.
+- Leave the practice alone, since the schedule is healthy and no fault has appeared :: Noncompliance remains.
+- Write down the versions presently installed and present them as used throughout :: This misstates the evidence.
+= Bring configuration under control and check what has passed.
+~ One earlier build is rebuilt and compared.
+! Reproducible builds
+
+# B2 A V it S 2
+A project manager learns that on an agile product the security lead who approves releases reports to the delivery manager, who is rewarded for release dates. What is the compliance threat?
++ Schedule pressure may compromise the independence of security approval :: The incentive can distort judgement.
+- The security lead may approve too slowly because of having too many managers to consult :: Only one line is described.
+- The delivery manager may learn too much about security and start doing the testing alone :: Not a realistic threat.
+- No threat exists, provided the security lead is skilled and has a job description :: Skill does not remove pressure.
+= Assurance roles need independence from delivery incentives.
+~ A second line route to the risk head is agreed.
+! Independence of assurance
+
+# B2 P I government S 3
+A procurement project must show that bidders were treated equally. Bidders email questions to different team members. What method should the project manager set up?
++ One channel for questions, with answers shared with every bidder at the same time and in writing :: Equal information is demonstrable.
+- Let each member answer in the way that seems most helpful to the bidder concerned :: Unequal information invites challenge.
+- Answer the bidders who ask first and ignore later questions to keep things moving :: Unfair treatment.
+- Discuss answers by telephone only, so that no written record can be challenged :: Records are needed.
+= Controlled channels protect fair competition.
+~ A dated question log is published.
+! Equal treatment
+
+# B2 A I engineering S 2
+A design team uses a shared online whiteboard from a personal account for drawings of a secure facility. What should the project manager do?
++ Move the material to an approved tool and check who has had access :: It stops the exposure and assesses it.
+- Ask members to avoid writing the facility's name on any of the boards in that account :: The drawings remain exposed.
+- Leave the boards until the design is complete, then delete the personal account :: Exposure continues.
+- Add a note on each board asking viewers to treat the content as confidential :: A note does not restrict access.
+= Keep sensitive material in approved, access-controlled tools.
+~ Two former contractors still had links.
+! Unapproved tools
+
+# B2 P V manufacturing S 3
+Operators routinely override a guard interlock to clear jams, which happen many times a shift. The project is upgrading the machine. What should the project manager ensure?
++ The upgrade removes the cause of jams or allows safe clearing with guards effective :: Fixing the root cause removes the motive to bypass.
+- The override switch is made harder to find, leaving the jams themselves as they are :: Operators will find another way.
+- A warning label is added beside the override and operators sign to say they have read it :: Labels do not solve the problem.
+- Operators are allowed to override if a supervisor is watching them clear the jam :: The hazard remains.
+= Design out the reason for unsafe workarounds.
+~ A reshaped chute stops most jams.
+! Design out hazards
+
+# B2 H I general S 2
+On a hybrid project, which situation is a threat to compliance rather than an existing noncompliance?
++ A licence that will lapse next quarter if nobody renews it :: The breach has not yet occurred.
+- A vehicle being driven today without the required insurance cover :: That is already a breach.
+- Personal data that was sent last week to the wrong organisation :: That has happened.
+- A fire exit that is currently blocked by stored building materials :: That is a present breach.
+= A threat may cause noncompliance; an issue already has.
+~ Renewal is scheduled with an owner.
+! Threat versus breach
+
+# B2 H I government S 3
+A hybrid project must meet an archiving law. Developers deliver in sprints and records staff review quarterly. Items are often reworked after review. What should change?
++ Records staff give criteria up front and check samples within each sprint :: Feedback arrives while work is fresh.
+- Developers stop delivering until each quarterly review of the records has been completed :: Long idle periods.
+- Records staff review only once, at the end of the project, to reduce the rework :: Rework would grow larger.
+- Developers write their own archiving rules and the records staff accept them unseen :: Loses expert assurance.
+= Shorten the compliance feedback loop.
+~ One sample per sprint is checked.
+! Shorter feedback
+
+# B2 P B engineering K 3
+What is a quality or compliance hold point?
++ A stage beyond which work may not proceed without a required approval :: It protects against irreversible noncompliance.
+- A day on which the whole team takes leave from the project site :: Unrelated.
+- A reserve of money kept for paying any fines that may be imposed :: That is a financial reserve.
+- A list of features that have been postponed to a later release :: That is a backlog.
+= Hold points stop work until verification.
+~ Concrete is not poured until rebar is inspected.
+! Hold point meaning
+
+# B2 P E finance S 2
+A project automating loan decisions passes all functional tests. An analyst notices that approval rates differ sharply by postcode, which closely tracks ethnicity. What should the project manager do?
++ Have the model assessed for unlawful discrimination before it is released :: A proxy can breach fair lending duties.
+- Release it, since ethnicity is not one of the inputs that the model makes use of :: Proxies can still discriminate.
+- Remove the analyst's finding from the test report because all the tests have passed :: Suppression is unethical.
+- Release it and monitor complaints for a year to see whether anyone objects to it :: Harm would accumulate.
+= Test outcomes, not only inputs, for discrimination.
+~ Postcode is reviewed and the model retested.
+! Proxy discrimination
+
+# B2 A V it S 2
+A team adopts a new coding assistant that sends code to an outside service. The client contract forbids disclosure of source code to third parties. What should the project manager do?
++ Stop its use on client code until contract and security review clear it :: Use may already breach the contract.
+- Allow it, because the assistant improves speed and the client benefits from faster delivery :: Benefit does not override the contract.
+- Allow it only for the most junior developers, who need the help more than the others do :: The disclosure is the same.
+- Keep using it and remove the clause from the next version of the contract unnoticed :: Deceptive and improper.
+= Check new tools against contractual duties.
+~ Code already sent is reported to the client.
+! Tool versus contract
+
+# B2 P I construction S 3
+Asbestos may be present in a building due for renovation. What should happen before intrusive work is planned in detail?
++ A survey by a competent person, with the findings shaping the work plan before anyone disturbs the fabric :: Identification precedes disturbance.
+- Workers begin stripping and stop if they see any material that looks suspicious :: Fibres are not reliably visible.
+- The owner is asked whether anyone has ever been ill after working in the building :: Not a valid assessment.
+- Dust masks are issued to everyone and the work proceeds on the original plan :: Masks do not replace a survey.
+= Assess hazardous materials before work.
+~ Ceiling tiles are sampled first.
+! Asbestos survey
+
+# B2 H V mining S 3
+A project relies on a contractor's own monthly reports to show dust limits are met on a hybrid mine upgrade. Readings are always just below the limit. What should the project manager do?
++ Verify with independent sampling and check how the readings are taken at times the contractor does not choose :: Suspicious consistency calls for verification.
+- Accept the reports, since each value shown has stayed inside the permitted limit :: Reports may not reflect reality.
+- Accuse the contractor in writing of falsifying the figures and withhold all payment :: No proof yet.
+- Ask the contractor to report less often, as the results do not seem to vary much :: Less data weakens control.
+= Independently verify self-reported compliance.
+~ Sampling times are found to avoid crushing hours.
+! Verify self-reports
+
+# B2 H E healthcare S 3
+A hybrid lab project must validate equipment before use. To save time, a lead proposes validating software and instrument separately and skipping the combined test. Both parts pass alone. What should the project manager do?
++ Insist on validating the integrated system as it will actually be used :: Components passing alone does not show the whole works.
+- Accept the proposal, since two passed parts must necessarily make a passing system :: Interfaces can fail.
+- Accept it and let the first real patient samples serve as the combined test of the system :: Patients bear the risk.
+- Validate only the software, because it is the part that changed most during the project :: The combination still needs proof.
+= Validate in the configuration of real use.
+~ A unit mismatch appears in the joint run.
+! Integrated validation
+
+# B2 A B it S 2
+An agile website team will use photographs found online. What compliance threat should the project manager address?
++ Use without the rights holder's permission, infringing copyright :: Online availability is not a licence.
+- Pictures that may load slowly for visitors who have an older type of mobile telephone :: A performance concern.
+- Pictures whose colours may not match the scheme chosen by the site's designer :: A design concern.
+- Visitors preferring drawings to photographs when they are asked in a short survey :: A preference.
+= Confirm rights to third-party content.
+~ Licensed images are bought and recorded.
+! Copyright threat
+
+# B2 A V government S 3
+An agile team's compliance training is completed by all, yet the same data handling errors continue. What should the project manager do?
++ Find why the errors occur in the work and change the process or tools that cause them :: Training cannot fix a poor process.
+- Require everyone to repeat the identical online course each month until errors stop :: Repetition is unlikely to help.
+- Record the training as complete and treat the remaining errors as unavoidable :: Completion is not compliance.
+- Dismiss the next person who makes an error, as an example to the rest of the team :: Fear hides errors.
+= Look past training to causes in the process.
+~ Autocomplete was filling wrong recipients.
+! Root cause of errors
+
+# B2 A I construction S 2
+A crew using short work cycles finds that daily scaffold inspections are missed when the cycle plan is busy. What should be done?
++ Make the inspection the first planned task before any work on the scaffold :: It cannot be squeezed out.
+- Move the inspection to the end of each cycle when the crew has more time to spare :: Daily checks are needed before use.
+- Let the crew inspect whenever someone notices that the scaffold looks unusual :: Irregular checks miss faults.
+- Record the inspection as done on busy days and catch up once the work is quieter :: Falsification.
+= Plan mandatory checks as prerequisites.
+~ A green tag is needed to climb.
+! Prerequisite inspection
+
+# B2 A I finance S 3
+Which method best helps a project manager on an agile programme keep sight of many regulatory obligations and their controls?
++ A matrix tracing each obligation to controls, owners and evidence and shows any that lack one :: Gaps become visible.
+- A folder of regulations that each member may consult whenever the need is felt :: No link to controls.
+- A statement of intent signed by the sponsor at the start of the project :: No detail or tracking.
+- A Gantt chart that shows the start and finish date of every work package :: Schedules do not trace obligations.
+= Trace obligations to controls and evidence.
+~ An empty cell flags a missing control.
+! Compliance traceability
+
+# B2 P E mining S 2
+A project changes its haul contractor to save cost. Safety statistics and price are both good. Which compliance threat most needs checking?
++ Whether the new firm's licences, insurance and site competencies transfer to this work :: Approvals are specific and may not carry over.
+- Whether the new firm's trucks are painted in the same colours as those of the old firm :: Irrelevant.
+- Whether the new firm's managers have met the sponsor at a social event before now :: Not a compliance matter.
+- Whether the saving will show in the current quarter's report to the steering board :: A financial question.
+= A supplier change resets competence and approval checks.
+~ Site-specific driver permits are missing.
+! Supplier change
+
+# B2 H V it S 3
+A hybrid project has a security gate before go-live. Testing in the gate finds design flaws that should have been seen months ago. What change best prevents this on the next release?
++ Add threat modelling at design time and security tests during each iteration :: Flaws are found when cheap to fix.
+- Move the security gate a week later so that the developers have longer to finish :: Timing of discovery does not improve.
+- Remove the gate, since its findings arrive too late to be of practical use to anyone :: This removes assurance.
+- Ask the testers at the gate to record only the flaws that can be fixed within a day :: Serious flaws would be hidden.
+= Shift compliance checks earlier while keeping the gate.
+~ A design review spots weak session handling.
+! Shift left
+
+# B2 P I manufacturing S 3
+A project introduces a new solvent. Which control should the project manager seek first?
++ Substituting a less hazardous material where it will still do the job :: Removing the hazard is stronger than protecting against it.
+- Issuing gloves and masks to operators and treating the hazard as then fully controlled :: Protective equipment is the last line.
+- Putting up warning signs around the area where the new solvent is to be used :: Signs inform but do not remove the hazard.
+- Asking operators to limit their own time near the solvent whenever they are able :: Unmanaged and unreliable.
+= Apply the hierarchy of controls.
+~ A water-based cleaner passes trials.
+! Hierarchy of controls
+
+# B2 H V engineering S 2
+Drawings on a hybrid plant project are revised often. A crew has just built to a superseded, non-approved revision. Besides correcting the work, what should the project manager fix?
++ The document control that let an obsolete revision remain in use on site and stop it happening on later revisions :: Addressing the cause prevents recurrence.
+- The crew's attitude, by issuing a written warning to every person who was on shift :: Blame does not fix the system.
+- The frequency of revisions, by forbidding any further design change on the project :: Changes may be necessary.
+- The reporting, by leaving the incident out of the quality records once corrected :: Records are needed.
+= Control which document version is usable.
+~ Site tablets show only approved revisions.
+! Document control
+
+# B2 A I finance S 3
+A squad wants to include a compliance specialist's knowledge without waiting for her reviews. Which practice works best?
++ Write reusable compliance criteria with her and check them in automated tests :: Her knowledge is applied with each change.
+- Ask her to attend every team event for the whole of each day of every sprint :: Wasteful of a scarce expert.
+- Let developers copy her past comments and apply them wherever they seem to fit :: Risk of misapplication.
+- Send her the whole code base at the end of the quarter for one full examination :: Late and overwhelming.
+= Encode expert rules where work happens.
+~ A test rejects fee text without the rate.
+! Compliance as criteria
+
+# B2 H I healthcare S 2
+A hybrid hospital project will connect a vendor's device to the clinical network. Which threat should be assessed with particular care?
++ An unpatched device giving attackers a path to patient systems once it is on the network :: Connected devices widen the attack surface.
+- A device whose casing is a different shade of white from the other equipment on the ward :: Cosmetic.
+- A vendor manual printed in a smaller font than the hospital normally uses for guides :: Minor usability point.
+- A delivery that arrives on a Friday, when the ward is usually at its most busy :: Logistics, not security.
+= Assess security threats from connected equipment.
+~ The device is placed on a separate network segment.
+! Connected device threat

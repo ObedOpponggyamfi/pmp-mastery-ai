@@ -1,0 +1,610 @@
+# R4 P B construction S 1
+A project manager is about to request site staff for a hospital extension. Only a high-level schedule exists. What is needed first to estimate resources reliably?
++ The activities broken down far enough to show what skills and quantities each needs :: Resources are estimated from the work to be done.
+- The names of the people who worked on the last hospital job, so that the same team can be requested again :: Names come after needs are known.
+- The approved salary scales from the human resources department :: Rates price resources; they do not size them.
+- A booking with a labour agency for a large pool of general workers :: This commits before needs are known.
+= Estimate resources against defined activities.
+~ Theatre ventilation needs two certified duct fitters for five weeks.
+! Activity resource estimating
+
+# R4 A I it S 2
+Halfway through a sprint, a developer is taken ill for the rest of it. The sprint goal is at risk. What should the team do?
++ Replan the remaining work among themselves around the sprint goal, telling the product owner what may slip :: A self-managing team adapts openly.
+- Ask the project manager to hand the absent developer's tasks to named colleagues, who work late until all are done :: This bypasses self-management and relies on overtime.
+- Extend the sprint by the number of days that the developer is likely to be away from work :: Sprint length stays fixed.
+- Borrow a developer from another team for the remaining days without asking that team :: It disrupts another team without agreement.
+= Stable teams handle short absences by replanning toward the goal.
+~ A stretch story is dropped and the goal still met.
+! Absorbing absence
+
+# R4 P B engineering K 1
+What does a resource breakdown structure show?
++ Resources grouped by category and type :: It organises what is needed.
+- The work of the project split into smaller deliverables :: That is a work breakdown structure.
+- Who is responsible or accountable for each activity :: That is a responsibility matrix.
+- The dates on which each activity will start and finish :: That is the schedule.
+= It is a hierarchy of resources, not of work.
+~ Labour, then electrical, then high-voltage fitters.
+! Resource breakdown structure
+
+# R4 H V healthcare S 2
+A hospital system project has a dedicated agile team and shares two clinical informatics specialists with daily operations. Their ward work keeps overriding sprint commitments. What should the project manager do?
++ Agree protected days for them with their manager and plan sprint work around those days, reviewed with that manager as needs change :: A visible, agreed allocation makes capacity reliable.
+- Count the specialists as full members in planning and ask them to make up any missed work at the weekends without any extra pay :: This overstates capacity and risks burnout.
+- Replace the specialists with developers, who can be dedicated to the team for the whole of the project :: Developers lack the clinical knowledge.
+- Remove every item needing clinical input until the project is close to its final release :: This defers essential learning and raises risk.
+= Make shared capacity explicit and negotiate it with the owner.
+~ Tuesdays and Thursdays are protected on both calendars.
+! Shared specialists
+
+# R4 P I construction C 2
+Painting 1,440 square metres is planned. One painter covers 40 square metres a day. The work must be finished in 6 working days. How many painters are needed?
++ Six painters :: 1,440 divided by 40 is 36 painter days; 36 divided by 6 is 6.
+- Four painters, working a little faster than the planned daily rate in order to meet the date :: Planning should use the stated rate.
+- Nine painters, allowing a wide margin above the calculated need in case of any delays :: The question asks for the number needed.
+- Thirty-six painters, being the number of painter days that the whole job requires :: Painter days must be divided by the days available.
+= Effort divided by duration gives the number of people.
+~ Six painters x 40 x 6 days = 1,440.
+! Resource quantity
+
+# R4 A I manufacturing S 2
+A team's work queues behind its only person who can program the robot cell. Others are often idle while waiting. What should the project manager encourage?
++ Pairing on robot tasks so that a second person builds the skill while real work goes on, reducing the queue :: It widens the bottleneck permanently.
+- Giving the programmer a longer list of tasks in advance so that the queue never runs empty :: The queue is the problem.
+- Having the idle members start more items while they wait for the robot programmer :: This raises work in progress behind the constraint.
+- Measuring each person's idle time and reporting it to their managers every week :: This blames people for a system issue.
+= Spread scarce skills and limit work that piles up before them.
+~ In six weeks a technician handles routine robot changes.
+! Skill bottleneck
+
+# R4 H B government S 1
+A hybrid records project will need scanners, secure storage rooms and temporary staff. The resource plan lists only staff. What should the project manager do?
++ Add the equipment and facilities, with quantities, dates and who will provide them in the resource plan :: Physical resources need planning too.
+- Leave physical items out, as a resource management plan is meant to cover people and their roles only in this particular plan :: Resources include equipment, materials and space.
+- Ask the temporary staff to bring whatever equipment they think they will need for the scanning while they work on the project :: This is unplanned and insecure.
+- Record the missing items as a risk and wait to see whether anyone raises them later :: Known needs should be planned.
+= Plan people, equipment, materials and space together.
+~ Two scanners, a locked room and shelving from May.
+! Physical resources
+
+# R4 H I mining S 2
+A plant shutdown is scheduled for fixed dates while its control software is developed in sprints. Both need the same two instrument technicians. What should the project manager do?
++ Reserve the technicians for the shutdown window and plan sprint testing outside it, agreed in advance with both streams :: The fixed window is the hardest constraint.
+- Let the technicians decide each morning whether the shutdown or the sprint needs them more :: This leaves critical work to chance.
+- Split each technician's day equally between the two kinds of work for the whole of the project :: Equal splits ignore the shutdown's peak need.
+- Move the shutdown so that the software sprints can proceed without any interruption :: The shutdown dates are fixed.
+= Schedule flexible work around immovable demand.
+~ Integration tests move to the two weeks before shutdown.
+! Fitting around fixed windows
+
+# R4 P V engineering S 2
+A key supplier says a transformer will now arrive eight weeks late. Installation is on the critical path. What should the project manager do first?
++ Analyse the schedule effect and options, including other sources and resequencing, before deciding on any action :: Understand the impact before acting.
+- Tell the installation crew to stand by on site until the transformer arrives so that no time is lost then and then restart all of the work :: Idle crews add cost without recovering time.
+- Order a second transformer from another maker at once, whatever its price or specification :: A hasty order may not fit or arrive sooner.
+- Invoke the penalty clause and wait for the supplier to find a way to keep the original date :: A penalty does not recover the schedule.
+= Assess and plan a response before committing money or people.
+~ A hired unit could allow energisation on time.
+! Late materials
+
+# R4 A B general K 2
+How is capacity usually planned for a stable agile team?
++ Work is selected to fit what the team can do in the iteration :: The team is steady and the scope flexes.
+- People are added to the team until all of the requested work fits into the iteration :: This destabilises the team.
+- Each person is loaded to full hours with tasks set out by the project manager :: Full loading leaves no room for variation.
+- The team works extra hours whenever the requested work is more than usual :: This is not sustainable.
+= Fit the work to the team, not the team to the work.
+~ Recent velocity of 30 points guides the next sprint.
+! Team capacity
+
+# R4 H B finance S 1
+A resource management plan is being drafted for a hybrid audit system project. Which question should it answer?
++ How people and other resources will be acquired, managed and released :: It covers the whole resource life cycle.
+- How the quality of each report will be checked before it is issued :: That belongs in the quality plan.
+- How changes to the agreed scope will be requested and approved :: That belongs in change control.
+- How often the steering group will receive news about the project :: That belongs in the communications plan.
+= The plan runs from identification to release.
+~ Auditors join in March and return to operations in August.
+! Resource management plan
+
+# R4 H V it S 1
+A programme mixes a data centre fit-out and agile application work. Leadership asks for one resource view, but teams plan in story points and the fit-out in person days. What should the project manager provide?
++ A shared calendar of scarce people and equipment, leaving each stream its own estimating unit while showing clashes :: It shows conflicts without forcing false conversion.
+- A fixed conversion of one story point to one person day, so that every stream can be added into one total across the whole programme :: Points are relative and not time units.
+- Two separate reports with no link, since the two methods cannot be related to each other in any way for reporting purposes :: Shared resources still need coordinating.
+- A rule that the agile teams must estimate in person days for as long as the fit-out is running :: This disrupts a working practice needlessly.
+= Integrate at the points of shared constraint.
+~ The network engineer's weeks are visible to both streams.
+! Integrated resource view
+
+# R4 P E construction C 2
+A task needs 240 hours. Two carpenters are each available 6 productive hours a day. A third, who would join after day 10, can also give 6 hours. On which working day does the task finish?
++ Day 17 :: Ten days give 120 hours; 120 more at 18 a day takes 6.7 days.
+- Day 14, as three carpenters working 18 hours a day would complete 240 hours in 13.3 days :: The third is not there for the first ten days.
+- Day 20, because two carpenters at 12 hours a day need exactly that long for the work :: This ignores the third carpenter.
+- Day 12, after the third carpenter has worked for two days alongside the other two :: Only 156 hours would be done.
+= Calculate work done before the change, then the rest at the new rate.
+~ 120 + 7 x 18 covers the remaining 120 during day 17.
+! Duration with changing resources
+
+# R4 A V it S 2
+A manager wants to move two developers out of a high-performing team and replace them with two new hires "with no change to the plan". What should the project manager explain?
++ Velocity is likely to drop while the team re-forms, so the forecast should be revised with the effect shown :: Team change has a real cost.
+- The plan can stay the same, because two people leaving and two joining leaves the head count unchanged :: Head count is not capacity.
+- The new hires should be given separate work so that the remaining members are not slowed by them :: This delays integration.
+- The change must be refused, since an agile team's membership can never be altered once it has formed :: Change is possible with its effects stated.
+= Capacity depends on familiarity as well as numbers.
+~ Forecast 70 percent of usual velocity for two sprints.
+! Team change cost
+
+# R4 P I mining S 1
+Before a drilling campaign, the project manager learns that certified drillers are scarce in the region. When should this be addressed?
++ During planning, by agreeing how and when they will be obtained, well ahead of the first drilling activity :: Long-lead resources need early action.
+- When each drilling activity is about to start, so that no one is paid to wait on site for work :: Scarce people may not be available then.
+- After the first delay appears, so that the request can be supported by evidence of need :: Waiting guarantees the delay.
+- At project closure, as a lesson for the next campaign that the company plans to run :: The risk is live now.
+= Identify scarce resources early and secure them.
+~ A contract reserves two crews from July.
+! Scarce resources
+
+# R4 H I healthcare S 1
+A clinic expansion will train staff on new software while building work goes on. The ward has no cover budgeted for training days. What should the project manager do?
++ Include backfill time and cost in the resource plan and agree it with the ward manager before training dates are fixed :: Training uses real capacity that must be replaced.
+- Schedule the training during staff members' days off, so that ward cover is not affected at all by the building work going on :: This is unfair and likely to fail.
+- Train only the ward manager and rely on that person to pass everything on during busy shifts :: Informal cascade is unreliable.
+- Leave training out of the plan, since it is an operational matter for the clinic and not the project team who are doing the building :: Adoption depends on it.
+= Plan the people needed to receive a change, not only to build it.
+~ Agency cover for two days per nurse.
+! Backfill
+
+# R4 P V government S 2
+Resource levelling of a road scheme pushes completion past a date that is set in law. What should the project manager do?
++ Present options such as extra resources or resequencing, with their costs and risks, so that the client can decide :: The date is fixed, so the resource limit must be revisited.
+- Accept the levelled schedule and inform the client that the legal date will simply be missed this time :: Alternatives have not been explored.
+- Remove the levelling and show the original dates, although the crews cannot work two places at once :: This hides an infeasible plan.
+- Ask the crews to work double shifts for the whole duration without discussing safety or cost :: This risks safety and quality.
+= When levelling breaks a hard date, change the constraint or the approach openly.
+~ Hire a second paving crew for six weeks.
+! Levelling against a fixed date
+
+# R4 A B it K 2
+What is the main effect of a work-in-progress limit on how people are used?
++ It makes the team finish items before starting more :: Flow improves when fewer items are open.
+- It keeps every person busy by giving each of them several items at once :: That is the opposite of limiting.
+- It fixes the number of hours each person may work on any single item :: The limit is on items, not hours.
+- It reduces the number of people who are allowed to join the team :: It does not set team size.
+= Limit open work to expose bottlenecks and finish sooner.
+~ A tester's column holds at most three cards.
+! WIP limits
+
+# R4 P I manufacturing C 2
+Three technicians are each available 40 hours a week, but each spends 25 percent of that on plant breakdowns. How many project hours does the group offer over four weeks?
++ 360 hours :: 3 x 40 x 0.75 x 4 is 360.
+- 480 hours, which is three technicians at forty hours a week for the whole four weeks :: The breakdown time must be removed.
+- 120 hours, which is the time that the three spend on breakdowns over the period :: That is the lost time.
+- 90 hours, being the project time available from the group in one typical week :: The question covers four weeks.
+= Plan with available hours, not contracted hours.
+~ Each gives 30 hours a week.
+! Available capacity
+
+# R4 H V construction S 2
+A modular build runs factory production and site work in parallel. The site crew finishes foundations early and has nothing to do for three weeks before modules arrive. What is the best action?
++ Look for useful site work that can be brought forward without creating new risk or extra cost :: It uses capacity and may protect the schedule.
+- Send the crew away at once and hire a new one when the first of the modules is delivered to site :: Re-hiring may be slow and costly.
+- Press the factory to ship unfinished modules so that the crew has something to install sooner :: This moves defects to site.
+- Keep the crew waiting on full pay so that they are certain to be present on the delivery day :: This wastes money.
+= Rebalance work when one stream gets ahead.
+~ Drainage and landscaping move forward.
+! Idle capacity
+
+# R4 H B it S 1
+A project mixing fixed infrastructure and iterative development needs test licences, cloud capacity and a secure lab. Where should the project manager record when each is needed?
++ In the resource requirements, tied to the activities that use them :: Timing follows from the work.
+- In the lessons register, so that later projects will know that they were needed :: That records learning, not needs.
+- In the stakeholder register, beside the names of the suppliers of each item :: That records people and interests.
+- In the issue log, to be dealt with whenever an activity is held up for lack of one :: This is reactive.
+= Non-human resources have dates too.
+~ Cloud test capacity from week eight to week twenty.
+! Resource requirements
+
+# R4 A I engineering S 1
+An agile team forming for a sensor product lacks anyone who understands radio certification. The need is occasional but critical. What should the project manager arrange?
++ Access to a specialist at agreed points, with the team learning from each visit and passing skill on :: It matches an occasional need and builds skill.
+- A full-time radio certification expert added to the team for the whole of the development :: An occasional need does not justify this.
+- Each team member reading the regulations in spare time so that no specialist is required :: Critical expertise cannot rest on casual reading.
+- A specialist review only after the product is finished and ready to be submitted for testing to the certification body :: Late findings force redesign.
+= Bring specialists in when needed, early enough to shape the work.
+~ A half-day design review each month.
+! Part-time expertise
+
+# R4 P E general N 2
+A histogram shows one analyst at 150 percent in week 3 and 40 percent in week 4. The week 3 activities are A, on the critical path, and B, with one week of float. A takes 100 percent of the analyst and B 50 percent. What should the project manager do?
++ Move B into week 4, where the float covers the delay and the load fits without moving the end date :: The peak goes without moving the end date.
+- Move A into week 4, since it is the critical work that should be given the analyst's full attention :: Delaying critical work moves the finish date.
+- Ask the analyst to work the extra hours in week 3 and take the time back during week 4 :: A schedule solution avoids overload.
+- Shift both activities to week 4, so that week 3 is free for any problems that may arise :: This overloads week 4 and delays A.
+= Use available float to move work and smooth out peaks.
+~ Week 3 falls to 100 percent and week 4 rises to 90 percent.
+! Using float to smooth
+
+# R4 H I finance S 2
+A bank project's shared test environment is used by an agile team and a predictive migration. Bookings clash in most weeks. What should the project manager set up?
++ A jointly owned booking calendar with agreed priority rules :: It makes demand visible and decisions predictable.
+- A rule that the migration always wins, whatever the agile team has planned for that sprint :: A blanket rule ignores urgency.
+- An arrangement where whoever arrives first on Monday has the environment for the whole week :: This is arbitrary and wasteful.
+- A weekly escalation to the steering group, which then decides who may use it each day :: Routine use needs no executive decision.
+= Manage shared assets with visibility and rules.
+~ Migration rehearsals are booked a month ahead.
+! Shared environment
+
+# R4 P V mining S 1
+A mine plans to use its own electricians for a substation upgrade. Maintenance says they can spare only one day a week. What is the best next step?
++ Compare contracting, hiring and extending the schedule, then agree an approach with the people affected on both sides :: Several options exist with different trade-offs.
+- Plan on the electricians being available full time and raise the matter when the work begins :: This builds the plan on a false assumption.
+- Escalate to the mine manager to order maintenance to release all its electricians to the project without looking at other options :: Escalation before options may harm operations.
+- Reduce the substation scope until one day a week is enough to finish by the planned date :: Scope should not be cut silently to fit.
+= Build the plan on confirmed availability.
+~ A contractor does the installation; in-house staff commission it.
+! Make or source labour
+
+# R4 A V government S 2
+A team member is pulled onto "urgent" requests by three different managers, and sprint commitments keep failing. What should the project manager do?
++ Agree with the managers a single route for such requests and a protected capacity for sprint work :: It controls interruptions at their source.
+- Tell the member to refuse every request that comes from outside the sprint, whoever makes it :: This puts the burden on one person.
+- Lower the member's planned hours to zero and plan as if that person were not in the team :: This wastes skill and hides the cause.
+- Ask the member to keep a diary of requests and present it at the end of the project :: Action is needed now.
+= Remove impediments to team capacity.
+~ Urgent requests go to the product owner; one day is reserved.
+! Protecting capacity
+
+# R4 P B construction K 2
+Which technique uses only the available float to even out resource demand?
++ Resource smoothing :: The end date does not change.
+- Resource levelling, which may change the critical path and move the finish date :: Levelling is not limited to float.
+- Crashing, which adds resources to critical work to shorten the schedule :: Crashing adds resources.
+- Fast tracking, which overlaps work that would normally be done in sequence :: Fast tracking changes logic.
+= Smoothing moves work only within its available float.
+~ A non-critical delivery is shifted by three days.
+! Resource smoothing
+
+# R4 H I healthcare S 2
+A hybrid project's coordinator reports that the surgeons needed to approve room layouts have not attended two sessions. The layouts are due next week. What should the project manager do?
++ Find times that fit theatre lists and agree the commitment with their clinical director :: Availability must be secured from those who control it.
+- Approve the layouts on the surgeons' behalf so that the design contractor is not delayed :: The project manager lacks that expertise.
+- Send the layouts by email and state that no reply by Friday will be taken as approval :: Silence is not informed approval.
+- Wait until the surgeons have a quiet period, even if this is some months after the due date :: This lets the schedule slip without action.
+= Reviewers are resources whose time must be planned.
+~ A 30-minute slot before Wednesday's list.
+! Reviewer availability
+
+# R4 H V manufacturing S 2
+A new product introduction shares one pilot line between agile design trials and predictive tooling qualification. Design teams want frequent short slots; qualification needs long unbroken runs. What arrangement works best?
++ Fixed blocks for qualification with regular short trial windows between them, published well ahead to both of the groups :: Both patterns of need are met and predictable.
+- All trial slots cancelled until qualification is complete, so that the long runs are never broken :: This halts design learning.
+- Trials allowed to interrupt a qualification run whenever a team has something ready to test :: Interruptions would invalidate runs.
+- Alternate hours given to each group through the whole working week, every week :: Long runs would be impossible.
+= Shape the calendar to the nature of each demand.
+~ Qualification Monday to Wednesday; trials Thursday and Friday.
+! Line sharing pattern
+
+# R4 P I finance S 1
+Which source is most useful when estimating how many analysts a regulatory reporting project needs?
++ Actual effort from similar past projects, adjusted for differences :: Historical data grounds the estimate.
+- The number of analysts who happen to be free in the department this month :: Availability is not need.
+- The sponsor's target for the total cost of the project, divided by a salary :: A target is not an estimate of work.
+- The figure that was used on the most recent project, whatever kind of work it was :: An unrelated project misleads.
+= Use comparable data and expert judgement.
+~ The last reporting change took 320 analyst days.
+! Historical resource data
+
+# R4 A E it S 2
+Two agile teams depend on one database administrator. Each asks the project manager to give them priority. Both have sprint goals at risk. What should the project manager do?
++ Bring the product owners together to decide the order from the value and urgency of each need :: Those who own priorities should resolve the conflict on value.
+- Assign the administrator to the team that asked first, since that is the fairest rule to apply :: Order of asking ignores value.
+- Divide the administrator's days equally between the two teams for the rest of the project :: A fixed split ignores changing need.
+- Ask the administrator to work evenings so that both sprint goals can be met this time round :: Overtime is a poor standing answer.
+= Resolve resource conflicts by shared priority, and then reduce the dependency.
+~ The payment release goes first; the other team learns basic scripting.
+! Cross-team priority
+
+# R4 P I construction S 2
+Deliveries of blockwork arrive a month early and fill the only laydown area, blocking the crane. What should have been planned?
++ Delivery timing matched to the installation sequence and storage space and the crane plan :: Materials need time and place.
+- A larger crane able to lift its loads over the stacked blocks from anywhere on the site :: This treats the symptom expensively.
+- An order for all materials at the start of the project, to be sure that nothing is missing :: That causes the congestion.
+- A rule that suppliers may choose delivery dates to suit their own vehicle schedules :: The site must control dates.
+= Plan logistics as part of resource planning.
+~ Call-off deliveries two days before each lift.
+! Material logistics
+
+# R4 H I it S 1
+A project's hardware rollout is planned in detail, while its app is built in sprints. How should resources for the app work normally be estimated at the outset?
++ As a stable team over a period, refined as the backlog becomes clearer :: Team cost and capacity are the steady basis.
+- As named people against every future task, each with hours fixed for the whole project :: Tasks are not yet known.
+- As no resources at all, since agile work is not planned until each sprint begins :: A team still has to be funded and formed.
+- As the same number of people as the hardware rollout, so that the two look consistent :: The needs differ.
+= Forecast agile resources as capacity, not task assignments.
+~ Seven people for eight sprints, reviewed quarterly.
+! Team-based estimating
+
+# R4 P V general S 2
+A specialist who is vital to commissioning has given notice. She leaves in four weeks and commissioning is in ten. What should the project manager do first?
++ Plan the handover of her knowledge while arranging a replacement for her, starting in the first week after notice :: The knowledge is at risk now.
+- Ask her employer to extend her notice to ten weeks, and take no other action unless that is refused and no other options have been sought :: Relying on one request wastes scarce time.
+- Move commissioning forward to before she leaves, whether or not the system will be ready by then :: Unready systems cannot be commissioned.
+- Wait for the replacement to be hired and then ask that person to work out what she had done :: The knowledge will have left.
+= Capture knowledge while the holder is still present.
+~ Record procedures and shadow her for three weeks.
+! Knowledge transfer
+
+# R4 A I general S 2
+A teaching content team has one illustrator, and stories wait for artwork. What is a practical short-term step?
++ Plan only as many stories needing art as the illustrator can finish :: Work is matched to the constraint.
+- Start every story at once and leave the artwork for all of them to the final week :: This builds a large queue.
+- Ask the illustrator to lower the standard of each drawing until the queue has cleared :: Quality should not be traded silently.
+- Let writers wait without other work until each drawing is ready for their story :: Capacity is wasted.
+= Plan to the constraint while you work to widen it.
+~ Four illustrated lessons per sprint.
+! Planning to constraint
+
+# R4 P E engineering C 2
+Crashing is being considered. Task A can be shortened by up to 2 weeks at 8,000 a week, task B by 3 weeks at 5,000 a week. Both are on the only critical path. What is the least cost to save 4 weeks?
++ 23,000 :: Three weeks on B at 5,000 and one week on A at 8,000.
+- 20,000, by shortening task B for four weeks at its lower weekly rate of 5,000 :: B can only be shortened by three weeks.
+- 26,000, by taking two weeks from task A and two weeks from task B :: A cheaper mix exists.
+- 31,000, by shortening both tasks by the most that each one allows :: That saves five weeks, more than needed.
+= Crash the cheapest critical task first, up to its limit.
+~ 15,000 + 8,000 = 23,000.
+! Crashing cost
+
+# R4 H I government S 2
+A service launch needs call centre staff for two weeks of heavy demand after go-live. The agile team's plan ends at release. What should the project manager add?
++ Temporary support capacity, arranged and trained before release :: The peak is predictable and needs resources.
+- More developers in the final sprint so that no questions will ever reach the call centre :: Extra developers do not answer calls.
+- A note asking citizens not to telephone during the first fortnight of the new service :: This fails the users.
+- Nothing, as call handling is outside the concern of any team that builds software :: The launch creates the demand.
+= Plan resources for transition as well as build.
+~ Eight agents hired and trained two weeks before launch.
+! Launch support capacity
+
+# R4 H I it S 2
+On a hybrid project, a resource report shows a network engineer assigned 70 hours next week across three activities. What should the project manager do first?
++ Check the activities' float and see what can move without moving the finish date :: Rescheduling may remove the overload without cost.
+- Tell the engineer to complete the 70 hours, as the plan has already been approved by the sponsor :: An infeasible plan needs correcting.
+- Hire a contractor for the whole of the project to take a share of the engineer's work :: This may be unnecessary for one week.
+- Delete the least interesting activity from the schedule so that the hours fall to forty :: Scope cannot be dropped this way.
+= Look for schedule flexibility before adding resources.
+~ One task with five days of float moves a week.
+! Over-allocation
+
+# R4 A V healthcare S 1
+A team building a clinical tool needs a nurse's input daily, but the assigned nurse can give two hours on Fridays. What should the project manager do?
++ Show the effect on delivery and ask the sponsor and ward lead for more suitable access :: The team lacks a resource essential to its way of working.
+- Save every question for Friday and let the developers guess the answers for the rest of the week :: Guesses cause rework.
+- Have a developer with a relative who is a nurse answer the clinical questions from now on :: This is not qualified input.
+- Accept the arrangement and record the slower delivery as normal for a clinical project :: The constraint can be raised and changed.
+= Secure the business knowledge the team needs as a planned resource.
+~ Fifteen minutes by phone each day plus Friday.
+! Business expert availability
+
+# R4 P B it K 1
+What does a resource calendar show?
++ When each resource is available for work :: It records working days, holidays and bookings.
+- The planned start and finish date of every milestone in the project schedule :: That is the milestone schedule.
+- The cost rate that applies to each resource in each month of the project :: Rates are cost data.
+- The meetings that each stakeholder has agreed to attend during the year :: That is not its purpose.
+= Availability drives realistic scheduling.
+~ The surveyor is away for the first two weeks of August.
+! Resource calendar
+
+# R4 P V manufacturing S 1
+A project needs a machine tool that has a nine-month lead time, and design is only half complete. What should the project manager consider?
++ Ordering early for the parts of the specification that are already stable, with risk assessed :: It protects the schedule while controlling rework.
+- Waiting until every drawing is final before contacting any supplier about the machine or asking about its lead time :: This may add months to the project.
+- Ordering the full machine now from a guessed specification and changing it on arrival even if that causes heavy rework :: Changes later may be impossible.
+- Removing the machine from the project and expecting the operations team to buy it later :: The deliverable depends on it.
+= Long lead items need early, risk-aware decisions.
+~ Reserve a build slot and fix options at month three.
+! Long lead items
+
+# R4 H E construction N 2
+A bridge project runs tight on a certified rigging team, while the digital inspection app has spare developer time. The sponsor suggests developers help the riggers. What should the project manager advise?
++ Riggers' work needs certification; seek rigging capacity and use developers where they can help safely :: Resources are not interchangeable.
+- Agree, because idle people in one stream should always be moved to whichever stream is the most pressed :: Skill and certification limit movement.
+- Agree, provided the developers watch a safety video before they start handling the loads :: A video does not certify anyone.
+- Refuse any further discussion and leave both streams to carry on exactly as they are now :: The shortage still needs solving.
+= Check competence and legal authority before redeploying people.
+~ Hire a second certified crew for the deck lift.
+! Skill limits
+
+# R4 A I finance S 2
+A team's velocity has dropped since two members began supporting a live system. How should the next sprint be planned?
++ Using capacity reduced by the expected support load :: The plan reflects real availability.
+- Using the old velocity, so that the team is encouraged to work back up to it :: This sets the sprint up to fail.
+- Using full capacity and moving unfinished items forward every time it happens :: Planned spillover helps no one.
+- Using no estimate at all until the live system no longer needs any support :: Planning must still happen.
+= Plan with the capacity you actually have.
+~ Plan 24 points instead of 32.
+! Capacity adjustment
+
+# R4 P I government S 2
+A contractor's plant operator is repeatedly absent, delaying excavation. The contract requires a qualified operator to be provided. What should the project manager do?
++ Raise it with the contractor's manager and ask for a named cover arrangement while the delay is recorded :: The contractor must meet its obligation.
+- Let a member of the project team operate the excavator on the days when the operator is absent :: This is unsafe and outside the contract.
+- Hire a second contractor straight away and deduct the cost without telling the first one :: This breaches fair contract practice.
+- Extend every affected activity in the schedule and treat the absences as unavoidable :: The problem can be managed.
+= Manage external resources through the agreed relationship.
+~ A trained relief operator is on call.
+! Contracted resources
+
+# R4 H V healthcare S 1
+A hospital wants agile teams for an app and predictive plans for equipment. Both need the same IT security officer, who is consulted late and becomes a bottleneck. What should the project manager do?
++ Plan the officer's involvement across both streams from the start, with booked review points :: Early, visible demand prevents a late queue.
+- Ask each stream to approve its own security and inform the officer after go-live has happened :: This removes a necessary control.
+- Send everything to the officer in one batch just before the equipment is switched on :: This creates the bottleneck.
+- Request a second security officer before estimating how much of the officer's time is needed :: Demand should be known first.
+= Plan scarce reviewers' time like any other critical resource.
+~ A monthly design check for each stream.
+! Reviewer bottleneck
+
+# R4 P E finance C 2
+Renting a scanner costs 900 a week. Buying costs 14,000, with resale at 5,000 when finished. Ignoring other costs, at how many weeks of use do the two options cost the same?
++ Ten weeks :: The net purchase cost of 9,000 divided by 900 is 10.
+- About sixteen weeks, dividing the full price of 14,000 by the weekly rental charge :: Resale value must be deducted.
+- About six weeks, dividing the resale value of 5,000 by the weekly rental charge :: This uses the wrong figure.
+- About twenty-one weeks, adding the resale value to the price before dividing :: Resale lowers, not raises, the cost.
+= Compare net cost of buying with cumulative rental.
+~ Beyond ten weeks, buying is cheaper.
+! Rent or buy
+
+# R4 A I mining S 2
+A self-managing team keeps assigning all the difficult analysis to one senior member, who is now stretched. What should the project manager encourage?
++ The team to discuss sharing that work and growing others into it so that the load is spread and knowledge grows :: Team ownership includes balancing load.
+- The senior member to accept the load, since that person completes it more quickly than others :: This keeps a fragile bottleneck.
+- The project manager to reassign each task personally at every daily meeting from now on :: This undermines self-management.
+- The senior member to be removed from the team so that others are forced to learn the work :: This loses vital knowledge.
+= Coach the team to manage its own load.
+~ Two members pair on each analysis item.
+! Load balancing
+
+# R4 P B construction K 2
+What is a resource histogram mainly used for?
++ Seeing how demand for a resource varies over time :: Peaks and troughs become visible.
+- Showing the logical dependencies between activities in the schedule :: That is a network diagram.
+- Recording who must be consulted about each deliverable of the project :: That is a responsibility matrix.
+- Listing the causes of a defect by how often each one of them has occurred :: That is a Pareto chart.
+= It shows loading against the limit.
+~ Welders peak at twelve in week six against eight available.
+! Resource histogram
+
+# R4 A V it S 2
+An agile project is running late and the sponsor offers ten extra developers for the final month. What should the project manager do?
++ Assess which work can actually be split and absorbed, and the onboarding cost before saying yes to any of the offer :: Late additions can slow a project.
+- Accept all ten at once, since more people will finish the remaining work in proportionally less time :: Effort and duration do not scale that way.
+- Decline the offer outright, as adding people to a late project makes it later in every case :: Some separable work may benefit.
+- Give the ten new developers the most critical work so that they learn the system quickly :: Newcomers on critical work raise risk.
+= Add people only where the work can use them.
+~ Two join for data migration scripts, which are self-contained.
+! Adding people late
+
+# R4 A B general K 1
+Which is typical of an agile team's make-up?
++ Cross-functional, with the skills to deliver increments :: It limits hand-offs.
+- A single specialism, with other work passed to separate departments :: This creates hand-offs and delay.
+- A new set of members drawn from a pool for every iteration :: Stability matters.
+- A large group so that any amount of work can be taken on :: Small teams communicate better.
+= Stable, cross-functional teams deliver with fewer dependencies.
+~ Analysis, build and test all sit in one team.
+! Cross-functional team
+
+# R4 H I engineering S 2
+A survey drone booked for a hybrid mapping project is damaged the week before it is needed. What is the best first step?
++ Check repair time and hire options against the float on the survey, and decide which option protects the date :: Compare the delay with the schedule's tolerance.
+- Postpone the survey until the drone has been repaired, however long the workshop needs for it :: The delay may hit critical work.
+- Buy a new and larger drone at once so that this cannot happen again during the project :: A hasty purchase may be unnecessary.
+- Ask the survey team to estimate the site levels from old maps and carry on with design :: Old data may be wrong.
+= Respond to lost equipment in proportion to its schedule effect.
+~ A hired unit arrives in three days; float is five.
+! Equipment failure
+
+# R4 H I general S 2
+A campus project is ending its build stage. Several contractors and two borrowed staff will soon have no work. What should the project manager do?
++ Release each in a planned way, with handover and notice to their managers, agreed well before the last day :: Orderly release protects knowledge and relationships.
+- Keep everyone assigned until formal project closure in case some further task should appear :: This wastes money and blocks others.
+- Tell them on their final afternoon, so that they stay focused on the work until then :: They and their managers need notice.
+- Let them drift back when they choose and update the resource plan at the very end :: Release should be managed.
+= Plan release as carefully as acquisition.
+~ Electricians leave after snag list sign-off.
+! Resource release
+
+# R4 P V construction S 2
+Two project managers want the same surveyor in the same week. Neither will give way, and the surveyor's manager asks for a single answer. What should be done first?
++ Compare the schedule effect of each delay and agree the order, escalating if they cannot :: Decide on impact before seeking higher authority.
+- Escalate to the portfolio director at once, before either manager has looked at the schedule effect :: Facts should come first.
+- Let the surveyor choose which project to serve, as the person doing the work knows best :: The surveyor should not carry the conflict.
+- Split the week in half without checking whether either survey can be done in that time :: Both may fail.
+= Bring evidence of impact to a resource conflict.
+~ One project has four days of float; the other none.
+! Competing projects
+
+# R4 A I it S 1
+A product will need support after release, and the team that builds it is also to run it. How should this affect resource planning?
++ Reserve part of future capacity for support work :: Running a product consumes team time.
+- Plan new features at full capacity and treat support as something done in spare moments :: There will be no reliable spare time.
+- Form a second team only after the first serious failure of the live product occurs :: This is reactive.
+- Extend the working day permanently so that the feature plan can stay unchanged :: This is not sustainable.
+= Include operational demand in capacity.
+~ A fifth of each sprint is held for support.
+! Support capacity
+
+# R4 H I healthcare S 1
+A lab refit with an iterative software upgrade needs a certified fume cupboard installer. The project manager is not sure such a skill exists in house. What should be done?
++ Check the skills inventory and, if absent, plan how to procure it, including the lead time for hiring or contracting :: Establish the gap before choosing how to fill it.
+- Assign the most experienced general fitter in house and record the certification as a formality :: Certification cannot be assumed.
+- Leave the activity unassigned in the schedule until somebody volunteers to carry it out :: The need would remain unmet.
+- Ask the equipment maker to waive the certification requirement for this one installation :: Standards should not be bypassed.
+= Identify skill gaps during planning.
+~ The maker's certified installer is booked for June.
+! Skill gap
+
+# R4 H V finance S 2
+A transformation has three agile squads and a predictive data migration. A hiring freeze is announced, leaving two planned posts unfilled. What should the project manager do?
++ Rework the capacity plan, show what slips and let the sponsor choose the priorities :: The trade-off belongs with those who own the value.
+- Keep all dates and spread the two posts' work across existing staff without saying anything :: Hidden overload will surface as failure.
+- Take two people from the migration, as its work is planned and can therefore be done later :: Migration dates may be critical.
+- Stop the squad that started last, without looking at what that squad is delivering :: Value, not age, should decide.
+= When capacity falls, replan openly.
+~ One squad's second theme moves to next quarter.
+! Capacity reduction
+
+# R4 P I mining C 2
+Hauling 12,000 tonnes of waste rock is planned with 40-tonne trucks, each making 10 trips a day. The work must take no more than 6 days. How many trucks are needed?
++ Five :: Each truck moves 400 tonnes a day, 2,400 in six days; 12,000 divided by 2,400 is 5.
+- Thirty, being the total of 300 truck loads divided by the 10 trips made each day :: That is truck days, before dividing by six days.
+- Four, which would move 9,600 tonnes and leave the remainder for a seventh day :: This breaks the six day limit.
+- Two, since 12,000 tonnes divided by 6 days and by 1,000 gives that figure :: The units are wrong.
+= Work out output per unit over the period, then divide.
+~ 40 x 10 x 6 = 2,400 tonnes per truck.
+! Equipment quantity
+
+# R4 A V manufacturing S 2
+A team member announces that her other line manager has given her a full-time task, starting Monday, although she is allocated to your project at 80 percent. What should you do?
++ Speak to that manager about the agreed allocation and the effect on the sprint goal, and agree how to meet both needs :: Resolve it with the person who assigns the work.
+- Tell her to ignore the new task, since the project's allocation was agreed before the other one work was ever put forward :: This puts her in an impossible position.
+- Remove her from the sprint plan at once and say nothing, as line managers outrank projects in the team's planning of the work :: The agreement should be checked.
+- Report the manager to the sponsor as having broken an agreement, before making any contact with that manager about it :: Escalation comes after direct discussion.
+= Settle allocation conflicts between those who control the time.
+~ Agree that the new task starts after the sprint.
+! Allocation conflict
+
+# R4 H I it S 2
+Midway through a hybrid project, actual effort on testing is running 40 percent above estimate. What should the project manager do?
++ Find the cause and re-forecast the testing resources still needed with the team, then update the sponsor on the effect :: A forecast should reflect actual performance.
+- Keep the original estimate in the plan, since changing it would make the team appear to have failed to the sponsor and the wider team :: The plan would then mislead.
+- Reduce the amount of testing so that actual effort falls back within the original estimate so that the plan still looks right :: This trades quality without decision.
+- Add testers immediately before finding out why testing is taking longer than expected :: The cause may not be numbers.
+= Compare actuals with estimates and act on the difference.
+~ Unstable builds cause repeat test runs.
+! Re-forecasting effort
+
+# R4 H I engineering S 1
+A firm is deciding whether its own staff or a contractor should build a test rig that it will use once. The skills are not needed again. What favours contracting?
++ The capability has no lasting use and is quicker to obtain outside :: Building in-house skill would not pay back.
+- The rig's design involves trade secrets that the firm cannot safely share with anyone :: That favours doing it in house.
+- In-house engineers have the skills and have no other work planned for those months :: That favours doing it in house.
+- The firm expects to build many similar rigs over the next five years of its work :: Repeated need favours building capability.
+= Make or buy weighs cost, capability, capacity and risk.
+~ A one-off vibration rig is hired in.
+! Make or buy
+
+# R4 H I general S 2
+On a hybrid project, a key piece of rented equipment is needed for three weeks but was booked for two. The rental firm has another customer waiting. What should the project manager do?
++ Look at resequencing the work and at a second source for the third week of the hire :: Options can close the gap.
+- Keep the equipment without telling the firm and pay whatever late fee appears on the invoice :: This breaches the agreement.
+- Compress the three weeks of work into two by asking the crew to skip the safety checks :: Safety cannot be traded.
+- Cancel the booking altogether and look for a new supplier for all three of the weeks :: This risks losing what is secured.
+= Fix booking shortfalls through planning, openly.
+~ Use the two weeks for lifts; hire a smaller unit for the rest.
+! Equipment booking
+

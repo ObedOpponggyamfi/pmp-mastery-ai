@@ -1,0 +1,559 @@
+# B1 P B general K 2
+Why should success measures be agreed before a project's work begins?
++ So that everyone judges the result against the same standard :: Agreement in advance prevents moving goalposts.
+- So that the team can avoid reporting any progress until closure :: Measures support reporting during the work.
+- So that no change can ever be made to the scope :: Measures do not freeze scope.
+- So that the sponsor no longer needs to stay involved :: The sponsor remains accountable.
+= Agree the yardstick before the work.
+~ "Queue time under ten minutes" is agreed at the start.
+! Agreeing measures early
+
+# B1 A I healthcare S 2
+An agile clinic booking project lists "improve patient experience" as its only success measure. What should the project manager do?
++ Work with stakeholders to define observable indicators, baselines and targets :: An aim becomes measurable through indicators with a starting point and a goal.
+- Keep the phrase, because experience is personal and cannot be measured at all so that nobody spends effort on it :: Experience can be measured through surveys, waits and complaints.
+- Replace it with on-time delivery, which is simpler to report to the board and needs no further definition work :: Delivery on time does not show that patients are better served.
+- Let the vendor decide after go-live what counts as an improvement :: The supplier should not set its own test of success.
+= Turn aims into indicators with baselines and targets.
+~ Average wait for an appointment falls from 12 days to 5.
+! Measurable indicators
+
+# B1 P V manufacturing S 2
+A new line must cut scrap from 8 percent to 5 percent. No one has recorded current scrap consistently. What should the project manager arrange first?
++ Measure the present scrap rate with an agreed method :: Without a trustworthy baseline the target cannot be judged.
+- Begin installation and measure scrap only after the line is running well :: There would be nothing reliable to compare with.
+- Adopt the industry average as the plant's own starting figure :: The plant's actual rate may differ widely.
+- Lower the target to 3 percent so that any error is covered by margin :: Changing the target does not fix the missing baseline.
+= Establish the baseline before judging any target.
+~ Two weeks of weighing rejects by shift.
+! Baseline before change
+
+# B1 A I it S 2
+An agile team reports velocity to the board as proof of success. The board wants to know whether customers benefit. What should the project manager propose?
++ Report outcome measures such as task completion and repeat use alongside delivery data :: Velocity shows throughput, not value.
+- Raise the story point estimates so that velocity shows a steeper upward trend so that the board sees clear progress :: Inflated points mislead and prove nothing.
+- Report the number of lines of code written in each sprint instead as the measure of how much value was added :: Code volume is not customer benefit.
+- Stop reporting to the board until the final release is complete :: The board needs information to steer.
+= Measure outcomes, not only output.
+~ Online form completion rises from 40 to 70 percent.
+! Outcome over output
+
+# B1 H I construction S 2
+A hybrid hospital wing project has a fixed opening date and evolving ward software. Which set of success measures is most suitable?
++ Measures covering opening readiness, safety, cost and how well staff can use the ward systems :: It reflects both streams and the purpose they share.
+- The building's handover date alone, since that is the only fixed commitment so that reporting to the board stays simple :: This ignores whether the ward works.
+- The software team's velocity, because it changes most often and is easy to see and which the board already understands well :: Velocity is a planning aid, not a success measure.
+- The count of meetings held between the builders and the developers :: Meeting counts show activity only.
+= Success measures should span the whole solution.
+~ Nurses complete a medication round using the new system.
+! Whole solution measures
+
+# B1 P E finance S 2
+A cost reduction project is judged only on savings. The team could hit the target by dropping checks that protect against fraud. What should the project manager recommend?
++ Add guard measures for fraud losses and control failures that must not worsen :: Counter-measures stop one target being met by harming another.
+- Keep the single savings target, as adding measures would dilute the team's focus :: A single measure invites damaging behaviour.
+- Let the team decide privately which checks are worth removing to meet the figure :: Control changes need proper authority.
+- Replace the savings target with a measure of team satisfaction with the work :: This abandons the project's purpose.
+= Pair a target with guard-rail measures.
+~ Savings count only if fraud losses stay level or fall.
+! Guard-rail measures
+
+# B1 P I government C 2
+A licensing project targets processing time of 10 days, from a baseline of 30. After launch the average is 16 days. What proportion of the targeted improvement has been achieved?
++ 70 percent :: The target improvement is 20 days and 14 days were achieved; 14 divided by 20 is 0.7.
+- 47 percent :: This divides the 14 days saved by the baseline of 30.
+- 53 percent :: This divides the current 16 days by the baseline of 30.
+- 63 percent :: This divides the target of 10 days by the current 16 days.
+= Progress to target is improvement achieved divided by improvement sought.
+~ Baseline 30, now 16, target 10.
+! Percentage of target achieved
+
+# B1 A V general S 2
+A team's chosen measure is "number of help desk tickets closed". Staff start closing tickets quickly and reopening new ones for the same fault. What should the team do?
++ Change to measures that reflect faults resolved, such as repeat contacts :: A measure that can be gamed should be replaced by one closer to the aim.
+- Reward the staff with the highest closure counts to keep up the momentum :: This encourages the gaming.
+- Forbid staff from reopening any ticket once it has been marked as closed :: Users would still have the fault.
+- Keep the measure but report only the weeks when the figures look reasonable :: Selective reporting misleads.
+= Choose measures that are hard to satisfy without delivering value.
+~ Track faults not reported again within 30 days.
+! Gaming a measure
+
+# B1 H I engineering S 2
+A hybrid water main replacement with new monitoring software will cut leaks, but the full effect appears a year after the project closes. How should success be handled?
++ Name a benefit owner and a date to measure leaks after closure :: Benefits that arrive later still need accountability.
+- Declare the benefit achieved at handover because the new pipes are in place :: Installation is not proof of fewer leaks.
+- Keep the project team employed for a year to watch the leak figures :: Operations can own the measurement.
+- Leave leaks out of the success measures, since they cannot be seen at closure :: The main purpose would go unmeasured.
+= Assign later benefits to an owner with a review date.
+~ The network manager reports leakage at twelve months.
+! Benefit owner
+
+# B1 H E it S 2
+A sponsor sets "go live by June" as success. Users say a June release without data migration is useless to them. What should the project manager do?
++ Facilitate agreement on success criteria that state what must work by June, and record it :: Date and usable content must be defined together.
+- Deliver on the June date without migration, as the sponsor holds the budget and deal with the missing data after launch :: A release nobody can use fails the purpose.
+- Delay the date on her own authority until every user request has been met and record the request as out of scope :: She cannot move the sponsor's date alone.
+- Tell users that success is the sponsor's concern and their view is not needed :: Users' adoption determines value.
+= Reconcile differing views of success before committing.
+~ June includes migrated open cases; archives follow.
+! Reconciling success views
+
+# B1 P V mining S 2
+A haul road upgrade is measured by tonnes moved per shift. Midway, a new ore body changes the haul distance. What should the project manager do?
++ Propose a revised measure through change control, showing why comparison has broken :: A measure that no longer reflects the project needs an approved revision.
+- Keep reporting the old figure without comment until the project is closed and let the next project define a better one :: The board would draw false conclusions.
+- Quietly adjust the calculation each month so that the trend stays favourable until the board notices that something has changed :: This is manipulation.
+- Drop performance measurement for the remainder of the road works :: Control is still needed.
+= Revise measures openly when conditions invalidate them.
+~ Switch to tonne-kilometres per shift.
+! Revising a measure
+
+# B1 A B it K 2
+Which of the following is an outcome measure for a new self-service portal?
++ The share of customers who complete a request without calling for help :: It shows a change in what users achieve.
+- The number of screens the developers have built :: That is output.
+- The number of sprints completed so far :: That is activity.
+- The hours the testers have logged on the portal :: That is effort.
+= Outcomes describe changed behaviour or results.
+~ Seven in ten finish online.
+! Outcome measure
+
+# B1 A I finance S 2
+A sponsor wants forty success measures tracked on a six-month agile project. What should the project manager recommend?
++ Select a small set tied to the objectives and track other data only where useful :: Too many measures blur what matters and cost effort.
+- Track all forty, because more data always gives a clearer picture of success and assign one team member to maintain them :: Noise obscures priorities.
+- Track only one measure, so that no one can dispute whether it was achieved :: One measure rarely captures success.
+- Let each team member choose a favourite measure and report it in turn :: Measures must follow objectives.
+= Few, meaningful measures linked to objectives.
+~ Five measures on one page.
+! Focused measures
+
+# B1 P B mining K 2
+Which of these is a leading indicator for a safety improvement project?
++ The percentage of pre-start equipment checks completed :: It precedes and helps predict incidents.
+- The number of lost-time injuries last year :: That records harm after the event.
+- The total compensation paid for accidents :: That is a lagging cost.
+- The count of machines damaged in collisions :: That records events already past.
+= Leading indicators allow action before harm.
+~ Check completion falls, so supervisors act early.
+! Leading indicators
+
+# B1 H V government S 2
+A benefits payment system project is measured on defects found in testing. Testers report very few, yet pilot users cannot finish claims. What does this suggest the project manager should do?
++ Add measures of users completing real claims, agreed with the governance board :: The present measure does not test fitness for use.
+- Accept the low defect count as proof that the users need more training only and add no measures that might confuse the board :: The evidence shows a wider problem that should be examined.
+- Ask testers to record more defects so that the figures match the complaints :: Numbers should not be manufactured.
+- Remove the pilot users and rely on the testers, who know the system better :: Removing evidence hides the problem.
+= Measure fitness for purpose, not only defects.
+~ Claim completion rate becomes a release gate.
+! Fitness for use
+
+# B1 P I construction S 2
+A contract states that a car park is complete when 300 spaces are usable and lighting meets a set standard. What are these statements?
++ Acceptance criteria that form part of how success will be judged :: They define the conditions for accepting the deliverable.
+- Project risks that should be listed with a probability and an impact :: They are required conditions, not uncertainties.
+- Assumptions that may be relaxed if the schedule becomes very tight :: Contract terms cannot be relaxed at will.
+- Lessons learned that will be written up when the car park has opened :: Lessons come from experience.
+= Acceptance criteria make completion testable.
+~ Inspectors count bays and measure light levels.
+! Acceptance criteria
+
+# B1 A E healthcare S 2
+A team building a triage app finds early data showing shorter queues but more patients sent to the wrong department. The agreed measure is queue time. What should the project manager do?
++ Bring both findings to governance and propose that routing accuracy joins the measures :: The agreed measure is hiding patient harm.
+- Report the shorter queues as success, since that is what the board agreed to track and mention the routing errors only if asked :: Honest reporting includes material side effects.
+- Wait for several more releases to see whether the routing errors disappear :: Patients may be harmed meanwhile.
+- Remove the triage step so that routing errors cannot be recorded any longer :: This hides the fault.
+= Escalate harmful side effects that the measures miss.
+~ Misrouted cases are reviewed weekly.
+! Unintended effects
+
+# B1 P B manufacturing K 2
+What does the "T" in a SMART success measure usually stand for?
++ Time-bound :: The measure has a date by which it should be met.
+- Tailored :: Useful but not the usual meaning.
+- Tolerable :: Not part of the acronym.
+- Transferable :: Not part of the acronym.
+= A measure needs a deadline to be judged.
+~ "Scrap below 5 percent by 30 June."
+! SMART measures
+
+# B1 P I mining N 2
+A dewatering project finished on budget and on schedule, but the pit still floods in the wet season. How should the project's success be described?
++ Delivery targets were met but the intended outcome was not :: Success has more than one dimension.
+- Fully successful, because cost and schedule are what the project controls :: The purpose was a dry pit.
+- A complete failure in every respect, including the way the work was managed :: Some targets were achieved.
+- Impossible to describe until the next project in the pit has been completed :: The outcome is already observable.
+= Separate delivery performance from outcome.
+~ Pumps were installed as planned but are undersized.
+! Delivery versus outcome
+
+# B1 H I finance S 2
+A bank's hybrid project combines a regulatory report with customer app improvements. How should success measures be set?
++ Give each objective its own measures, with the regulatory ones treated as must-pass :: Mandatory and value objectives are judged differently.
+- Average all the measures into one score so that a miss can be offset by a gain so that there is only a single figure to report :: A regulatory miss cannot be offset.
+- Use only the app measures, since regulators will state whether the report passed :: The project must still plan to meet it.
+- Use only the regulatory measure, because app improvements are merely optional :: The app objective still matters to the business.
+= Distinguish threshold measures from improvement measures.
+~ The report must be filed; app ratings should rise.
+! Must-pass measures
+
+# B1 A V it S 2
+The sponsor asks the project manager to move an agile product's missed adoption target from launch plus three months to launch plus nine, just before the board review. What should she do?
++ Report the result against the agreed date and propose any new date openly :: The board should see the miss and decide on any change.
+- Change the date in the pack, as the sponsor owns the success measures :: Silent restatement misleads the board.
+- Leave adoption out of this review and raise it when the figures look better :: Omission hides material information.
+- Report the target as met because adoption is expected to arrive in time :: A forecast is not an achievement.
+= Do not move targets to disguise a miss.
+~ The pack shows 45 percent against 70 percent.
+! Moving the goalposts
+
+# B1 A I general S 2
+A team ends each release with a demonstration but never checks whether the released features are used. What should the project manager encourage?
++ Review usage data after each release and let it inform the backlog :: Feedback on actual use tests the value assumption.
+- Add more demonstrations so that stakeholders see each feature several times :: Seeing a feature does not show it is used.
+- Wait until the project ends and then ask the users to recall what they used :: Too late to act, and memory is weak.
+- Treat a well received demonstration as enough evidence of value delivered :: Approval in a room is not use.
+= Close the loop between release and value.
+~ An unused report is dropped from further work.
+! Usage feedback
+
+# B1 P I government N 2
+A training project reports that 95 percent of staff attended courses, but error rates in the work are unchanged. What does this show?
++ Attendance measures activity and not the change in performance sought :: The outcome needs its own measure.
+- The training succeeded, since nearly all staff attended the planned courses :: Attendance was not the aim.
+- Error rates are a poor measure and should be removed from the project :: They reflect the purpose of the training.
+- The remaining 5 percent of staff must be causing all of the errors made :: Nothing supports that conclusion.
+= Measure the intended change, not participation.
+~ Sample cases are checked before and after.
+! Activity measures
+
+# B1 P E engineering C 2
+A project costs 400,000 dollars and is expected to save 120,000 dollars a year after completion. Governance requires payback within three years of completion. Does it meet the test?
++ No, because payback takes about 3.3 years :: 400,000 divided by 120,000 is 3.33 years, which exceeds three.
+- Yes, because payback takes about 2.5 years :: The division gives 3.33, not 2.5.
+- Yes, because three years of savings total 400,000 dollars :: Three years give only 360,000 dollars.
+- No, because payback takes about 4.8 years :: This overstates the period.
+= Payback is cost divided by annual net saving.
+~ A saving of 134,000 a year would just pass.
+! Payback period
+
+# B1 H I manufacturing S 2
+Operators, quality staff and finance each propose a different headline measure for an automation project. What should the project manager do?
++ Relate each to the project objectives and agree a balanced set with the sponsor :: Measures should follow agreed objectives and stakeholder needs.
+- Adopt the finance measure, because money is the language of the governance board :: This ignores quality and operability.
+- Choose the measure that will be the easiest for the project team to achieve :: Ease is not a basis for success.
+- Let each group judge the project by its own measure and report separately :: There would be no shared view of success.
+= Agree a balanced set linked to objectives.
+~ Throughput, first-pass yield and unit cost.
+! Balanced measures
+
+# B1 P B it K 2
+What is a baseline in the context of success measurement?
++ The starting value against which later change is compared :: Improvement is judged relative to it.
+- The highest value the team hopes to reach by the end :: That is a stretch target.
+- The lowest value that the sponsor is willing to fund :: That concerns funding.
+- The final value recorded after the project has closed :: That is a result.
+= A baseline anchors comparison.
+~ Current call volume is recorded before launch.
+! Measurement baseline
+
+# B1 A V government S 2
+A public service team releases monthly. Its success measure, annual citizen satisfaction, reports once a year. What is the best addition?
++ Faster proxy measures that are known to relate to satisfaction :: They give feedback in time to steer.
+- Monthly repeats of the full annual survey sent to every citizen in the area :: Costly and likely to cause fatigue.
+- The count of releases, which can be reported reliably at the end of each month :: Releasing is not satisfying.
+- No addition, since the annual figure is the only one that truly matters here :: A year is too long to wait for direction.
+= Use timely proxies alongside slow outcome measures.
+~ Form abandonment and complaint rates each week.
+! Proxy measures
+
+# B1 H I construction S 2
+A client for a hybrid depot project says the new depot will be successful "if the drivers like it". What is the best next step?
++ Explore with drivers what liking it means and turn that into checkable criteria :: Vague expectations become requirements and measures.
+- Record the client's phrase in the charter exactly as spoken and move on :: It cannot be tested later.
+- Ignore the comment, as personal feelings have no place in a construction project :: User acceptance matters to value.
+- Promise the client that all drivers will like the depot when it is complete :: This cannot be guaranteed or checked.
+= Make soft expectations testable.
+~ Turning space, waiting time and rest facilities.
+! Testable expectations
+
+# B1 H V healthcare S 2
+A records project's charter measures success by go-live. The clinical director now asks for evidence of time saved, which no one baselined. The old system still runs on two wards. What should the project manager do?
++ Measure task times on those wards now and agree the new measure with the sponsor :: A usable baseline can still be captured and the change approved.
+- State that time saved cannot be shown because the charter measured only go-live :: A practical option still exists.
+- Estimate the old task times from staff memory after the old system is removed :: Recall is weaker than observation now available.
+- Claim the time saving promised in the vendor's brochure as the project result :: Vendor claims are not local evidence.
+= Capture a baseline while the old state still exists.
+~ Observers time ten admissions on each ward.
+! Late baseline
+
+# B1 P E government S 2
+A project office proposes the same success measures for every project: on time, on budget, in scope. A flood warning project's aim is earlier alerts to residents. What should the project manager recommend?
++ Keep the common measures and add warning lead time and reach as outcome measures :: Organisational standards are retained while the purpose is measured.
+- Use only the office's three measures, so that projects can be compared fairly :: The purpose would be invisible.
+- Replace the office's measures with alert lead time and drop cost reporting :: Cost and schedule control are still required.
+- Delay choosing measures until the first flood shows how well the system works :: Success criteria must be set beforehand.
+= Add purpose measures to standard delivery measures.
+~ Target a two hour warning reaching 90 percent of homes.
+! Purpose measures
+
+# B1 P B finance S 2
+Who should approve the success criteria of a project?
++ The sponsor, informed by key stakeholders and the project team :: The accountable sponsor approves with relevant input.
+- The project manager alone, because she will be judged against them :: She should not set her own test.
+- The supplier with the largest contract, as it does most of the work :: Supplier interests may differ.
+- The newest team member, to obtain an unbiased view of the project :: Authority and accountability matter.
+= Success criteria need accountable approval.
+~ The sponsor signs the measures with the charter.
+! Approving success criteria
+
+# B1 A I finance S 2
+A team sets a goal for each sprint and a goal for each release. How do these relate to project success measures?
++ They are short steps that should trace to the agreed outcome measures :: Near-term goals connect work to value.
+- They replace outcome measures once the team has finished three sprints :: Goals do not remove outcome tracking.
+- They are private to the developers and unrelated to what governance tracks :: Alignment with governance matters.
+- They are fixed in advance for the whole project and can never be revised :: Agile goals adapt.
+= Trace iteration goals to outcomes.
+~ "Let customers freeze a card" supports fewer support calls.
+! Goal traceability
+
+# B1 P V manufacturing C 2
+A quality project's target is at least 96 percent first-pass yield. Last month 4,600 of 5,000 units passed first time. What should the status report say?
++ Yield is 92 percent, 4 points below target :: 4,600 divided by 5,000 is 92 percent.
+- Yield is 96 percent, exactly on target :: 96 percent would require 4,800 passing units.
+- Yield is 94 percent, 2 points below target :: The calculation gives 92, not 94.
+- Yield is 92 percent, which is above target :: 92 is below 96.
+= First-pass yield is units passing first time divided by units started.
+~ 400 units needed rework.
+! First-pass yield
+
+# B1 H V engineering S 2
+A sustainability objective on a plant project says "reduce environmental impact". The board wants to fund only what it can verify. What should the project manager propose?
++ Specific measures such as energy and water use per unit, with a baseline and audit method :: Verifiable measures need a defined unit and method.
+- A statement from the design team that the new plant is greener than the old one :: Self-assertion is not verification.
+- A count of the environmental meetings held during the design and build phases :: Activity does not show impact.
+- Removal of the objective, since environmental effects cannot be proved at all :: Many effects can be measured.
+= Define how a sustainability claim will be verified.
+~ Kilowatt hours per tonne before and after.
+! Verifiable sustainability
+
+# B1 H I healthcare D 2
+A hybrid clinic project's measures show: cost within 2 percent, schedule on time, patient waiting time target 20 minutes, actual 34 minutes. Which item needs governance attention most?
++ Waiting time, as the intended patient outcome is well off target :: It is the largest gap and reflects the purpose.
+- Cost, because any variance from the budget must be dealt with before others :: A 2 percent variance is likely within tolerance.
+- Schedule, because a project that is on time may be hiding later problems :: There is no evidence of that.
+- None, since two of the three measures are within their agreed limits :: Majority rule does not apply to measures.
+= Attend to the gap that threatens the objective.
+~ Root causes of waiting are investigated.
+! Reading a scorecard
+
+# B1 A E it S 2
+A startup sponsor wants to keep funding a feature stream because "the team is delivering steadily", though the measure it was meant to move has not changed in four releases. What should the project manager recommend?
++ Review the assumption behind the stream and decide to change course or stop :: Steady output without effect suggests the hypothesis is wrong.
+- Continue unchanged, because a steady delivery rate shows a healthy investment :: Output without outcome wastes money.
+- Change the measure to the number of features released so that progress shows :: This hides the failed assumption.
+- Double the team so that the measure moves through a larger volume of features :: More of the same is unlikely to help.
+= Use outcome evidence to pivot or stop.
+~ Interviews show users never wanted the feature.
+! Pivot or persevere
+
+# B1 P B construction K 2
+Which document commonly records a project's high-level objectives and success criteria at authorisation?
++ The project charter :: It states objectives and how success is judged.
+- The activity list :: It lists schedule activities.
+- The quality checklist :: It verifies process steps.
+- The team calendar :: It shows availability.
+= The charter captures success at a high level.
+~ "Open the depot by May with 40 bays."
+! Charter success criteria
+
+# B1 P I it S 2
+A migration's success criterion is "no data lost". How should the project manager make this verifiable?
++ Define the reconciliation checks, counts and sample tests to be run and who signs them :: A criterion needs a method and an owner.
+- Ask the developers to confirm verbally that they were careful during the move :: Assurance is not verification.
+- Wait for users to report missing records during the first year of operation :: Detection would be late and incomplete.
+- Compare only the total file sizes of the old and new databases on the night :: Size can match while records differ.
+= State how each criterion will be tested.
+~ Row counts and balances match by account.
+! Verification method
+
+# B1 H I mining S 2
+A fleet system project delivers hardware in phases and software in iterations. The sponsor wants to know early whether the benefits are likely. What should the project manager set up?
++ Interim indicators at each phase, such as idle time on the trucks already fitted :: Early evidence allows correction.
+- A single benefits review held one year after the last truck has been fitted :: Too late to steer.
+- A report of hardware units purchased against the number planned for purchase :: Purchases are not benefits.
+- A survey of the developers asking how confident they feel about the benefits :: Confidence is weak evidence.
+= Check benefit signals progressively.
+~ Idle time is compared for fitted and unfitted trucks.
+! Interim benefit checks
+
+# B1 A V manufacturing S 2
+Two teams compete on velocity after a manager posts a league table of points. Quality is falling. What should the project manager do?
++ Explain that points are local estimates and move reporting to shared outcome measures :: Comparing points across teams encourages inflation and shortcuts.
+- Convert both teams to one point scale so that the league table becomes fairer :: The measure would still reward volume.
+- Add a prize for the winning team to make the contest more motivating for all :: This worsens the behaviour.
+- Ask each team to estimate lower so that the table shows less of a difference :: Manipulating estimates solves nothing.
+= Velocity is a planning aid, not a ranking.
+~ Both teams report escaped defects and lead time.
+! Velocity misuse
+
+# B1 P V finance S 2
+A merger systems project has success criteria agreed by a sponsor who has since been replaced. The new sponsor talks of different goals. What should the project manager do?
++ Review the criteria with the new sponsor and take any changes through governance :: The baseline stands until formally changed.
+- Replace the criteria with the new sponsor's remarks from their first meeting :: Informal remarks are not an approved change.
+- Continue with the old criteria and avoid raising the subject with the sponsor :: Misalignment would grow.
+- Keep two sets of criteria and choose whichever looks better at project closure :: This is not honest measurement.
+= Reconfirm success criteria when sponsorship changes.
+~ A change request records the new priorities.
+! Sponsor change
+
+# B1 A B general S 2
+An agile project's success criteria include stakeholder satisfaction. When is the best time to measure it?
++ At agreed points during the project as well as at the end :: Early readings allow the project to respond.
+- Only at closure, so that opinions are not influenced while work continues :: Problems would be found too late.
+- Only when a stakeholder has complained formally to the project sponsor :: Silence is not satisfaction.
+- Once at the start, before stakeholders have formed views of the project :: A start reading is a baseline only.
+= Measure satisfaction while there is time to act.
+~ A short pulse survey every two months.
+! Timing of satisfaction
+
+# B1 H E government S 2
+A minister announces that a hybrid tax project will "save 50 million". The business case says savings depend on offices changing their processes, which is outside project scope. What should the project manager do?
++ Make the dependency and its owner explicit in the benefits measures and report both :: The claim is only achievable if the business change happens.
+- Accept the figure as a project success criterion and say nothing of the condition :: The project would be judged on what it cannot control.
+- Publicly correct the minister by stating that the savings will not be achieved :: This oversteps and may be untrue.
+- Add the office process changes to the project scope without seeking approval :: Scope change needs authority.
+= Show who must act for benefits to arrive.
+~ The operations director owns process change.
+! Benefit dependencies
+
+# B1 A I engineering D 2
+After each iteration a product board reviews: target defects per kilometre 2, results by quarter 6, 4, 3. What is the fairest statement?
++ Performance is improving but has not yet met the target :: The trend falls towards 2 but the latest value is 3.
+- The target has been met because defects have halved since the first quarter :: Halving is not the same as reaching 2.
+- Performance is getting worse, since each quarter still records some defects :: The figures are falling.
+- No judgement is possible until at least a further two years of data exist :: A trend and target comparison is possible now.
+= Report both trend and position against target.
+~ One more point of reduction is needed.
+! Trend against target
+
+# B1 A I construction S 2
+A fit-out team's users say what they value most is moving in without disruption. The team measures only tasks completed. What should it add?
++ A measure of lost working hours during each move, agreed with the users :: It reflects what users value.
+- A measure of how many tasks each worker completes on an average day :: This is still output.
+- A count of the design drawings issued to the site during each iteration :: Drawings are not user value.
+- A record of how early the site team arrives for its work each morning :: Attendance is unrelated.
+= Measure what the customer values.
+~ Each floor move targets under half a day of downtime.
+! Customer value measure
+
+# B1 P V government S 2
+At closure, two of five success criteria are unmet, although the sponsor is content and wants them recorded as achieved. What should the project manager do?
++ Record actual results, note the sponsor's acceptance and any follow-up owners :: Acceptance and achievement are different facts.
+- Record all five as achieved, since sponsor satisfaction is what finally counts :: The record would be false.
+- Refuse to close the project until the two criteria have somehow been met :: The sponsor may accept closure with gaps.
+- Remove the two unmet criteria from the closure report to keep it consistent :: Omission misleads later readers.
+= Record results truthfully even when accepted.
+~ "Accepted with gaps; operations to follow up."
+! Honest closure record
+
+# B1 P I mining S 2
+An accommodation camp project has an environmental success criterion on waste sent to landfill. How should the project manager treat it during the work?
++ Plan how it will be measured and review it with other performance measures :: Non-financial criteria need the same tracking.
+- Check it once at closure, as environmental criteria do not affect delivery :: Correction would be impossible by then.
+- Delegate it entirely to the waste contractor and do not ask for the figures :: Accountability stays with the project.
+- Report it only if the regulator asks about waste during a site inspection :: It is an agreed success criterion.
+= Track every success criterion actively.
+~ Monthly weighbridge tickets by waste stream.
+! Tracking environmental criteria
+
+# B1 H B general K 2
+Why might a hybrid project use both milestone measures and flow measures?
++ Each suits a different way of working and together they show overall progress :: Milestones fit planned work and flow measures fit iterative work.
+- Governance bodies require at least two kinds of measure on every project :: No such universal rule exists.
+- Flow measures are only used to check the accuracy of the milestone dates :: Their purpose is different.
+- Milestones are used for cost and flow measures are used for hiring staff :: Neither statement is right.
+= Combine measures that fit each delivery method.
+~ Site milestones plus cycle time for software items.
+! Mixed progress measures
+
+# B1 A I healthcare S 2
+A ward team and developers want a measure for a new handover tool. Which is best?
++ Missed actions per shift handover, compared with before the tool :: It reflects the safety problem the tool addresses.
+- The number of times that nurses open the tool during each working shift :: Opening it does not show better handover.
+- The story points delivered for the handover feature in the last sprint :: This measures effort.
+- The count of fields that the tool asks nurses to complete at handover :: More fields may even add burden.
+= Measure the problem you set out to solve.
+~ Baseline audit of fifty handovers.
+! Problem based measure
+
+# B1 A E it C 2
+An agile support team's target is to resolve 90 percent of requests within two days. Team A resolved 190 of 200 in time and team B 600 of 800. What is the combined result?
++ 79 percent, which misses the target :: 790 of 1,000 requests is 79 percent.
+- 85 percent, which misses the target :: This is the simple average of 95 and 75 percent, ignoring volume.
+- 95 percent, which meets the target :: This is team A alone.
+- 90 percent, which meets the target :: The combined figures do not support 90.
+= Weight results by volume; do not average percentages.
+~ The larger team drives the overall figure.
+! Weighted result
+
+# B1 P I construction S 2
+Success for a road project includes keeping local businesses open during works. Who can best help define how this is measured?
++ The affected business owners, together with the sponsor :: Those who feel the effect can say what keeping open means.
+- The paving subcontractor, who will be working closest to the shop fronts :: Proximity does not give ownership of the outcome.
+- The finance officer, who records the payments made for the road materials :: Payments do not measure disruption.
+- The project manager's line manager, who approves her annual performance :: This is not an affected party.
+= Involve those affected in defining success.
+~ Days with clear pedestrian access.
+! Affected stakeholders
+
+# B1 H V it S 2
+A sponsor wants a single traffic-light score for success. The schedule is green, adoption red and cost green. What should the project manager propose?
++ Show each dimension separately, with any summary rule agreed in advance :: A blended colour can hide a serious failure.
+- Show green overall, because two of the three dimensions are currently green :: The critical problem would be hidden.
+- Show amber overall and remove the individual colours from the board report :: Detail needed for decisions is lost.
+- Hold back the adoption figure until it improves enough to turn to amber :: Withholding is misleading.
+= Do not let summaries hide failing measures.
+~ The board sees red adoption with a recovery plan.
+! Scorecard transparency
+
+# B1 A E government S 2
+An agile grants programme has an outcome target that depends on legislation still being debated. What is the wisest way to set success measures?
++ Agree measures for each plausible outcome and a date to confirm which applies :: Uncertainty is handled openly without leaving success undefined.
+- Define no measures until the law has passed, however long the debate may last :: Work would proceed without a yardstick.
+- Assume the most favourable version of the law and fix the target on that basis :: The assumption may prove false.
+- Measure only the number of sprints completed while the debate is continuing :: Activity says nothing about value.
+= Define conditional measures under uncertainty and revisit them.
+~ Review the targets when the bill passes.
+! Conditional measures
+
+# B1 P B manufacturing S 2
+A packaging project's success criterion is line speed of 200 units a minute. What else should the project manager confirm about it?
++ The conditions and duration under which the speed must be sustained :: A brief peak does not prove capability.
+- The colour of the indicator lights that will display the speed of the line :: Not material to success.
+- The names of all operators who will stand beside the line on the test day :: Names do not define the criterion.
+- The price that competitors are paying for similar lines in other countries :: Market price does not define this test.
+= Specify test conditions for a performance criterion.
+~ Eight hours on the standard carton with under 1 percent rejects.
+! Performance conditions
+
+# B1 P B healthcare K 2
+Which of these is a lagging indicator for a project aiming to reduce medication errors?
++ The number of medication errors recorded last quarter :: It reports results after they occur.
+- The share of staff trained before using the new chart :: That precedes the result.
+- The percentage of prescriptions checked at the bedside :: That is a leading behaviour.
+- The number of wards that have the barcode scanners ready :: That is readiness.
+= Lagging indicators confirm results after the fact.
+~ Errors fell from 14 to 9.
+! Lagging indicators
+
+# B1 H I engineering S 2
+A team can meet the weight target for a new component by using a material that raises cost beyond its limit. Both are success criteria. What should the project manager do?
++ Present the trade-off and options to the sponsor, who sets the priority :: Conflicting criteria need an accountable decision.
+- Choose the lighter material, because weight is the more technical criterion :: She should not set the priority alone.
+- Choose the cheaper material and report that the weight target was also met :: That would be false.
+- Drop the cost limit quietly, as the sponsor cares most about the product :: The sponsor has not said so.
+= Surface trade-offs between criteria.
+~ Option three redesigns a bracket to save weight.
+! Conflicting criteria

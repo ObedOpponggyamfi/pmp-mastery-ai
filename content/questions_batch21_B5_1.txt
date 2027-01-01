@@ -1,0 +1,579 @@
+# B5 P B construction S 1
+A project manager is about to hold the first risk identification session for a school extension. Who should be invited?
++ People with different knowledge of the work, including site staff, users and key suppliers :: Varied viewpoints surface risks that a narrow group would miss.
+- The project manager and the planner only, so that the session stays short and focused :: Two people cannot see every source of risk.
+- The sponsor and other senior managers, since they carry the final accountability :: Seniority does not give detailed knowledge of the work.
+- The main contractor alone, as it will be doing most of the physical work :: One party's view leaves out users and suppliers.
+= Risk identification benefits from a wide range of people who know different parts of the work.
+~ A caretaker may know that the access road floods.
+! Wide identification
+
+# B5 A B it K 1
+What is the difference between a risk and an issue?
++ A risk may happen in the future, while an issue is happening or has happened :: Uncertainty is what marks out a risk.
+- A risk is owned by the sponsor, while an issue is owned by the delivery team :: Either can be owned by anyone suited to handle it.
+- A risk affects cost, while an issue affects only the schedule of the work :: Both can affect any objective.
+- A risk is always bad for the project, while an issue can be good or bad for it :: Risks can be opportunities as well as threats.
+= A risk is uncertain; an issue is a present fact that needs action now.
+~ "The supplier may be late" is a risk; "the supplier is late" is an issue.
+! Risk and issue
+
+# B5 P I mining S 1
+A project manager wants to find risks hidden in the plan for a new tailings pumping station. The plan states that grid power will be available throughout. What should the team do with that statement?
++ Test it as an assumption and record a risk if it may prove false :: Untested assumptions are a common source of risk.
+- Accept it, because statements in an approved plan have already been checked :: Approval does not make an assumption true.
+- Move it to the issue log so that the electrical lead can follow it up :: Nothing has gone wrong yet.
+- Delete it from the plan, since a plan should contain only confirmed facts :: Removing it hides the dependency without managing it.
+= Assumption analysis turns hidden beliefs into risks that can be managed.
+~ Ask how long the pumps can stand still if the grid fails.
+! Assumption analysis
+
+# B5 H I healthcare S 1
+During a clinic refit, a nurse mentions in passing that patient numbers usually double in the winter months. The risk register says nothing about this. What should the project manager do?
++ Log the seasonal surge as a source of risk to the phasing and assess it with the team :: Information from any source should feed identification.
+- Thank her and wait for the next quarterly risk review before writing it down anywhere at all :: A delay risks forgetting it or acting too late.
+- Tell her that operational demand is outside the scope of the project's risk register :: Demand can clearly affect a phased refit.
+- Move all of the remaining works to the summer without looking at the effect on cost or logistics :: A response is chosen only after analysis.
+= New information should be captured when it arrives, then analysed.
+~ Waiting-room works might be moved out of winter.
+! Continuous identification
+
+# B5 H B general K 2
+In a qualitative risk analysis, which two factors are most commonly used to rank risks?
++ Probability and impact :: These give a quick ranking of each risk.
+- Cost of the response and who owns the risk :: These follow once the risk is ranked.
+- Date identified and the person who raised it :: These are records, not measures of importance.
+- Float on the activity and its planned duration :: These are schedule data, not risk ratings.
+= Qualitative analysis ranks risks mainly by how likely they are and how much they matter.
+~ Use a scale with written definitions for each level.
+! Probability and impact
+
+# B5 P I engineering S 2
+Two engineers score the same risk very differently. One means "high impact" as a week's delay, the other as a month's. What should the project manager do?
++ Agree written definitions for each level of probability and impact, then score again :: Shared scales make ratings comparable.
+- Take the average of the two scores and move on quickly to the next risk in the register :: Averaging hides that they are measuring different things.
+- Use the score from the more senior engineer, who has seen many more projects of this particular type :: Seniority does not fix an undefined scale.
+- Remove the impact rating and rank the risk by how probable it is judged to be :: Impact is essential to ranking.
+= Defined rating scales keep qualitative analysis consistent.
+~ "High" might mean more than three weeks' delay.
+! Rating definitions
+
+# B5 P B finance C 2
+A risk has a 25% chance of occurring and would cost $80,000 if it did. What is its expected monetary value as a threat?
++ $20,000 :: The probability of 0.25 multiplied by $80,000 gives $20,000.
+- $60,000 :: This uses the 75% chance that it does not occur.
+- $80,000 :: This is the full impact, ignoring probability.
+- $320,000 :: This divides the impact by the probability.
+= Expected monetary value is probability multiplied by impact.
+~ It helps size a reserve across many risks.
+! Expected monetary value
+
+# B5 P V construction C 2
+A project has three risks: a 30% chance of a $100,000 cost, a 10% chance of a $250,000 cost, and a 50% chance of a $40,000 saving. What is the net expected monetary value?
++ A net cost of $35,000 :: Threats are 30,000 plus 25,000, less the 20,000 expected saving.
+- A net cost of $75,000 :: This adds the expected saving as if it were a cost.
+- A net cost of $55,000 :: This leaves the opportunity out altogether.
+- A net cost of $310,000 :: This nets the full impacts without weighting them.
+= Add expected costs and subtract expected savings.
+~ Opportunities reduce the net figure.
+! Net expected value
+
+# B5 P V manufacturing C 2
+A company can make or buy a component. Making it costs $200,000 with a 20% chance of a further $150,000 in rework. Buying it costs $220,000 with a 10% chance of a further $50,000 in delay costs. Which is better on expected value?
++ Buy, at an expected $225,000 :: Buying is 220,000 plus 5,000, while making is 200,000 plus 30,000.
+- Make, at an expected $200,000 :: This ignores the rework risk.
+- Make, at an expected $230,000 :: This is the making figure, but it is the higher of the two.
+- Buy, at an expected $270,000 :: This adds the whole delay cost without weighting it.
+= Compare each option on its base cost plus probability-weighted extra cost.
+~ Check also whether either worst case is unaffordable.
+! Decision tree comparison
+
+# B5 H I engineering K 2
+A project manager wants to see which uncertain inputs have the greatest effect on total project cost. Which tool shows this most directly?
++ A sensitivity analysis shown as a tornado diagram :: It orders inputs by the size of their effect on the result.
+- A responsibility assignment matrix for the team :: It shows roles, not the effect of uncertainty.
+- A milestone chart of the main delivery dates :: It shows timing only.
+- A stakeholder power and interest grid :: It classifies people, not cost drivers.
+= Sensitivity analysis shows which uncertainties matter most to the outcome.
+~ Exchange rate may dwarf every other input.
+! Sensitivity analysis
+
+# B5 P V government N 2
+A Monte Carlo simulation shows that a bridge project has a 35% chance of finishing by the date the minister has announced. What should the project manager do?
++ Present the probability to the sponsor with the drivers and options to improve it :: Decision makers need the real chance and what would change it.
+- Report the date as achievable, because the simulation shows that it can be met :: A 35% chance is more likely to miss than to meet.
+- Run the simulation again with shorter durations until the probability looks better :: Changing inputs to suit the answer is dishonest.
+- Keep the result within the team and try to recover the time during construction :: The sponsor is denied the chance to decide.
+= Quantitative results should inform honest decisions about dates and budgets.
+~ Show the date with an 80% chance as well.
+! Schedule confidence
+
+# B5 P E engineering S 2
+On a schedule risk model, two parallel paths into commissioning each have an 80% chance of finishing on time, independently. What should the project manager tell the sponsor about commissioning starting on time?
++ The chance is about 64%, because both paths must finish :: Multiplying 0.8 by 0.8 gives 0.64.
+- The chance is 80%, because each of the paths has that figure :: Merging paths lowers the combined chance.
+- The chance is about 96%, because there are two paths to rely on :: This is the chance that at least one finishes.
+- The chance is 40%, because the figure is shared between two paths :: Probabilities are not divided in this way.
+= Where paths merge, independent probabilities multiply, so risk rises.
+~ Watch near-critical paths, not only the longest.
+! Merge bias
+
+# B5 H B general K 3
+A team stops using an untested material and returns to a proven one to remove a threat. Which response is this?
++ Avoid :: The threat is removed by changing the plan.
+- Accept :: Acceptance takes no action to change the exposure.
+- Transfer :: Transfer shifts the financial effect to another party.
+- Enhance :: Enhancement applies to opportunities.
+= Avoidance changes the plan so that the threat cannot affect the objective.
+~ The proven material may be heavier or dearer.
+! Avoid
+
+# B5 P I construction S 3
+A fixed-price subcontractor takes on the risk of difficult excavation. The project manager's deputy says the risk can now be closed. How should the project manager respond?
++ Keep it open, since delay or failure by the subcontractor would still affect the project :: Transfer moves some of the financial effect, not the whole exposure.
+- Close it, because the contract places the whole of the risk with the subcontractor :: A contract cannot stop the project being affected.
+- Close it and open an issue so that the excavation can be watched closely by the site team :: No issue has occurred.
+- Move it to the lessons register, where transferred risks are normally recorded for future use :: The risk is still live.
+= After transfer, the project still has to monitor the risk and the party carrying it.
+~ A failed subcontractor leaves a half-dug hole.
+! Transfer
+
+# B5 P I it S 3
+A data centre move has a risk of a failed overnight transfer. The team plans a full rehearsal two weeks before, to lower the chance of failure. Which response is this?
++ Mitigate :: The action reduces the probability of the threat.
+- Avoid :: The move still happens, so the threat remains possible.
+- Share :: Sharing is a response used for opportunities.
+- Escalate :: The matter stays within the project's authority.
+= Mitigation lowers the probability or impact of a threat.
+~ A rollback plan would lower the impact too.
+! Mitigate
+
+# B5 P V mining S 3
+A low-rated risk of minor paint damage to stored steel would cost more to prevent than to repair. What is the most sensible response?
++ Accept it, record the decision and keep an eye on whether the rating changes :: Acceptance suits risks that are not worth treating.
+- Build a covered store, because every recorded risk should have an active response :: The response would cost more than the harm.
+- Delete it from the register, since no money is going to be spent on the matter :: Accepted risks remain recorded.
+- Transfer it by buying a separate insurance policy for the painted steel sections :: The premium is unlikely to be worthwhile.
+= The cost of a response should be in proportion to the risk.
+~ Touch-up paint may be the whole remedy.
+! Accept
+
+# B5 H B finance K 3
+Which is a response used for opportunities and not for threats?
++ Exploit :: It seeks to make sure the opportunity happens.
+- Avoid :: It removes a threat.
+- Mitigate :: It reduces a threat.
+- Transfer :: It passes a threat's effect to another party.
+= Exploit, enhance and share are aimed at opportunities.
+~ Put your best people on a task that could earn a bonus.
+! Opportunity responses
+
+# B5 P I government S 3
+A grant is available to a road project only if it partners with a university that has the required research status. The team invites the university to join. Which response is this?
++ Share the opportunity with a party better able to capture it :: Sharing allocates part of the benefit to a partner.
+- Transfer the risk to a party that is willing to insure it :: Nothing harmful is being insured.
+- Enhance the opportunity by raising its probability alone, without a partner :: A partner who takes part of the benefit makes this sharing.
+- Accept the opportunity and wait to see whether the grant is offered :: The team is taking active steps.
+= Sharing brings in a partner who improves the chance of gaining the benefit.
+~ Agree how credit and funds will be split.
+! Share
+
+# B5 P I general S 3
+A response plan says that if a supplier has not confirmed the shipping date by 1 June, the team will order from a second source. What is the 1 June condition called?
++ A risk trigger :: It signals that the planned response should start.
+- A risk appetite :: Appetite is the level of uncertainty the organisation will accept.
+- A residual risk :: That is the exposure left after a response.
+- A management reserve :: That is budget held for unforeseen work.
+= A trigger tells the owner when to act.
+~ Put the date in the schedule and the owner's calendar.
+! Risk trigger
+
+# B5 P V it S 3
+After adding a second internet line, a team judges that a small chance of total loss of connection still remains. What should the project manager do with it?
++ Record it as residual risk and check that it falls within the agreed threshold :: Leftover exposure must be known and judged acceptable.
+- Close the risk, because a response has now been put fully in place for it :: The response reduced the risk but did not remove it.
+- Call it a secondary risk, since it appeared only after the response had been chosen :: It is what remains, not something the response created.
+- Keep adding further lines until the chance of losing the connection falls to zero :: Zero risk is rarely affordable or needed.
+= Residual risk is what remains after the response and must be acceptable.
+~ A mobile backup may be judged unnecessary.
+! Residual risk
+
+# B5 H B mining K 4
+Who should be named as the owner of a risk?
++ A person with the knowledge and authority to watch it and act :: Ownership needs both ability and accountability.
+- The project manager for every risk, without exception :: One person cannot manage every risk closely.
+- Whoever happened to raise it at the identification workshop :: The person who spots a risk may not be able to manage it.
+- The team as a whole, so that everyone shares the duty :: Shared ownership often means no one acts.
+= Each risk needs one named owner who can actually do something about it.
+~ The geotechnical engineer owns the slope risk.
+! Risk owner
+
+# B5 P I healthcare S 4
+A response owner has not carried out the agreed action on a high risk, and the trigger date is a week away. What should the project manager do?
++ Find out what is blocking the action and help to remove it, or reassign it :: The response must be in place before the trigger.
+- Wait for the trigger date, since the owner is accountable for the result :: Waiting lets a known high risk go untreated.
+- Lower the risk rating so that the missing action is no longer urgent :: The exposure has not changed.
+- Carry out the action personally without telling the owner that it has been done :: This hides the problem and blurs ownership.
+= Monitoring includes checking that responses are actually carried out.
+~ The owner may be waiting for a purchase approval.
+! Implementing responses
+
+# B5 P V construction S 4
+A risk owner leaves the company halfway through the project. Three of the risks she owned are still live. What should happen?
++ Give each risk to a new owner, with a handover of its status and planned actions :: Live risks must not be left without an owner.
+- Leave her name in the register until a replacement joins the project team :: Nobody would be watching in the meantime.
+- Close the three risks and raise them again if any of them starts to occur :: They are still live and need attention now.
+- Move all three into the contingency reserve so that money covers them :: Money does not monitor or act on a risk.
+= Risk ownership must be handed over like any other responsibility.
+~ Do the handover before her last day.
+! Ownership handover
+
+# B5 P I finance S 5
+A reserve was set aside for a foreign exchange risk. The payment has now been made and no loss occurred. What should the project manager do?
++ Close the risk and release its reserve according to the risk management plan :: Reserves tied to expired risks should not be quietly spent.
+- Keep the money in the budget for any extras the team may want later on :: Reserve is not a fund for new scope.
+- Move the money to another activity that is currently overspending its budget :: This hides an overrun.
+- Leave the risk open so that the reserve remains available until project closure :: The risk can no longer occur.
+= Close expired risks and handle their reserves openly.
+~ Reserve burn-down shows what remains against what is still exposed.
+! Closing risks
+
+# B5 H B engineering K 5
+What is contingency reserve meant to cover?
++ Identified risks that have been accepted or have residual exposure :: It is planned for known uncertainty.
+- Any new work that the customer asks for during delivery :: New work needs a change request and funding.
+- Errors in the original estimate that nobody wants to report :: Estimating errors should be corrected openly.
+- Wholly unforeseen events within the scope of the project :: Management reserve covers these.
+= Contingency reserve is for identified risks; management reserve is for unforeseen work.
+~ Rock found where borings warned of it draws on contingency.
+! Contingency reserve
+
+# B5 P V government S 5
+A problem that no one had foreseen requires extra in-scope work. The contingency reserve is tied to listed risks. Where should the project manager seek funds?
++ From the management reserve, through the approval that its use requires :: Management reserve covers unidentified risks within scope.
+- From the contingency for another listed risk, without recording the move :: This leaves that risk uncovered and hides the change.
+- By cutting testing, so that the cost baseline does not need to be changed :: This trades an open cost for a hidden quality risk.
+- From the next financial year's budget for a different programme of work :: The project has no authority over that money.
+= Unknown risks are funded from management reserve with proper approval.
+~ The cost baseline is then updated.
+! Management reserve
+
+# B5 P E finance C 5
+A project's cost estimate for the work is $900,000. Identified risks justify a contingency of $60,000, and management sets a management reserve of $40,000. What are the cost baseline and the project budget?
++ Baseline $960,000 and budget $1,000,000 :: The baseline includes contingency; the budget adds management reserve.
+- Baseline $900,000 and budget $960,000 :: This leaves contingency out of the baseline.
+- Baseline $1,000,000 and budget $1,060,000 :: This counts contingency twice.
+- Baseline $940,000 and budget $1,000,000 :: This puts management reserve in the baseline instead of contingency.
+= Cost baseline equals estimates plus contingency; budget adds management reserve.
+~ Performance is measured against the baseline.
+! Baseline and budget
+
+# B5 P I manufacturing S 5
+A risk the team had listed and accepted now occurs: a machine needs an extra part costing $8,000. Contingency covers it. What should the project manager do?
++ Use the contingency as planned, and update the register and the reserve balance :: This is exactly what the reserve was set aside for.
+- Raise a request to increase the budget before ordering the extra part for the machine :: Funds for this risk are already approved.
+- Charge the part to the management reserve, because the event has now occurred :: Management reserve is for unforeseen events.
+- Delay the order until the sponsor has formally approved the same risk a second time over :: The acceptance was already agreed.
+= Accepted risks are funded from contingency when they happen.
+~ Record the actual cost for future estimates.
+! Using contingency
+
+# B5 P B healthcare S 6
+A project manager must report risk to a hospital board that meets quarterly. What is most useful for the board?
++ The few most important risks, their trend and any decision needed :: Senior readers need focus and a clear request.
+- The full register with every field for every risk on the project :: Detail buries what matters.
+- The number of risks opened since the last meeting of the board :: A count says nothing about exposure.
+- A statement that risk is being managed in line with the plan :: Reassurance gives the board nothing to act on.
+= Tailor risk reporting to the decisions that the audience must make.
+~ Show whether each top risk is rising or falling.
+! Risk reporting
+
+# B5 P I it S 6
+Risk reviews on a network upgrade have shrunk to reading out the register, and nothing changes. What should the project manager do?
++ Focus each review on what has changed, on new risks and on whether responses work :: Reviews should lead to decisions.
+- Stop holding the reviews and ask owners to email an update whenever they wish :: Risk attention would fade further.
+- Add more columns to the register so that there is more to discuss at each review :: More data does not create action.
+- Double the length of each review so that every entry can be read in more detail :: Longer recitals change nothing.
+= A useful risk review tests the current picture and drives action.
+~ Start with risks whose triggers are near.
+! Risk reviews
+
+# B5 P V engineering S 6
+A project manager wants to know whether the risk process itself is working. Which activity answers this best?
++ A risk audit that checks whether the process is followed and responses are effective :: Audits examine the process and its results.
+- A count of the risks in the register compared with the count on a similar project :: A larger list is not a better process.
+- A review of the latest earned value figures for cost and schedule performance :: These show performance, not how risk is managed.
+- A survey asking team members whether they enjoy the monthly risk workshops :: Enjoyment does not show effectiveness.
+= Risk audits test the effectiveness of responses and of the process.
+~ Check whether past surprises were on the register.
+! Risk audit
+
+# B5 A B it K 1
+Which agile practice is often where new risks and blockers first come to light?
++ The daily stand-up :: Team members share obstacles and concerns as they arise.
+- The release party :: This celebrates delivery and is not a working check.
+- The annual appraisal :: It is far too infrequent for delivery risk.
+- The invoice review :: It looks at payments, not daily work.
+= Frequent team contact surfaces risk early.
+~ "I still cannot reach the test server" points to a wider risk.
+! Daily risk signals
+
+# B5 A I it S 1
+A new product team has never listed risks, saying that agile work handles them by itself. What should the project manager encourage?
++ Make risk a short, regular part of planning, reviews and retrospectives :: Agile events give natural points to find and act on risk.
+- Hire a separate risk analyst who records risks without involving the team :: The team holds the knowledge and must act on it.
+- Write a long risk management plan and freeze it before the first iteration :: A frozen document does not suit changing work.
+- Agree with them, since working in short iterations removes all uncertainty :: Iterations limit exposure but do not remove it.
+= Agile methods help manage risk only when risk is looked at on purpose.
+~ End planning by asking what could stop the goal.
+! Risk in agile events
+
+# B5 A V healthcare S 1
+Before starting a patient app release, a team imagines that it is six months later and the release has failed badly, then lists the reasons. What is the main benefit of this?
++ It frees people to voice concerns they might otherwise hold back :: A pre-mortem makes doubt acceptable.
+- It proves that the release will fail unless the date is moved :: The exercise is imaginary and proves nothing.
+- It produces exact probabilities for each of the reasons listed :: It identifies risks and does not quantify them.
+- It removes the need to review risks again during the release :: Risks change and still need review.
+= A pre-mortem draws out risks by treating failure as if it had happened.
+~ Turn the likeliest reasons into backlog actions.
+! Pre-mortem
+
+# B5 H I engineering S 1
+A plant control project has a long checklist of risks from earlier jobs. A team member suggests using it instead of a workshop. What should the project manager do?
++ Use the checklist as a prompt and still hold a session on what is new about this job :: Checklists help but cannot foresee novel risks.
+- Use the checklist alone, since it records everything that has gone wrong before now :: Past items cannot cover new features of the work.
+- Reject the checklist, because old risks from other jobs will only mislead the team :: Experience is a useful source.
+- Copy every item into the register with the same ratings as on the earlier project :: Ratings depend on this project's context.
+= Checklists support identification but do not replace thinking about the current work.
+~ A new control vendor will not be on the old list.
+! Checklists
+
+# B5 A B general S 2
+A team wants a quick way to size risks during iteration planning. Which approach fits best?
++ Rate each one high, medium or low for likelihood and effect :: A light scale is enough for short planning cycles.
+- Run a full Monte Carlo simulation on every item in the iteration :: This is far too heavy for the purpose.
+- Rank the risks by the order in which they were first mentioned :: Order of mention says nothing about importance.
+- Give every risk the same weight so that nobody needs to argue :: Without ranking, effort cannot be focused.
+= Match the depth of analysis to the size and pace of the work.
+~ Three levels can be agreed in minutes.
+! Lightweight analysis
+
+# B5 A I it S 2
+Team members give very different views of how risky an integration story is. What should the project manager do?
++ Ask those with the highest and lowest views to explain, then have the team rate it again :: Differences often reveal hidden knowledge.
+- Record the average view at once so that the planning meeting can finish on schedule :: The reasons for the gap would be lost.
+- Accept the view of whoever will be assigned to write the code for the story :: One view may miss what others know.
+- Remove the story from the backlog until everyone holds exactly the same view of it :: Perfect agreement is not needed.
+= Discussing outliers improves shared understanding of risk.
+~ One developer may know that the other system is being replaced.
+! Exploring differences
+
+# B5 A V finance S 2
+A product owner wants to spend two iterations building a detailed statistical risk model for a small internal tool. What should the project manager advise?
++ Use a simple ranking, since the decisions at stake do not justify that effort :: Analysis should cost less than the value it adds.
+- Agree, because numbers always give a better basis for decisions than ratings do :: Precise figures from weak data can mislead.
+- Skip risk analysis altogether, as small internal tools carry no real uncertainty :: Small work still has risks.
+- Escalate the request to the sponsor, as analysis methods are her decision to make :: The team can settle this proportionately.
+= Tailor analysis to the size, complexity and importance of the work.
+~ A half-hour ranking may be enough.
+! Tailoring analysis
+
+# B5 H E manufacturing S 2
+A risk has a very low probability but would injure workers if it happened. Its score on the project's matrix places it in the green zone. What should the project manager do?
++ Treat the severity of harm as reason enough to review it and plan controls :: A combined score can hide unacceptable consequences.
+- Leave it in the green zone, since the matrix has been approved by the sponsor :: Following the score blindly ignores possible injury.
+- Raise its probability rating until the matrix moves it into the red zone :: Falsifying a rating distorts the register.
+- Remove it from the register, because the chance of it happening is so small :: Safety risks must stay visible.
+= Severe safety consequences need attention even when likelihood is low.
+~ Add a guard and an emergency stop.
+! Severity override
+
+# B5 A B it S 3
+Which backlog item is meant to reduce uncertainty by learning rather than by delivering a feature?
++ A spike :: It is a time-boxed piece of investigation.
+- An epic :: It is a large body of work to be split.
+- A user story :: It describes something of value to a user.
+- A defect :: It records faulty behaviour to be fixed.
+= A spike buys knowledge to reduce risk.
+~ Two days to test whether a library can handle the load.
+! Spike
+
+# B5 A I it S 3
+The riskiest part of a new product is whether it can read handwritten forms accurately. When should the team work on it?
++ Early, with a small experiment, while a change of direction is still cheap :: Early learning limits the cost of being wrong.
+- Last, after all of the easier screens have been finished and fully tested :: Failure would then waste everything built around it.
+- Midway, once the team has built up its speed on the simpler pieces of work :: Delay still raises the cost of a wrong assumption.
+- Only after release, using real complaints from users to guide any fixes :: Users would meet an unproven core feature.
+= Tackle high-risk, high-value items early.
+~ Try fifty real forms in the first iteration.
+! Risk-first ordering
+
+# B5 A V general S 3
+A team is ordering its backlog. One item has moderate value but would remove a large threat to the whole release. What should the product owner consider?
++ Moving it up, because reducing that threat protects the value of later items :: Risk reduction is part of an item's worth.
+- Leaving it low, because the backlog should be ordered by user value alone :: Ignoring risk can put all later value in danger.
+- Removing it, because work that delivers no visible feature should not be done :: Invisible work can still be essential.
+- Splitting it across every iteration so that no single one has to carry it :: Spreading it out delays the protection.
+= Order the backlog by value with risk taken into account.
+~ Fix the data model before building ten screens on it.
+! Risk-adjusted backlog
+
+# B5 A E it S 3
+A team can remove a payment risk by building its own service, which takes eight weeks, or limit it with a two-day fallback to manual processing. The risk is modest. What should the project manager support?
++ The fallback, since its cost is in proportion to the exposure :: A good response is worth what it protects.
+- The new service, since removing a threat is always better than limiting it :: Avoidance is not worthwhile at any price.
+- Neither, since agile teams should deal with problems only once they occur :: Cheap preparation is sensible.
+- Both, building the fallback first and then spending the eight weeks as well :: The second spend adds little against a modest risk.
+= Choose responses that are cost-effective for the level of risk.
+~ Review the choice if volumes grow.
+! Proportionate response
+
+# B5 A B engineering S 4
+Where can an agile team make its main risks visible to everyone each day?
++ On a risk board beside the task board :: Visibility keeps risks in mind during daily work.
+- In a file that only the project manager can open :: Hidden risks get little attention.
+- In the contract held by the legal department :: The team would rarely see it.
+- In the minutes of the first kick-off meeting :: These are not updated as things change.
+= Make risk information easy to see and update.
+~ Move a card when its rating changes.
+! Visible risks
+
+# B5 A I general S 4
+A retrospective action to reduce a risk of knowledge loss has no name against it and has not moved in three iterations. What should the team do?
++ Give it one owner and a place in the next iteration's plan :: Actions happen when someone has them and time is set aside.
+- Keep it on the list unchanged until somebody volunteers to pick it up :: This approach has already failed for three iterations.
+- Ask the project manager to carry out the action alone in spare evenings :: The team holds the knowledge to be shared.
+- Drop it, since an action left this long cannot have been very important :: The risk it addresses still exists.
+= Risk actions need an owner and capacity like any other work.
+~ Pair a second person on the billing module.
+! Owned risk actions
+
+# B5 A V it S 4
+Only one developer understands the deployment scripts. Which action reduces this risk in day-to-day agile work?
++ Rotate deployment duty and pair others with the developer :: Shared knowledge lowers dependence on one person.
+- Ask the developer to promise not to take leave before release :: A promise cannot prevent illness or resignation.
+- Record the risk and review it again after the final release :: The exposure is greatest before then.
+- Give the developer all future deployment tasks to gain speed :: This deepens the dependence.
+= Cross-training is a response to key-person risk.
+~ A different person runs each release, with help.
+! Key-person risk
+
+# B5 H B construction S 4
+A team finds that an accepted risk has become much more likely. What should happen to the response decision?
++ It should be reviewed in the light of the new likelihood :: Acceptance is not permanent.
+- It should stand, because acceptance cannot be reversed :: Decisions can and should be revisited.
+- It should be deleted and the risk removed from the list :: The risk is more pressing than before.
+- It should wait until the risk actually turns into an issue :: Waiting wastes the chance to act early.
+= Revisit responses when risk conditions change.
+~ Prepare a pump once forecasts turn wet.
+! Reassessment
+
+# B5 A V it S 5
+A team keeps a "risk burndown" chart that totals exposure each iteration. The line has risen for three iterations. What should the project manager do?
++ Review with the team which risks are driving the rise and what will reduce them :: The trend is a signal to act.
+- Reset the chart to zero at the start of each iteration so that it trends down :: This destroys the information.
+- Stop publishing the chart until the total has begun to fall once again :: Hiding the trend does not lower exposure.
+- Remove the newest risks from the total, as they have not yet caused harm :: New risks are part of the exposure.
+= A rising risk burndown shows exposure is growing faster than it is being reduced.
+~ Perhaps a new integration added several risks.
+! Risk burndown
+
+# B5 A I it S 5
+Midway through an iteration, a developer learns that a key interface will be withdrawn in two months. What should happen?
++ Raise it at once, assess its effect and plan a response with the product owner :: New risk information should not wait.
+- Wait for the iteration review, so that the current sprint goal is not disturbed :: The team would lose valuable response time.
+- Rewrite the interface layer immediately, setting aside the current sprint goal :: Two months allows a considered decision.
+- Note it privately and check again nearer to the date the interface is withdrawn :: Others cannot plan around what they do not know.
+= Share emerging risks as soon as they appear.
+~ The replacement interface may need a spike.
+! Emerging risk
+
+# B5 A E finance S 5
+A team's short iterations have gone well, but a law due next year may change how it stores data. Nobody looks beyond the current iteration. What is the best improvement?
++ Review longer-range risks at release planning as well as iteration risks :: Risk must be watched on more than one horizon.
+- Lengthen every iteration to a year so that the law falls within one of them :: This loses fast feedback.
+- Leave it until the law is in force, then add the changes to the backlog :: Late action may breach the law.
+- Freeze all work on data storage until the final wording has been published :: Stopping work is disproportionate.
+= Combine near-term and longer-term risk review in agile work.
+~ Keep the data layer easy to change.
+! Risk horizons
+
+# B5 A B general S 6
+A product owner asks how threats to the next release are looking. What gives the clearest answer?
++ The top open risks with their trend and planned actions :: It shows exposure and what is being done.
+- The total number of story points finished to date :: This shows progress, not threats.
+- The list of everyone who attended planning meetings :: Attendance is not risk information.
+- A promise that the team will do its very best work :: Goodwill is not information.
+= Share current, focused risk information with those who decide.
+~ Three lines may be enough.
+! Communicating risk
+
+# B5 H I government S 6
+A hybrid programme has a construction stream with a formal register and a software stream using a board. Neither sees the other's risks. What should the project manager do?
++ Bring the significant risks of both streams into one view and review them together :: Cross-stream effects must be seen.
+- Force the software team to abandon its board and fill in the construction forms :: The team can keep its working tool.
+- Keep them apart, because the two streams use different methods and terms of work :: Interactions between them would be missed.
+- Ask each stream lead to guess what risks the other one is likely to be facing :: Guessing is not sharing.
+= Integrate risk information across delivery approaches.
+~ A late server room affects the first software release.
+! Integrated risk view
+
+# B5 H V healthcare S 6
+A sponsor says she wants to hear about risk only once something has gone wrong. What should the project manager do?
++ Explain that early notice keeps options open and agree thresholds for telling her :: This respects her time while protecting decisions.
+- Follow her wish and report nothing until a risk has fully turned into a real problem :: She would lose the chance to act early.
+- Send her the full register every week whether or not she has ever asked to see any of it :: Flooding her will not gain her attention.
+- Raise the matter with her own manager as a failure of project governance :: This is premature before talking it through.
+= Agree with stakeholders what risk information they need and when.
+~ Tell her when exposure passes an agreed figure.
+! Escalation thresholds
+
+# B5 H I finance S 2
+A sponsor says the organisation will accept almost no chance of a regulatory breach but can live with some overspend. What is she describing?
++ Its risk appetite for different kinds of objective :: Appetite can differ between objectives.
+- Its list of risk triggers for the current phase of work :: Triggers signal when to act.
+- Its work breakdown of the compliance and cost activities :: That divides scope.
+- Its residual risk after the planned responses are in place :: Residual risk is what remains, not what is tolerated.
+= Risk appetite guides how much uncertainty is acceptable and where.
+~ Set tighter thresholds for compliance risks.
+! Risk appetite
+
+# B5 H E mining S 3
+A response to avoid a blasting risk near a village would delay ore production by six weeks. The sponsor prefers to mitigate. The village has not been consulted. What should the project manager do?
++ Set out both options with their effects, including on the village, before the decision :: Those who decide need the full exposure, and affected people matter.
+- Carry out the avoidance anyway, as the safer choice needs no further approval from anyone :: The project manager cannot impose a six-week delay alone.
+- Adopt mitigation at once, because the sponsor has already said which option she prefers :: A preference given without full facts is not yet a sound decision.
+- Record the risk as accepted and leave the village to raise any concerns once blasting starts :: This exposes people without informed choice.
+= Decision makers need complete information on options, including effects on affected communities.
+~ Vibration limits may settle the matter.
+! Informed response choice
+
+# B5 H I it S 3
+A hybrid rollout has a risk that users will reject a new screen design. Which response reduces it most directly?
++ Test an early prototype with a group of real users :: Early feedback lowers the chance of rejection.
+- Add money to the reserve to redesign after launch :: This pays for the damage but does not prevent it.
+- Write into the contract that users must accept it :: A clause cannot make people accept a design.
+- Announce the launch date widely and well in advance :: Publicity does not test the design.
+= Prototyping is a mitigation for uncertainty about user needs.
+~ Watch five users try the main task.
+! Prototype mitigation
+
+# B5 H V engineering S 4
+A firm adopts a risk response: weekly calls with a distant fabricator. After two months the delays continue. What should the project manager do?
++ Judge the response ineffective and plan a stronger one, such as an on-site inspector :: Responses must be checked for effect.
+- Keep the calls, since the agreed response has been carried out exactly as written :: Doing the action is not the same as reducing the risk.
+- Close the risk as managed, because a named owner is holding the calls each week :: The delays show it is not controlled.
+- Hold the calls daily instead, without finding out why the fabricator is running late :: More of an ineffective action is unlikely to help.
+= Monitor whether responses reduce exposure, not only whether they were done.
+~ The cause may be a steel shortage.
+! Response effectiveness
+
+# B5 H B manufacturing S 5
+A listed risk has just happened and there is an agreed plan for it. What should the project manager do first?
++ Carry out the planned response :: The plan was agreed for exactly this moment.
+- Hold a fresh workshop to design a new response :: This wastes the preparation already done.
+- Wait to see whether the effect goes away by itself :: Delay usually increases the harm.
+- Raise a complaint with the person who raised the risk :: Raising a risk is helpful, not a fault.
+= When a risk occurs, put the prepared response into action.
+~ The risk is then handled as an issue.
+! Enacting the plan

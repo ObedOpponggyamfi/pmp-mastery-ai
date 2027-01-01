@@ -1,0 +1,589 @@
+# B2 P I construction S 4
+A project manager finds that a completed wall lacks the fire stopping required by the approved design. The ceiling is due to close it in tomorrow. What should she do?
++ Hold the ceiling work and have the defect corrected and inspected first :: The breach must be fixed while it is still accessible.
+- Close the ceiling on time and list the missing fire stopping in the handover snag file for later :: The defect would be hidden and unsafe.
+- Ask the installer to confirm in writing that the wall will probably perform well enough as it is :: Opinion does not satisfy the design.
+- Record the defect in the lessons register so that the next floor is built correctly from the start :: This leaves the present wall noncompliant.
+= Correct noncompliance before it is concealed.
+~ The inspector photographs the seals before closing.
+! Fix before concealment
+
+# B2 A V it S 4
+An agile team has discovered that it sent a file containing client data to the wrong company an hour ago. What should the project manager do first?
++ Invoke the incident procedure, notifying the privacy officer and seeking deletion without delay :: Containment and notification clocks start at once.
+- Wait to see whether the other company mentions the file before saying anything to anyone :: Delay may breach notification duties.
+- Send a second message asking the recipient to ignore it, and treat the matter as now closed for the moment :: This neither contains nor reports properly.
+- Delete the sent message from the project mailbox so that no record of the error remains :: Destroying evidence makes matters worse.
+= Contain and report through the incident process immediately.
+~ The recipient confirms deletion in writing.
+! Data incident response
+
+# B2 P B manufacturing C 4
+A compliance audit checked 80 safety requirements and found 68 met. What is the compliance rate?
++ 85 percent :: 68 divided by 80 is 0.85.
+- 68 percent :: 68 is the count met, not the percentage.
+- 88 percent :: This does not match 68 out of 80.
+- 15 percent :: This is the share not met.
+= Compliance rate is requirements met divided by requirements checked.
+~ Twelve gaps need owners.
+! Compliance rate
+
+# B2 H V mining S 4
+A hybrid project's compliance dashboard shows 97 percent of checks passed. One of the failed checks is an expired licence for the explosives store. What should the project manager report?
++ The failed licence prominently, with its consequence and action, beside the overall rate :: Severity matters more than the average.
+- The 97 percent figure alone, as it shows that the project is performing very well overall :: The average hides a critical breach.
+- Nothing about the licence until its renewal has been obtained and the dashboard reads 100 :: Withholding a serious breach is improper.
+- A revised figure that leaves out licence checks so that the score reflects site work only :: Manipulating the measure misleads.
+= A percentage can hide a critical failure.
+~ Blasting pauses until the licence is restored.
+! Weighting severity
+
+# B2 A I finance S 4
+An agile team wants to measure how well it is meeting compliance obligations during delivery. Which measure is most informative?
++ Share of finished items that pass their compliance criteria with evidence attached :: It shows compliance in the actual product.
+- Number of compliance meetings that team members have attended during each of the sprints :: Attendance does not show conformity.
+- Number of pages in the compliance folder that the team has produced since the project began :: Volume is not conformity.
+- Velocity achieved in sprints that happened to include at least one compliance related story :: Velocity measures throughput.
+= Measure conformity of results, not activity.
+~ Nine of ten items pass; one lacks an audit trail.
+! Measuring conformity
+
+# B2 P E engineering S 4
+An internal review finds that a pressure test certificate in the project file was signed before the test date. The system is about to be handed over. What should the project manager do?
++ Stop the handover, report the irregularity and arrange a witnessed retest of the system by an independent party :: The evidence cannot be trusted and the hazard is serious.
+- Correct the date on the certificate so that it matches the day the test is said to have happened and save it over the original :: Altering records compounds possible fraud.
+- Hand over as planned and investigate the date after the client has accepted the whole system several weeks after the handover :: An unproven system may be dangerous.
+- Ask the signer to sign a new certificate with today's date and file it over the earlier one :: This replaces one unsupported record with another.
+= Suspect evidence invalidates assurance until verified.
+~ The retest is witnessed by an independent inspector.
+! Suspect certificate
+
+# B2 P B healthcare K 4
+Which of these is a likely consequence of breaching a health regulation on a clinic project?
++ An order to stop work or close the affected area :: Regulators have enforcement powers.
+- An automatic increase in the approved project budget :: Breaches do not add funding.
+- A guaranteed extension to every contractual date :: Breach usually gives no relief.
+- A reduction in the need for later inspections :: Scrutiny usually increases.
+= Noncompliance can halt work as well as attract fines.
+~ A theatre stays shut until air flow is certified.
+! Enforcement consequences
+
+# B2 H I it S 4
+A hybrid project's sprint releases a feature that omits a legally required consent step. It has been live for two days. What should happen?
++ Disable the collection, fix the feature and assess the data already gathered from people who never consented :: Stop the breach, correct it and deal with its effects.
+- Add the consent step to the backlog in its usual order and keep the feature running meanwhile until its turn comes :: The unlawful collection would continue.
+- Keep the feature live and add the consent wording at the time of the next planned release :: The breach continues for weeks.
+- Delete the feature and all its records at once, before anyone examines what was collected :: Records may be needed to assess and notify.
+= Stop, correct and assess the effects.
+~ The privacy officer decides on notification.
+! Correcting a live breach
+
+# B2 A V government S 4
+A project manager learns that adding a legally required report to the backlog will cost 60,000 dollars. The expected fine for missing it is 20,000 dollars. A director suggests paying the fine. What should she say?
++ The law is not optional, so the plan must comply; the choice is how to do so :: A fine does not buy the right to break the law.
+- Paying the fine is sensible, because it saves 40,000 dollars of the project's budget overall :: This treats lawbreaking as a purchase.
+- The decision depends only on how likely the regulator is to notice that the report is missing :: Detection does not change the duty.
+- The director may decide alone, since fines are paid from a central account and not the project :: Funding source does not make it lawful.
+= Cost-benefit does not justify deliberate noncompliance.
+~ A cheaper compliant method is found.
+! Deliberate breach
+
+# B2 A V healthcare S 4
+A sprint review shows a feature working well, but its clinical risk file has not been updated. The users want it released today. What should the project manager support?
++ Holding release until the risk file is completed and approved by the named approver :: The increment is not done without required evidence.
+- Releasing today and completing the risk file during the following sprint, when time permits :: The regulated evidence must precede release.
+- Releasing to a small group of users without telling them that the file is still incomplete :: Patients would be exposed unknowingly.
+- Marking the file complete now and adding its detailed contents over the coming weeks :: This falsifies the record.
+= Done includes required compliance evidence.
+~ The approval takes one day.
+! Release readiness
+
+# B2 P I construction C 4
+Of 45 site inspections planned this quarter, 36 were carried out, and 27 of those passed. What percentage of planned inspections were carried out and passed?
++ 60 percent :: 27 divided by 45 is 0.6.
+- 75 percent :: This is 27 divided by 36, the pass rate of completed inspections.
+- 80 percent :: This is 36 divided by 45, the completion rate.
+- 20 percent :: This is the share of planned inspections not carried out.
+= Check which denominator a compliance measure uses.
+~ Nine inspections were missed entirely.
+! Denominator choice
+
+# B2 A V finance S 4
+Two months after an audit finding on an agile team was closed, the project manager sees the same fault again. The closure record shows that the affected items were corrected. What was most likely missing?
++ Action on the root cause and a later check that it worked before closure :: Correction alone does not prevent recurrence.
+- A longer audit report that describes each faulty item in much greater detail than before :: Description does not remove causes.
+- A different audit firm that would be less likely to notice the same fault a second time round :: Avoiding detection is not a remedy.
+- A stronger warning to the team that further findings will affect its annual appraisal scores :: Threats do not fix processes.
+= Corrective action includes root cause and effectiveness check.
+~ A form is redesigned and sampled a month later.
+! Effectiveness check
+
+# B2 P I mining S 4
+A regulator issues a notice requiring a fix to drainage within 30 days. What should the project manager do?
++ Plan the corrective work with owners and evidence, and report progress to the regulator as it proceeds :: A formal notice has a binding deadline.
+- Begin the work in the final week so that other activities suffer as little disruption as possible on other activities :: This leaves no margin.
+- Reply that the project schedule is already fixed and propose to deal with it after completion :: Notices cannot be deferred at will.
+- File the notice and wait for a follow-up visit to learn what the regulator really expects :: The requirement is already stated.
+= Treat regulatory notices as priority work with evidence.
+~ Photographs and survey levels close the notice.
+! Regulatory notice
+
+# B2 H E manufacturing S 4
+A hybrid project's audit finds that software records are complete but commissioning records are missing for two of ten machines. The plant wants to start all ten. What is the best course?
++ Start only the verified eight if separable and safe, and complete the other two first before the plant uses them :: It protects safety while allowing proven value.
+- Start all ten, since complete software records show that the project controls are sound :: Software records do not prove machine safety.
+- Keep all ten idle until every record on the whole project has been re-examined from the start :: Disproportionate if the eight are verified.
+- Copy the commissioning results of similar machines into the two missing record sheets :: This is fabrication.
+= Release only what has been verified.
+~ Lockouts stay on machines nine and ten.
+! Partial release
+
+# B2 P B government K 4
+Why should the results of compliance checks be recorded?
++ To provide evidence and to show trends that need action :: Records support assurance and improvement.
+- To make sure that no one ever needs to repeat a check :: Checks often recur.
+- To remove the team's responsibility for the results :: Responsibility remains.
+- To increase the apparent amount of project activity :: That has no value.
+= Records prove and improve compliance.
+~ Failed checks cluster on night shift.
+! Check records
+
+# B2 A I construction S 4
+A crew's retrospective shows that permit problems keep appearing late in each cycle. What is the most useful action?
++ Add a permit readiness check to planning, before work is committed at the start of the cycle :: It moves detection earlier.
+- Record the late permits as a standing risk and continue with the same planning routine :: Recording alone changes nothing.
+- Ask the crew to work longer hours in the weeks when a permit arrives later than expected :: This treats the symptom.
+- Start work before permits arrive and complete the paperwork during the following cycle :: Working without permits is a breach.
+= Turn lessons into checks in the process.
+~ Blocked tasks stay off the cycle plan.
+! Readiness check
+
+# B2 A V it S 4
+An external auditor asks an agile team for evidence of access reviews. They were done for only two of four quarters. A colleague suggests writing up the other two now. What should the project manager do?
++ Present the true record, explain the gap and show the corrective plan with its owners and due dates :: Honesty is required and remediation shows control.
+- Write the two missing reviews now and date them to the quarters in which they were due so that the year looks complete :: Backdating is fabrication.
+- Tell the auditor that the records exist but cannot be located before the audit ends and ask for the finding to be waived :: This is untrue.
+- Refuse to discuss access reviews until all of the gaps have been closed in a year's time :: Obstruction worsens the finding.
+= Never manufacture audit evidence.
+~ Reviews are now calendared with an owner.
+! Honest audit response
+
+# B2 A I engineering S 4
+A project manager wants to know whether compliance is improving across releases. What should she track?
++ Findings by severity, how fast they close and how often they recur across the phases of the project :: Together these show health and learning.
+- The total number of hours that the quality staff have spent on the project to date since more hours mean more control :: Effort is not improvement.
+- The number of compliance documents that have been signed during each of the phases without looking at what they contain :: Signatures do not show outcomes.
+- Only whether the most recent audit was reported as a pass or a fail by the auditor :: One result shows no trend.
+= Track severity, closure and recurrence.
+~ Repeat findings fall from six to one.
+! Compliance trend
+
+# B2 H E finance S 4
+A project manager finds that a colleague has been approving his own expense claims on the project for months on a hybrid project. The amounts are small. What should she do?
++ Report it through the proper channel and have the control gap closed without waiting for more :: Both the conduct and the weakness need action.
+- Have a quiet word and let the past claims stand, because the sums involved are not large :: Size does not remove the breach.
+- Start approving his claims from now on without mentioning anything that has already occurred to anyone else :: Past breaches remain unreviewed.
+- Collect further evidence for another year so that the total is large enough to matter :: Delay allows further breach.
+= Small breaches still require reporting and correction.
+~ The finance system blocks self-approval.
+! Self-approval breach
+
+# B2 H V healthcare S 4
+A hybrid ward project finds that the built room sizes are slightly below the clinical standard. Software and equipment are ready. Rebuilding would take two months. What should the project manager do first?
++ Assess the impact and take options, including a formal derogation, to governance for an accountable decision :: The authority must decide on a legitimate path.
+- Open the ward as built, since the difference from the standard is only slight in size :: A shortfall needs approval.
+- Change the drawings so that they match the rooms and show the standard as satisfied :: Drawings cannot alter the requirement.
+- Order the rebuild immediately, without first assessing the effect or consulting anyone :: Other lawful options may exist.
+= Use formal concession routes; never disguise a shortfall.
+~ Experts approve two rooms with conditions.
+! Derogation
+
+# B2 A B general S 4
+A project manager has confirmed a noncompliance in the latest increment. What should she establish before choosing the response?
++ Its severity, who is affected, the deadlines that apply and the possible causes before settling on a response :: Response should fit the consequence and duty.
+- Which team member made the mistake, so that disciplinary action can be started quickly :: Blame is not the first concern.
+- Whether anyone outside the project would ever be likely to discover that it had happened :: Detection is irrelevant to duty.
+- How the next status report can be worded so that the sponsor is not unduly concerned :: Reporting must be truthful.
+= Analyse before acting, but without delaying containment.
+~ A reporting deadline of 72 hours is found.
+! Analysing a breach
+
+# B2 A E it S 4
+A team ships daily and measures compliance by automated tests, all passing. An auditor finds that a retention rule has no test at all. What is the best lesson?
++ Check coverage of obligations by tests, not only whether existing tests pass :: A green result says nothing about what is untested.
+- Abandon automated testing, since it has now shown itself unable to find compliance problems :: The tool did what it was asked.
+- Run the existing tests twice a day so that a similar gap would be found much sooner :: Repetition cannot find a missing test.
+- Ask the auditor to examine every release, so the team need not trace its own obligations :: Auditors do not replace team assurance.
+= Measure coverage as well as pass rate.
+~ A matrix shows three rules without tests.
+! Coverage of obligations
+
+# B2 P V construction S 4
+A contractor's scaffold fails inspection. The contractor says a correction will take a day and asks to keep working on it meanwhile, as the fault seems minor. What should the project manager do?
++ Keep it out of use until it is corrected and passes reinspection with nobody working from it meanwhile :: A failed safety inspection removes permission to use it.
+- Let work continue with an extra person watching the scaffold for any sign of movement :: Watching does not make it safe.
+- Allow light work only, on the contractor's assurance that the fault is not structural :: An assurance does not replace inspection.
+- Accept continued use if the contractor signs to take full liability for any accident :: Liability transfer protects nobody.
+= Failed safety items stay out of service.
+~ A red tag is fixed at the ladder.
+! Failed inspection
+
+# B2 P B healthcare S 4
+Which action best shows that a corrective action for a hygiene breach has worked?
++ Follow-up observations show the required practice is now consistently used by the people who do the work every day :: Effect is verified in practice.
+- The action item has been marked closed in the tracking tool by the person who owned it and it has not been reopened since :: Closure status is not effect.
+- All staff have received an email that restates the hygiene rule and asks them to follow it with a request to confirm that it was read :: Sending is not changing.
+- No one has raised the subject again at any project meeting since the action was agreed :: Silence proves nothing.
+= Verify effectiveness with observation.
+~ Weekly spot checks reach the target.
+! Verifying correction
+
+# B2 P B it K 4
+What is the purpose of a compliance audit?
++ To check independently whether obligations are being met :: It provides objective assurance.
+- To estimate how long the remaining work will take :: That is scheduling.
+- To choose which features users would like next :: That is prioritisation.
+- To negotiate a lower price with a supplier :: That is procurement.
+= Audits give independent assurance.
+~ Findings are rated and assigned.
+! Audit purpose
+
+# B2 H E government S 4
+A hybrid project's final review shows one unmet legal requirement. The sponsor wants to close the project now and let operations "sort it out". What should the project manager do?
++ Keep closure conditional until it is met or formally accepted by an accountable owner who may do so :: Obligations cannot be dropped at handover.
+- Close the project now and mention the gap briefly in the lessons learned document only so that closure is not delayed :: Nobody would be accountable.
+- Close it and mark the requirement met, since operations intends to deal with it soon so that nothing further needs tracking :: The record would be false.
+- Refuse ever to close the project, even if the authorised owner takes on the remaining work :: A proper transfer may allow closure.
+= Open obligations need an accountable owner before closure.
+~ Operations signs a dated action with authority.
+! Obligations at closure
+
+# B2 H I mining S 4
+A hybrid project reports compliance separately for construction and for software. The board wants one view. What should the project manager provide?
++ A combined view by obligation, showing status, severity and owner across both on a common scale for both streams :: It supports decisions without hiding detail.
+- A single average percentage calculated from the two streams, with no further breakdown :: Averages conceal critical gaps.
+- Only the stream with the better results, to give the board a clear and confident picture :: Selective reporting misleads.
+- The two existing reports stapled together, with their different scales left unexplained :: The board cannot compare them.
+= Integrate compliance status on a common basis.
+~ Red items from both streams head the page.
+! Consolidated compliance view
+
+# B2 A I finance S 4
+A new rule takes effect in four months. An agile team's forecast shows that compliance will need six months of work. What should the project manager do?
++ Escalate early with the shortfall, consequences and options for meeting the date while there is still time to act :: Leaders need time to choose and to engage the regulator.
+- Keep working at the present pace and report the shortfall when the rule takes effect so that the board is not worried early :: No time would remain.
+- Announce to the team that the date cannot be met and stop work on the item altogether without first escalating the matter to anyone :: Giving up is not an option.
+- Record the work as on schedule while hoping that the regulator will postpone the date :: False reporting.
+= Surface a likely noncompliance while options exist.
+~ Added staff and an interim manual control.
+! Forecast noncompliance
+
+# B2 A V manufacturing S 4
+A team finds that units shipped last month may not meet an electrical safety requirement. The product owner wants to fix only future units. What should the project manager do?
++ Bring the shipped units into the assessment and involve the safety authority function without delay :: Exposure exists for products already with users.
+- Agree, since the iteration backlog covers only work that has not yet been released to anyone :: Duties extend to delivered products.
+- Wait for a customer to report a fault before examining any of the units already shipped :: Harm could occur first.
+- Change the test records of the shipped units so that they show the requirement as met :: Falsification.
+= Analyse the consequences for delivered output too.
+~ Affected serial numbers are traced.
+! Shipped product exposure
+
+# B2 P V construction D 4
+A report shows safety findings by month: 2, 3, 7, 12. Over the same months the workforce rose from 40 to 60. What is the best interpretation?
++ Findings are rising far faster than headcount, so causes need investigation before they grow further :: Headcount grew 50 percent while findings grew sixfold.
+- Findings are rising only because there are more people, so no further action is needed :: Growth in people does not explain it.
+- Findings are falling per worker, which shows that the safety controls are now working well :: Per worker they rose from 0.05 to 0.2.
+- No interpretation is possible until the project has closed and all the months are known :: Trends should be acted on early.
+= Normalise figures before interpreting them.
+~ New starters receive extra supervision.
+! Normalised trend
+
+# B2 P I manufacturing S 4
+A product batch fails a mandatory chemical limit. The customer's delivery is due tomorrow. What should the project manager do?
++ Quarantine the batch, tell the customer and plan a compliant replacement as soon as one can safely be made :: Noncompliant goods must not be shipped.
+- Ship it on time and correct the formulation in the following batch without mentioning it to the customer or to anyone else :: This breaks the law and trust.
+- Blend it with a passing batch so that the average of the two falls within the required limit without testing the blended material :: Blending to disguise failure may be unlawful.
+- Retest samples repeatedly until one result passes and then release the whole batch on that :: Selective results are falsification.
+= Contain nonconforming output before it reaches anyone.
+~ A hold label and system block are applied.
+! Quarantine
+
+# B2 H V it S 4
+A hybrid project must show a regulator compliance at go-live. Sprint evidence is in one tool and hardware certificates are in email. Gathering them takes weeks. What should change?
++ Link all evidence to requirements in one index and update it as work completes :: Status is then visible at any time.
+- Gather everything in one exercise during the final week before the regulator's visit :: The weeks needed are not available.
+- Give the regulator access to team members' email so that they can search for certificates :: Inappropriate and insecure.
+- Drop the hardware certificates from the submission, since software is the larger part :: Required evidence cannot be dropped.
+= Maintain evidence continuously and in one place.
+~ Each certificate is attached on receipt.
+! Evidence index
+
+# B2 H E engineering S 4
+A project manager on a hybrid project can fix a minor permit breach quietly in an hour. The permit requires any breach, however small, to be reported within a day. What should she do?
++ Fix it and report it within the day, as the permit requires even though the fault has already been put right :: Correction does not remove the reporting duty.
+- Fix it quietly, because a breach that no longer exists does not need to be reported to anyone by anybody at all :: The duty concerns its occurrence.
+- Report it at the next quarterly review, together with any other small breaches by then :: The deadline is one day.
+- Ask a colleague whether the authority has ever penalised a breach as small as this one :: Enforcement history does not change the duty.
+= Reporting duties apply even after correction.
+~ A short notice lists cause and remedy.
+! Mandatory notification
+
+# B2 P I government S 4
+A project manager is asked how noncompliance with a funding condition might affect the project. Which is the most realistic answer?
++ Costs may be disallowed and future funding withheld :: Funders can recover or refuse money.
+- The funder will normally add money to help the project correct what it did wrong :: Unlikely and not a right.
+- The condition will lapse automatically once the project has spent most of the grant :: Conditions survive spending.
+- Only the project team's morale will be affected, as grant conditions are informal requests :: Conditions are binding.
+= Know the financial consequences of breaching conditions.
+~ An ineligible purchase must be repaid.
+! Funding consequences
+
+# B2 A I mining S 4
+A team learns that a daily environmental reading exceeded its limit. The product owner says the sprint goal comes first. What should the project manager ensure?
++ The exceedance is reported and addressed at once under the site procedure and within the stated time :: Environmental duties outrank sprint goals.
+- The reading is added to the bottom of the backlog to be considered in a later sprint :: Delay may breach the permit.
+- The reading is checked again next week before anybody outside the team is told about it :: Notification duties may be immediate.
+- The sensor limit in the software is raised so that the dashboard no longer shows a breach :: This conceals it.
+= Obligations override iteration plans.
+~ The environmental officer is called within minutes.
+! Obligation over goal
+
+# B2 P V healthcare S 4
+Audit results show that one ward scores far lower on consent records than the other five, all trained alike. What should the project manager do next?
++ Observe how consent is obtained on that ward to find what differs from the way it is done elsewhere :: Understanding the local cause guides the fix.
+- Repeat the same training for all six wards so that no single ward feels singled out :: Training did not explain the gap.
+- Remove the ward's results from the summary, as they distort the average for the project :: Hiding data conceals risk.
+- Set the ward a higher target for the next audit and wait to see whether the scores improve :: A target does not remove causes.
+= Investigate variation before prescribing a remedy.
+~ Forms are stored in a locked office at night.
+! Local variation
+
+# B2 A I it S 4
+A penetration test finds one critical and nine low-rated weaknesses two weeks before an agile team's go-live. What should the project manager do?
++ Fix and retest the critical one before go-live, and plan the rest by risk :: Response is proportionate to severity.
+- Fix the nine low ones first, because clearing many items shows the board rapid progress :: The critical exposure would remain.
+- Go live with all ten open and address them during the first year of normal operation :: Accepting a critical flaw is reckless.
+- Delete the test report so that the weaknesses are not later held against the project :: Concealment.
+= Prioritise remediation by severity.
+~ Retest confirms the critical flaw is closed.
+! Severity based remediation
+
+# B2 H I engineering S 4
+A hybrid team must meet an ergonomic standard. How can it best measure compliance while designs are still changing?
++ Assess each prototype against the standard's measurable limits each time that the design changes :: Progress is measured as the design evolves.
+- Wait until the design is frozen and then carry out a single assessment of the whole product at the very end :: Redesign would be costly.
+- Count how many of the designers have read the standard since the project was started :: Reading is not conformity.
+- Ask users at the end of the project whether the product felt comfortable enough to them :: Comfort opinions are not the standard.
+= Measure conformity on each iteration of the design.
+~ Reach distances are checked on each mock-up.
+! Iterative assessment
+
+# B2 H V general S 4
+A project manager inherits a hybrid project whose records claim full compliance, but she finds no evidence behind several claims. What should she do?
++ Treat those items as unverified and check them before relying on the claims or repeating them to others :: A claim without proof gives no assurance.
+- Accept the records, since they were approved by a predecessor who knew the project well and need not be examined again :: Approval is not evidence.
+- Report to the sponsor that the predecessor falsified records and should be investigated before any of the claims has been checked :: Missing evidence does not yet prove falsification.
+- Create the missing evidence from the descriptions that appear in the status reports :: Fabrication.
+= Verify unsupported compliance claims.
+~ Three items are confirmed and one is not.
+! Unverified claims
+
+# B2 P B manufacturing K 4
+What is a nonconformity?
++ A failure to meet a stated requirement :: It is the basis for corrective action.
+- A task that finishes earlier than planned :: That is a schedule variance.
+- A risk that has not yet occurred :: That remains a risk.
+- A request to add a new feature :: That is a change request.
+= Nonconformity means a requirement has not been met.
+~ A weld is undersized against the drawing.
+! Nonconformity
+
+# B2 A E government S 4
+An agile programme accepts that a low-severity accessibility gap cannot be closed before a legal date. The law allows no exceptions. What should the project manager recommend?
++ Delay the noncompliant part or remove it from release, and deliver what complies by the legal date that applies :: The law permits no breach, so scope or date must change.
+- Release everything on the date, because the gap has been rated as low in severity by the team :: Low severity does not make it lawful.
+- Release on the date and state in the public notes that the service fully meets the law :: This is false.
+- Record an internal waiver signed by the sponsor and treat the requirement as satisfied :: A sponsor cannot waive a law.
+= Internal waivers cannot override law.
+~ The one affected form is held back.
+! No waiver of law
+
+# B2 P I construction S 4
+A worker refuses a task, saying the required protective equipment has not been supplied. The activity is on the critical path. What should the project manager do?
++ Support the refusal, supply the equipment and then resume the task before the work goes any further :: The safety requirement must be met first.
+- Replace the worker with someone who is willing to carry out the task without the equipment :: This breaks safety duty and victimises.
+- Allow the task to proceed briefly, as the equipment is expected to arrive later that day :: Exposure is not acceptable.
+- Record the refusal as a performance problem in the worker's file and reassign the activity :: Punishes a legitimate refusal.
+= Safety requirements take precedence over the critical path.
+~ Harnesses are delivered by mid-morning.
+! Right to refuse
+
+# B2 A V finance S 4
+A compliance measure counts only findings raised, and managers praise teams with none. One agile team has stopped logging problems. What should the project manager change?
++ Value early self-reporting and measure timely closure as well as signs of good practice :: The incentive is driving concealment.
+- Set each team a minimum number of findings to raise every month so that logging resumes from then on :: Quotas produce noise.
+- Praise the silent team publicly so that the others learn to keep their records as clean :: This spreads concealment.
+- Remove all compliance measures, since any measure can eventually be gamed by some team :: Measurement is still needed.
+= Reward honest detection, not the absence of reports.
+~ Self-found issues are counted as good practice.
+! Reporting incentives
+
+# B2 H E it S 4
+A hybrid payments project finds a breach of an internal security standard. Meeting it fully would miss a regulatory deadline. A compensating control is available. What should the project manager do?
++ Seek a time-limited exception from the standard's owner, with the compensating control and an agreed expiry date :: Internal standards allow formal exceptions; the law must still be met.
+- Miss the regulatory deadline, because internal standards and laws carry exactly equal weight :: The legal date normally prevails, with managed exception.
+- Ignore the internal standard quietly, as the regulatory date is clearly the more important :: An unapproved breach is still a breach.
+- Report the system as compliant with the standard once the compensating control is installed :: A compensating control is not full conformity.
+= Use approved exceptions with compensating controls and expiry.
+~ The exception lapses in ninety days.
+! Time-limited exception
+
+# B2 P I mining S 4
+A contractor repeatedly breaches a speed limit on site despite two warnings. What should the project manager do?
++ Apply the contract and site remedies, and review why warnings failed to change the behaviour :: Escalating response suits repeated breach.
+- Give a third verbal warning in the same form and hope that the message is understood without recording any of the warnings :: The method has failed twice.
+- Raise the speed limit on the haul road so that the drivers are no longer in breach of it rather than enforce the present one :: The limit protects people.
+- Ignore the breaches as long as no collision has occurred and production remains on target :: Waiting for harm is unacceptable.
+= Escalate enforcement for repeated breaches.
+~ Vehicle trackers and removal of one driver's permit.
+! Repeat breach
+
+# B2 H V engineering S 4
+A compliance check planned for month four was skipped to save time on a hybrid project. It is now month seven and no problem has appeared. What should the project manager do?
++ Carry it out now, covering the work done since, and record the late timing :: The assurance gap still exists.
+- Mark it as done in month four, since nothing has gone wrong and the outcome is clear :: Fabricated record.
+- Drop it from the plan, because three months without a problem shows compliance :: Absence of visible problems is not proof.
+- Wait for the final audit in month twelve to discover anything that the check would have found :: Late findings cost more.
+= Recover missed checks openly and record what happened.
+~ Two minor gaps are found and fixed.
+! Missed check
+
+# B2 P I healthcare D 4
+A register shows: fire doors, noncompliant, 3 weeks old; signage, noncompliant, 1 week; oxygen alarm, noncompliant, 2 days; floor plan filing, noncompliant, 8 weeks. Which needs action first?
++ The oxygen alarm :: A failed alarm is an immediate danger to patients.
+- The floor plan filing, because it has been open longest :: Age does not outrank danger.
+- The signage, because visitors notice it first :: Visibility is not severity.
+- The fire doors, because they are older than the alarm item :: Urgent too, but the alarm is an immediate clinical hazard.
+= Rank by consequence, not by age.
+~ An engineer attends the same day.
+! Rank by consequence
+
+# B2 A I general S 4
+A team wants compliance status to be visible every day without extra meetings. What should it use?
++ A board that marks items lacking required evidence so that anyone can see them and act on them :: Gaps are seen and acted on quickly.
+- A confidential spreadsheet that only the project manager opens at the end of each month :: Not visible or timely.
+- A slide deck prepared for the board twice a year with a summary of the team's intentions for the coming half year :: Too infrequent.
+- A verbal assurance from each developer at the close of the project that all was in order :: No evidence.
+= Make compliance status transparent.
+~ A red flag shows on cards missing a test.
+! Visible status
+
+# B2 P E manufacturing C 4
+Monitoring shows 5 nonconforming units in 250 this month, against 6 in 200 last month. The legal standard requires zero nonconforming units to be shipped. What should the report say?
++ The rate fell from 3 to 2 percent, but every nonconforming unit must still be held back :: Improvement does not permit shipping failures.
+- The rate rose from 2 to 3 percent, so the controls on the line need to be redesigned :: The figures are reversed.
+- The rate fell from 3 to 2 percent, so the remaining units may now be shipped to customers :: The standard allows none.
+- The rate was unchanged, because the number of failures differs by only one unit in total :: Rates are 3 and 2 percent.
+= A better rate is still noncompliance where zero is required.
+~ All five units are quarantined.
+! Rate and threshold
+
+# B2 H V government S 4
+A hybrid project's stage gate passed with a compliance action still open. Sprints have since built on the affected area. The action is now overdue. What should the project manager do?
++ Escalate it, assess the work built on it and agree a dated remedy with a named owner :: The exposure has grown and needs authority.
+- Close the action on the register, as the gate that raised it has already been passed :: Passing a gate does not discharge it.
+- Move the due date forward each month until the developers find time to look at it :: Repeated slipping hides the risk.
+- Stop every sprint on the project, including work that has no link to the open action :: Disproportionate.
+= Track gate conditions to completion.
+~ Two features are held until the fix.
+! Gate conditions
+
+# B2 P I finance S 4
+A project manager must tell the sponsor about a confirmed breach of a lending rule. Which content matters most?
++ What happened, its exposure, what has been contained and what decision is needed :: The sponsor can act and meet duties.
+- A detailed account of which staff members are likely to have caused the breach and why :: Blame before facts is unhelpful.
+- Reassurance that the team works hard and that such things happen on many other projects :: This gives no basis for action.
+- The full text of the lending rule, with no statement about what occurred on this project :: Missing the facts.
+= Report breaches with facts, impact and decisions.
+~ "240 applications affected; release stopped."
+! Breach reporting
+
+# B2 A V it S 4
+A retrospective finds that a privacy slip happened because a developer did not know the rule. What is the best response?
++ Share the rule, add an automatic check and see that it prevents a repeat from happening again :: Knowledge and system control together work.
+- Reprimand the developer in the retrospective so that others take the rule more seriously :: Blame discourages openness.
+- Record that the developer made an error and take no further steps beyond correcting the data to the file itself :: Others could repeat it.
+- Move the developer to another team and continue with the same practices as before :: The gap remains.
+= Fix systems and knowledge, not just people.
+~ A scan flags personal data in logs.
+! Blameless correction
+
+# B2 P B construction K 4
+Which is a corrective action rather than a preventive one?
++ Repairing a guard rail found to be broken :: It remedies an existing failure.
+- Training new staff before they start :: Preventive.
+- Reviewing designs before building :: Preventive.
+- Fitting guards to a new machine in advance :: Preventive.
+= Corrective action responds to an existing nonconformity.
+~ The rail is replaced and inspected.
+! Corrective action
+
+# B2 P I government S 4
+An audit recommends twelve improvements, only three of which address legal breaches. Capacity is limited. How should the project manager proceed?
++ Deal with the legal breaches first and plan the others by risk with owners and dates agreed :: Mandatory items take precedence.
+- Do the nine easy improvements first so that the count of open items falls quickly in the weekly report :: Legal breaches would remain.
+- Treat all twelve equally and work through them in the order the auditor listed them :: Listing order is not priority.
+- Reject the nine that are not legal breaches and delete them from the audit record :: Other items may still matter.
+= Prioritise by obligation and risk.
+~ The three breaches close within a month.
+! Prioritising findings
+
+# B2 H I construction S 4
+A hybrid project measures site compliance weekly and software compliance per sprint. A handover system must meet both. Which is the best final check?
++ Test the integrated system against every applicable requirement before handover :: Combined behaviour must be verified.
+- Add up the weekly and sprint scores and accept handover if the total looks high :: Scores do not prove integration.
+- Rely on the last sprint's results, since software is the final part to be completed :: Site and interface duties remain.
+- Let the client discover any interface failure during the first month of occupation :: Too late and unsafe.
+= Verify the whole before handover.
+~ Door release on fire alarm is tested end to end.
+! Final integrated check
+
+# B2 P V mining S 4
+A project's water monitoring stopped for five days because a sensor failed. No one noticed. Readings before and after are within limits. What should the project manager report?
++ The gap in monitoring, its cause and the fix, as the permit may require :: Missing data can itself be a breach.
+- Full compliance for the month, since readings on either side of the gap were within limits :: The gap is unproven.
+- Estimated values for the five days, entered into the log as though they had been measured :: Fabrication.
+- Nothing, because no exceedance was recorded and the sensor is now working once again :: The gap still matters.
+= Absence of data is not evidence of compliance.
+~ An alert now fires if no reading arrives.
+! Monitoring gap
+
+# B2 P I it S 4
+What should a project manager do with the lessons from a compliance incident?
++ Record them in organisational assets and apply them to current controls and to the way teams are trained :: Others benefit and recurrence falls.
+- Keep them within the team so that the organisation does not learn that an incident occurred and remove the entry from the issue log :: Concealment.
+- Discuss them once and rely on memory to stop the same thing happening on a later project without writing any of it down anywhere :: Memory fades.
+- Save them until closure and then decide whether they are still worth writing down at all :: Delay loses detail and value.
+= Share and apply compliance lessons.
+~ The checklist gains a new line.
+! Compliance lessons
+
+# B2 P E healthcare S 4
+A project team disagrees with a regulator's interpretation of a rule that affects the design. Launch is near. What should the project manager do?
++ Comply with the interpretation while raising the disagreement through proper channels :: One may challenge but not ignore a regulator's position.
+- Launch on the team's own reading, since its experts understand the design much better :: This risks enforcement and harm.
+- Launch without saying which reading was used and respond only if the regulator asks :: Concealment of a known conflict.
+- Wait indefinitely until the regulator changes its view to match that of the project team :: It may never happen.
+= Challenge interpretations properly while remaining compliant.
+~ Legal counsel files a formal query.
+! Disputing a ruling
+
+# B2 A I engineering S 4
+A team's definition of done requires a safety review, but under pressure several items were accepted without one. What should the project manager do?
++ Reopen those items, review them and restore the rule :: They were not done by the agreed standard.
+- Leave them accepted and apply the rule again from the start of the following sprint onwards :: Unreviewed safety items would ship.
+- Remove the safety review from the definition of done so that the record matches the practice :: This weakens a needed control.
+- Review one of the items and, if it passes, assume that all of the others are acceptable :: Sampling cannot clear safety items.
+= Restore and enforce done criteria.
+~ Four items return to the backlog.
+! Restoring done

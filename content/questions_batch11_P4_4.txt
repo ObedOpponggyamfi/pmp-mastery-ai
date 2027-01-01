@@ -1,0 +1,419 @@
+# P4 P I mining S 2
+A water pipeline crosses land held under customary tenure. The district office says that it speaks for all landholders. What should the project manager do in the analysis?
++ Verify who actually holds rights and influence along the route, and assess each group separately from the district office :: A single claimed spokesperson may not represent those affected.
+- Accept the district office as the sole landholder stakeholder :: Others may hold real rights.
+- Rate landholders as low power :: They may block access.
+- Leave landholder analysis to the construction contractor :: The project owns it.
+= Test claims of representation.
+~ A family head and a grazing group both hold rights on one stretch.
+! Representation
+
+# P4 A V it S 3
+A team's stakeholders include a director who reads only the first lines of any message. A decision is needed by Friday. How should the team write to her?
++ Open with the decision needed, the date and a recommendation, then give brief reasons :: The essential content is read even if nothing else is.
+- Build up the background first :: She may never reach the request.
+- Attach a full analysis with no summary :: It asks too much of her.
+- Send several short messages through the week :: The request becomes scattered.
+= Put the decision and the date first in the message.
+~ "Approve option B by Friday; it saves two weeks."
+! Message structure
+
+# P4 H I construction S 4
+A stadium project's plan promises disabled supporters' representatives a review of the access design before it is frozen. The design lead wants to freeze it early to save time. What should the project manager do?
++ Hold the promised review first, moving it earlier so that the representatives' comments can still change the design :: The commitment has value only before the freeze.
+- Freeze now and review afterwards :: Comments could not be used.
+- Cancel the review to protect the date :: It breaks a promise on a sensitive matter.
+- Let the design lead comment on their behalf :: A proxy lacks lived knowledge.
+= Time engagement so that it can still influence outcomes.
+~ A ramp gradient is changed before drawings are issued.
+! Timely consultation
+
+# P4 P V finance S 5
+A sponsor asks a project manager to add a report that a major customer wants, although it does not serve the agreed objectives. The customer is influential. What should she do?
++ Show the sponsor its effect on the objectives and baseline, and let the change be decided through the agreed process :: Alignment is managed openly without ignoring the customer.
+- Add it quietly to please the customer :: This is unapproved scope.
+- Refuse because objectives are fixed :: Objectives and scope can be changed properly.
+- Promise it for a later phase without any approval :: The promise has no basis.
+= Reconcile stakeholder wants with objectives through governance.
+~ The report is approved as a small funded change.
+! Objective alignment and change
+
+# P4 A I healthcare S 5
+A sceptical ward sister is invited to join a team's planning. She expects the team to defend its ideas. What should the team do to win her trust?
++ Ask her to show where the design would fail on her ward and act on what she finds :: Inviting critique shows respect for her knowledge.
+- Present the benefits of the design in detail :: It is what she expects.
+- Ask her to hold her comments until the end of each session :: It signals that her input is secondary.
+- Keep the discussion to items that are already agreed :: It offers her no influence.
+= Welcome scrutiny to build trust.
+~ She shows that the alert sound cannot be heard in the sluice room.
+! Inviting critique
+
+# P4 P I engineering D 2
+A register rates four stakeholders for power and interest on a scale of ten: A (9, 2), B (8, 9), C (2, 8), D (3, 2). Which one should be managed most closely?
++ B :: High power and high interest call for close management.
+- A :: High power with low interest calls for keeping satisfied.
+- C :: Low power with high interest calls for keeping informed.
+- D :: Low on both calls for monitoring.
+= Manage closely those high in both power and interest.
+~ B might be the plant's engineering director.
+! Grid scoring
+
+# P4 A B general K 1
+Which is a good time for an agile team to look again at who its stakeholders are?
++ Regularly, such as when releases are planned or the product's reach changes :: The set of stakeholders changes with the product.
+- Only once, before the first iteration :: Later arrivals would be missed.
+- Only after a stakeholder complains that no one asked them :: It is reactive.
+- At the close of the product's life :: Too late to be useful.
+= Identification is repeated as the product evolves.
+~ A new market brings a local data regulator.
+! Repeating identification
+
+# P4 P V construction S 5
+A councillor who supports a bypass asks the project manager for early, private route details to share with a developer friend. What should she do?
++ Decline, release information only through the agreed public process and inform the sponsor of the request :: It protects fairness and the project's integrity.
+- Share them to keep his support :: It gives an improper advantage.
+- Give him a rough sketch only :: A partial disclosure is still improper.
+- Agree if he promises confidentiality :: His stated purpose is to share.
+= Influence must never be bought with privileged information.
+~ The route is published to all on the planned date.
+! Integrity
+
+# P4 H I government S 3
+A hybrid programme's stakeholders ask for one place to find decisions. Predictive streams record them in minutes and agile teams on boards. What should the project manager provide?
++ A single decision log that links to its sources and is written in plain words for stakeholders :: One access point serves the audience without changing how teams work.
+- A rule that all teams must abandon boards :: It disrupts teams for a reporting need.
+- Access to every minute and board :: Finding decisions stays hard.
+- A verbal summary at each quarterly forum :: It is not a reference.
+= Design information access around the user.
+~ Each entry shows the decision, date, owner and effect.
+! Decision log access
+
+# P4 P I it S 1
+Which document is most likely to help a project manager identify stakeholders at the very start of an externally procured system project?
++ The project charter and the procurement agreements, which name parties, roles and obligations :: They point to parties already involved or bound.
+- The test defect log :: It does not yet exist.
+- The detailed activity list with duration estimates for each work package :: It describes work, not parties.
+- The lessons learned register of the current project :: It has little content at the start.
+= Start from documents that name parties and obligations.
+~ The supplier contract reveals a subcontracted hosting firm.
+! Identification sources
+
+# P4 A V manufacturing S 5
+A process improvement team's stakeholders agree on the goal but fight over what to do first. What helps most?
++ Agreeing how value, risk and effort will be weighed, then ordering the items together :: A shared method settles order without favouritism.
+- Doing the easiest item first :: Ease may not serve the goal.
+- Letting each stakeholder pick one item in turn :: It rations rather than prioritises.
+- Asking the team to choose without them :: Their alignment is lost.
+= Agree the basis for priority before ordering items.
+~ A changeover fix outranks a cosmetic one.
+! Joint prioritisation
+
+# P4 P V healthcare S 2
+A project manager finds that a clinical director is supportive in public and strongly influential, but his own interest is to keep his department's current rota, which the project will change. How should she assess him?
++ As a supporter whose position is at risk, noting the conflict and planning to discuss the rota with him openly :: Stated support and underlying interest can diverge.
+- As a firm champion needing no further attention :: The rota may turn him.
+- As an opponent to be isolated from decisions :: No opposition has been shown.
+- As neutral until he complains :: The risk is already visible.
+= Analyse interests as well as statements.
+~ An early talk leads to a rota pilot that he helps design.
+! Hidden interests
+
+# P4 P I general S 4
+A stakeholder who was promised a monthly call has moved to a new role. Her successor knows nothing of the project. What should the project manager do?
++ Brief the successor, learn her expectations and update the register and plan :: New people bring new needs and attitudes.
+- Carry over the predecessor's assessment and send the successor the next monthly invitation :: Her stance may differ.
+- Wait for the successor to ask about the project :: Decisions may pass her by.
+- Invite the former holder to continue in the calls instead :: She no longer holds the interest.
+= Handle stakeholder turnover deliberately.
+~ The successor cares far more about training.
+! Stakeholder turnover
+
+# P4 A I it S 5
+A team needs an operations manager to give up two hours a week of staff time. Which approach is most likely to succeed?
++ Show what his team gains, ask for a trial period and report the results to him :: It offers benefit, limits risk and proves value.
+- Tell him that agile methods require it :: A method rule is not his concern.
+- Copy his director into the request :: Pressure invites grudging help.
+- Ask for a full day and then settle for less :: It is a tactic that erodes trust.
+= Earn commitment with benefit and evidence.
+~ After a month, ticket numbers show fewer repeat faults.
+! Earning commitment
+
+# P4 P V government S 3
+A flood defence project must tell residents that there is a one in twenty chance of a delay leaving them exposed next winter. Some officials want to say nothing yet. What should the project manager recommend?
++ Tell residents plainly what the risk means, what is being done and how they can prepare :: Those exposed need information that they can act on.
+- Wait until the delay is certain :: It removes their time to prepare.
+- Publish the risk register on the website :: Raw entries will not be understood.
+- Say only that the project is progressing well :: It is misleading.
+= Risk communication should enable action.
+~ A leaflet gives the chance, the measures and a contact.
+! Risk communication
+
+# P4 A V engineering S 4
+A team's engagement agreement says that a customer engineer will answer queries within two days. Replies now take two weeks and work is blocked. What should happen?
++ Raise the effect with the customer, and agree a deputy or a new arrangement :: The agreement is revisited with evidence.
+- Make assumptions and proceed without the answers :: Rework risk is high.
+- Stop all work until the engineer replies to every open query :: It is disproportionate.
+- Record the delays and say nothing until the final review :: The cost keeps mounting.
+= Act on broken engagement agreements promptly.
+~ A second engineer takes queries on alternate weeks.
+! Response commitments
+
+# P4 H I healthcare S 5
+A hybrid laboratory project has a build schedule and an iterative software stream. The laboratory head thinks that software changes can be requested until go-live. What should the project manager clarify?
++ Which items stay flexible, until when, and which are fixed with the build :: Expectations are aligned to how each part is delivered.
+- That nothing can change once the project has started :: It is untrue of the software stream.
+- That everything can change at any time, as the project is hybrid :: Build items cannot.
+- That she should raise all wishes after go-live :: It delays value.
+= Explain flexibility limits in hybrid delivery.
+~ Screen layouts stay open; bench positions freeze in May.
+! Flexibility limits
+
+# P4 P B general K 5
+Which action best builds trust with stakeholders over the life of a project?
++ Doing what was promised and being open when that is not possible :: Reliability and candour build credibility.
+- Giving optimistic forecasts to keep spirits high :: Missed forecasts destroy trust.
+- Avoiding any discussion of problems until they have been solved :: Stakeholders feel misled.
+- Agreeing to every request that is made :: Promises will be broken.
+= Trust is earned by consistent, honest conduct.
+~ A late delivery is flagged a month ahead.
+! Trust basics
+
+# P4 A V it S 2
+A team's API is used by unknown outside developers. The team wants to understand their needs before a breaking change. What is the best way to analyse them?
++ Use usage data to find the heavy and fragile integrations, then talk to a sample of them :: Evidence identifies who is most affected.
+- Assume that outside developers will adapt :: Some may fail badly.
+- Ask internal sales staff to state what outsiders want :: It is second-hand.
+- Announce the change and count the complaints :: Harm happens first.
+= Use data to analyse stakeholders whom you cannot list by name.
+~ Three partners generate most calls to the old endpoint.
+! Usage-based analysis
+
+# P4 P I manufacturing S 3
+A project manager's update to a works council must cover a change to shift patterns. Which approach is most suitable?
++ Present it early, in person, with the reasons and what is still open to discussion :: A sensitive change needs dialogue while it can still be shaped.
+- Email the final shift plan on the day that it takes effect :: It is far too late.
+- Mention it briefly within a routine progress report :: It looks like concealment.
+- Let supervisors pass it on informally :: Rumour will distort it.
+= Communicate sensitive change early and interactively.
+~ Members raise childcare hours, which alter the proposal.
+! Sensitive communication
+
+# P4 P V it S 4
+A data warehouse project sends a weekly newsletter as its engagement activity. Open rates have fallen to very few readers. What should the project manager do?
++ Find out what readers need and change the content or channel :: Execution data shows that the activity is not working.
+- Keep sending it, since the plan lists a weekly newsletter :: The aim is understanding, not sending.
+- Add a subject line saying that reading is compulsory for all recipients :: It does not add value.
+- Send it daily so that at least some editions are opened :: It adds noise.
+= Measure whether communication is received.
+~ Users want a two-line note only when a report changes.
+! Readership evidence
+
+# P4 A I construction S 1
+A team designing a site safety app has named site managers and the safety officer. Who else should be identified because they can affect whether the app succeeds?
++ Subcontractors' workers, who would record hazards on their own phones :: They are the source of the data.
+- The company's travel booking agent :: There is no link to the app.
+- The landlord of the head office building :: Not affected by site reporting.
+- The firm that prints the annual report :: No stake in the app.
+= Name those whose behaviour the product depends on.
+~ Workers raise concerns about phone data costs.
+! Behaviour dependency
+
+# P4 P E finance S 5
+A powerful committee member has twice reversed decisions because he learned of them late. He refuses briefings, saying that he is too busy. What is the best way to secure his support?
++ Find a trusted route and moment that suit him, and bring only the choices that he cares about :: Access is adapted so that influence can happen before decisions.
+- Stop trying and accept that reversals may happen :: The risk to the project is high.
+- Ask the chair to remove him from the committee :: It is drastic and political.
+- Send him every project document so that he cannot claim ignorance :: It protects blame, not support.
+= Adapt access to hard-to-reach decision makers.
+~ Ten minutes before the committee meets proves workable.
+! Access strategy
+
+# P4 H V it S 5
+A cloud project's finance stakeholder wants predictable monthly costs, and its engineers want to scale freely. Both support the objective of reliable service. What should the project manager facilitate?
++ An agreed budget band with alerts and rules for scaling beyond it :: It gives predictability and flexibility within one agreement.
+- A fixed capacity limit that can never be exceeded :: Reliability may fail at peak.
+- Unlimited scaling with a yearly cost review :: Finance's need is ignored.
+- Separate targets that each side pursues alone :: Conflict continues.
+= Design agreements that hold both needs.
+~ Scaling above the band needs one quick approval, or none during an outage.
+! Guardrail agreement
+
+# P4 A V healthcare S 2
+A team classifies a patient charity as a single stakeholder. Its staff want quick launch, while its members want stronger privacy. What should the team do?
++ Analyse the two groups separately and plan for each :: One label can hide conflicting interests.
+- Take the staff view as the charity's official position and stop there :: Members are the ones affected.
+- Take the members' view and ignore the staff :: Staff still influence access.
+- Wait until the charity agrees internally :: It may never happen.
+= Split stakeholder groups where interests differ.
+~ Members join privacy reviews while staff join release planning.
+! Segmentation
+
+# P4 P V engineering S 5
+A turbine upgrade's chief operator refuses to trust a contractor's assurance that the new controls are safe. The project manager has no technical standing with him. What is her best move?
++ Arrange for him to witness the tests and set some of the test cases himself :: Direct evidence and involvement persuade where assurances cannot.
+- Repeat the assurance on the contractor's behalf :: It adds no evidence.
+- Have the sponsor instruct him to accept the controls :: Trust cannot be ordered.
+- Proceed and let operating experience convince him :: His doubts may block commissioning.
+= Let sceptics verify for themselves.
+~ He adds a sensor failure case, which passes.
+! Witnessed testing
+
+# P4 A I finance S 3
+A team explains model results to underwriters using statistical terms, and they stop listening. What should the team do?
++ Use their own cases and language to show what the model does and where it may be wrong :: Familiar examples make the content usable.
+- Send them a statistics primer :: It asks them to change.
+- Show more charts of model accuracy :: The language problem remains.
+- Report only to their manager :: Users stay in the dark.
+= Translate into the audience's terms.
+~ Three real applications are walked through.
+! Plain language
+
+# P4 P I construction S 2
+A project manager is assessing a utility firm that must move a cable before foundations start. The firm has little interest in the project. What does this suggest?
++ It has high influence and low interest, so effort is needed to keep it satisfied and committed to dates :: Dependency gives it power despite low interest.
+- It can be monitored lightly because it is not interested :: Its delay would stop the works.
+- It must be managed as a member of the project team :: It is an external party.
+- Its interest will rise without any action :: There is no reason to expect that.
+= Low interest with high power is a real schedule risk.
+~ A named contact and agreed slot are secured.
+! Keep satisfied
+
+# P4 A V government S 4
+A service team promised to publish what it learned from each round of resident testing. One round showed that the design performs badly. A manager wants to skip publication. What should the project manager advise?
++ Publish the findings with what will change :: Keeping the promise when results are poor is what builds credibility.
+- Skip this round and publish the next good one :: Selective reporting destroys trust.
+- Publish only the positive comments from the round :: It misleads.
+- Publish after the final release :: The promise was each round.
+= Honour engagement commitments when the news is bad.
+~ The note names two failed tasks and the fixes.
+! Publishing findings
+
+# P4 P V general S 5
+Two senior stakeholders have each privately told the project manager a different "real" objective for the project. The charter is worded loosely enough to cover both. What should she do?
++ Bring the difference to the sponsor and both stakeholders and get one objective stated in measurable terms :: Loose wording hides a conflict that will surface later.
+- Plan to satisfy whichever stakeholder is more senior :: The conflict remains.
+- Keep the charter loose so that both stay content :: Delivery will disappoint one or both.
+- Tell each privately that their objective is the real one :: It is dishonest.
+= Expose and resolve hidden differences over objectives.
+~ The charter is amended with one target and a date.
+! Hidden objective conflict
+
+# P4 P I government S 5
+A new regulator contact is known to be cautious. How can the project manager best build a working relationship before formal submissions begin?
++ Ask for an informal early discussion on expectations and evidence, within the regulator's rules :: Early, proper contact prevents surprises on both sides.
+- Submit the formal application without prior contact :: It misses a chance to align.
+- Send gifts to mark the start of the relationship :: It is improper.
+- Ask a politician to vouch for the project :: It applies pressure.
+= Engage regulators early and properly.
+~ The meeting reveals a preferred test format.
+! Regulator relationship
+
+# P4 A E it S 5
+A product has two customer groups whose needs now conflict so far that serving one harms the other. Stakeholders ask the team to satisfy both. What should the project manager help do?
++ Make the conflict explicit and have the product's decision makers choose a direction against its goal :: Some conflicts need a strategic choice, not a compromise.
+- Build a blend that partly serves each :: It may serve neither.
+- Alternate between them each release :: The product drifts.
+- Let the developers decide which group they prefer :: It is not their call.
+= Escalate irreconcilable needs to the right decision makers.
+~ Leaders choose small firms and plan a path for the rest.
+! Strategic choice
+
+# P4 P V manufacturing S 1
+A factory's new solvent process is assigned to a project manager. Her register has staff, suppliers and the environmental agency. A review of a past spill suggests one missing party. Which is it?
++ The local fire service, which would respond to an incident involving the new solvent :: Emergency responders are affected and must be prepared.
+- The marketing agency that handles the factory's trade show stands :: It has no stake in the process.
+- The catering firm for the staff canteen :: Its work is unaffected.
+- A customer's accounts payable clerk :: No connection to the process.
+= Include those who act when things go wrong.
+~ The service asks for the storage layout and quantities.
+! Emergency responders
+
+# P4 H I finance S 3
+A branch system project must brief tellers, who have only a few free minutes before opening. Which is most suitable?
++ A five-minute huddle covering the one change that affects today, with a one-page aid :: It fits their time and immediate need.
+- A two-hour webinar covering the whole programme :: They cannot attend.
+- A detailed email sent at midday :: It is read late or not at all.
+- A link to the project plan :: It does not answer their need.
+= Fit the message to the time available.
+~ Each Monday brings one new screen to the huddle.
+! Micro-briefing
+
+# P4 A V mining S 5
+A pit supervisor agreed to support a trial, then found that the team had changed its scope without telling him. He withdraws. How should the project manager regain him?
++ Acknowledge the breach, explain the change and agree how he will be consulted on future ones :: Repair needs ownership and a new safeguard.
+- Remind him that he agreed to support the trial :: He agreed to something else.
+- Find another supervisor and drop him :: The failure will recur.
+- Argue that the change was minor :: His view of it matters.
+= Repair trust by owning the lapse.
+~ He returns with a right to review scope changes.
+! Repairing trust
+
+# P4 P I engineering S 4
+A project manager delegated monthly supplier forums to a procurement officer. What should she do to ensure that the engagement plan is still being carried out well?
++ Review attendance, issues raised and actions closed with the officer :: Delegated engagement still needs monitoring.
+- Assume that it is going well unless a supplier complains to her :: Problems may stay hidden.
+- Attend every forum and lead it herself :: It cancels the delegation.
+- Ask only whether the meetings took place :: Holding them is not the aim.
+= Monitor engagement outcomes, even when delegated.
+~ Two repeated delivery issues show that actions are stalling.
+! Monitoring engagement
+
+# P4 A I general S 2
+A team wants a quick, shared way to examine what a key stakeholder needs and feels about the product. Which is most suitable?
++ An empathy map built with the team from real conversations :: It organises what the stakeholder says, thinks, does and feels.
+- A precedence diagram of the product's features :: It shows dependencies between activities.
+- A control chart of defect rates :: It monitors process stability.
+- A cost baseline :: It tracks budget.
+= Use simple tools to understand stakeholders' perspective.
+~ It reveals that fear of blame drives a manager's caution.
+! Empathy map
+
+# P4 P V it S 5
+A sponsor's expectation of a single go-live conflicts with the users' need for a phased start. The objective is adoption by year end. What should the project manager do?
++ Compare both approaches against the adoption objective with the sponsor and users, then agree one :: The objective provides the test for both expectations.
+- Keep the single go-live because the sponsor decides :: It may endanger adoption.
+- Phase it quietly and call it a single go-live :: It misleads the sponsor.
+- Let users choose, since they must adopt the system :: The sponsor is excluded.
+= Test expectations against the objective.
+~ A two-wave start still meets the year end.
+! Testing expectations
+
+# P4 P I healthcare S 5
+A project manager wants a busy pharmacy manager's support. He says, "Every project promises to save us time." What is the best response?
++ Agree to measure the time with him before and after a small trial :: Evidence that he helps to define overcomes earlier disappointment.
+- Assure him that this project is different :: It is the promise he distrusts.
+- Quote savings achieved at another hospital :: His setting may differ.
+- Ask the sponsor to secure his support :: Pressure does not persuade.
+= Offer proof on the stakeholder's terms.
+~ A two-week trial on one ward is timed.
+! Proof of benefit
+
+# P4 A V manufacturing S 3
+A team's demonstration reports are accurate but upbeat in tone. A plant manager now says that he was not warned of a serious integration risk that was mentioned on slide nine. What should change?
++ Lead with risks that need his attention and confirm that he has understood them :: Communication succeeds only if the message lands.
+- Point out that the risk was on slide nine :: Being right does not help.
+- Stop mentioning minor progress :: Balance is not the issue.
+- Send the slides earlier :: The risk may stay buried.
+= Make important messages prominent and check them.
+~ The risk becomes the first item, with an owner and date.
+! Message prominence
+
+# P4 H V government S 1
+A smart parking project engaged the council and drivers. During design it emerges that sensors will record number plates. Which stakeholders must now be identified?
++ Data protection authorities and privacy interests, both inside and outside the council :: A change in what the solution does creates new stakeholders.
+- Only the sensor manufacturer :: It is not the main new interest.
+- None, as the users are unchanged :: The data collected is new.
+- The council's grounds maintenance team :: Number plate data does not involve them.
+= Design decisions can bring new stakeholders.
+~ A privacy impact review is scheduled with the council's officer.
+! Design-triggered identification
+
+# P4 P V it S 5
+A department head blocked a project last year and now asks pointed questions about this one. Colleagues advise keeping him uninformed. What should the project manager do?
++ Engage him early, answer the questions openly and learn what caused last year's objection :: Openness gives a chance to address the concern before it hardens.
+- Follow the advice and limit what he receives :: Exclusion is likely to confirm opposition.
+- Report his questions to the sponsor as obstruction :: Questions are not obstruction.
+- Give him only good news until design is complete :: Later discovery damages trust.
+= Engage difficult stakeholders rather than avoid them.
+~ His earlier objection concerned a budget transfer that can now be avoided.
+! Difficult stakeholders

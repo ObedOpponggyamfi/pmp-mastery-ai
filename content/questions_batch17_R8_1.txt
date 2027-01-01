@@ -1,0 +1,579 @@
+# R8 P B construction S 1
+A site team must show which activities have to finish before others can start. Which schedule tool displays this logic most clearly?
++ A network diagram of the activities :: It shows each dependency between activities.
+- A milestone list with the target dates :: It gives dates without the logic.
+- A resource histogram by week :: It shows demand for resources.
+- A work breakdown structure :: It decomposes scope and does not sequence it.
+= Network diagrams make the order of work visible.
+~ Excavation leads to footings, which lead to walls.
+! Network diagram
+
+# R8 A I it S 1
+A product team's requirements change every few weeks, and users want working features early. What kind of schedule suits this?
++ Short fixed iterations within a release plan that is updated as learning arrives :: It delivers early and absorbs change.
+- A fully detailed task schedule for the whole year, frozen before development begins :: It would be obsolete quickly.
+- No schedule of any kind, since change makes planning a waste of the team's effort :: Stakeholders still need a forecast.
+- One long phase that delivers everything together at the end of the year :: Early value is lost.
+= Fit the schedule to how stable the work is.
+~ Two-week iterations with a quarterly release view.
+! Iterative scheduling
+
+# R8 H I engineering S 1
+A project builds a test rig to a fixed design and develops its analysis software as needs emerge. How should the schedule be structured?
++ A detailed plan for the rig and iterations for software, tied at integration milestones :: Each part gets a fitting method with clear joins.
+- One detailed Gantt chart that fixes every software task for the project's full length :: Software needs are not yet known.
+- Iterations for both, ordering long-lead rig parts only when each sprint begins :: Lead times would break the iterations.
+- Two separate schedules with no shared dates, each managed by its own lead :: Integration would be unplanned.
+= Hybrid schedules combine methods and plan the joins.
+~ Rig power-up is needed before the second software release.
+! Hybrid schedule
+
+# R8 P I government S 1
+A three-year programme of works has firm plans for the first six months but only outline knowledge beyond. The sponsor asks for every activity to be dated now. What should the project manager do?
++ Detail the near term, keep later work at summary level and set dates to refine it :: Detail should follow knowledge.
+- Invent detailed activities for all three years so that the sponsor sees a complete schedule :: False precision misleads.
+- Refuse to give any dates beyond six months until the later designs are finished :: Outline forecasts are still needed.
+- Plan only the first six months and leave the rest of the programme off the schedule :: The whole must remain visible.
+= Rolling wave planning adds detail as work approaches.
+~ Year two appears as summary packages.
+! Rolling wave planning
+
+# R8 A I manufacturing S 1
+A support-and-improvement team receives work at unpredictable times, and sprint plans are broken every week. What scheduling approach would serve it better?
++ A pull system with work-in-progress limits and forecasts from cycle time :: Flow suits unpredictable arrivals.
+- Longer sprints, so that more of the unpredictable work can be planned in advance :: Unplanned work still arrives.
+- A rule that no new request may be accepted until the current sprint has ended :: Urgent support cannot wait.
+- A detailed annual schedule that assigns each expected request to a date :: The requests are not known.
+= Flow-based scheduling fits interrupt-driven work.
+~ No more than three items in progress per person pair.
+! Pull scheduling
+
+# R8 P B general K 1
+What does a Gantt chart show best?
++ When activities are planned to happen over a calendar :: Bars set activities against time.
+- How much each activity is expected to cost :: Cost is not its main purpose.
+- Who has approved each deliverable :: That is recorded elsewhere.
+- Which risks have the highest score :: That is a risk matrix.
+= Bar charts communicate timing at a glance.
+~ A steering group sees the phases by month.
+! Gantt chart
+
+# R8 H V healthcare S 1
+Executives want a one-page view of a hybrid records programme. The teams use sprint boards and a detailed installation plan. What should the project manager prepare?
++ A milestone roadmap drawn from both, showing key outcomes and dependencies :: It fits the audience and stays linked to the detail.
+- A printout of every sprint board and installation task joined into one long page :: The detail would hide the picture.
+- A new schedule built separately by hand that need not match the teams' plans :: It would drift from reality.
+- The installation plan alone, since sprint work cannot be shown to executives :: Half the programme would be missing.
+= Present schedules at the level each audience needs.
+~ Five milestones across four quarters.
+! Roadmap view
+
+# R8 P I construction S 1
+A schedule has a required finish date typed onto several activities to "keep people on track". The critical path calculation now behaves oddly. What should the project manager do?
++ Remove unnecessary date constraints and let logic and durations drive the dates :: Constraints override the network and hide float.
+- Add more fixed dates to the remaining activities so that the whole plan is consistent :: It worsens the distortion.
+- Delete the dependencies, as fixed dates make them unnecessary :: The logic is what makes it useful.
+- Keep the constraints and report the finish date as whatever the sponsor requested :: It misstates the forecast.
+= Use date constraints only where a real restriction exists.
+~ Only the council road closure keeps its fixed date.
+! Date constraints
+
+# R8 A B it S 1
+What is fixed in a timeboxed iteration?
++ Its length, while the scope delivered may vary :: The box does not stretch.
+- Its scope, while the length stretches as needed :: That is not a timebox.
+- The number of defects that may be carried over :: This is not what a timebox sets.
+- The exact hours each person spends on every task :: Teams manage tasks themselves.
+= A timebox holds time constant and flexes scope.
+~ The sprint ends on Friday even if one story remains.
+! Timebox
+
+# R8 P I engineering S 1
+A schedule lists activities as single items such as "do design", lasting five months. Progress reports say "on track" until suddenly it is not. What is the best correction?
++ Break the work into smaller activities with clear finish points that can be checked :: Shorter activities expose slippage early.
+- Ask the designers for a percentage complete twice as often on the same five-month activity :: The figure would still be guesswork.
+- Add a month of float to the design activity so that it rarely appears late :: It hides the problem.
+- Report design as a milestone at the end and stop tracking it in between :: Visibility gets worse.
+= Decompose until progress can be objectively judged.
+~ "Issue pump layout" replaces part of "do design".
+! Activity decomposition
+
+# R8 H I government S 1
+A licensing authority needs a fixed public launch date, but screen features can vary. How should the schedule handle this?
++ Hold the date, order features by value and drop the lowest ones if time runs short :: Scope is the variable when time is fixed.
+- Hold both the date and every feature, and plan overtime from the first week onwards :: It leaves no flexibility.
+- Hold the feature list and let the date move, whatever the public has been told :: The date is the fixed constraint.
+- Delay ordering the features until the month before launch :: Low-value work may be built first.
+= Decide which constraint flexes before it is needed.
+~ Online renewal ships; saved drafts may wait.
+! Fixed date planning
+
+# R8 P B mining S 1
+Earthworks at a site cannot proceed efficiently in the wet season. The first schedule ignores this. What should the project manager do?
++ Apply a working calendar and sequence that reflect the expected wet season :: Durations and dates must reflect working conditions.
+- Keep dry-season productivity for all months and handle rain as it happens :: The plan would be unrealistic.
+- Double every earthworks duration throughout the year as a simple allowance :: Dry months would be overstated.
+- Remove the earthworks from the schedule and track them separately :: They would lose their logic links.
+= Calendars should reflect when work can really be done.
+~ Bulk excavation is planned to end before the rains.
+! Working calendar
+
+# R8 A I it S 1
+A release plan assigns every story to a specific sprint for the next year. Each review now triggers days of replanning. What should the project manager suggest?
++ Plan the next sprint or two in detail and hold later work as an ordered backlog :: Less detail far out means less waste.
+- Forbid changes after each review so that the annual assignment remains accurate :: Feedback would be useless.
+- Appoint a person to keep the full year's assignment up to date every single day :: It preserves the waste.
+- Stop holding reviews, as they are the cause of the replanning burden on the team :: Reviews provide needed learning.
+= Keep long-range agile plans coarse.
+~ Later quarters show themes only.
+! Release planning
+
+# R8 H B healthcare S 1
+A task needs a particular surgeon's advice, and she is available only on Tuesdays. What should the schedule reflect?
++ Her resource calendar, so that the activity falls when she is available :: Availability affects dates.
+- A standard five-day working week, on the assumption that she will somehow make time :: It is unrealistic.
+- A longer duration for all activities on the project to be safe :: Only this work is affected.
+- No entry, since advice is not really a project activity :: The work depends on it.
+= Schedules must respect resource availability.
+~ Design sign-off is set for a Tuesday.
+! Resource calendar
+
+# R8 H E manufacturing S 1
+A new product needs tooling ordered with a 14-week lead time, while its features are still being refined in two-week iterations. What is the best schedule approach?
++ Identify the latest date for tooling decisions and order the backlog to meet it :: Long-lead commitments set decision deadlines.
+- Wait until the backlog is empty before ordering, so that no tool ever needs changing :: Delivery would slip badly.
+- Order tooling on the first day from guesses and refuse any later feature changes :: Rework risk is high and learning is lost.
+- Run 14-week iterations so that each one matches the tooling lead time exactly :: It slows feedback without need.
+= Schedule decisions at the last responsible moment.
+~ Housing shape is settled by iteration four.
+! Long-lead decisions
+
+# R8 P I finance S 1
+A finance system must go live at a month end, and no other dates are possible. The team's forecast lands three days after one. What should the project manager show the sponsor?
++ Options to meet that month end, or the move to the next, with effects of each :: The real choice is between discrete dates.
+- A forecast three days late, as though a mid-month go-live were an ordinary option :: It is not available.
+- A revised estimate trimmed by three days so that the chosen month end appears met :: It manipulates the forecast.
+- A promise to find three days somewhere without changing the plan :: Hope is not a plan.
+= Schedule around windows that cannot be moved.
+~ Missing by three days means a month's delay.
+! Delivery windows
+
+# R8 A I construction S 1
+A fit-out crew plans work a few days ahead with those doing it, because drawings change often. What technique supports this?
++ Short look-ahead planning where crews commit to tasks that are ready to start :: Near-term commitments are reliable.
+- A master schedule fixed at the start that crews must follow without any change :: Changing drawings would break it.
+- Daily plans issued by head office without asking crews what is ready :: Readiness would be unknown.
+- No forward planning, with each trade starting wherever it finds space :: Trades would clash.
+= Plan near work with the people who will do it.
+~ Tiling is committed only once screed is dry.
+! Look-ahead planning
+
+# R8 P E engineering S 1
+A schedule shows large total float on many activities, yet the team is always rushing. Inspection shows many activities have no successor. What is the problem?
++ Missing logic links make float appear where none may exist :: Open ends distort the calculation.
+- The team works too slowly and should be given stricter daily targets to meet :: The schedule data is suspect.
+- Total float is always a sign of slack, so the rushing must be imagined by staff :: Float depends on correct logic.
+- The project has too few milestones to calculate float for any activity at all :: Float does not require milestones.
+= Every activity except the end should lead somewhere.
+~ Linking "cable pull" to "energise" removes 20 days of false float.
+! Open ends
+
+# R8 H B it S 1
+What is the purpose of a release plan in adaptive work?
++ To forecast which value may be delivered by when :: It gives a revisable view across iterations.
+- To assign every task to a named person for a year :: That is not its purpose.
+- To record the defects found after each release :: That is a defect log.
+- To fix the scope of the product permanently :: It is expected to change.
+= Release plans forecast and are updated.
+~ Payments by spring, reporting by summer.
+! Release plan
+
+# R8 P I government S 1
+Which of these is best shown as a milestone?
++ Approval of the design by the authority :: It is a point in time with no duration.
+- Drafting the full design over a period of eight weeks :: That is an activity.
+- Paying the design team each month :: That is a recurring cost.
+- The designer assigned to produce all of the drawings :: That is a resource.
+= Milestones mark events, not work.
+~ "Permit granted."
+! Milestones
+
+# R8 A E government S 1
+A department insists that an agile team supply a task-level Gantt chart for eighteen months before funding. What should the project manager do?
++ Agree what decisions it needs to make and offer a forecast that honestly supports them :: Meet the governance need without false detail.
+- Produce the detailed chart from guesswork and quietly ignore it once funding arrives :: It is deceptive.
+- Decline the request, stating that agile teams never provide any forward view :: Funders need a forecast.
+- Convert the whole project to a predictive method to satisfy the request for a chart :: The method should fit the work.
+= Serve governance with honest forecasts.
+~ A roadmap with confidence ranges and quarterly gates.
+! Governance forecast
+
+# R8 P I manufacturing S 1
+Two activities need the same crane in the same week, and neither depends on the other. The crane cannot be duplicated. What scheduling technique is needed?
++ Resource levelling :: It moves work so that demand fits availability.
+- Crashing the critical path :: It adds resources, which are not available here.
+- Adding a mandatory dependency from cost data :: Cost data creates no physical dependency.
+- Rolling wave planning :: It concerns the level of detail.
+= Levelling resolves resource conflicts, sometimes moving the end date.
+~ The second lift moves to the following week.
+! Resource levelling
+
+# R8 H E mining S 1
+A fleet management rollout has fixed truck-shutdown windows for installing hardware and iterative software development. A sprint's features are late. What protects the windows?
++ Plan installations so hardware can be fitted with a stable basic release :: The window is not held hostage to later features.
+- Move each shutdown window whenever a sprint happens to finish later than expected :: Mine operations set those windows.
+- Install no hardware at all until every software feature on the backlog is complete :: Windows would be wasted.
+- Extend the sprint until the features are ready for the coming window :: Timeboxes should not stretch.
+= Decouple fixed events from variable work.
+~ Screens and sensors are fitted; features update remotely.
+! Decoupled scheduling
+
+# R8 P B it K 1
+Which activity comes immediately before estimating durations and developing the schedule?
++ Sequencing the defined activities :: Order must be known to build a network.
+- Baselining the schedule :: That follows development.
+- Measuring schedule variance :: That needs a baseline.
+- Closing the project phase :: That comes at the end.
+= Define, sequence, estimate, then develop the schedule.
+~ List the work, link it, then size it.
+! Scheduling steps
+
+# R8 A I healthcare S 1
+A team must choose a sprint length. Clinicians can give feedback every fortnight, and integration takes most of a week. Which choice is sensible?
++ Two weeks, while reducing integration effort over time :: It matches feedback and exposes the bottleneck.
+- One day, so that clinicians are asked for feedback after every working day :: Clinicians cannot respond that often.
+- Twelve weeks, so that integration becomes a small share of each iteration :: Feedback would be too slow.
+- A different length each time, set by how much work is wanted in the sprint :: A stable cadence aids forecasting.
+= Choose a steady cadence that fits feedback.
+~ Integration is later automated to one day.
+! Sprint length
+
+# R8 P I healthcare S 1
+A schedule for a lab move was built by one planner at a desk. Technicians now say several sequences are impossible. What should the project manager do?
++ Rebuild the affected logic with the technicians before it is baselined :: Those doing the work know the real constraints.
+- Baseline the schedule as it is and record the technicians' view as a minor risk :: The baseline would be wrong.
+- Ask the planner to shorten durations to leave room for the sequence problems :: It does not fix logic.
+- Let each technician keep a private schedule alongside the official one :: Coordination would fail.
+= Build schedules with the people who know the work.
+~ Analyser calibration must follow power conditioning.
+! Team-built schedule
+
+# R8 H I finance S 1
+A bank's core migration has a fixed cut-over weekend, preceded by iterative data cleansing. How should cleansing appear in the overall schedule?
++ As iterations with measurable targets that feed rehearsal milestones :: Progress stays visible against fixed events.
+- As one activity lasting until cut-over, reported as on track until that weekend :: Problems would surface too late.
+- Not at all, because iterative work cannot be linked to a fixed weekend :: The link is essential.
+- As a fixed list of daily tasks written before the data has been examined :: The work is not yet known.
+= Connect iterative work to fixed events with checkpoints.
+~ 90 per cent of records clean before rehearsal two.
+! Iteration targets
+
+# R8 P I general S 1
+A training rollout repeats the same sequence of steps at twelve sites with one trainer team. How should the schedule be built efficiently?
++ Use a standard activity template per site and link sites by trainer availability :: Reuse saves effort and shows the resource limit.
+- Write twelve schedules from nothing, with different activity names at each of the sites :: It wastes effort and hampers comparison.
+- Show all twelve sites starting together to give the shortest possible end date :: One trainer team cannot do that.
+- Record only the first site and assume that the others will follow at some point :: The rollout has no plan.
+= Templates and resource logic suit repeated work.
+~ Site two starts when the trainers leave site one.
+! Schedule template
+
+# R8 A V engineering S 1
+Several teams on one product run sprints of different lengths, and integration is constantly delayed. What change helps most?
++ Align their cadence so that integration and review points coincide :: Shared rhythm eases coordination.
+- Give each team full freedom to choose dates and integrate once a year :: Integration risk would grow.
+- Assign one team to redo the others' work whenever interfaces do not match :: It treats the symptom.
+- Replace all sprints with a single nine-month phase for every team :: Feedback would disappear.
+= Synchronised cadence reduces waiting between teams.
+~ All teams end sprints on alternate Thursdays.
+! Common cadence
+
+# R8 H I it S 2
+Your project needs a network upgrade that another project is delivering. How should this appear in your schedule?
++ As an external dependency with a named contact and a tracked date :: It is outside your control but affects your plan.
+- As an internal task assigned to one of your developers to complete :: Your team does not do that work.
+- As a lesson learned to be reviewed when your project closes :: It affects the plan now.
+- Not at all, since another project manager is accountable for it :: The effect on you must be visible.
+= Make cross-project dependencies explicit.
+~ "Upgrade complete" links to load testing.
+! External dependency
+
+# R8 H V mining S 2
+Two projects both plan to use the site's only high-voltage electrician in March. Neither project manager can outrank the other. What should you do?
++ Agree a sequence with the other manager, taking it to the portfolio level if unresolved :: Shared resources need coordinated priority.
+- Book the electrician first and say nothing, so that your own project is protected :: It damages the wider organisation.
+- Ask the electrician to decide which project matters more to the business :: That is not the electrician's decision.
+- Keep both plans unchanged and see which project manages to reach her first :: The conflict stays unmanaged.
+= Resolve shared-resource clashes openly by organisational priority.
+~ Your substation work moves a week.
+! Shared resources
+
+# R8 H V government S 2
+A programme's portal team releases fortnightly, while a separate payments project releases each quarter. The portal needs new payment functions. What is the best step?
++ Identify the quarterly release carrying each function and plan portal sprints around it :: The slower cadence sets when functions exist.
+- Ask the payments project to release every fortnight so that the portal team need not plan around it :: That is outside your authority and may not suit them.
+- Build the portal screens and assume that the payment functions will arrive in time :: The assumption is untested.
+- Write a copy of the payment functions inside the portal without telling anyone :: It duplicates work and risk.
+= Coordinate across differing release cadences.
+~ Refunds come in the June release, so the screen is planned for July.
+! Release alignment
+
+# R8 A I finance S 2
+Four agile teams depend on one another's services, and surprises appear mid-sprint. What practice would help?
++ A shared planning session that maps dependencies before the increment starts :: Teams see and sequence their links together.
+- A rule that the four teams may speak to one another only through their line managers :: It slows coordination.
+- A monthly written summary that each team sends out after its work has been finished :: The information arrives too late.
+- A single backlog item saying that teams should watch for dependencies :: It identifies nothing.
+= Make cross-team dependencies visible in advance.
+~ A board links stories across teams.
+! Cross-team planning
+
+# R8 H B construction K 2
+Two projects share a loading bay. What is the main reason to exchange schedules early?
++ To find clashes while dates can still be moved :: Early sight keeps options open.
+- To prove which project has the better planner :: That is not the aim.
+- To combine both budgets into one account :: Schedules do not merge budgets.
+- To avoid writing either baseline :: Baselines are still needed.
+= Share plans where projects share constraints.
+~ Steel delivery and plant removal are moved apart.
+! Schedule coordination
+
+# R8 H V engineering S 2
+A supplier project feeding yours reports "green", but its milestones have moved three times. Your critical path depends on its delivery. What should you do?
++ Ask for evidence of progress against interim milestones and plan a response to delay :: Status colour alone is not assurance.
+- Accept the green status, because each project manager is responsible for the reporting :: Your project carries the consequence.
+- Report the other project as failing to your sponsor without speaking to its manager :: It is premature and damaging.
+- Move your own dates out by several months without telling your stakeholders why :: It is unfounded and opaque.
+= Verify dependencies that sit on your critical path.
+~ Drawings issued, material ordered, fabrication started.
+! Dependency assurance
+
+# R8 H E healthcare S 2
+A hospital programme runs five projects that all need ward access. Each plans its own disruption, and wards complain of constant work. What should the project manager propose?
++ A joint access calendar with the ward leads, grouping work into agreed windows :: The operational limit is shared by all projects.
+- Each project to keep its own plan but to send wards a notice the day before :: Disruption would not reduce.
+- Your own project to take the best windows first, as it was approved earliest :: It ignores overall priority.
+- All ward work to be done at night without consulting the clinical staff :: Patients may be harmed.
+= Coordinate projects around the capacity of operations.
+~ Cabling and ceiling work share one closure.
+! Access windows
+
+# R8 A E it S 2
+A partner team works in a predictive way and needs your interface specification by a fixed date. Your agile team expects the interface to keep evolving. What is the best arrangement?
++ Agree a stable core interface by the date and a controlled way to extend it :: The partner gets certainty where needed.
+- Refuse to give any specification until your team's product is completely finished :: The partner cannot proceed.
+- Provide a specification and later change it without telling the partner :: Integration would break.
+- Insist that the partner adopts sprints before you will share any interface details :: It is not your decision.
+= Give partners stable commitments at the boundary.
+~ Version one is frozen; new fields are optional.
+! Interface agreement
+
+# R8 H I government S 2
+A road project and your drainage project cross at one junction. Each plans to excavate it separately. What should the project manager do?
++ Coordinate the sequence and consider one shared excavation :: It avoids rework and repeated disruption.
+- Excavate first and let the road team dig the junction again afterwards :: The public bears double disruption.
+- Wait for the road project to finish and then cut through the new surface :: It destroys new work.
+- Ask the public which of the two projects should be cancelled :: Neither needs cancelling.
+= Look for physical overlaps between projects.
+~ Pipes are laid before the road base.
+! Interface coordination
+
+# R8 H I it S 2
+A programme manager moves a shared test environment booking from your project to a more urgent one. Your testing is on the critical path. What should you do?
++ Assess the delay, explore alternatives and report the effect on your milestones :: Priorities are legitimate, but their effects must be known.
+- Use the environment anyway at night without telling the other project :: It may corrupt their testing.
+- Protest that your booking was made first and refuse to make any change to your schedule :: Priority is not set by booking order.
+- Leave your dates unchanged and hope that the other project finishes early :: The delay remains hidden.
+= Respond to portfolio decisions with impact and options.
+~ A cloud copy may cover part of the testing.
+! Priority change impact
+
+# R8 H I manufacturing S 2
+A product's app team and factory line project have different managers. Launch needs both. What is the most useful joint artefact?
++ A list of linked milestones with owners on both sides and regular review :: Shared checkpoints keep the two aligned.
+- One merged task list in which every activity of both projects is tracked daily :: The detail is unmanageable.
+- A single launch date with no intermediate checkpoints for either project :: Slips show too late.
+- Two status reports sent to different sponsors without being compared :: Nobody sees the joins.
+= Integrate projects through milestones and owners.
+~ "Line can flash firmware" is due in May.
+! Integrated milestones
+
+# R8 A V government S 2
+Your team can finish a feature this sprint, but the department that must test it has no capacity for six weeks. What should the project manager do?
++ Raise the constraint and reorder work so that finished value can actually be verified :: Unverified work creates no value yet.
+- Build the feature and mark it as done, leaving the test department to find time for it later :: It is not done.
+- Build as many more untested features as possible while waiting for the test department :: Inventory and risk pile up.
+- Release the feature to the public without the department's required testing :: It bypasses a needed check.
+= Plan around the capacity of those you depend on.
+~ A testable feature moves up instead.
+! Downstream capacity
+
+# R8 H B mining S 2
+A power line project by a utility will energise your new plant. Its dates are set by the utility alone. What should you do in your schedule?
++ Link commissioning to the utility's date and track it with an agreed contact :: The external event drives your work.
+- Set the energising date yourself so that it suits the plans of your commissioning team :: You do not control it.
+- Show commissioning without any link to power so that it appears on time :: The plan would be false.
+- Wait to plan commissioning until power has actually been connected :: Preparation would be lost.
+= Reflect events you cannot control and monitor them.
+~ Monthly call with the utility's planner.
+! External milestones
+
+# R8 H B it K 2
+What does a dependency board used by several teams mainly show?
++ Which work in one team waits on work in another :: It highlights links and timing.
+- The salary of each person in every team :: It is not a finance record.
+- The test results for each completed story :: That is test reporting.
+- The order in which teams were formed :: That has no planning use.
+= Visual links help teams sequence work.
+~ String from team A's story to team B's.
+! Dependency board
+
+# R8 P E general S 2
+Your project is ahead of schedule. Finishing early would deliver equipment before the receiving project has built its store. What should you do?
++ Agree timing with the receiving project and weigh storage cost against early finish :: Early is not always helpful to the whole.
+- Finish and deliver as early as possible, since beating the baseline is always good :: It may cause damage and cost.
+- Slow all remaining work without informing anyone, to absorb the time gained :: It hides information.
+- Deliver early and record the storage problem as the other project's own risk :: The organisation bears it.
+= Optimise for the linked outcome, not only your dates.
+~ Delivery is held at the supplier for a month.
+! Delivery timing
+
+# R8 A B general K 2
+When several teams share one product, what is the main benefit of reviewing dependencies every iteration?
++ Blocked work is spotted early enough to reorder :: Early sight allows action.
+- Teams no longer need to talk between reviews :: Talking is still needed.
+- Dependencies disappear from the product entirely :: Review does not remove them.
+- Each team can ignore the others' priorities :: The opposite is intended.
+= Dependencies change, so review them often.
+~ A data feed is moved one sprint earlier.
+! Dependency review
+
+# R8 P V construction S 2
+The tower crane belongs to an adjacent project, which offers it to you on two days a week. Your schedule assumed five. What should you do first?
++ Rework the lifting sequence against the two days and measure the effect on the finish :: Know the impact before choosing a response.
+- Hire a second crane at once without checking whether any delay would result :: Cost may be unnecessary.
+- Keep the five-day assumption and try to negotiate extra time informally with the crane operator :: The plan would be wrong.
+- Tell the sponsor at once that the whole project will be sixty per cent late because of this :: Lifts are only part of the work.
+= Model a resource change before reacting.
+~ Lifts may be batched onto the two days.
+! Resource change
+
+# R8 H E engineering S 2
+A substation project's protection software is developed in sprints. The grid operator approves connections only at set review dates. What should the team do?
++ Map which increments each review needs and order the backlog to meet those dates :: The outside cycle constrains priorities.
+- Submit after each sprint and expect the operator to hold an extra review for you :: The operator sets the dates.
+- Finish all software before finding out when the operator next holds a review :: A cycle may be missed.
+- Treat the review dates as targets that can move if a sprint runs late :: They are external constraints.
+= Order adaptive work to meet external approval cycles.
+~ Core protection settings are ready for the March review.
+! External review cycle
+
+# R8 P I finance S 2
+A change in another project will delay the reference data you need by a month. The activity using it has two weeks of float. What is the likely effect?
++ The project finish slips by about two weeks unless you respond :: A month's delay exceeds the float by about two weeks.
+- No effect on the finish, because the activity concerned has some float :: The delay is larger than the float.
+- The finish slips by the whole month, whatever float the activity may have :: Float absorbs part of it.
+- The finish moves two weeks earlier, because float and delay offset each other :: Delay cannot improve the finish.
+= Delay beyond total float moves the end date.
+~ About four weeks less two weeks of float.
+! Float and external delay
+
+# R8 A I construction S 2
+Design and site teams run in weekly cycles, but the site often waits for drawings. What should the project manager introduce?
++ A joint look-ahead showing which drawings are needed by which week :: It pulls design work in the order the site needs.
+- A rule that the designers finish every drawing before the site starts anything :: The site would stand idle.
+- A penalty for the design team for each hour that the site team has to wait :: Blame does not sequence work.
+- Extra site labour, so that more people are ready when drawings do arrive :: It increases idle time.
+= Let downstream need set upstream priority.
+~ Stair details are issued two weeks ahead.
+! Pull from downstream
+
+# R8 P I manufacturing S 2
+Your factory fit-out depends on a building project whose manager shares only monthly summaries. Your trades need weekly certainty near handover. What should you arrange?
++ Agreed handover criteria and weekly readiness updates for the final weeks :: The information must match the decision timing.
+- Continued monthly summaries, since the other manager decides what is shared :: Your need can be negotiated.
+- Booking of all trades for the first planned date whatever the building's state :: They may be unable to work.
+- A complaint to the board before asking the other manager for more detail :: Ask directly first.
+= Agree the detail and frequency needed at interfaces.
+~ Floor sealed, power live and lift working.
+! Handover coordination
+
+# R8 H I it S 2
+A data team's work feeds both your project and another, and both ask for "highest priority". What should the project manager seek?
++ A single ordered queue agreed by those who set priorities for both projects :: The team needs one clear order.
+- A private arrangement with one data engineer to work on your items first :: It undermines the team.
+- Two sprints running at once in the data team, one for each of the projects :: Capacity does not double.
+- A new data team formed at once without approval or budget from anyone :: It exceeds authority.
+= Shared teams need one agreed priority order.
+~ Fraud feed first, then your dashboard.
+! Single priority queue
+
+# R8 A I healthcare S 2
+A vendor's quarterly updates to a shared system break your team's work each time, arriving mid-sprint. What should the project manager do?
++ Obtain the vendor's release calendar and reserve capacity and tests around each date :: Known events can be planned for.
+- Ask the team to fix each break as unplanned work and not to change any plans :: The pattern is predictable.
+- Block all vendor updates permanently so that the team's sprints are not disturbed :: Updates may be required.
+- Move the sprint boundary every time an update arrives without prior notice :: Cadence would be lost.
+= Plan for other parties' known release cycles.
+~ A test run is scheduled on the preview version.
+! Vendor release calendar
+
+# R8 H B government K 2
+Who should normally be consulted when your schedule depends on another project's deliverable?
++ That project's manager or the delivery owner :: They control and forecast the date.
+- Only your own team, who use the deliverable :: They do not control it.
+- The end users of the other project's product :: They do not set the date.
+- The finance clerk who pays the invoices :: Payment is not scheduling.
+= Get dependency dates from those who own the work.
+~ A fortnightly call between the two managers.
+! Dependency owner
+
+# R8 P E it S 2
+Two projects each depend on a deliverable from the other, and neither schedule shows the loop. Both have slipped. What is the best action?
++ Build a joint view, break the loop into smaller handovers and agree their order :: Partial deliveries resolve mutual dependency.
+- Insist that the other project delivers first before your team does anything else :: Both would stay stuck.
+- Remove the dependency from your schedule so that your dates appear achievable :: The need remains.
+- Add equal float to both schedules and continue to plan them separately :: Float cannot break a loop.
+= Circular dependencies need staged exchanges.
+~ Draft data model first, then test service, then final data.
+! Circular dependency
+
+# R8 H E construction S 2
+A smart-building software project needs sensors that the construction project will install floor by floor. Software sprints assume all floors at once. What should change?
++ Order software increments to follow the floor-by-floor installation plan :: Testing needs real equipment as it appears.
+- Ask construction to install all sensors at once to suit the software sprints :: Building sequence limits this.
+- Keep the assumption and test everything on the final day with live sensors :: Faults would surface too late.
+- Finish the software with simulated data and skip testing on installed sensors :: Real behaviour is untested.
+= Sequence adaptive work to physical availability.
+~ Floor one dashboards are released first.
+! Incremental availability
+
+# R8 P I engineering S 2
+A portfolio review asks each project for its milestones on a common calendar. Your team objects that this is extra administration. What is the best explanation?
++ It reveals clashes and dependencies that no single project can see :: Portfolio visibility protects every project.
+- It lets head office choose which project manager to replace first :: That is not the purpose.
+- It removes the need for each project to keep its own schedule :: Project schedules are still needed.
+- It guarantees that every project will finish on its planned date :: No view can guarantee that.
+= A shared milestone view supports coordination.
+~ Three outages planned in one week become visible.
+! Portfolio milestone view
+
+# R8 A I manufacturing S 2
+A hardware team and a software team never attend each other's reviews and keep discovering mismatches. What is a light-touch fix?
++ Invite a member of each to the other's review and planning for linked items :: Regular contact surfaces mismatches early.
+- Merge the two into one large team of thirty people with a single daily meeting :: It is heavy and unwieldy.
+- Require each team to send a fifty-page design document after every sprint :: It is slow and rarely read.
+- Let the project manager relay every question between the teams in private :: It creates a bottleneck.
+= Connect teams directly where their work meets.
+~ A connector change is heard a sprint earlier.
+! Liaison members
+
+# R8 H V healthcare S 2
+Your go-live falls in the same week as another project's major change to the patient booking system. Both need the same support desk. What should you do?
++ Raise the collision and agree whose date or support plan changes :: The support capacity cannot absorb both unplanned.
+- Keep your date, since your schedule was approved before theirs was :: Order of approval does not solve capacity.
+- Keep your date and tell your users to contact the other project's desk :: It is the same desk.
+- Delay your go-live by six months without discussing it with anyone :: It is unilateral.
+= Check go-live dates against other changes to operations.
+~ Your launch moves a fortnight.
+! Change collision

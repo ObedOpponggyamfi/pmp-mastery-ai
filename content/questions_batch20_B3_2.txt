@@ -1,0 +1,509 @@
+# B3 P I construction S 3
+A change to move a plant room has been approved. The site team is keen to start this morning. What should the project manager confirm first?
++ Revised drawings, plan and assigned owners have been issued to those doing the work :: Implementation must work from the approved, current information.
+- The requester has sent a note thanking the board for approving the change so quickly :: Thanks have no bearing on readiness.
+- Every team member has signed a statement saying that they personally support the change :: Personal agreement is not a condition of implementation.
+- The final account for the whole project has been recalculated and audited :: That is not needed before starting.
+= Implement an approved change from updated, issued information with clear ownership.
+~ The old revision is stamped superseded.
+! Readiness to implement
+
+# B3 P I engineering S 4
+An approved change replaces a steel grade on a pressure frame. Which documents should the project manager make sure are reviewed and updated?
++ Every document the change touches, such as specifications, drawings, test plans and the risk register :: A change usually reaches several linked documents.
+- Only the change log, since it already records that the new grade has been formally approved by the board :: The log records the decision but does not update the design.
+- The project charter, because each approved technical change alters the reason that the project exists :: The charter seldom changes for a material substitution.
+- The drawings alone, as fabricators work from drawings and never consult the other project papers :: Testing and purchasing rely on other documents.
+= Trace the change through every affected artefact.
+~ Weld procedures may need to be requalified.
+! Updating affected documents
+
+# B3 P V it S 3
+A database change was approved and built. Before closing the change request, what should the project manager ensure?
++ It has been verified to deliver the intended result without unwanted effects :: Closure requires evidence that the implementation works.
+- The developer who built it says that the work went more smoothly than expected :: A remark is not verification.
+- The hours spent on it have been charged to the correct cost code in finance :: Useful, but it does not show the change works.
+- No further change requests have been raised by anyone during the same week :: Unrelated requests do not matter here.
+= A change is complete when it is implemented and verified.
+~ Regression tests pass and users confirm the report totals.
+! Verifying implemented changes
+
+# B3 P I finance S 4
+A board approves an extra $80,000 and three weeks for a fraud module. Which updates should follow?
++ Revise the cost and schedule baselines and related plans, keeping a record of the earlier versions :: Approved changes are reflected in baselines under version control.
+- Report the $80,000 as overspend against the first budget :: Approved funding is part of the new baseline, not an overrun.
+- Keep the original baselines and track the new module separately on a private spreadsheet :: A private record fragments control.
+- Wait until the module is delivered and then rewrite the baselines to match what was spent :: Rebaselining after the fact hides variance.
+= Approved changes update the baselines promptly and traceably.
+~ Version 3 of the cost baseline is issued with the approval reference.
+! Rebaselining after approval
+
+# B3 A I it S 3
+A product owner accepts a new requirement into the backlog and the team plans it into the next sprint. What helps make sure the change is implemented as intended?
++ Agree acceptance criteria for it before the sprint starts :: Criteria define what a correct implementation looks like.
+- Let the team choose how much of it to interpret :: This invites a mismatch.
+- Record it in a change board file, leaving the story empty :: The team needs the information with the story.
+- Give the story to the newest team member so that the others can carry on undisturbed :: Assignment does not clarify intent.
+= Clear acceptance criteria turn an approved idea into a testable outcome.
+~ "Refund over $500 requires a second approver."
+! Acceptance criteria for changes
+
+# B3 P V manufacturing S 3
+A design change to a guard is approved while half of the machines are already assembled. What must the project manager settle for the implementation?
++ Which units are affected, and what happens to those already built :: The effective point and treatment of existing stock must be defined.
+- Whether the assembly team would prefer to have had the change approved somewhat earlier in the year :: Preference changes nothing now.
+- Apply it to new machines and leave earlier ones :: Existing units need an explicit decision, especially for safety parts.
+- Whether the change log can be closed at once because the approval has been formally granted :: Approval is not implementation.
+= State the effective point of a change and deal with work already done.
+~ Units 1 to 40 are retrofitted; from 41 the new guard is fitted on the line.
+! Change effectivity
+
+# B3 H I healthcare S 4
+A hybrid team approves a change to a consent step. The baselined requirements are held in a controlled document, while tasks live on the team board. What should be updated?
++ Both the controlled requirement and the board items, with a link between them :: Both records must tell the same story.
+- The team board alone, since it is the record that the developers look at each day :: The controlled requirement would become false.
+- The controlled document alone, as auditors never examine the items on a team board :: The team would not have the work.
+- Neither, until the release ships and the step is final :: Delay creates conflicting information.
+= Keep formal and working records consistent.
+~ The card quotes requirement 7.2, revision C.
+! Record consistency
+
+# B3 A B general K 4
+After a change is accepted in an adaptive project, which artefact is most often updated to show where it sits among other work?
++ The product backlog :: It holds and orders the work still to be done.
+- The project charter that authorised the work at the very beginning :: The charter rarely changes for a single item.
+- The stakeholder register that lists interests and levels of influence :: It does not order work.
+- The procurement contract with the supplier of the team's software tools :: It is unrelated to ordering work.
+= The backlog reflects accepted change in adaptive delivery.
+~ The new item is placed third, ahead of two reports.
+! Backlog as updated artefact
+
+# B3 P E government N 3
+A benefits system change is approved, to go live with a legal date. Part of the change depends on another agency altering its data feed, which that agency has not scheduled. What should the project manager do?
++ Confirm the dependency and a date with the agency, plan around it and report the exposure if it cannot commit :: Implementation planning must secure external dependencies or surface the risk.
+- Start building as approved and assume that the agency will adjust its feed once it sees the new system :: An assumption is not a commitment.
+- Withdraw the change, because any change that depends on an outside body cannot be managed by a project :: External dependencies can be managed.
+- Mark the change as implemented when the internal code is finished and leave the feed to operations :: The outcome would not work.
+= Implementing a change includes the parts outside your own control.
+~ An interim manual upload may bridge a late feed.
+! External dependency in implementation
+
+# B3 H V mining S 3
+A change to a haulage sequence is approved. Drivers on three shifts must follow it from Monday, and the planning software updates in the next sprint. What should the project manager arrange?
++ A single effective time, a briefing for each shift and an interim instruction until the software catches up :: People and system must not be working to different sequences.
+- A message to the day shift only, as the other shifts will learn the new sequence by watching them :: Informal spread risks collisions and errors.
+- A start as soon as each supervisor feels ready, so that no shift is pushed before it is comfortable :: Mixed sequences would run at once.
+- A delay in telling anyone until the software sprint is finished, whatever the approved date says :: The approval set a date.
+= Coordinate process, people and system changes to a common cut-over.
+~ A laminated route card rides in each cab for two weeks.
+! Coordinated cut-over
+
+# B3 P I general S 4
+Why should a project manager keep earlier versions of a plan after an approved change updates it?
++ To show what changed, when and on whose authority :: Version history supports control, audit and learning.
+- To let each team member choose whichever version they find easiest to follow in daily work :: Only the current version is to be used.
+- To make it possible to undo any approval without consulting the change board again :: Reversal is itself a change.
+- To increase the number of project documents reported to the sponsor each month :: Document count has no value.
+= Superseded versions are archived, clearly marked and not used for work.
+~ Version 2 is kept read-only.
+! Version history
+
+# B3 A I engineering S 4
+A scrum team learns, after an accepted change, that the release will now contain an extra export function. The release plan shown to users still lists the old content. What should the project manager do?
++ Help the product owner refresh the release plan and tell users what moved :: Plans that stakeholders rely on should match current decisions.
+- Leave the plan alone, because agile teams value working software and never maintain plans :: Agile teams do plan and keep plans current.
+- Wait until the release ships and let users discover the new function for themselves :: Users may plan training around the old list.
+- Add the function to the plan secretly and remove another item without saying which :: Hidden trades damage trust.
+= Update forward-looking artefacts when scope changes.
+~ Export appears in release 2; archive search slips to release 3.
+! Release plan maintenance
+
+# B3 P V healthcare S 4
+A change to infusion pump settings is approved and implemented. Three weeks later, a trainer is still using the old user guide in classes. What does this most likely show?
++ Documents affected by the change were not all identified and reissued :: The guide is part of what the change touched.
+- The board should never have altered a clinical device setting :: The failure is in follow-through, not in the decision.
+- The trainer has the right to choose which version of the guide is most helpful for a class :: Using superseded instructions is unsafe.
+- Verification of the change should be repeated every month for the remaining life of the pumps :: Repeated testing would not update a guide.
+= Include training material in the list of affected documents.
+~ A distribution list records who holds each guide.
+! Training material updates
+
+# B3 P I mining S 3
+An approved change adds a second pump to a dewatering station. The installation crew asks what they should work to. What should the project manager provide?
++ The issued work package showing the approved scope, date and acceptance checks :: The crew needs a clear, authorised instruction.
+- The original change request form as first written by the person who suggested the idea :: The approved version may differ from the request.
+- A copy of the board minutes, from which they can work out what was finally agreed :: Minutes are not a work instruction.
+- A verbal summary on site, with the written details to follow once it has been installed :: Details after installation are useless.
+= Turn an approval into an actionable, authorised instruction.
+~ The package states flow rate tests to pass.
+! Issuing approved work
+
+# B3 A V manufacturing S 3
+A team's improvement to a changeover routine was approved. Two weeks later, operators have drifted back to the old routine. What should the team do?
++ Find out what makes the old way easier, adjust, and make the new standard visible at the machine :: A change is not implemented until it is used.
+- Record it as closed, since it was shown working once :: One demonstration is not adoption.
+- Report the operators to their manager for refusing to follow an approved instruction :: Blame hides practical obstacles.
+- Raise a new change request asking the board to approve the same routine a second time :: Approval was never the problem.
+= Implementation includes adoption and follow-up.
+~ A tool was stored too far from the machine.
+! Sustaining a change
+
+# B3 P B general K 3
+An approved corrective change has been scheduled and assigned. What is the project manager's role during its implementation?
++ Monitor it to completion as part of the project work :: Approved changes are directed and tracked like other work.
+- Hand it over entirely to the change control board, which carries out all approved changes :: The board decides; the project team implements.
+- Stop monitoring it, since approval means that it no longer needs any attention :: Approved work can still fail or slip.
+- Keep it off the schedule so that the original plan remains easy to read :: Omitting it distorts the plan.
+= Approved changes enter the plan and are tracked to completion.
+~ The action appears with an owner and a finish date.
+! Tracking approved changes
+
+# B3 H I government S 4
+A hybrid records project drops a scanning feature by approved change. The contract annex, test plan and backlog all mention it. What is the soundest action?
++ Update all three consistently and note the approval reference in each :: Leftover mentions would cause disputes and wasted testing.
+- Remove the backlog item and leave the other two, as nobody reads them during delivery :: Testers and the supplier rely on them.
+- Strike it from the test plan only, so that the contract still allows it to return :: The contract would show scope that no longer exists.
+- Keep the feature but tell the team informally not to build it :: Informal notes are forgotten.
+= A removal is a change too and needs the same documentation.
+~ The supplier signs the revised annex.
+! Documenting removed scope
+
+# B3 P E finance N 3
+An approved change to interest calculation must be released before month end. Testing shows it is correct, but it would alter figures halfway through a customer billing cycle. What should the project manager do?
++ Raise the timing effect with the decision makers and propose an effective date that avoids mixed bills :: Implementation has uncovered a consequence that needs a decision.
+- Release it on the approved date, since the board has decided and timing is no business of the project :: Knowingly causing wrong bills is not acceptable.
+- Quietly postpone the release by two weeks and report it as released on the planned day :: False reporting is unacceptable.
+- Apply it to half of the customers chosen at random to see how many of them complain :: This treats customers unfairly.
+= Check the implementation timing for effects on users and bring surprises back.
+~ Switching at the start of the next cycle costs nothing.
+! Implementation timing
+
+# B3 P I construction S 4
+Which record should reflect a field change to a buried pipe route once it has been approved and built?
++ The as-built drawings :: They show what actually exists for future work.
+- Use the original tender drawings and redraw them later :: Tender documents are kept as history.
+- The lessons learned register, which is the only place where site geometry is stored :: Lessons are not survey records.
+- The stakeholder engagement plan, so that neighbours are aware of the new position :: It does not record geometry.
+= Update as-built records as changes are built, not at the end.
+~ Depth and coordinates are surveyed before backfilling.
+! As-built updates
+
+# B3 A V it S 4
+A team's accepted change alters an interface that operations supports. The team writes "working software over documentation" on the wall and plans no updates. What should the project manager say?
++ Update what operations needs to run it, and keep that as lean as will do the job :: Agile values do not remove the need for useful documentation.
+- Agree, since the value means no documents at all :: The value states a preference, not a ban.
+- Require a full design manual before any release :: Excess documentation adds little.
+- Let operations reverse engineer the interface when the first support call comes in :: This creates avoidable outage risk.
+= Keep documentation sufficient for those who depend on it.
+~ One page: endpoint, fields, error codes, rollback.
+! Sufficient documentation
+
+# B3 P I healthcare S 3
+A change to a ward layout is approved. Implementing it requires moving medical gas outlets while patients are nearby. What should the project manager do when planning the work?
++ Plan it with clinical and safety staff, including a fallback if supply is interrupted :: Implementation needs its own risk planning.
+- Carry it out quickly at night without telling the ward, so that no one is worried :: The ward must prepare for the work.
+- Treat the approval as covering all method risks, so that no further planning is needed :: Approval of what to do does not settle how to do it safely.
+- Ask the gas contractor to decide alone, since gas work is outside the project's concern :: The project remains accountable.
+= Plan how a change will be carried out, including rollback.
+~ Portable cylinders are staged beside each bed.
+! Implementation planning
+
+# B3 H E it N 3
+A hybrid rollout applies an approved change to branch hardware by wave, while the software team releases the matching function to all branches at once. Wave three is not due for two months. What is the best course?
++ Keep the function switched off per branch until its hardware is in place, and track readiness by wave :: Configuration switches can align continuous software with phased hardware.
+- Release to every branch and let those without new hardware report errors to the service desk :: This knowingly disrupts live operations.
+- Hold all software work for two months until the final wave of hardware has been installed :: Holding everything wastes value and delays learning.
+- Ask for the hardware waves to be cancelled and everything installed over a single weekend :: An unplanned big bang adds great risk.
+= Align the adoption of linked changes across delivery approaches.
+~ A flag list shows which of forty branches are live.
+! Synchronising hybrid releases
+
+# B3 P B manufacturing A 4
+A change to an inspection frequency has been approved. Which is the most directly affected project document?
++ The quality management plan :: It defines how and how often checks are made.
+- The team charter that records the ground rules for meetings and behaviour :: It concerns ways of working together.
+- The business case that compared the options before the project was started :: Inspection frequency rarely alters it.
+- The resource calendar showing when each person is available to the project :: It may be unaffected.
+= Update the plan that governs the thing changed.
+~ Sampling moves from every 50th part to every 20th.
+! Quality plan updates
+
+# B3 P V it N 4
+Following an approved change, the schedule was updated but the risk register was not. Why is this a concern?
++ The change may have added, removed or altered risks that now go unmanaged :: Changes shift the risk picture.
+- The register must always contain more entries after a change than it did before the change :: Risks can also disappear.
+- Auditors count a register that is not updated as proof that the change was never approved :: Approval is recorded elsewhere.
+- The schedule cannot legally be used until every other document carries the same date :: No such rule applies.
+= Reassess risks whenever a change is implemented.
+~ A new supplier brings a new delivery risk.
+! Risk review after change
+
+# B3 A I mining S 4
+A kanban team changes its work-in-progress limit from six to four after agreeing it together. What should be updated?
++ The team's visible working policies and board :: Explicit policies guide how work is pulled.
+- The cost baseline, by reducing the budget in proportion to the lower limit :: A work limit does not set the budget.
+- The project charter, which must be signed again by the sponsor before use :: Team policies do not live in the charter.
+- The contract with the mine operator, through a formal written variation :: This is an internal practice.
+= Make changed working agreements explicit where the team sees them.
+~ The column header now reads "max 4".
+! Explicit policies
+
+# B3 P I government S 3
+An approved change needs a specialist supplier whose contract does not cover the new work. What should happen before the supplier starts?
++ The contract is amended through the proper procurement process :: Project approval does not by itself change a contract.
+- Have the supplier start now and invoice later :: Work would have no contractual cover.
+- The project manager promises in an email that payment will follow without difficulty :: This may commit funds without authority.
+- The team does the specialist work itself, whether or not it has the needed skill :: Unqualified work creates risk.
+= An approved change may require a matching contract change.
+~ Procurement issues an amendment with price and dates.
+! Contract amendment
+
+# B3 A E finance N 3
+A digital team implements an approved change behind a feature switch. It passes tests, but it is still off in production and no customer can use it. The product owner asks to report the change as done. What should the project manager clarify?
++ What "done" means for this change, and report it as built but not released until it meets that :: Status should reflect the agreed outcome, not partial progress.
+- That any change which passes testing is finished, so it can be reported as fully delivered :: Customers have received nothing yet.
+- That feature switches are forbidden for approved changes and the function must go live today :: Switches are a sound release technique.
+- That the change must return to the backlog as a new item because it has been switched off :: It does not need to start over.
+= Distinguish built, released and in use.
+~ "Code complete; release planned after staff training."
+! Honest completion status
+
+# B3 P B construction S 4
+Once a change is approved, why should the requirements traceability matrix be updated?
++ So each changed requirement remains linked to its design, build and test :: Traceability shows the change is carried through.
+- So that the total number of requirements can be compared between project teams :: Counting teams is not its purpose.
+- So that the sponsor can see the salary cost of each person working on the change :: It holds no salary data.
+- So that earlier requirements can be erased and forgotten once replaced by newer ones :: History should remain.
+= The matrix follows requirements through delivery and change.
+~ Requirement 12 now points to a new fire door test.
+! Traceability matrix update
+
+# B3 P E engineering N 3
+An approved change has been partly built when analysis shows that the market need behind it has vanished. What should the project manager do?
++ Present the costs of finishing, stopping and reversing it to the approving authority :: Continuing or stopping approved work is a decision for that authority.
+- Finish it, since approved changes must be completed :: Approval does not oblige waste.
+- Stop the work today and remove all traces of the change from the project records :: Stopping also needs authority and a record.
+- Let the team carry on slowly so that the item never quite becomes due for review :: This drifts without a decision.
+= Approved changes can be revisited when their justification falls away.
+~ Reversing may cost more than finishing a small part.
+! Withdrawing an approved change
+
+# B3 H I construction S 3
+On a hybrid fit-out, an approved layout change arrives while the joinery team is midway through a two-week work cycle. The old partitions are not yet built. What should happen?
++ Replan the affected tasks now so that the superseded partitions are not built :: Building obsolete work wastes effort and materials.
+- Let the team finish the cycle as planned and then demolish the partitions that are wrong :: A short cycle does not justify known rework.
+- Keep the change from the joiners until the following cycle is planned in two weeks :: They would build to old information.
+- Stop all work on the site until every drawing for every floor has been reissued :: Unaffected work can continue.
+= Protect the plan's stability, but never knowingly build obsolete work.
+~ The joiners switch to door frames while the new drawing is issued.
+! Mid-cycle implementation
+
+# B3 A B general K 3
+How does an agile team usually implement an accepted change?
++ As backlog items planned and delivered with other work :: Change is handled as ordinary prioritised work.
+- By pausing all iterations until the change has been completed by a separate group :: Agile teams build change into the flow.
+- By adding it silently to tasks already under way without recording it anywhere :: Work should stay visible.
+- By writing a new project charter for each change and starting the project again :: This is wholly disproportionate.
+= Accepted change is delivered through normal planning.
+~ The item enters sprint planning next Monday.
+! Delivering accepted change
+
+# B3 P V government S 4
+Two copies of the schedule are in use after an approved change: one on a shared drive and one attached to an old email. Which action best prevents errors?
++ Name one controlled location as the source and mark or withdraw other copies :: A single source stops work from obsolete versions.
+- Ask each person to compare both copies every morning and use their own judgement :: This invites inconsistent choices.
+- Delete the change from the shared drive so that both copies agree once again :: That undoes an approved change.
+- Email the new copy to everyone each day until the old one is finally forgotten :: More copies make control harder.
+= Control versions from one authoritative source.
+~ Emails carry a link instead of an attachment.
+! Single source of truth
+
+# B3 P I it S 3
+A change to move a data centre cut-over was approved. Which action best protects the implementation if the new date's cut-over fails?
++ A tested rollback plan with a clear decision point :: Teams need a safe way back and a time to choose it.
+- A promise from the team to stay until the problem has somehow been resolved :: Endurance is not a plan.
+- A message prepared in advance that blames the hosting supplier for the failure :: This protects nobody's service.
+- A rule that nobody may report problems during the first day after cut-over :: Suppressing reports is dangerous.
+= Plan the way back before going forward.
+~ "If reconciliation fails by 02:00, revert."
+! Rollback plan
+
+# B3 H E healthcare N 4
+A hybrid team has implemented twelve small approved changes in sprints. The formal design description, due for regulatory submission, reflects none of them. The team proposes rewriting it just before submission. What is the best advice?
++ Update it with each change, or each sprint, as part of done so that gaps are caught while knowledge is fresh :: Deferred updates risk omissions and late surprises in a regulated setting.
+- Accept the proposal, because one large rewrite is always cheaper than many small and frequent updates :: Reconstruction later is error-prone and costly.
+- Submit the old description with a covering note saying that some details may have moved on :: A regulator needs an accurate description.
+- Stop making changes of any size until the submission has been accepted by the regulator :: This halts useful work without fixing the gap.
+= Make document updates part of the definition of done for regulated work.
+~ A story closes only when its design section is revised.
+! Documentation in definition of done
+
+# B3 P B general K 2
+What should a requester be told when a change request is first received?
++ That it is recorded, and what happens next and when :: This sets honest expectations.
+- That it will certainly be approved if it was expressed clearly enough on the form :: Approval depends on analysis.
+- That nobody will contact them unless the change happens to be approved :: Rejections and deferrals also need a response.
+- That they should start the work themselves while the form is being read :: Work waits for approval.
+= Acknowledge requests and explain the route.
+~ "Logged as CR-18; review on the 9th."
+! Acknowledging a request
+
+# B3 P I engineering S 2
+A supplier asks whether a pending change to a bracket will be approved, because it must order material. What should the project manager tell the supplier?
++ That it is pending, when the decision is due and that no order is authorised yet :: An accurate status lets the supplier judge without being committed.
+- That approval is a formality, so the material can be ordered this afternoon :: This may commit money without authority.
+- That suppliers are not entitled to know anything about changes under review :: A plain status helps planning and avoids error.
+- That the old bracket has been cancelled, which will give them time to prepare :: Nothing has been cancelled.
+= Share status with suppliers without creating commitments.
+~ "Decision on the 14th; please hold."
+! Supplier status update
+
+# B3 A I construction S 2
+A client on an adaptive design engagement asks how her last five requests are progressing. What is the clearest way to show her?
++ Walk her through the board, where each card shows its stage and any blocker :: A visual board gives current, item-level status.
+- Give her the total number of cards that the team finished during the past month :: This does not answer about her five items.
+- Send her the team's commit history so that she can search it for her requests :: Raw technical records are not useful to her.
+- Tell her that the team is working hard and that all requests are well in hand :: A reassurance gives no status.
+= Use information radiators to make status visible.
+~ Two done, one in review, two in the queue.
+! Visual status
+
+# B3 P E it N 2
+A change board decision is made, but one member later disputes what was approved. The requester has already been told a version of it. What should the project manager have done to prevent this?
++ Recorded the decision, its conditions and scope, and communicated from that agreed record :: A written decision avoids competing recollections.
+- Avoided telling the requester anything until the change had been fully implemented and tested :: Delay does not settle what was approved.
+- Allowed each board member to send the requester a personal summary of the meeting :: Multiple summaries multiply disputes.
+- Held the meeting with only one decision maker so that no disagreement could occur :: This defeats the board's purpose.
+= Record decisions precisely before announcing them.
+~ "Approved for the web channel only, not mobile."
+! Decision record
+
+# B3 H I finance S 2
+A sponsor wants one view of all changes, though some are board-approved requests and others are backlog reprioritisations made by product owners. What should the project manager provide?
++ A short combined summary of material changes from both routes, showing who decided :: One view can draw on both sources without merging the processes.
+- The board's change log alone, as backlog reordering does not count as change of any kind :: Material reprioritisation affects her expectations.
+- A demand that product owners submit each reordering to the board for approval first :: This destroys the owners' delegated authority.
+- Two unrelated reports in different formats, for her to reconcile in her own time :: The burden falls on the sponsor.
+= Integrate status reporting while keeping decision routes tailored.
+~ Each line is tagged "board" or "product owner".
+! Integrated change view
+
+# B3 P I manufacturing S 2
+A change has been on hold for a month while waiting for a supplier quotation. The log still shows "under analysis" with no note. What should the project manager do?
++ Update the entry with the reason for the hold, the owner and a follow-up date, and tell the requester :: Status should explain why nothing is moving.
+- Close the entry as rejected so that the log does not contain items that have stalled :: Nobody has decided to reject it.
+- Leave the entry as it is, since "under analysis" remains broadly accurate for now :: It conceals the blockage.
+- Approve it provisionally to move it along while the quotation is still awaited :: Approval needs the information.
+= Keep stalled items honest and owned.
+~ "Awaiting quote; buyer to chase on Friday."
+! Maintaining the change log
+
+# B3 A V healthcare N 2
+A team demonstrates a changed booking flow at a review, and a manager who was not consulted objects that her clinic cannot use it. The change was visible in the backlog for weeks. What should the project manager take from this?
++ Posting items is not the same as engaging those affected, so affected roles need to be sought out :: Active involvement must accompany passive visibility.
+- The manager is at fault, since anyone could have read the backlog item during those weeks :: Blame does not prevent a repeat.
+- Reviews should be closed to managers so that teams are not disturbed by late objections :: Excluding feedback hides problems.
+- Every backlog item should now be approved in writing by every clinic manager :: This would stall delivery.
+= Identify who a change affects and engage them before it is built.
+~ Refinement invites the clinic lead for items that touch booking.
+! Engaging affected parties
+
+# B3 P E construction N 2
+A contractual change notice to a client must be given within ten days of the event. The change analysis will take three weeks. What should the project manager do?
++ Serve the notice within ten days, stating that the full assessment will follow :: Meeting the notice period protects the contractual position.
+- Wait for the complete analysis so that the notice contains final cost and time figures :: The right to claim may lapse.
+- Mention the matter verbally at the next site meeting and treat that as enough :: Contracts usually require written notice.
+- Skip the notice and recover the cost later by adjusting other items in the account :: This is improper and unreliable.
+= Communicate within contractual time limits even before analysis ends.
+~ A one-page notice on day six, quantified on day twenty.
+! Contractual notice
+
+# B3 H V manufacturing S 2
+Factory staff hear rumours that an approved change will remove a manual station and jobs with it. In fact the station's operators move to inspection. What should the project manager do?
++ Agree the message with operations and HR, then tell the affected staff the facts promptly :: Clear, coordinated communication replaces rumour.
+- Say nothing until the equipment arrives, as rumours usually fade if nobody feeds them :: Silence lets fear grow.
+- Send the technical change request to all staff and let them read the station layout :: It does not address what they fear.
+- Promise that no role anywhere in the factory will ever change because of the project :: This is a promise nobody can keep.
+= Communicate the human effect of a change with the right functions.
+~ A shift briefing names the new inspection roles.
+! Communicating people impact
+
+# B3 A E it N 3
+A team accepts a change that replaces an authentication library. Mid-sprint, they find it breaks a partner's login, which was not foreseen. What is the best action?
++ Tell the product owner and partner now, and choose between a compatible fix, a phased switch or rollback :: New facts during implementation need prompt, shared decisions.
+- Finish the replacement because it was accepted, and let the partner adapt after the release :: Acceptance did not include breaking a partner.
+- Quietly keep the old library and report the change as complete at the sprint review :: This is false reporting.
+- Wait for the retrospective to discuss what happened before contacting anyone else :: The partner needs to know now.
+= Surface unforeseen effects during implementation at once.
+~ Running both login methods for a month may solve it.
+! Unforeseen implementation effects
+
+# B3 P I mining S 4
+A change to shift hours for a construction crew is approved. Which documents most likely need updating?
++ The resource calendars and the schedule :: Working time drives availability and dates.
+- The project charter and the business case that first justified the investment :: These are rarely affected by shift hours.
+- The requirements matrix and the product design drawings for the structure :: The product is unchanged.
+- The lessons learned register and no other record until the project closes :: Planning records need updating now.
+= Update the documents that depend on the changed factor.
+~ A nine-day fortnight shifts two milestone dates.
+! Resource calendar update
+
+# B3 P V finance S 3
+An approved change is assigned to a team already fully loaded. No dates have moved on the schedule. What should the project manager do?
++ Replan with resources and dates reflecting the added work, within what was approved :: Implementation must be realistically resourced and scheduled.
+- Tell the team to fit it in around existing work without changing anything in the plan :: The plan would be fiction.
+- Drop an unrelated testing task without approval to free up the necessary hours :: This creates a second uncontrolled change.
+- Record the change as in progress and begin it when somebody happens to be free :: It may never be done.
+= Approved work needs capacity in the plan.
+~ The analysis assumed a contractor for two weeks.
+! Resourcing approved changes
+
+# B3 A V engineering S 3
+A product owner accepts a change that a customer calls urgent. The team has never used the technology involved. What is a sensible way to start implementing it?
++ Run a short, time-limited experiment to learn enough to plan it :: A spike reduces uncertainty before commitment.
+- Commit to a delivery date today so that the customer is reassured about the urgency :: A date without knowledge is a guess.
+- Assign one developer to learn it in private over several months before planning :: This is slow and concentrates knowledge.
+- Send the change to a steering board to decide how the code ought to be written :: The board does not design solutions.
+= Use spikes to reduce technical uncertainty.
+~ Two days to prove that the device can stream data.
+! Spike
+
+# B3 P B general A 3
+What is the difference between approving a change and implementing it?
++ Approval authorises it; implementation carries it out :: They are separate steps with different owners.
+- There is no difference, since an approval automatically alters the product itself :: Somebody still has to do the work.
+- Approval happens after the work, to confirm that implementation was correct :: Approval precedes the work.
+- Implementation decides whether it is wanted; approval only records the result :: The decision is the approval.
+= An approved change is not yet a delivered one.
+~ Approved Monday, built and verified the following Friday.
+! Approval versus implementation
+
+# B3 H V government S 4
+A programme's team charter, backlog and baseline schedule are all kept current. The benefits plan still assumes a feature removed by approved change. What is the risk?
++ Benefits will be forecast and tracked that the product can no longer deliver :: Downstream plans must reflect the change.
+- The team will be unable to hold sprint reviews until the benefits plan is rewritten :: Reviews are unaffected.
+- The approval of the removal becomes void once thirty days have passed without an update :: No such rule exists.
+- The schedule baseline will automatically revert to the version before the change :: Baselines do not revert on their own.
+= Follow changes through to benefits and business documents.
+~ The forecast saving drops by a fifth.
+! Benefits plan update
+
+# B3 P E healthcare C 4
+A budget at completion is $500,000. The board approves one change adding $40,000 and another removing $15,000. A third, worth $30,000, is still pending. What is the revised budget at completion?
++ $525,000 :: 500,000 + 40,000 - 15,000 = 525,000.
+- $555,000 :: This wrongly includes the pending change.
+- $540,000 :: This ignores the approved reduction.
+- $485,000 :: This applies only the reduction.
+= Only approved changes alter the baseline.
+~ The pending $30,000 is shown separately as potential exposure.
+! Baseline arithmetic
+
+# B3 P I construction C 3
+A 60-day schedule gets an approved change that adds 5 days to a critical activity and 3 days to an activity with 4 days of total float. No other paths are affected. What is the new duration?
++ 65 days :: Only the critical addition moves the end; 3 days fit inside 4 days of float.
+- 68 days :: This adds both extensions as if both were critical.
+- 60 days :: The critical extension must move the finish.
+- 64 days :: This adds the float to the original duration.
+= Apply changes through the network, not by simple addition.
+~ One day of float remains on the second path.
+! Schedule effect of change

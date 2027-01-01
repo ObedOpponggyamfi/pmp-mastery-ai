@@ -1,0 +1,559 @@
+# P8 H B government S 1
+A project manager on a hybrid project is about to write the communication management plan for a new court records system. What should she rely on most to decide who needs what?
++ The stakeholder analysis, checked with the groups concerned :: Needs come from knowing the people and confirming with them.
+- The plan used on the last project in the same department, copied unchanged :: Audiences and needs differ.
+- The list of people who have the authority to approve changes to the system :: This omits many who need information.
+- The features of the messaging tool :: Tools follow needs, not the other way round.
+= Communication planning starts from stakeholder needs.
+~ Clerks need training dates; judges need go-live risks.
+! Needs analysis
+
+# P8 A I it S 2
+A new team member asks where to find the current sprint goal, blockers and release date. Three people give three different answers. What should be set up?
++ One visible, maintained place that shows these for everyone :: A single source removes conflicting answers.
+- A daily email from each of the three people with their view :: This multiplies versions.
+- A rule that only the project manager may be asked about the status of the work :: This makes a bottleneck.
+- A weekly meeting to reconcile the differing answers :: Reconciling weekly leaves days of confusion.
+= Keep one trusted source of current information.
+~ A board at the top of the team wiki.
+! Single source of truth
+
+# P8 P I construction C 1
+A project has 7 people in its core team. How many communication channels are there among them?
++ 21 :: 7 multiplied by 6 and divided by 2 is 21.
+- 14 :: This is 7 multiplied by 2.
+- 42 :: This forgets to divide by 2.
+- 49 :: This squares the team size.
+= The number of channels equals n(n - 1) / 2.
+~ Adding one person would add 7 channels.
+! Communication channels
+
+# P8 H I healthcare S 3
+A hospital project sends monthly updates to clinicians. Nobody knows whether they are understood. What should be added?
++ A simple way to check understanding and collect replies, with action shown :: Feedback closes the loop and proves receipt and meaning.
+- A longer update that repeats the main points three times for emphasis :: Repetition does not confirm understanding.
+- A read receipt on each email that records who opened it and when :: Opening is not understanding.
+- A second monthly update by text :: More messages do not close the loop.
+= Communication is complete when understanding is confirmed.
+~ Each update ends with one question to answer.
+! Feedback loop
+
+# P8 P V finance N 4
+The sponsor's monthly report shows every task's percentage complete over twelve pages. She says she still cannot tell whether the project is in trouble. What should the project manager change?
++ Lead with status against objectives, trend, key risks and decisions needed :: Reports must answer the reader's questions.
+- Add a colour to each of the task lines so that late ones are easier to find in the report :: Colour keeps the task-level focus.
+- Send the report weekly instead of monthly so that the information is fresher for her :: Frequency is not the fault.
+- Ask the sponsor to study the task list more closely before each meeting :: The report should serve her.
+= Design reports around the decisions of their readers.
+~ Page one: milestones, forecast, two decisions.
+! Audience-focused reporting
+
+# P8 P B general K 1
+Which is an example of push communication?
++ An emailed status report sent to a list :: The sender distributes it to recipients.
+- A document stored on a portal that people open when they wish :: That is pull communication.
+- A workshop where all discuss and respond in real time :: That is interactive communication.
+- A dashboard that users log in to view :: That is pull communication.
+= Push sends information out; pull lets people fetch it.
+~ A weekly bulletin.
+! Push communication
+
+# P8 P I engineering K 1
+A design office has a large archive that many people need at different times. Which method suits it best?
++ Pull communication from a shared repository :: Users fetch what they need when they need it.
+- Interactive communication in a weekly meeting of all users :: Meetings cannot deliver a large archive.
+- Push communication of every file to every person by email :: This floods inboxes.
+- Verbal briefings :: Large technical content cannot be passed by speech.
+= Pull suits large volumes used on demand.
+~ Drawings sit in a document control system.
+! Pull communication
+
+# P8 A V it N 2
+A team's dashboard is green every week, yet releases slip. Members say red items attract unwelcome attention from management. What should the project manager address first?
++ The way management responds to bad news, so that status can be honest :: Honest reporting depends on a safe reaction.
+- The colour rules, by defining green, amber and red in far greater detail :: Rules will be bent while red is punished.
+- The dashboard tool, by choosing one that calculates status automatically :: Automation may not capture real problems.
+- The reporting frequency, by asking the team to update status every day :: More green reports add nothing.
+= Transparency fails where honesty is penalised.
+~ Leaders thank the first team that shows red.
+! Honest status
+
+# P8 P I construction S 1
+Site neighbours, many elderly, need notice of night works. Which approach is best?
++ Printed notices and a phone number, with visits where needed :: The channel must reach the audience as it actually is.
+- A post on the project's social media page a few hours before the works :: Many may never see it.
+- A notice on the contractor's internal portal with the full work schedule :: Neighbours cannot access it.
+- A detailed technical method statement sent by email to the local council :: This does not inform residents.
+= Choose channels by the audience's access and habits.
+~ Large-print letters delivered a week ahead.
+! Channel choice
+
+# P8 P E mining N 4
+A report to the board states that a haul road is "80% complete". The finished part is the easy flat section; the remaining 20% includes a river crossing with most of the cost and risk. What should the project manager do?
++ Report progress with the remaining cost, duration and risk of the crossing made clear :: A true figure can still mislead without context.
+- Keep the figure as it is, because the measure by length is arithmetically correct :: The board would draw a false conclusion.
+- Lower the percentage to a figure that feels right, without explaining the change :: Unexplained adjustment is not transparent.
+- Remove all progress figures from the report until the crossing has been finished :: The board loses oversight.
+= Reports must not mislead by what they leave out.
+~ "80% of length, 45% of budgeted work."
+! Misleading measures
+
+# P8 A I general S 3
+A product team sends release notes but hears nothing back from users. What is the best way to establish feedback?
++ Give users an easy route to comment and tell them what changed as a result :: People respond when it is easy and visibly used.
+- Ask users to write a formal report after each release and return it to the team :: The burden discourages replies.
+- Assume silence means that users are satisfied with each of the releases :: Silence is ambiguous.
+- Send the release notes a second time with a request to read them carefully :: This does not open a route back.
+= A feedback loop needs an easy entry and a visible response.
+~ "You asked for export; it is in this release."
+! Closing the loop
+
+# P8 H I finance S 4
+A bank's hybrid project reports to a plan-driven steering committee, while the delivery team works in sprints. How should reporting be arranged?
++ Translate sprint results into milestone and forecast terms for the committee :: Each audience gets information in the form it can use.
+- Send the committee the team's sprint backlog and burndown charts without comment :: The committee may not read them correctly.
+- Require the team to abandon sprints so that reporting is simpler to produce :: Reporting should not dictate delivery.
+- Keep two unrelated sets of figures so that neither group is confused by the other :: Inconsistent data destroys trust.
+= One set of facts, presented for different readers.
+~ Velocity trend becomes a forecast release window.
+! Hybrid reporting
+
+# P8 H I government S 1
+A project manager on a hybrid project learns that some stakeholders cannot use the planned web portal because they have poor connectivity. What should she do?
++ Add a channel that they can use and update the plan :: The plan must fit real access constraints.
+- Ask them to travel to an office with a better connection :: This places an unfair burden on them.
+- Keep the portal as the only channel, since it is the cheapest option :: Some people would be excluded.
+- Drop those stakeholders from the communication list of the project :: Their interest remains.
+= Technology constraints shape the communication plan.
+~ An SMS summary for rural clerks.
+! Access constraints
+
+# P8 A B it K 2
+What does a visible task board chiefly promote?
++ Shared awareness of work and obstacles :: Anyone can see the state of the work.
+- Private tracking of each person's performance by the manager :: Boards are for shared use.
+- The replacement of all conversation within the team :: It supports conversation.
+- A fixed long-term plan that cannot be altered once it is drawn up :: Boards change daily.
+= Visibility supports collaboration.
+~ A card stuck in test draws offers of help.
+! Task board
+
+# P8 H V manufacturing S 1
+A hybrid project spans a head office and a factory. Factory operators have no work email, and shift patterns mean many miss briefings. What should the communication plan include?
++ Shift-handover briefings by supervisors and a board at the line, with a route for questions :: Messages reach operators where and when they work.
+- Personal emails to operators' private addresses collected without any formal consent :: This raises privacy problems.
+- A monthly all-staff meeting at head office during normal office hours :: Most operators could not attend.
+- A detailed intranet article that supervisors are free to mention if they choose :: Delivery is left to chance.
+= Plan around the audience's working pattern.
+~ Each shift starts with two project points.
+! Reaching shift workers
+
+# P8 P I it S 4
+A sponsor asks why the report this month uses a different measure of progress from last month. The project manager had changed it to look better. What should she have done?
++ Kept the measure consistent, or explained and agreed any change openly :: Consistency lets readers compare and trust.
+- Changed it quietly, as long as both measures are technically correct :: Quiet changes mislead.
+- Shown only the measure that gave the most favourable view each month :: This is selective reporting.
+- Stopped reporting progress until a perfect measure could be found :: The sponsor still needs information.
+= Do not shift measures to flatter results.
+~ A note explains the new basis beside the old.
+! Consistent measures
+
+# P8 H V healthcare S 2
+A project's clinical and technical groups keep separate status files that often disagree. Meetings are spent arguing which is right. What is the best remedy?
++ Agree one shared status with named owners for each item and an update rhythm :: Shared ownership and timing create one version.
+- Make the technical file the official one because it is updated more often :: Clinical facts would be ignored.
+- Have the project manager merge the two files each week using her own judgement :: She becomes a filter and a bottleneck.
+- Hold longer meetings so that the two files can be reconciled line by line :: This treats the symptom.
+= Collaboration needs a common picture.
+~ Each row has one owner and a date.
+! Shared status
+
+# P8 P I general K 4
+What should the project manager find out first about a required compliance report?
++ Who needs it, what it must contain and when it is due :: Requirements define the report.
+- Which font and colour scheme the last author of it preferred :: Style is secondary.
+- How many pages other projects usually produce for their own reports :: Length is not the requirement.
+- Whether the report can be skipped if the project is running to plan :: Compliance duties apply regardless.
+= Understand reporting requirements before designing reports.
+~ A grant requires quarterly spend by category.
+! Reporting requirements
+
+# P8 A I engineering S 3
+Iteration reviews are held, but stakeholders' comments are not recorded and the same points return. What should the team do?
++ Capture each comment, decide on it and report back next time :: Recording and responding closes the loop.
+- Ask stakeholders to raise each point only once during the project :: A restriction does not address it.
+- Stop inviting those who repeat themselves to the later reviews :: Their concern remains unheard.
+- Rely on the product owner's memory of the discussions held at the review :: Memory loses points.
+= Track feedback to a visible outcome.
+~ A short list: accepted, deferred, declined.
+! Feedback tracking
+
+# P8 P B construction S 4
+A client wants a weekly one-page update; the team wants to send a long technical file. What should the project manager do?
++ Send the one page and offer the detail on request :: The report should match the client's need.
+- Send the long file so that nothing can be said to be missing :: The client may miss the key points.
+- Alternate the two formats week by week to satisfy both sides :: This serves neither.
+- Send nothing until the client and team agree on a common length :: The client still needs news.
+= Match report depth to the reader.
+~ Three milestones, two risks, one decision.
+! Report depth
+
+# P8 P E government N 1
+A programme's communication plan lists 30 reports and 12 recurring meetings. Staff spend two days a week on them and key risks are still missed. What should the project manager do?
++ Review each item against who uses it for what decision, then merge or drop and protect risk escalation :: Purpose testing removes noise and keeps what matters.
+- Cut every report and meeting in half so that the saving is shared evenly across all of them :: Even cuts ignore value.
+- Add a further weekly risk meeting so that risks cannot be missed again by any group :: More load worsens the problem.
+- Delegate the production of all reports to a single administrator to free the team :: The noise still reaches readers.
+= Every communication should serve a purpose.
+~ Eleven reports have no named reader.
+! Communication audit
+
+# P8 P I manufacturing S 2
+Engineering and purchasing learn of design changes at different times, causing wrong parts to be ordered. What is the best improvement?
++ Notify both from the same approved change record at the same moment :: Common timing and source prevent mismatches.
+- Ask engineering to tell purchasing when it remembers to do so :: Informal notice is unreliable.
+- Have purchasing check the drawings each morning for any alterations :: Searching is slow and error-prone.
+- Order all parts only after the design has been frozen for a month :: This delays the project heavily.
+= Send dependent groups the same information together.
+~ A change notice goes to both lists.
+! Synchronised notice
+
+# P8 A V finance S 4
+An agile team is asked for a detailed forecast of completion dates for all remaining work a year ahead. Requirements are still changing. How should the project manager present it?
++ A forecast range based on recent throughput, with assumptions and update points :: It is honest about uncertainty while still informing.
+- A single exact date, because executives find ranges difficult to act upon :: False precision misleads.
+- A refusal to forecast at all, since agile teams do not predict the future :: Stakeholders need some view.
+- A date well beyond any likely outcome so that the team can never be late :: Padding destroys usefulness.
+= Communicate forecasts with their uncertainty.
+~ "Between March and June, reviewed monthly."
+! Range forecasting
+
+# P8 H I it S 1
+A migration will cause a weekend outage. Which detail matters most in the message to business users?
++ What will be unavailable, when, and what they should do :: Users need the effect on them and the action.
+- The technical steps that the engineers will follow over the weekend :: Users do not need these.
+- The names of all members of the migration team and their job titles :: Not relevant to users.
+- The business case that originally justified moving to the new platform :: Background is not the need now.
+= Lead with the impact on readers and the action needed.
+~ "No ordering from 8 pm Friday to 6 am Monday."
+! Actionable message
+
+# P8 P V healthcare S 3
+A message about a changed patient intake process was acknowledged by all ward managers. A week later staff on several wards still use the old form. What was missing?
++ A check that the message had reached staff and was understood in practice :: Acknowledgement by managers is not adoption by staff.
+- A more official letterhead that showed the message came from the director :: Authority was not the gap.
+- A second acknowledgement from the ward managers a day after the first one :: This repeats the same weak check.
+- A longer explanation of why the intake process had to be changed at all :: Reasons help, but delivery to staff was unverified.
+= Check the effect at the point of use.
+~ A spot check of forms on day two.
+! Verifying effect
+
+# P8 P I finance C 1
+A steering group grows from 6 members to 10. How many communication channels are added?
++ 30 :: Channels rise from 15 to 45, an addition of 30.
+- 24 :: This is 6 multiplied by 4.
+- 45 :: This is the new total, not the increase.
+- 4 :: This counts only the new people.
+= Compute both totals and subtract.
+~ Consider sub-groups to limit the load.
+! Channel growth
+
+# P8 A I manufacturing S 2
+Operators want to know how an automation trial affects them but only see the team's technical board. What should the team do?
++ Add a plain-language view of what is changing for operators :: Openness means others can understand what they see.
+- Train all operators to read the technical board in full detail :: This places the burden on them.
+- Hide the board so that operators are not confused by it any more :: Concealment breeds worry.
+- Send operators the board as a photograph at the end of each week :: The content is still unclear.
+= Transparency requires understandable information.
+~ "Next week: trial on line two, mornings only."
+! Plain-language visibility
+
+# P8 P B it K 1
+Which factor most affects how often a stakeholder should be updated?
++ The stakeholder's need to act or decide :: Frequency should follow decisions.
+- The number of pages in the project charter :: This is irrelevant.
+- The project manager's preference for weekly routines on every project :: Preference should not drive it.
+- The colour coding used on the status dashboard :: Colour has no bearing on frequency.
+= Set frequency by the reader's needs.
+~ A supplier needs dates weekly; finance monthly.
+! Communication frequency
+
+# P8 H E engineering N 2
+A joint team uses two tools: the contractor's scheduling system and the client's ticket system. Each side claims the other "never tells us anything", although both update their own tools daily. What is the root problem and remedy?
++ No agreed shared view of cross-side items; agree what must be visible to both, where and by whom :: Information exists but does not cross the boundary.
+- Both sides update too rarely; require updates twice a day in each of the two separate tools :: Frequency is already daily.
+- One side is withholding information; raise a formal complaint under the contract terms :: Nothing shows intent.
+- The two tools are different; delay work until one common system has been procured :: A costly wait is unnecessary.
+= Design how information crosses organisational boundaries.
+~ A joint interface log reviewed weekly.
+! Cross-boundary visibility
+
+# P8 P I mining S 4
+A mine project must report environmental readings to a regulator monthly in a set format. A reading exceeds the limit. What should the project manager ensure?
++ It is reported accurately and on time through the required route :: Statutory reporting must be truthful and timely.
+- It is averaged with other readings so that the limit appears to be met :: This falsifies the record.
+- It is held back until a repeat reading shows an acceptable value instead :: Delay may breach the duty.
+- It is mentioned verbally to a contact but left out of the written report :: The formal duty is unmet.
+= Regulatory reports must be accurate and complete.
+~ The exceedance is filed with the corrective action.
+! Regulatory reporting
+
+# P8 A I government S 3
+A citizen service team shows prototypes monthly. Feedback comes mainly from internal staff. How can the loop be improved?
++ Include real citizens who will use the service in regular testing :: Feedback must come from the people affected.
+- Ask internal staff to imagine how citizens would react to each screen :: Imagination replaces evidence.
+- Show the prototypes more often to the same internal group of staff :: The same voices remain.
+- Wait until launch and then collect complaints from the public :: Too late and costly.
+= Close the loop with actual users.
+~ Five residents try the form each month.
+! User feedback
+
+# P8 P V construction N 4
+Two reports to the same client give different completion dates: one from the scheduler and one from the site manager. The client is upset. What should the project manager do first?
++ Reconcile the two, issue one agreed date with its basis and set a single reporting route :: Fix the present conflict and its cause.
+- Tell the client to rely on the scheduler's date and to ignore the site manager's report :: Neither date is yet verified.
+- Send both dates again with an explanation that different people use different methods :: The client still lacks an answer.
+- Stop the site manager from speaking to the client for the rest of the project :: This is excessive and harms relations.
+= Present one verified position to stakeholders.
+~ The schedule update now includes site input.
+! Consistent external reporting
+
+# P8 H I it S 1
+A project manager on a hybrid project must decide how to communicate a complex, sensitive change in roles to an affected team. Which method is best?
++ A face-to-face or live video session with time for questions :: Sensitive and complex matters need rich, two-way exchange.
+- A short message in the team chat late on a Friday afternoon :: This gives no space to respond.
+- A link to the revised organisation chart on the shared drive :: People may learn harshly and alone.
+- A slide attached to the monthly newsletter sent to all staff :: Too impersonal for those affected.
+= Choose rich media for sensitive messages.
+~ Follow up in writing afterwards.
+! Rich communication
+
+# P8 H B healthcare S 2
+A project manager on a hybrid project hears that staff are sharing rumours about a system that will "cut jobs". It will not. What is the best response?
++ Share the facts openly and give a place to ask questions :: Open facts and dialogue counter rumour.
+- Say nothing, since replying would give the rumour more attention :: Silence lets it grow.
+- Find out who started the rumour and report them to their manager :: This increases fear.
+- Send a notice forbidding staff to discuss the system at work :: Bans feed suspicion.
+= Answer rumours with timely openness.
+~ A question session on each ward.
+! Countering rumours
+
+# P8 A V it S 4
+A leader asks for story points completed per person each week to include in her report. What should the project manager do?
++ Explain the risk of misuse and offer team-level outcome measures that answer her concern :: Find the need behind the request and meet it safely.
+- Produce the individual figures, since a leader's request must be met as she has asked :: This damages collaboration and misleads.
+- Refuse flatly and state that agile teams never share any measures with management :: This is untrue and unhelpful.
+- Send made-up figures that show every member performing at about the same level :: Falsifying reports is unethical.
+= Serve the information need, not a harmful metric.
+~ Release progress and defect trend replace points per head.
+! Meaningful metrics
+
+# P8 P I general K 2
+Which practice most supports transparency with stakeholders?
++ Sharing progress, problems and uncertainties in good time :: Openness covers bad news and doubt.
+- Sharing only completed items so that confidence stays high :: This hides problems.
+- Giving each group a different version to suit its mood :: Versions will collide.
+- Releasing information only when a stakeholder makes a formal written request for it :: This is not open.
+= Transparency includes the unwelcome and the uncertain.
+~ "Supplier date not yet confirmed."
+! Transparency
+
+# P8 H I mining S 4
+A mine's leadership wants one monthly project report; the shift supervisors need daily safety and access information. What should the project manager do?
++ Keep the monthly report and add a short daily notice for supervisors :: Different needs call for different products.
+- Send supervisors the monthly report and ask them to extract what they need :: It is too late and too broad.
+- Send leadership the daily notices in place of the monthly report they asked for :: The detail would swamp them.
+- Merge both into one weekly document that goes to everyone on the site :: Neither need is met.
+= Tailor content and rhythm to each audience.
+~ "Ramp three closed on day shift."
+! Tailored reporting
+
+# P8 H E it N 3
+A hybrid project's survey of stakeholders shows 90% satisfaction with communication, yet two critical departments repeatedly say they were surprised. The survey had a 20% response, mostly from the project's closest contacts. What should the project manager conclude and do?
++ The result is unrepresentative; seek views directly from the surprised departments and adjust :: A biased sample hides the failing links.
+- Communication is working well; the two departments should be asked to read the updates :: The surprises contradict this.
+- The survey proves a general problem; double the frequency of every update to all groups :: The fault is specific, and more volume may not help.
+- Surveys are useless; stop collecting feedback and rely on the team's own judgement :: The method needs improving, not abandoning.
+= Check who is answering before trusting feedback.
+~ Both departments had not been on the survey list.
+! Feedback bias
+
+# P8 P I finance S 1
+A merger project handles price-sensitive information. What must the communication plan define?
++ Who may receive which information, and how it is protected :: Confidentiality needs explicit rules.
+- How to announce every decision to all staff on the day it is made :: This could breach legal duties.
+- Which social media accounts will carry the weekly progress updates :: Public channels are unsuitable.
+- A single open folder in which all merger documents will be stored :: Access must be restricted.
+= Sensitivity shapes distribution.
+~ A named insider list and secure room.
+! Confidential communication
+
+# P8 A I construction S 2
+Trades on a fit-out often block each other because plans are known only to foremen. What would help most?
++ A shared weekly board that all crews can see and update :: Visibility lets crews coordinate directly.
+- A longer foremen's meeting held without the crews being present :: Information stays with foremen.
+- A rule that crews wait for written permission before entering any room :: This slows work.
+- A monthly newsletter showing the progress of each trade on the site :: Too infrequent to coordinate.
+= Make the plan visible to those who do the work.
+~ Colour cards show who is in which room.
+! Visual coordination
+
+# P8 P I government S 3
+After a public consultation, many residents ask whether their views made any difference. What should the project manager do?
++ Publish what was heard, what will change and why other points will not :: Showing the outcome closes the loop and builds trust.
+- Thank residents for taking part and say that all views have been noted :: Noted is not answered.
+- Reply individually only to those who complain more than once about it :: Others are left without an answer.
+- Hold a new consultation so that residents can state their views again :: This repeats without responding.
+= Report back on feedback, including what was declined.
+~ "Crossing moved; parking unchanged because of width."
+! Responding to consultation
+
+# P8 P V it S 4
+A status report uses red, amber and green, but each work stream applies its own meaning. The sponsor is misled. What should the project manager do?
++ Agree objective thresholds for each colour and apply them across all streams :: Common definitions make ratings comparable.
+- Remove colours and let each stream write a paragraph about how it feels :: Comparison becomes harder.
+- Rate all of the streams herself from their written notes each week :: She may not know the detail and becomes a filter.
+- Ask the sponsor to learn what each stream means by each of its colours :: The burden is misplaced.
+= Define status terms so that every stream reads them alike.
+~ Amber: forecast slip under two weeks.
+! Status definitions
+
+# P8 H I engineering S 1
+A hybrid project includes a partner whose staff work in another language. What should the communication plan consider?
++ Working language, translation of key items and checks of understanding :: Language affects accuracy and inclusion.
+- Only the partner's senior manager, who speaks the project language well :: Others still need information.
+- Sending all documents in the project language and assuming they are read :: Assumption risks error.
+- Avoiding written records so that translation will never be needed :: Records are still required.
+= Plan for language differences.
+~ Safety items are issued in both languages.
+! Language planning
+
+# P8 H I general S 2
+A hybrid team's plan-based members feel left out of decisions made in daily stand-ups. What should change?
++ Record decisions where all can see them and invite the affected members :: Shared records and participation restore inclusion.
+- End the stand-ups so that all decisions go to a monthly formal meeting :: Decisions would slow badly.
+- Ask the plan-based members to attend every stand-up of every squad :: This wastes their time.
+- Send them a summary of the stand-ups at the end of each quarter :: Far too late.
+= Make decisions visible across working styles.
+~ A decision list linked from both boards.
+! Decision visibility
+
+# P8 A B general S 3
+How can a team best learn whether its stakeholder updates are useful?
++ Ask readers what they use and what is missing :: Direct questions reveal usefulness.
+- Count how many updates have been sent this quarter :: Output is not usefulness.
+- Check that every update follows the house template :: Format is not value.
+- Compare the length of its updates with those of other teams :: Length says nothing of use.
+= Ask the audience whether the updates serve them.
+~ Two readers say they only use the risk list.
+! Usefulness check
+
+# P8 P I construction S 4
+Before a payment milestone, the client's contract requires a signed progress certificate with evidence. What should the project manager do?
++ Prepare the certificate and evidence exactly as the contract sets out :: Contractual reporting requirements are binding.
+- Send a friendly email stating that the milestone has been reached :: This does not meet the requirement.
+- Wait for the client to ask for whatever evidence it may wish to see :: Payment would be delayed.
+- Attach the whole project file so that the client can search for proof :: This burdens the client and may still fail the test.
+= Follow contract-specified reporting.
+~ Photos, test results and signatures attached.
+! Contractual reporting
+
+# P8 H E healthcare S 2
+A project manager on a hybrid project learns that a vendor's weakness could delay a clinical system. The vendor's account manager asks that the client's board not be told while he "fixes it". The risk is material. What should she do?
++ Inform the board through the agreed route, stating the facts, the recovery work and confidence level :: Governance needs material risks, fairly described.
+- Agree to stay silent until the vendor reports whether the fix has worked or has failed to work :: The board loses time to act.
+- Tell board members privately and informally, without recording anything in the project :: This bypasses governance.
+- Announce the vendor's weakness to all stakeholders so that it is pressed to act quickly :: This is disproportionate.
+= Vendor preference does not override duty to inform governance.
+~ The update notes a recovery check in ten days.
+! Material risk disclosure
+
+# P8 A I it S 1
+A squad is distributed with no overlap between two members. Which agreement helps most?
++ Written handoffs and decisions, with stated response times :: Asynchronous norms replace live contact.
+- A rule that every question must wait for a live meeting :: Meetings cannot happen.
+- Requiring one member to work nights every week to overlap :: This is unfair and unsustainable.
+- Relying on each member to guess what the other one decided :: This causes rework.
+= Define asynchronous communication norms.
+~ Reply within one working day.
+! Asynchronous working
+
+# P8 P I finance S 2
+A department head says she is always the last to hear of project changes that affect her. What should the project manager do first?
++ Find out what she needs and check how the plan currently reaches her :: Diagnose the gap before changing the channel.
+- Copy her into all project emails from now on so that nothing is missed :: Overload hides what matters.
+- Explain that changes are posted on the portal for anyone who looks :: This dismisses her concern.
+- Ask the sponsor to tell her that the process is working as designed :: Escalation avoids the problem.
+= Start by understanding the missed need.
+~ She was missing from the change notice list.
+! Communication gap
+
+# P8 P V manufacturing N 3
+Suggestions from line staff go into a box that a manager empties quarterly. Submissions have almost stopped. What redesign is most likely to restore them?
++ Quick acknowledgement, a visible status for each idea and reasons when one is declined :: Responsiveness sustains participation.
+- A larger box in a busier location with forms printed in several colours :: Access was not the main problem.
+- A cash prize for the single best suggestion chosen at the end of each year :: Delay and silence remain.
+- A requirement that each worker submit at least one idea in every month :: Quotas produce filler.
+= Feedback systems need timely response.
+~ A board shows each idea's stage.
+! Suggestion loop
+
+# P8 H B government K 4
+What is a dashboard mainly meant to do?
++ Give a quick view of key measures :: It summarises status at a glance.
+- Store every project document in one place :: That is a repository.
+- Record the minutes of each meeting :: Minutes are a separate record.
+- Replace all conversation between the team and its sponsor :: Dashboards prompt discussion.
+= A dashboard summarises key indicators.
+~ Spend, milestones and top risks on one screen.
+! Dashboard
+
+# P8 P I it S 3
+After training emails, a project manager wants to know if users understand a new security step. What is the most reliable check?
++ Observe or test a sample performing the step :: Behaviour shows understanding.
+- Count how many of the emails were opened by users :: Opening is not learning.
+- Ask users to reply "understood" to the training email :: A reply proves little.
+- Send the same email again with the key words in bold :: This checks nothing.
+= Verify understanding by watching the action done.
+~ Five users complete the step while watched.
+! Comprehension check
+
+# P8 A E engineering N 4
+A sponsor receives a burnup chart. The completed line rises steadily but the total scope line rises just as fast. He concludes that the project is going well. What should the project manager explain?
++ The gap is not closing, so the finish date will keep moving unless scope growth is decided on :: Burnup shows both progress and scope change.
+- The chart proves that the team is delivering quickly, so the original finish date is safe :: The remaining work is not shrinking.
+- The total line should be removed, since it distracts from the team's steady achievement :: Removing it would mislead.
+- The team must work faster, because a rising total line always shows that delivery is slow :: Scope growth is not slow delivery.
+= Help readers interpret what a chart shows.
+~ Both lines gain 20 points each sprint.
+! Burnup interpretation
+
+# P8 P I healthcare S 4
+A grant funder asks for spending reports by category, but the project's accounts record only by supplier. What should the project manager do?
++ Arrange coding of costs by category early, so reports can be produced reliably :: Reporting needs should shape data capture.
+- Estimate the category split at each report from memory of what was bought :: Estimates are unreliable and may breach terms.
+- Send supplier totals and let the funder work out the categories itself :: This fails the requirement.
+- Report all spending under one category to keep the submission simple :: This is inaccurate.
+= Set up data to meet reporting duties.
+~ Each purchase order carries a category code.
+! Reporting data
+
+# P8 H I general S 1
+A project manager on a hybrid project inherits a communication plan written a year ago. Several stakeholders have changed. What should she do?
++ Review it with current stakeholders and update it :: The plan must reflect present needs.
+- Follow it as written, since it was approved at the start :: It is outdated.
+- Discard it and communicate whenever something happens :: Ad hoc messaging causes gaps.
+- Send all old recipients' messages to the new holders without asking them :: Needs may differ.
+= A communication plan is a living document.
+~ The new finance lead wants fortnightly updates.
+! Living plan
+
+# P8 H V it N 2
+A team posts everything to one busy channel: alerts, chat, decisions and requests. Important decisions are missed. What is the best change?
++ Agree separate places and rules for decisions, alerts and chat :: Structure lets important items be found.
+- Ask everyone to read every message in the channel before leaving work :: This is unrealistic.
+- Delete the channel and use only scheduled meetings for all matters :: Speed is lost.
+- Have decisions repeated several times in the channel during the day :: Repetition adds noise.
+= Organise channels by purpose so important items stand out.
+~ A pinned decisions thread with owners.
+! Channel structure

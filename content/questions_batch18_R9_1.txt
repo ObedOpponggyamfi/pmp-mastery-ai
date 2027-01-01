@@ -1,0 +1,439 @@
+# R9 P I construction S 1
+A steel erection package reports hours worked every week, but the sponsor cannot tell whether the frame is going up as planned. Which change to the measurement approach helps most?
++ Measure tonnes of steel erected and bolted up against the planned tonnage for each week :: Physical output against plan shows real progress, which hours spent cannot.
+- Report the hours worked by each trade as well as the overall total of hours :: More detail on effort still says nothing about output.
+- Send the hours report twice a week so that the sponsor sees it sooner :: Frequency does not fix the wrong measure.
+- Add a chart of cumulative hours to the existing weekly report :: A chart of effort is still effort.
+= Measure what is produced, not only what is consumed.
+~ 40 tonnes planned, 31 tonnes bolted up.
+! Output measures
+
+# R9 A I it S 4
+Midway through an iteration, a product owner asks the project manager for a percentage complete on each unfinished story. The team counts a story only when it meets the definition of done. What is the best response?
++ Show which stories are done and what still remains on the others before they count as done :: This gives honest, useful insight without inventing precision.
+- Ask each developer to estimate a percentage for every story that is still open during the iteration :: Guessed percentages look precise but mislead.
+- Report every started story as fifty per cent complete until the iteration ends :: An arbitrary rule hides the true position.
+- Tell the product owner that nothing can be said until the iteration review takes place :: Withholding information damages transparency.
+= Agile progress rests on finished work, supported by a clear view of what is left.
+~ "Login is done; export still needs testing."
+! Done means done
+
+# R9 H V healthcare S 3
+A hospital rollout keeps a baselined plan for equipment and a backlog for software. Clinicians say they cannot find out which version of either is current. What should the project manager do?
++ Set up one agreed index that points to the current version of every artifact, each with a named owner :: A single signposted source with ownership solves findability without forcing one format.
+- Email the latest plan and the latest backlog to all the clinicians every Friday afternoon :: Copies in inboxes soon multiply the versions in circulation.
+- Merge the baselined plan and the software backlog into one document and circulate that weekly :: The two serve different purposes and change at different rates.
+- Ask clinicians to request the current version from the project office whenever they need one :: This adds delay and keeps them dependent on others.
+= Artifacts must be accessible, and people must know which version counts.
+~ One page links to plan v6 and the live backlog.
+! Single source of truth
+
+# R9 P B general K 2
+Which artifact is the most suitable place to record who receives which project report, how often and in what form?
++ Communications management plan :: It sets out who needs what information, when and how.
+- Stakeholder engagement plan :: It identifies stakeholders and their interests, not the reporting schedule.
+- Issue log :: It tracks current problems and their owners.
+- Scope management plan :: It describes how scope is defined and controlled.
+= The communications plan governs report distribution.
+~ Steering group: one-page dashboard, monthly.
+! Communications plan
+
+# R9 P I engineering C 4
+A design package has a budget of 200,000. The plan says 50% of it should be complete today, 40% is actually complete and 90,000 has been spent. What is the schedule variance?
++ Minus 20,000 :: EV is 80,000 and PV is 100,000, so EV minus PV is minus 20,000.
+- Minus 10,000 :: This is the cost variance, EV 80,000 less AC 90,000.
+- Plus 10,000 :: This subtracts actual cost from planned value.
+- Minus 100,000 :: This ignores the value earned altogether.
+= Schedule variance is earned value less planned value.
+~ 80,000 - 100,000 = -20,000.
+! Schedule variance
+
+# R9 A V finance N 1
+A team's velocity has risen by a third over four iterations, yet releases to customers are no more frequent and escaped defects have doubled. What should the project manager conclude?
++ Points are no longer a reliable sign of value, so flow and quality measures are needed too :: Rising velocity with worse outcomes suggests inflated estimates or cut corners.
+- The team has become a third more productive and should be praised for it and rewarded for the extra effort :: Velocity is not a productivity measure.
+- The release process is the only problem, since development is clearly faster :: Doubled defects show development has problems as well.
+- The team should commit to still more points so that releases catch up :: Pushing points harder tends to worsen quality.
+= No single measure should be read without outcome measures beside it.
+~ Track lead time and escaped defects with velocity.
+! Balanced metrics
+
+# R9 P I government S 3
+An audit asks how a grant programme's schedule came to show a later completion date than the one first approved. Which records should give the answer?
++ The approved change requests and the change log, tied to each revised baseline :: They show what changed, why, who approved it and when.
+- The latest schedule, which shows all the dates that the team is now working to on the programme :: It shows the result, not the history of decisions.
+- The minutes of the team meetings at which each of the delays was first mentioned and discussed :: Discussion is not the same as authorisation.
+- The lessons learned register entries recorded during the planning phase :: These capture learning, not formal approval of dates.
+= Baselines change only through recorded, approved changes.
+~ Change 14 moved handover by six weeks.
+! Baseline traceability
+
+# R9 H I mining S 4
+A mine's plant upgrade mixes fixed construction work with an iterative control system. Directors want a single monthly view. What should the project manager provide?
++ One summary showing milestones for the build and working features for the controls, with shared risks :: Each stream is measured in its own terms and combined at decision level.
+- A single percentage complete that averages the two streams according to the number of tasks in each :: Averaging unlike measures produces a meaningless figure.
+- Story points for both the build and the controls, so that progress can be added together easily :: Construction work is not sensibly estimated this way.
+- Two full detailed reports every month, leaving the directors to combine the two pictures themselves :: This shifts the analysis onto the readers.
+= Hybrid reporting combines views without distorting either one.
+~ Foundations poured; 6 of 10 control screens working.
+! Hybrid status view
+
+# R9 A I general S 2
+A small co-located team spends hours each week maintaining a detailed task schedule that no one consults, while everyone works from the board. What is the most appropriate action?
++ Confirm who relies on the schedule, and retire it if the board meets their needs :: Artifacts are tailored to those who use them.
+- Delete the schedule straight away, since agile teams should never keep one :: Someone outside the team may depend on it.
+- Keep it, as every project needs a detailed task schedule for control purposes :: A schedule is not required in that form on every project.
+- Give the upkeep of the schedule to the newest team member to save senior time :: This moves the waste rather than removing it.
+= Keep an artifact only if it serves a purpose.
+~ Only finance used it, and needs just milestone dates.
+! Tailoring artifacts
+
+# R9 P V manufacturing N 4
+A retooling project reports SPI of 0.92. Nearly all the slippage is on activities with many weeks of float, and the critical path is on plan. How should this be reported?
++ State the index, explain that the end date is currently safe and name the float being used up :: Readers need both the figure and what it means for the finish.
+- Report the project as three weeks or more behind its planned completion date :: SPI below one does not by itself mean the end date has moved.
+- Leave the index out, as the critical path shows that nothing is wrong at all :: Float consumption is a developing risk that should be visible.
+- Declare a red status and ask the sponsor to fund extra shifts immediately :: The evidence does not justify recovery spending yet.
+= Interpret earned value alongside the critical path.
+~ "SPI 0.92; finish date holds; float halved."
+! Reading SPI
+
+# R9 P I it S 3
+A migration project's requirements traceability matrix was built at the start and has not been touched since several changes were approved. What is the main risk?
++ Approved changes may be built or tested incompletely without anyone noticing :: The matrix links requirements to design and tests, so gaps go unseen.
+- The matrix will no longer match the format that the organisation uses for its records :: Format is not affected by the changes.
+- The project charter will need to be revised and signed again by the project sponsor :: Requirement changes do not automatically reopen the charter.
+- The team will have to stop work until a new matrix is approved :: No such rule exists, although it should be updated.
+= Traceability only protects the project when it is kept current.
+~ A new audit field has no matching test case.
+! Traceability upkeep
+
+# R9 A B it K 1
+Which measure shows how long a work item takes from the moment a team starts it until it is finished?
++ Cycle time :: It runs from the start of work on an item to its completion.
+- Velocity :: It counts the work completed in an iteration.
+- Throughput :: It counts items finished per period of time.
+- Work in progress :: It is the number of items started but not finished.
+= Cycle time is a duration per item.
+~ Started Monday, done Thursday: about four days.
+! Cycle time
+
+# R9 H E finance D 1
+A payments programme's supplier reports 95% of milestones met. The bank's own data shows that defects found after each milestone are rising and rework now takes a quarter of capacity. What should the project manager do about the measures?
++ Agree acceptance quality conditions for milestones and report rework beside the milestone figure :: A milestone should count only when fit for use, and rework shows the hidden cost.
+- Keep the milestone measure, since it is the one written into the supplier agreement :: A contractual measure can be supplemented and is plainly not enough here.
+- Replace milestone reporting with a weekly count of defects raised against the supplier :: Defect counts alone lose sight of delivery progress.
+- Ask the supplier to add more milestones so that progress can be seen in finer detail :: More milestones with the same weak test change nothing.
+= Reconcile reported progress with evidence of quality.
+~ Milestone accepted only with no open severe defects.
+! Reconciling metrics
+
+# R9 P B construction K 3
+Site instructions, drawing revisions and approvals are filed with version numbers and dates. What is the main reason for doing this?
++ To make sure people work from the current information and changes can be traced :: Version control prevents use of superseded material and preserves history.
+- To make the project files look complete when the client comes to visit the site office :: Appearance is not the purpose.
+- To allow each trade to keep whichever version of a drawing it prefers to use :: This is exactly what version control prevents.
+- To reduce the number of drawings that the design team has to produce :: Numbering does not reduce the design work.
+= Version control keeps artifacts trustworthy.
+~ Revision C is withdrawn when D is issued.
+! Version control
+
+# R9 P I healthcare S 4
+A clinic refit status report is prepared on the first of each month. On the tenth, a supplier failure puts the opening date in doubt. What should the project manager do?
++ Inform the sponsor now, setting out the likely impact on opening and the options being examined :: Material news should not wait for the reporting cycle.
+- Record it and include it in the report that is due on the first day of next month :: Waiting removes the sponsor's chance to act.
+- Wait until a full recovery plan has been prepared, so that there is no cause for alarm :: Delay to perfect a plan leaves stakeholders uninformed.
+- Mark the date as amber on the dashboard and let readers notice it :: A colour change alone does not communicate the threat.
+= Report by exception when thresholds are threatened.
+~ A same-day call, then a short written note.
+! Exception reporting
+
+# R9 A I government S 4
+Residents' representatives ask how a permit system is coming along. The team holds iteration reviews that they do not attend. What is the most effective way to show progress?
++ Invite them to the reviews to try the working features and comment on them :: Seeing and using the product is the clearest evidence of progress.
+- Send them the sprint burndown charts for the system at the end of every iteration :: Burndowns mean little to people outside the team.
+- Give them a copy of the product backlog showing the current priority order :: A list of wishes does not show what works.
+- Prepare a written percentage complete for the whole system at the end of each month :: A single figure is hard to trust and says little about usefulness.
+= Working product is the primary measure of progress.
+~ A resident submits a test permit on a tablet.
+! Review as status
+
+# R9 H I engineering S 2
+A project combines a regulated pressure vessel design with an exploratory monitoring app. The organisation's template demands the same twelve documents for every project. What should the project manager do?
++ Propose a tailored set for each part, agreed with those who govern the template :: Tailoring is legitimate when it is justified and authorised.
+- Complete all twelve documents for both parts to avoid any challenge later :: This creates waste on the exploratory work.
+- Drop the documents for the app without telling the project office :: Unapproved omission undermines governance.
+- Apply the light set used for the app to the pressure vessel design as well :: Regulated work needs fuller evidence.
+= Tailor artifacts to risk and context, with agreement.
+~ App keeps a backlog and release notes only.
+! Agreed tailoring
+
+# R9 P V mining C 1
+A haul road project has BAC 500,000, EV 200,000 and AC 250,000. If the cost performance so far continues, what is the estimate at completion?
++ 625,000 :: CPI is 0.8, and 500,000 divided by 0.8 is 625,000.
+- 550,000 :: This adds only the variance to date to the budget.
+- 400,000 :: This multiplies the budget by the CPI instead of dividing.
+- 750,000 :: This adds all spend to date on top of the original budget.
+= EAC equals BAC divided by CPI when current performance is typical.
+~ 500,000 / 0.8 = 625,000.
+! Estimate at completion
+
+# R9 P I manufacturing S 4
+A line installation manager reports progress from team leads' verbal updates. Two leads turn out to have counted equipment delivered as equipment installed. What should the project manager do?
++ Define what counts as complete for each activity and check reports against it :: Clear rules of credit make progress figures comparable and verifiable.
+- Ask all the team leads to take more care over accuracy whenever they give their verbal updates :: A plea does not remove the ambiguity.
+- Collect the updates from all team leads in writing rather than by word of mouth from now on :: Written claims can be just as inconsistent.
+- Reduce every reported figure by a tenth to allow for over-optimism :: An arbitrary discount does not make data accurate.
+= Agree measurement rules before collecting progress.
+~ Delivered earns nothing until bolted and levelled.
+! Rules of credit
+
+# R9 A V healthcare N 4
+A Kanban team supporting a patient portal sees throughput hold steady while the average age of items in progress climbs. What does this suggest?
++ Some started items are stalled while easier ones keep being finished around them :: Ageing work with steady output points to neglected or blocked items.
+- The team is performing well, because the number of items finished each week has not fallen at all :: Steady throughput can hide growing delay.
+- Demand on the portal has dropped, so the team now has spare capacity in which to start more work :: Starting more would make ageing worse.
+- The work items have all become much smaller since the team first began to take this measure :: Smaller items would not age longer.
+= Watch the age of unfinished work, not just what is finished.
+~ One ticket has waited 23 days for a clinical reply.
+! Work item age
+
+# R9 P I finance S 2
+A short, low-risk office system change is being planned. A new project manager proposes the full set of plans used on the bank's largest programme. What is the best advice?
++ Select only the artifacts that support decisions, control and audit on this change :: Effort should match size, risk and obligations.
+- Use the full set, since consistency across projects matters more than effort :: Blanket application wastes time on small work.
+- Produce no written plans, as a low-risk change can be run from memory :: Some control and audit evidence is still needed.
+- Copy the large programme's plans and change only the project's name :: Borrowed plans would not describe this work.
+= Match documentation to the size and risk of the work.
+~ Brief, schedule, risk list and test sign-off.
+! Right-sizing
+
+# R9 H V construction S 1
+The fit-out team reports progress in rooms completed, the software team in story points and procurement in money committed. The sponsor asks whether the opening date is achievable. What should the project manager do?
++ Relate each measure to the milestones needed for opening and forecast against those dates :: A common reference to the goal lets unlike measures answer one question.
+- Convert all three measures into money and report a single overall percentage complete to the sponsor :: Spend and commitment do not show readiness to open.
+- Ask the teams to adopt story points so that a single velocity can be reported :: Forcing one unit distorts physical and purchasing work.
+- Present the three measures side by side and let the sponsor draw a conclusion :: The sponsor asked for an assessment of achievability.
+= Reconcile different measures around the outcome that matters.
+~ Tills need rooms 3 and 4 fitted by 2 May.
+! Common reference point
+
+# R9 P E engineering N 1
+Earned value on a bridge design shows CPI 1.15 for three months. The designers say several difficult reviews planned for that period have not happened but were counted as part done because hours were booked. What should the project manager do first?
++ Correct how earned value is credited and restate the performance figures :: The index rests on value that has not been earned, so the data must be fixed first.
+- Report the favourable index as it stands and note that the reviews will follow later :: Publishing a known distortion misleads decision makers.
+- Move the apparent saving into contingency while the figures remain favourable :: The saving is not real.
+- Ask for the reviews to be removed from the plan since the work is ahead :: Removing required reviews hides the problem and adds risk.
+= Fix data integrity before interpreting or acting on metrics.
+~ Credit reviews only when comments are closed.
+! Data integrity
+
+# R9 A I it S 3
+A team's definition of done lives in a file created a year ago. The team now runs security scans on every change, but the file does not mention them. What should happen?
++ The team updates the definition in a retrospective and keeps it where all can see it :: It is the team's agreement and should reflect current practice.
+- The project manager adds the scans to the file privately and informs nobody of the edit :: The team must own and know its working agreements.
+- The file is left as it is, because everyone on the team already knows that scans are run :: New members and auditors rely on the written version.
+- A separate second definition of done is created and maintained just for security matters :: Two definitions invite confusion.
+= Living artifacts are revised as practice changes.
+~ "Security scan passed" is added to the list.
+! Definition of done upkeep
+
+# R9 P I government S 4
+A department head asks the project manager to show a work stream as green because a funding review is next week. The stream meets the agreed definition of red. What should the project manager do?
++ Report it as red and present the recovery actions alongside the facts :: Status must follow the agreed rules, and a plan helps reviewers decide.
+- Report it as green and brief the department head privately on the problems :: This misleads the reviewers.
+- Report it as amber as a fair compromise between the two positions :: Splitting the difference is still false.
+- Delay the status report until the funding review has taken place :: Withholding it is also deceptive.
+= Honest status is a professional duty.
+~ "Red: interface late; two options attached."
+! Honest status
+
+# R9 H I it K 2
+A project runs infrastructure work to a schedule and application work from a backlog. Which artifact best shows how the two streams depend on each other over time?
++ An integrated roadmap that marks releases and the infrastructure milestones they need :: It places both streams on one timeline with their links.
+- The product backlog, ordered by its value to the business users of the application :: It does not show infrastructure dates.
+- The resource breakdown structure for the people working on both streams :: It classifies resources, not timing.
+- The quality management plan covering standards for both of the streams :: It does not show dependencies over time.
+= A roadmap connects streams at a readable level.
+~ Release 2 waits for the new servers in March.
+! Integrated roadmap
+
+# R9 P V healthcare S 3
+A reviewer finds that the risk register is current, but the schedule and budget reserves were never adjusted when three major risks were closed and two new ones added. What is the underlying weakness?
++ Related artifacts are updated in isolation, with no step that carries changes between them :: Risk changes should flow into the schedule, budget and reserves.
+- The risk register is being updated too often for the other documents to keep pace :: Frequency is not the fault.
+- Reserves should never be revisited once the budget has been approved by the sponsor :: Reserves are reviewed as risks change.
+- Closed risks ought to be deleted so that the register is easier to read :: Deleting history would not align the plans.
+= Artifacts form a connected set and must stay consistent.
+~ Closing a risk prompts a reserve review.
+! Artifact consistency
+
+# R9 A V manufacturing N 1
+A release burnup for a factory scheduling tool shows 120 of 200 points done after six iterations of equal length. Scope has been stable. At the average rate, how many more iterations are needed?
++ 4 :: The average is 20 points an iteration, and 80 points remain.
+- 3 :: This assumes a faster rate than the data shows.
+- 6 :: This repeats the number already used rather than the remainder.
+- 10 :: This is the total number of iterations, not the number still to come.
+= Forecast by dividing remaining work by average velocity.
+~ (200 - 120) / 20 = 4.
+! Release forecast
+
+# R9 P I construction S 2
+A contractor asks which record should capture daily weather, labour on site, deliveries and visitors, since a delay claim is possible. What should the project manager require?
++ A daily site diary, completed on the day itself and kept with the other project records :: Contemporaneous records are the strongest evidence of what happened.
+- A monthly summary written by the site manager at month end :: Recollection weeks later is weak evidence.
+- An updated risk register entry describing the chance of bad weather :: It records possibility, not events.
+- A revised baseline schedule showing the days that were affected :: Baselines are not a diary of events.
+= Choose artifacts that will give the evidence later needed.
+~ "3 May: crane stood down, winds too high."
+! Daily records
+
+# R9 A B finance S 4
+Senior managers ask for a traffic-light colour for an agile product. The team argues that colours mislead. What should the project manager do?
++ Agree what each colour means in terms of goals, forecast and impediments, then report it with evidence :: A defined colour can serve managers without hiding the facts.
+- Refuse the request, since traffic-light colours belong only to predictive projects :: Reporting should serve its audience.
+- Report green in every iteration in which the team completes any story :: That rule would conceal real trouble.
+- Let each developer vote on a colour and report whichever wins the vote :: A vote without criteria is opinion.
+= Tailor reporting to the audience with clear definitions.
+~ Amber: release goal at risk from a blocked feed.
+! Defined status colours
+
+# R9 P I manufacturing C 4
+A packaging project planned to spend 60,000 by now. Work worth 66,000 has been completed at a cost of 72,000. Which description is correct?
++ Ahead of schedule and over budget :: EV exceeds PV by 6,000 and AC exceeds EV by 6,000.
+- Behind schedule and over budget :: EV is greater than PV, so the work is not behind.
+- Ahead of schedule and under budget :: Actual cost is higher than earned value.
+- Behind schedule and under budget :: Both statements are the reverse of the data.
+= Compare EV with PV for schedule and with AC for cost.
+~ SPI 1.10, CPI 0.92.
+! Variance reading
+
+# R9 H E government N 4
+A benefits system programme shows every build milestone on time and every iteration goal met. Staff trials show case workers take longer per claim than before. What is the most accurate status to give the steering group?
++ Delivery is on plan but the intended benefit is at risk, with trial evidence and next steps :: Output progress and outcome progress must both be reported.
+- The programme is on track, as all of the build milestones and iteration goals have been achieved :: This ignores the purpose of the programme.
+- The programme has failed and should be stopped now, before any further money is spent on it :: One trial result does not justify that conclusion.
+- The trial results should be left out until the system is finished and staff have grown used to it :: Withholding evidence prevents timely correction.
+= Status includes progress towards value, not only tasks.
+~ Claim time up from 14 to 19 minutes.
+! Outcome status
+
+# R9 P B mining K 4
+What does a milestone chart chiefly give a mine's executive team?
++ A quick view of key dates and whether they are being met :: Milestone charts summarise significant points in time.
+- A full account of how every activity depends on the others :: That is the role of a network diagram or detailed schedule.
+- A record of the money spent against each work package :: Cost reports do this.
+- A list of all project risks with their assigned owners :: The risk register does this.
+= Match the level of detail to the audience.
+~ Shaft lining complete: planned June, forecast July.
+! Milestone chart
+
+# R9 A E it N 1
+Leaders plan to rank eight agile teams by story points delivered and tie bonuses to the ranking. What is the most important concern for the project manager to raise?
++ Points are relative to each team and rewarding them invites inflation, so outcomes should be used :: The measure is not comparable and would be distorted once it becomes a target.
+- The ranking should use points delivered per person, so that team size is taken into account :: Dividing does not make different scales comparable.
+- The ranking should be run quarterly rather than after each iteration ends :: Timing does not cure the flaw.
+- The teams should estimate together once a year so that the ranking becomes fair :: Occasional alignment does not stop gaming.
+= A measure that becomes a target soon stops measuring well.
+~ Use lead time, defects and user adoption instead.
+! Metric gaming
+
+# R9 P B it S 1
+A sponsor wants to know at each month end whether a server replacement will finish within budget. Which measure answers most directly?
++ Estimate at completion compared with the approved budget at completion :: It forecasts the final cost against the approved total.
+- Actual cost to date compared with the total approved budget :: Spend alone says nothing about work achieved.
+- Number of servers delivered compared with the number ordered :: Deliveries do not forecast cost.
+- Schedule variance for the month compared with the previous month :: This concerns schedule rather than final cost.
+= Use forecasting measures for forecasting questions.
+~ EAC 310,000 against BAC 290,000.
+! Forecast measures
+
+# R9 H I manufacturing S 3
+Engineers on a hybrid robotics project keep test results on their own laptops. The quality lead cannot review them until asked engineers send them. What should the project manager do?
++ Agree a shared repository with naming rules and make filing part of finishing a test :: Building filing into the work keeps results complete and available.
+- Ask the quality lead to collect the result files from each of the engineers once every quarter :: Late collection delays review and risks loss.
+- Require the engineers to print all their results and hand them over to the lead in a binder :: Paper copies are hard to search and soon out of date.
+- Let the engineers keep their own files but send a weekly count of the tests that were run :: A count cannot be reviewed for quality.
+= Artifacts should be stored where those who need them can reach them.
+~ No test is closed until its log is uploaded.
+! Accessible records
+
+# R9 P V finance N 4
+A regulatory change project is 80% through its budget and reports 80% complete. The remaining work includes all integration testing, which historically costs far more than its planned share. What should the project manager do?
++ Prepare a bottom-up estimate of the remaining work and report the revised forecast :: The past ratio does not represent the harder work ahead.
+- Report that cost performance is exactly on plan, as the two percentages match :: Matching percentages hide the risk in what is left.
+- Forecast the final cost by dividing the budget by the current index of one :: This assumes the remaining work behaves like the work done.
+- Wait until testing has started before saying anything about the final cost :: Delay removes time to secure funds.
+= When past performance is not typical, re-estimate the remainder.
+~ Test estimate built from last release's actuals.
+! Bottom-up forecast
+
+# R9 A I engineering S 4
+Developers report no problems at each daily meeting, yet the iteration burndown has hardly moved by day seven of ten. What should the project manager encourage the team to do?
++ Walk the board together and look at what stands between each open item and done :: Focusing on the work reveals hidden delays.
+- Redraw the ideal line on the burndown chart so that it matches the progress made so far :: Changing the reference hides the signal.
+- Extend the iteration by a few days so that the chart can reach zero :: Timeboxes are not stretched to fit.
+- Ask each person to report the number of hours worked on the previous day :: Hours do not show why items are unfinished.
+= Use information radiators to prompt inspection.
+~ Four stories all await the same tester.
+! Walking the board
+
+# R9 P I government S 2
+A new reporting rule requires proof that each project risk was reviewed. The project holds a register but keeps no trace of reviews. What is the simplest adequate change?
++ Add review date, reviewer and outcome fields to the register and fill them at each review :: The evidence is captured in the artifact already in use.
+- Create a separate monthly report describing every risk discussion in full at a time that suits them :: This duplicates effort for little gain.
+- Copy the whole register into a new dated file after each risk review has been held :: Many copies make evidence harder to follow.
+- Ask team members to confirm from memory when audited that reviews took place :: Memory is not proof.
+= Adapt existing artifacts before inventing new ones.
+~ "Reviewed 4 March, R. Mensah, no change."
+! Extending an artifact
+
+# R9 H V mining S 4
+Satellite crews of a hybrid exploration project have poor connectivity and cannot open the online dashboard that headquarters relies on. Their decisions now lag by a week. What should the project manager do?
++ Provide a light offline version of the key information on an agreed cycle :: Access has to suit the users' conditions, not just headquarters.
+- Tell the crews to travel to the nearest town every day in order to view the online dashboard :: This wastes time and adds risk.
+- Move all reporting for the whole project back to paper, including reporting at head office :: It removes a working tool from those it serves.
+- Let the satellite crews work from whatever figures they saw on their last visit to town :: Stale information drives poor decisions.
+= Accessibility is judged from the user's position.
+~ A two-page summary syncs each night.
+! Access for all
+
+# R9 P I healthcare N 1
+A ward upgrade has recorded many near misses from contractors, but the project only reports completed rooms and spend. Which addition gives the best early warning of harm?
++ A tracked rate of near misses and of the corrective actions closed after each one :: These are leading indicators that can be acted on before injury.
+- A count of lost-time injuries reported at the end of each month :: It shows harm only after it has happened.
+- The number of safety posters displayed around the working areas :: Displays do not measure behaviour or risk.
+- A yearly survey of patients about their view of the finished wards :: It comes far too late.
+= Leading indicators warn before outcomes occur.
+~ 12 near misses, 9 actions closed.
+! Leading indicators
+
+# R9 A V government S 2
+A regulator requires documented design decisions, while an agile team prefers whiteboard sketches that are erased. What is the best arrangement?
++ Keep short decision records as part of completing the work, sized to what the regulator needs :: Compliance is met with light, timely documentation.
+- Write a full design specification for approval before the team is allowed to start coding :: This goes well beyond the stated need.
+- Continue with erased sketches because working software is valued more :: Valuing working software does not remove legal duties.
+- Reconstruct all the design decisions from memory shortly before the audit :: Late reconstruction is unreliable.
+= Agile still produces the documentation that is needed.
+~ A one-page note: choice, reason, date.
+! Decision records
+
+# R9 P I construction C 1
+Of a 900 metre drainage run, 600 metres were planned by the end of this week and 450 metres have been laid. What is the schedule performance index, assuming equal value per metre?
++ 0.75 :: SPI is 450 divided by 600.
+- 0.50 :: This divides the metres laid by the whole run.
+- 1.33 :: This inverts the ratio.
+- 0.67 :: This divides the planned metres by the whole run.
+= SPI is earned value divided by planned value.
+~ 450 / 600 = 0.75.
+! SPI calculation
+
+# R9 H I finance S 2
+A sponsor asks for the reasons behind key choices made during a long hybrid programme, such as why a vendor platform was preferred. Minutes are scattered and incomplete. Which artifact would have prevented this?
++ A decision log recording each choice, the reason, who decided and the date :: It keeps rationale findable long after the meeting.
+- A resource calendar showing when each of the decision makers was available to attend :: Availability does not explain choices.
+- A work breakdown structure listing all of the deliverables of the programme :: It describes scope, not reasoning.
+- A burnup chart showing the completed work against the total scope over time :: It shows progress only.
+= Record decisions and their reasons as they are made.
+~ "Platform B: lower migration risk. Steering, 2 June."
+! Decision log

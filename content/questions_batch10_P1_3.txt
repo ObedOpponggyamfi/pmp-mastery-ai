@@ -1,0 +1,389 @@
+# P1 P I finance S 2
+A treasury system sponsor asks the project manager how she will know whether the vision has actually reached the wider team. What is the best method?
++ Ask a sample of members to explain it and apply it to a current decision :: Applying it shows understanding far better than recall or receipt.
+- Check the email read receipts for the message that announced the vision to everyone in the team :: Opening a message says nothing about understanding it.
+- Count how many documents issued by the project office now include the vision statement at the top :: Presence on paper is not uptake.
+- Ask members to confirm in the next status meeting that they are all fully aligned with it :: Public confirmation tends to produce polite agreement.
+= Test whether people can use the vision, not whether they have seen it.
+~ "Does this manual override fit our aim?" reveals a lot.
+! Checking understanding
+
+# P1 P V construction S 4
+A museum extension team argues whether "accessible" in the vision refers to wheelchair access or to free public entry. Designs differ accordingly. What is the best next step?
++ Go back to those who framed the vision to establish the intent, then share it :: The authors and key stakeholders can say what was meant, or decide it now.
+- Adopt the meaning used in building regulations, since it is the only one with a legal definition behind it :: Legal access duties apply anyway and may not reflect the vision's intent.
+- Design for both meanings and price the result, leaving the museum board to remove whatever it cannot afford :: This creates work before the intent is known.
+- Let the lead architect decide, as accessibility is chiefly a design matter :: Free entry is not a design matter.
+= Resolve ambiguity at its source before designing further.
+~ The board may have meant both, with physical access mandatory and pricing out of scope.
+! Intent behind words
+
+# P1 P B government S 2
+A project manager has an agreed vision for a new passport service. Which action best promotes it to front-line officers?
++ Explain in their team briefings how it will change their daily work :: People engage when the aim is tied to their own job.
+- Publish the statement in the ministry's annual report to show public commitment to the programme :: Officers are unlikely to be influenced by it.
+- Attach the full project charter to an email sent to every officer in every passport office :: A long document does not promote understanding.
+- Ask officers to send any questions to the project office :: A formal route discourages dialogue.
+= Promotion works best when it is two-way and relevant.
+~ "You will no longer retype what the applicant has already entered."
+! Promoting to users
+
+# P1 P I engineering N 4
+A port crane project shows persistent rework in the control system. Interviews reveal engineers believe the aim is maximum speed, while the port authority wants predictable cycle times. What is the root cause?
++ The two parties hold different pictures of what the project is to achieve :: Differing aims drive designs that the client then rejects.
+- The engineers have insufficient testing tools to measure the performance of the control system :: Testing tools would not change the target.
+- The port authority has changed too many requirements through the formal change control process :: Nothing indicates formal changes.
+- The schedule allows too little time for commissioning the control system :: Time pressure does not explain the differing aims.
+= Rework often traces back to an unshared vision.
+~ A fast crane that varies widely disrupts the truck queue more than a steady one.
+! Rework and vision
+
+# P1 P V healthcare S 1
+A clinic expansion sponsor wants the vision to promise "no waiting for any patient". The project team considers this impossible. What should the project manager advise?
++ Word an ambitious but credible aim with the sponsor, based on what patients value :: A vision should stretch people while remaining believable.
+- Accept the wording, since a vision is meant to be inspiring and nobody expects it to be measured :: An impossible promise soon loses credibility.
+- Replace it with the exact waiting time target in the business case so that it can be audited precisely :: A target alone may not convey purpose.
+- Let the team write a modest version and use that one internally, keeping the sponsor's for publicity :: Two versions undermine trust.
+= Aspiration and credibility both matter.
+~ "Every patient is seen while the visit still fits their day."
+! Ambition and credibility
+
+# P1 P E it N 3
+A records system was envisaged to serve field inspectors. A reorganisation has since moved inspections to a contractor who uses its own system. The work is 60 per cent complete. What should the project manager do?
++ Reassess with the sponsor whom the system now serves and whether it remains worthwhile :: The intended beneficiary has gone, so the vision needs a fresh decision, not sunk-cost momentum.
+- Complete the remaining 40 per cent, as the money already spent would otherwise be wasted by the organisation :: Past spending does not justify further spending.
+- Ask the contractor to use the new system so that the original vision can still be delivered as written :: This presumes a solution and may breach the contract.
+- Close the project immediately and release the team to other work :: Closure may be right but needs assessment and authority.
+= Judge the vision on future value, not on effort already spent.
+~ Office staff may turn out to be a valuable new user group.
+! Sunk cost and vision
+
+# P1 P I mining S 2
+A fatigue management project has a good vision, but shift supervisors never mention it. What is the best way to turn supervisors into its advocates?
++ Involve them in shaping how it applies on shift and equip them to discuss it :: Advocacy grows from ownership and from having something concrete to say.
+- Have supervisors read a script aloud at each shift for a month :: A script produces recitation and little conviction.
+- Include mention of the vision as a scored item in each supervisor's yearly performance review :: Compulsion does not create belief.
+- Ask the mine manager to send supervisors a firm reminder of their duty to support it :: Orders produce compliance rather than advocacy.
+= Make key influencers co-owners of the message.
+~ Supervisors can describe how a tired operator is stood down without blame.
+! Building advocates
+
+# P1 P V manufacturing A 2
+A factory employs many workers whose first language differs from that of the project documents. How should the vision for a new safety system be promoted?
++ Work with respected bilingual workers to express and discuss it in the main languages :: Meaning, not just words, has to cross the language gap.
+- Run the English statement through translation software and display the output beside each machine on the floor :: Unchecked translation may distort the meaning.
+- Keep to English so that there is one official wording and no possibility of conflicting versions :: Many workers would be excluded.
+- Ask supervisors to summarise it in whatever way they think best to their own teams :: Uncontrolled summaries will differ widely.
+= Adapt communication so that everyone can understand and respond.
+~ Testing the translated phrase with workers may show that it sounds like surveillance.
+! Multilingual promotion
+
+# P1 P B healthcare K 1
+Why should key stakeholders take part in creating a project vision?
++ They are more likely to understand and support what they helped to define :: Participation builds both understanding and commitment.
+- It transfers accountability for the project's delivery from the project manager to them :: Accountability does not move.
+- It removes the need for a scope statement and other planning documents later on :: Scope still has to be defined.
+- It guarantees that no conflicts will arise between them while the project runs :: It reduces conflict but cannot guarantee its absence.
+= Shared authorship is the basis of shared commitment.
+~ A stakeholder who suggested the wording will often defend it.
+! Value of participation
+
+# P1 P E government S 1
+Two agencies in a flood warning project have a history of rivalry. Each refuses to attend a vision workshop hosted by the other. What should the project manager do?
++ Meet each separately to learn its aims, then convene them on neutral ground around the common one :: Preparation and neutrality lower the barriers to creating a joint vision.
+- Proceed with whichever agency agrees to attend first and invite the other to comment on the result afterwards :: The absent agency would see it as the rival's vision.
+- Escalate to the responsible minister to order both agencies to attend a single workshop immediately :: Ordered attendance rarely produces shared ownership.
+- Draft the vision from both agencies' published strategies and issue it without a workshop of any kind :: Documents do not replace agreement.
+= Prepare the ground before asking rivals to co-create.
+~ Both may readily agree that "no village is surprised by a flood".
+! Bridging rival groups
+
+# P1 P I construction S 3
+A student housing project's vision assumed rising enrolment. The university now forecasts a fall. Construction has not started. What is the best action?
++ Review the vision and business case with the sponsor before construction begins :: This is the cheapest point at which to change direction.
+- Begin construction as planned, since the design is complete and the contractor has already been appointed :: Readiness to build does not show the building is needed.
+- Reduce the number of rooms in the design by the same percentage as the forecast fall in enrolment :: A mechanical reduction skips the decision on purpose.
+- Log the forecast as a risk and review it once foundations are laid :: The evidence is already here, and later change costs more.
+= Test the vision against new evidence before major commitments.
+~ Flexible rooms for short courses may fit the new outlook.
+! Timing of reassessment
+
+# P1 P V finance S 4
+A pensions project team believes the sponsor wants cost reduction because every steering meeting discusses the budget. The vision speaks of member service. What should the project manager do?
++ Tell the sponsor how the team reads the meetings and ask for the intended priority :: Behaviour is sending a different message from the statement, and only the sponsor can reconcile them.
+- Remind the team that the written vision takes precedence over anything that is said in steering meetings :: This ignores a real signal about what matters.
+- Reduce the service features in the plan so that it better matches the sponsor's evident concern with money :: Acting on an inference may be badly wrong.
+- Take the budget off steering agendas to avoid confusing the team :: Budget oversight is legitimate and needed.
+= Actions communicate a vision too, so check mixed messages.
+~ The sponsor may be worried about an overspend and still put service first.
+! Mixed messages
+
+# P1 P I it S 1
+At the start of a network upgrade, a project manager finds that the vision in the business case was written two years ago by people who have since left. What should she do?
++ Validate it with the current stakeholders before using it to guide planning :: An inherited vision needs present owners.
+- Use it unchanged, because the business case was approved and approval does not expire with its authors :: Needs and owners may have changed.
+- Discard it and ask the technical team to write a new one based on the latest equipment available :: Discarding it may lose valid intent, and equipment is not a vision.
+- Try to trace the original authors and ask them to confirm what they meant :: Their view helps less than that of current owners.
+= Revalidate old visions with those accountable now.
+~ Remote working may have changed what the network must do.
+! Inherited vision
+
+# P1 A I general S 3
+A team's product vision was set before a major round of user research. The research confirms the user need but reveals a different cause behind it. What should the team do?
++ Keep the need, then revisit how the vision describes the solution's role :: Learning should sharpen the vision where it was based on an assumption.
+- Rewrite the entire vision immediately, since any research finding that differs makes the old one invalid :: The core need still stands.
+- Leave the vision and the backlog untouched, because the user need named in it has now been confirmed :: The mistaken cause may shape the wrong features.
+- Store the research report with the project records and refer to it when the product is next replaced :: The learning is useful now.
+= Separate what has been confirmed from what has changed.
+~ Late payments may come from confusing bills, not forgetfulness.
+! Refining on research
+
+# P1 A V finance S 1
+An agile team and its stakeholders cannot agree a vision; each draft grows longer as more interests are added. Which technique would help most?
++ Ask the group to rank outcomes and state what the product will deliberately not do :: Naming exclusions forces the choices that a long draft avoids.
+- Allow the draft to grow until every stakeholder's interest has been included in at least one sentence of it :: A vision that includes everything guides nothing.
+- Have the product owner stop consulting and publish the shortest draft :: Brevity without agreement is not shared.
+- Split the product into one backlog per stakeholder so that no interest has to be traded against another :: This avoids having one product.
+= A focused vision is defined by what it leaves out.
+~ "Not a full accounting package" ends several arguments.
+! Saying what it is not
+
+# P1 A I healthcare S 2
+A team's work on a pharmacy app feels remote from patients. The product owner wants the vision to feel real. What is the most effective suggestion?
++ Invite a pharmacist and a patient to describe a day the app should improve :: First-hand stories give the vision a human face.
+- Ask the team to recite the vision together at the start of each daily stand-up meeting :: Recitation adds little meaning.
+- Add a countdown to the release date beside the vision statement on the team's board :: A countdown stresses the date and not the purpose.
+- Share the quarterly financial forecast for the app with all of the developers :: Revenue figures do not show patient benefit.
+= Stories from real users make a vision concrete.
+~ A queue at closing time becomes a design constraint everyone remembers.
+! User stories of impact
+
+# P1 A B engineering S 1
+A new agile team is drafting its product vision. Which question helps most?
++ Who is this for, and what will be better for them? :: Beneficiary and benefit are the heart of a vision.
+- How many story points can we expect to complete in each of the first few sprints? :: Velocity is a planning matter for later.
+- Which programming language and hosting service will the team prefer to use? :: Technology choices are not the vision.
+- What working hours and meeting times will suit the members of the new team best? :: This belongs in a working agreement.
+= A useful vision starts with the user and the value to them.
+~ The answers can fit on a single card.
+! Vision questions
+
+# P1 A V mining S 4
+A mine planning squad argues each sprint about data accuracy. Half think the product is for daily dispatch; half think it is for monthly reconciliation. What should the product owner do, with the project manager's support?
++ State which use the product serves first and why, and revisit the backlog together :: The accuracy argument is a symptom of an unresolved purpose.
+- Set the accuracy standard at the level needed for monthly reconciliation, as this is the stricter of the two :: Stricter may be wrong if timeliness matters more.
+- Let the team hold a vote on the accuracy standard at the start of every sprint until opinions settle :: Repeated voting leaves the purpose unclear.
+- Let each half build a separate branch to its own standard :: This doubles work without a decision.
+= Recurring technical disputes may be disputes about purpose.
+~ Dispatch can tolerate rough tonnes but not day-old positions.
+! Purpose behind disputes
+
+# P1 A E general N 2
+A team's vision is clear to its members, yet the marketing group promotes the product for a quite different use. Feedback has become contradictory. What should the project manager do?
++ Help the product owner align marketing and other stakeholders on one account of the vision :: A vision must be promoted consistently beyond the team, or users arrive with other expectations.
+- Tell the team to disregard feedback from any user who has been attracted by the marketing group's messages :: Those users and the marketing view both need attention.
+- Add the features that marketing is promoting so that the product matches what users have been told :: Direction would be set by promotion rather than decision.
+- Ask marketing to stop promoting the product until the final release has been delivered to users :: Silence does not create alignment.
+= Alignment includes those who describe the product to others.
+~ A joint review of the launch message exposes the gap.
+! Consistent external message
+
+# P1 A I government S 4
+Developers on a grants portal think "transparent" in the vision means publishing source code. The agency means applicants can see their status. How could the team best catch such errors early?
++ Restate vision terms as example user scenarios and confirm them with the agency :: Scenarios make meaning testable before work is done.
+- Require the agency to approve every line of the vision in writing before the first sprint begins :: Approval of words does not show shared meaning.
+- Let developers interpret terms and fix mistakes after sprint reviews :: This is later and costlier than checking first.
+- Ban adjectives from the vision statement so that no term can ever be interpreted in two ways :: Nouns are just as open to interpretation.
+= Turn abstract words into scenarios.
+~ "Ama checks at midnight and sees her file awaits a site visit."
+! Scenario confirmation
+
+# P1 A B it S 2
+A team room has no visible reminder of the product's purpose, and new stories are pulled without reference to it. What is a sensible first step?
++ Put the vision on the board and ask how each planned story serves it :: Visibility and a simple question restore the link.
+- Ask each developer to write a personal vision for the product and pin it above their desk :: Many visions are worse than one.
+- Stop pulling stories until the vision has been approved again by senior management :: Nothing suggests it has lost approval.
+- Require the vision to be pasted into each story :: A pasted field is soon ignored.
+= Light and regular prompts keep the purpose in view.
+~ A story nobody can link to the aim deserves a second look.
+! Purpose check
+
+# P1 A V construction S 3
+A team designing a market hall has iterated for months. The traders' association that inspired the vision has dissolved, and a supermarket chain now wants the space. What should happen?
++ The product owner and sponsor decide whether the vision still applies before more design :: A change in who the product serves is a strategic choice.
+- The team adapts the next iteration to the supermarket, since welcoming change is an agile principle :: Welcoming change does not mean changing direction without a decision.
+- The team keeps to the traders' vision, because agile teams protect the vision from outside pressure :: The vision must reflect current reality.
+- The facilitator asks the supermarket to write user stories and adds them to the existing backlog :: Mixing users without a decision blurs the product.
+= Agility includes being willing to revisit the why, deliberately.
+~ Small traders may still be served under a shared arrangement.
+! Change of beneficiary
+
+# P1 A I mining S 2
+Site managers ask a squad why its safety reporting tool will not include production figures. What is the most helpful response?
++ Explain how the vision focuses the tool on safety and hear what need lies behind the request :: This promotes the direction while staying open to learning.
+- Agree to add production figures so that the site managers continue to support the tool :: Yielding to keep support dilutes the purpose.
+- Say that the request is out of scope and that no further discussion is possible :: Closing the conversation loses information and goodwill.
+- Suggest that they ask another team to build the feature inside the same tool :: This bypasses product ownership.
+= A vision explains a "no" and still leaves room to listen.
+~ The real need may be to see incidents per tonne.
+! Focus and listening
+
+# P1 A E it S 1
+A platform team's users are other development teams. Its members say they need no vision because they "just handle requests". Priorities clash weekly. What should the project manager encourage?
++ Co-create with user teams a vision of what the platform should make easy, to guide choices :: An internal product still needs direction, and it settles competing requests.
+- Keep handling requests in order of arrival, which is fair to every user team and needs no vision at all :: Arrival order ignores value.
+- Ask each user team to assign a priority number to its own requests and sort the queue by that number :: Everyone will claim top priority.
+- Let the most senior engineer pick each week's top request :: This depends on one person and gives no shared direction.
+= Internal platforms are products and benefit from a vision.
+~ "A team can release safely without asking us."
+! Platform vision
+
+# P1 A B general K 2
+What is a good sign that an agile team shares its product vision?
++ Members use it to explain and challenge priority choices :: Active use shows that it is understood and owned.
+- Every member can recite the exact wording of the statement from memory without hesitation :: Recall is not understanding.
+- The statement has been signed by all members and stored with the team working agreement :: A signature shows little.
+- The team has not discussed or questioned it at all since the first planning workshop :: Silence may mean it is forgotten.
+= A shared vision shows up in decisions.
+~ "Does that help the first-time user?"
+! Signs of shared vision
+
+# P1 A I manufacturing S 4
+A squad's testers see the product vision as "zero defects shipped", while developers see it as "fast feedback from operators". Releases are stalling. What should be done first?
++ Facilitate a discussion in which both state the outcome they think they serve :: Hearing each reading shows that these may be means to one end.
+- Set a release quality gate that meets the testers' standard, as defects harm operators most :: This chooses one reading before examining either.
+- Release weekly regardless of defects so that operators can give the fast feedback developers want :: This chooses the other reading and adds risk.
+- Move testing to a separate team so that developers are no longer held back by testers :: Separation hardens the split.
+= Differing readings may be complementary once they are linked to a common outcome.
+~ Small releases to one line can give both safety and speed.
+! Reconciling readings
+
+# P1 A V government S 2
+A digital inclusion team's sponsor changes. The new sponsor attends no reviews and describes the product inaccurately to ministers. What is the best step?
++ Arrange time for the product owner to walk the sponsor through the vision using the working product :: The chief promoter needs an accurate, concrete understanding.
+- Send the new sponsor the full backlog and ask him to correct his own statements from it :: A backlog is a poor way to convey purpose.
+- Let the inaccurate account stand, since ministers do not take part in the sprints :: Wrong expectations will return as demands.
+- Change the product so that it matches what the sponsor has already told the ministers :: Direction should not follow a misstatement.
+= Help sponsors to promote the vision accurately.
+~ Ten minutes with a real user journey corrects much.
+! Informing the sponsor
+
+# P1 H I it S 4
+On a hybrid warehouse project, the racking team believes the goal is storage capacity and the software team believes it is picking speed. What should the project manager do first?
++ Check with the sponsor which outcome leads, then align both teams on it together :: Only a clear priority lets the two streams make compatible trade-offs.
+- Let the racking design proceed, since physical work has the longer lead time and is harder to change later :: Proceeding may lock in the wrong trade-off.
+- Ask both teams to include their own goal in the next progress report to the steering group :: Reporting two goals does not reconcile them.
+- Have the two team leads split the difference between capacity and speed in private :: The sponsor's intent would be missing.
+= Settle the leading outcome before the design is locked.
+~ Denser racking may slow every pick.
+! Conflicting goals across streams
+
+# P1 H V construction S 1
+A hybrid airport baggage project has airlines, the airport operator and security services. Security staff say the draft vision treats their concerns as obstacles. What should the project manager do?
++ Reopen the draft with them so that safe handling is part of the aim itself :: A common vision should include essential interests as goals, not hurdles.
+- Keep the wording and list the security requirements as constraints in the project management plan :: They remain outsiders to the vision.
+- Assure security staff that their requirements will be met whatever the vision statement happens to say :: Assurance does not create ownership.
+- Let the airlines, as main users, decide on any change :: One group cannot decide for another.
+= Treat key concerns as part of what success means.
+~ "Every bag arrives with its passenger, and only safe bags fly."
+! Inclusive aims
+
+# P1 H I healthcare S 2
+A hospital move project has a phased physical relocation and iterative workflow redesign. Staff hear about each separately and feel overwhelmed. How can the project manager use the vision?
++ Frame every update on both streams as a step towards the same patient outcome :: One narrative helps people make sense of many changes.
+- Alternate the updates, so that staff receive news about only one of the two streams in any week :: This keeps them looking like separate projects.
+- Send all updates through department heads, who can remove anything their staff may not need :: Filtering risks inconsistency.
+- Reduce communication about the redesign until the physical move has been completed :: Staff need to prepare for both.
+= A vision connects separate activities into one story.
+~ "Each change shortens a patient's walk from door to treatment."
+! One narrative
+
+# P1 H E finance N 3
+A hybrid reporting project's infrastructure is fixed-price and built for daily reporting. The product team's discovery shows users now need figures within minutes. What should the project manager do?
++ Put the evidence and the cost of both courses to the sponsor for a decision on the vision :: The finding affects direction, contract and value, so an informed owner must decide.
+- Ask the product team to stay with daily reporting, since the infrastructure contract has a fixed price and scope :: The contract should not settle what users need without a decision.
+- Raise a variation with the supplier at once to upgrade the infrastructure to support minute-level figures :: Committing money precedes the decision.
+- Let the product team promise minute-level figures and solve the infrastructure limits during later sprints :: This creates expectations that cannot be met.
+= When discovery challenges a fixed element, escalate the choice with evidence.
+~ Only one report may truly need minutes, which narrows the cost.
+! Discovery versus fixed commitments
+
+# P1 H I government A 1
+A hybrid courts project must create its vision with judges, who have very little time. What is the best approach?
++ Gather their views in short, focused sessions and return a draft for their correction :: This respects their time while giving them real influence.
+- Ask court administrators to speak for the judges and treat their view as the judges' own :: A proxy may misstate what judges need.
+- Wait until the judges can attend a full two-day workshop, however long that may take to arrange :: The delay is disproportionate.
+- Send judges a long questionnaire covering every feature the system might eventually have :: Features are not vision, and length deters replies.
+= Design participation around stakeholders' constraints.
+~ Three thirty-minute sessions over lunch can be enough.
+! Low-burden participation
+
+# P1 H V engineering N 4
+A hybrid turbine retrofit has repeated clashes at integration. Each team's plan is sound on its own, and each quotes the vision correctly. What should the project manager examine?
++ Whether the teams assume different operating conditions for the future the vision describes :: A shared sentence can rest on different unstated assumptions about the target state.
+- Whether the integration tests are being scheduled too late in the week for both teams to attend :: Timing would not cause design clashes.
+- Whether one of the teams should take over the planning of the other team's remaining work :: Moving control does not find the cause.
+- Whether the vision statement has been shown to each new member at induction :: They already quote it correctly.
+= Look beneath correct quotation for differing assumptions.
+~ One team designs for steady base load and the other for frequent starts.
+! Assumed target state
+
+# P1 H B manufacturing S 2
+A project manager wants a hybrid plant team to remember the vision during a busy commissioning period. What is the simplest effective action?
++ Link each week's priorities to it in a sentence or two :: Brief and regular connection is enough to keep it present.
+- Pause commissioning for a full day to repeat the original vision workshop with everyone :: The cost is out of proportion.
+- Ask each person to include the vision in every daily written handover note they write :: Repetitive copying is soon ignored.
+- Print a new banner and hang it across the main entrance to the commissioning area :: A banner becomes background quickly.
+= Small, regular reinforcement beats occasional ceremony.
+~ "This week's interlock tests protect the people who will run the line."
+! Regular reinforcement
+
+# P1 H E mining S 1
+A hybrid community water project attached to a mine has a vision drafted by engineers. A village elder says water points must not displace a sacred grove, which no draft mentions. What should the project manager do?
++ Bring the elder and others into reshaping the vision and note the limit it places on design :: Values held by those affected help to define an acceptable future, not merely a constraint found late.
+- Record the grove as a design constraint and leave the engineers' vision exactly as they wrote it :: The protest shows wider values may be missing from the aim.
+- Explain that the vision concerns water supply and that land matters belong to another department :: This dismisses a stakeholder whose support is needed.
+- Offer compensation for the grove so that the planned water points can remain where the engineers put them :: It assumes the concern can be bought.
+= A shared vision has to respect what affected people value.
+~ "Clean water within reach, without harm to what the village holds dear."
+! Respecting community values
+
+# P1 H I general S 3
+A hybrid rebranding project's vision was tied to a planned expansion that leadership has postponed by a year. What should the project manager do?
++ Confirm with leadership what the rebrand should achieve in the meantime :: The supporting condition has changed, so the aim needs checking.
+- Continue all work on the original timetable, since postponing an expansion is not the same as cancelling it :: The value now may differ.
+- Stop the project for a year and restart it when the expansion is announced again to staff and customers :: Stopping is premature without a decision.
+- Move the iterative design work ahead and hold the fixed-plan signage work without telling leadership :: Replanning should follow a discussion.
+= Check the vision when the assumptions under it move.
+~ Customer trust may now matter more than new-market visibility.
+! Postponed strategy
+
+# P1 H V it S 2
+A hybrid identity project's technical lead promotes the vision as "better security", while the business lead promotes it as "easier access". Staff are confused. What should the project manager do?
++ Help the leads agree one account that shows how the two aims fit together :: Consistent promotion depends on leaders telling the same story.
+- Ask the technical lead to stop speaking about the vision, as it is a matter for the business side :: Both have legitimate parts of the story.
+- Let each lead keep their own message for their own audience, since each knows that audience best :: The audiences talk to each other.
+- Issue a written statement and forbid any paraphrasing :: This stifles genuine promotion.
+= Leaders must be aligned before they can align others.
+~ "One secure sign-in that takes seconds."
+! Aligned leaders
+
+# P1 H B healthcare K 3
+When should the vision of a hybrid project be reconsidered?
++ When learning or strategic change casts doubt on the intended outcome :: The trigger is a threat to the validity of the aim.
+- Only after the predictive part has been completed and formally accepted :: This may be far too late.
+- At the start of every iteration, with the wording drafted afresh each time :: Constant redrafting destroys stability.
+- Never, once the charter containing it has been signed by the project sponsor :: Charters and visions can be revised properly.
+= Review on evidence, not by habit or never.
+~ A regulatory ruling or a pilot result can be the trigger.
+! Reconsideration triggers
+
+# P1 P V engineering S 2
+A tunnel project's public vision is "a quicker, safer commute". Residents along the route hear only about night blasting. What should the project manager do?
++ Acknowledge the disruption and show honestly how it relates to the promised benefit :: Promotion is credible when it admits costs as well as gains.
+- Increase publicity about journey times so that the benefits outweigh the complaints in local news coverage :: Drowning out concerns erodes trust.
+- Refer residents to the formal complaints process and continue the campaign as originally planned :: A process alone does not address their view of the project.
+- Withdraw the public vision until the blasting is over :: The silence leaves only the disruption.
+= Promote a vision honestly, including its price.
+~ Publishing blast times and quiet nights beside the benefit helps.
+! Honest promotion

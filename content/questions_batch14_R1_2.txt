@@ -1,0 +1,439 @@
+# R1 P V engineering S 1
+A client asks for a plant control upgrade "the same as last time". The project manager learns that the site has since added two production lines and new cyber security rules. What should she do?
++ Reassess the need and the constraints before reusing any earlier plan or figure from it :: Earlier plans are useful input only where conditions still match.
+- Reuse the earlier plan and deal with the two new lines through change requests as they come up :: Known differences should be planned for, not treated as later changes.
+- Copy the earlier plan and add a general allowance of 15% to its time and cost figures :: A flat allowance does not show what has actually changed.
+- Tell the client that the earlier plan cannot be used in any way and start from a blank page :: Useful knowledge would be thrown away.
+= Test whether the assumptions behind a past plan still hold.
+~ The old network design may now break the security rules.
+! Reusing past plans
+
+# R1 A I finance S 4
+A team plans a release of a savings app. Which arrangement gives both direction and room to adapt?
++ A roadmap of outcomes, with detail added for each iteration as it approaches and feedback arrives :: Near work is detailed and later work stays coarse.
+- A task-level plan for every iteration of the year, fixed before the first one starts :: Early detail about far work is likely to be wrong.
+- No forward view at all, so that each iteration is chosen freshly on its first morning :: Stakeholders lose direction and dependencies are missed.
+- A list of fixed dates for every feature, agreed with sales before estimates exist :: Dates without estimates are not a plan.
+= Plan progressively: broad far ahead, detailed close in.
+~ Quarter two says "regular saving made easy", while next fortnight lists the actual stories.
+! Rolling-wave planning
+
+# R1 H I construction S 6
+On a smart office fit-out, the building work runs to a schedule and the booking software runs in sprints. Site data now shows that meeting rooms will be handed over three weeks late. What should happen to the software plan?
++ Review with the product owner which items depend on the rooms and re-order the backlog :: The software team can use its flexibility to stay useful while the physical work catches up.
+- Nothing, since the software team follows its own cadence and should not react to site dates :: Ignoring the dependency leads to idle or wasted work.
+- Stop the software sprints for three weeks and restart them when the rooms are handed over :: Much software work may not depend on the rooms.
+- Require the builders to recover the three weeks so that the software plan can stay unchanged :: Recovery may not be possible and should not be assumed.
+= Use the adaptive stream's flexibility, based on real dependencies.
+~ Room sensor tests move later and calendar integration moves earlier.
+! Adapting across streams
+
+# R1 H E government N 6
+A monthly pack shows a grant system project 98% on schedule by task count. The project builds fixed compliance features to plan and screens iteratively. The five tasks still late are all on the critical path. What should the project manager report?
++ That the finish date is at risk, showing the critical path delay and the proposed response :: Critical path performance, not task counts, drives the end date.
+- That the project is 98% on schedule, since the figure is accurate as it has been calculated :: An accurate figure can still mislead.
+- That the schedule is healthy overall, with a short note listing five minor late tasks :: The late tasks are not minor if they are critical.
+- Nothing yet, and wait for next month to see whether the five tasks catch up by themselves :: Delay in reporting removes options.
+= Analyse data for what it means, not only what it totals.
+~ One late security test can hold back the whole launch.
+! Reading schedule data
+
+# R1 P B mining K 2
+Which project condition most favours a predictive development approach?
++ Requirements that are stable and well understood, with costly late changes :: Detailed early planning pays off when little is expected to change.
+- Users who can only describe what they need after they have tried a working version :: This favours iterations.
+- A technology that nobody in the organisation has used or tested before :: High technical uncertainty favours experiments.
+- A market in which priorities are expected to shift from one month to the next :: Volatility favours adaptive methods.
+= Predictive methods suit low uncertainty and high cost of change.
+~ Replacing a standard pump with an identical model.
+! Predictive suitability
+
+# R1 A I mining S 5
+A team building a dispatch dashboard has one story that depends on a data feed from a contractor, with no confirmed date. How should iteration planning treat the story?
++ Hold it out until the feed is confirmed, and plan work that can be finished :: Committing to blocked work creates a predictable miss.
+- Include it and hope the contractor delivers the feed before the iteration ends :: Hope does not remove a known block.
+- Include it at double its estimate to allow for the time spent waiting for the feed :: A larger estimate does not unblock anything.
+- Ask a developer to type in sample figures and count the story as finished :: Sample data does not meet the need.
+= Bring only ready work into an iteration.
+~ The feed is chased as an impediment while other stories proceed.
+! Ready work
+
+# R1 P I manufacturing C 5
+Installing a machine takes one fitter 120 hours. Two fitters can share the work, but coordination adds 20% to the total hours. Each fitter works 8 hours a day on the task. How many days will two fitters need?
++ 9 days :: Total effort is 120 × 1.2 = 144 hours, and 144 ÷ 16 = 9.
+- 7.5 working days :: This ignores the extra coordination effort.
+- 18 working days :: This uses the increased hours for only one fitter.
+- 12 working days :: This adds the 20% to duration incorrectly and rounds upwards.
+= Effort and duration differ; adding people can add coordination work.
+~ Three fitters might save even less if the space is tight.
+! Effort and duration
+
+# R1 H V government S 2
+A tax office must replace its payment engine before a legal deadline, and also wants a friendlier taxpayer portal with no fixed date. Funds cover both if planned well. How should delivery be arranged?
++ Plan the engine predictively to the deadline, and release portal improvements adaptively with remaining capacity :: The fixed obligation is protected while discretionary value grows incrementally.
+- Run both as one agile backlog and let the product owner decide each fortnight whether the legal deadline still matters :: A legal deadline is a constraint, not a preference.
+- Finish the whole portal first, since users will see it, and then begin work on the payment engine :: The deadline would be put at risk.
+- Plan both predictively with fixed full scope, so that the two can be reported in exactly the same way :: Convenient reporting is not a reason to freeze uncertain scope.
+= Protect non-negotiable deliverables and keep flexibility where it is affordable.
+~ The portal release of "payment history" waits until engine testing no longer needs the analysts.
+! Constraint-led approach
+
+# R1 H I healthcare S 4
+A hospital project combines building works with new patient software. Which should the project manager do first when building the integrated plan for a new outpatient wing?
++ Gather the inputs, including the charter, constraints and stakeholder needs that frame the work :: The plan must be built from what the project has been authorised and asked to do.
+- Set the schedule baseline, so that every other plan can be fitted around the agreed dates :: Dates cannot be baselined before the work is understood.
+- Write the risk responses in detail, since risks will shape everything else in the plan :: Detailed responses need an outline of the work first.
+- Ask suppliers for firm prices, because cost is the sponsor's main concern on this wing :: Suppliers cannot price an undefined need.
+= Planning starts from authorisation, needs and constraints.
+~ The charter's opening date and infection control rules frame every later choice.
+! Planning inputs
+
+# R1 A V manufacturing S 3
+Operators testing a new packing interface say little in review meetings, but the team must decide what to change next. Which source of information is likely to help most?
++ Observation and usage logs from real shifts , gathered with the operators' knowledge and reviewed with them :: What people do often shows problems that they do not report.
+- A longer review meeting held with the same operators and the same agenda :: The format already fails to draw out problems.
+- The developers' own opinions about which screens are the hardest to use :: Developers are not the users.
+- A comparison with the interface that a competing factory is said to use :: Hearsay about another site is weak evidence.
+= Combine what people say with what they actually do.
+~ Logs show that operators cancel and restart one screen ten times a shift.
+! Usage data
+
+# R1 P B finance K 5
+What is the purpose of decomposing work before estimating it?
++ To break it into parts small enough to estimate and assign with reasonable confidence :: Smaller pieces are better understood.
+- To increase the total estimate, so that the project gains a hidden reserve of time :: Reserve should be explicit.
+- To remove the dependencies that would otherwise exist between parts of the work :: Decomposition reveals dependencies but does not remove them.
+- To allow the team to skip the recording of assumptions for each of the estimates :: Assumptions remain important.
+= Estimate at a level where the work is understood.
+~ "Build reporting" becomes five reports that can each be sized.
+! Decomposition for estimating
+
+# R1 A I it S 3
+A project will migrate customer records. An adaptive team is planning its releases. Legal advice says some data must be kept for seven years and some must be deleted. What should planning do with this?
++ Record the rules as requirements and plan the work to meet and prove them through testing :: Legal obligations are critical information the plan must carry through.
+- Keep all data, since storage is cheap and deleting anything might cause a problem later :: Keeping data that must be deleted breaks the law.
+- Leave the decision to the developer who writes the migration script on the night :: The rules must be agreed and verified beforehand.
+- Mention the advice at the closing review so that it can be considered in future projects :: It applies to this project now.
+= Obligations on information shape design, testing and acceptance.
+~ A test shows that records past their date are removed.
+! Data obligations
+
+# R1 H E healthcare N 3
+A laboratory project has a predictive equipment stream and an agile results-viewer stream. Each records "complete" differently: one when installed, the other when accepted by users. Why does this matter for the integrated view?
++ Progress figures cannot be compared or combined until the meaning of done is made explicit :: Data from different definitions will mislead when added together.
+- The agile definition is stricter, so the equipment team's figures should simply be discarded as unreliable :: Their figures are valid for what they measure.
+- It matters only at closure, when the final acceptance certificate for both streams is signed :: Misleading figures affect decisions throughout.
+- Each stream should keep its own meaning and the two percentages should be averaged monthly :: Averaging unlike measures gives a meaningless number.
+= Agree definitions before combining data from different ways of working.
+~ An installed analyser that no technician has accepted is not finished.
+! Common definitions
+
+# R1 P V construction S 2
+A housing scheme has 40 near-identical homes. The ground under the last ten has not yet been surveyed. Which delivery strategy is most sensible?
++ Plan the surveyed homes in detail and the last ten in outline, refining after the survey :: Detail follows knowledge while the predictive approach is retained.
+- Switch the whole scheme to agile delivery, because part of the ground conditions are unknown :: The homes themselves are well understood.
+- Plan all 40 homes in the same detail now, assuming the unsurveyed ground matches the rest :: An untested assumption could undo the plan.
+- Delay all planning and construction until the last ten plots have been fully surveyed :: The surveyed homes need not wait.
+= Progressive elaboration handles partial knowledge within a predictive plan.
+~ The foundations for plots 31 to 40 are shown as a provisional package.
+! Progressive elaboration
+
+# R1 A I government S 2
+A public library wants to try a new booking service but is unsure whether anyone will use it. Which planning choice fits best?
++ Deliver a small usable version to one branch and plan the next step from the results it produces :: A small experiment tests value before large spend.
+- Build the complete service for all branches so that users can judge the finished product :: Full build risks wasting most of the money.
+- Commission a two-year requirements study before any part of the service is developed :: Study alone will not show real use.
+- Copy another library's system in full, on the assumption that its users behave alike :: The assumption is untested.
+= Test demand with the smallest useful release.
+~ One branch, one room type, six weeks of bookings.
+! Minimum viable product
+
+# R1 P B mining C 5
+Survey records show that one crew drills 240 metres in a 5-day week. A new programme needs 3,600 metres and will use three such crews. What duration should be estimated?
++ 5 weeks :: Three crews drill 720 metres a week, and 3,600 ÷ 720 = 5.
+- 15 working weeks :: This is the duration for one crew alone.
+- 45 working weeks :: This multiplies by the number of crews instead of dividing.
+- 3 working weeks :: This assumes 1,200 metres a week, which the records do not support.
+= Apply the measured rate to the quantity and the number of crews.
+~ The estimate should still note rig moves and weather.
+! Productivity-based estimate
+
+# R1 H I it S 4
+A project team has a detailed plan for installing servers and a backlog for application features. Where should the handover "environment ready for testing" appear?
++ In both, as one agreed milestone with a single date and owner :: A shared dependency needs a single source of truth.
+- Only in the server plan, since the installation team is the one doing the work :: The software team relies on it and must see it.
+- Only in the backlog, since testers are the people affected if it is late :: The installers must be committed to it.
+- In neither, because it can be agreed informally when the servers are nearly ready :: Informal handovers are easily missed.
+= Make interfaces visible to both sides of them.
+~ If the date moves, the backlog order is reviewed the same day.
+! Shared milestones
+
+# R1 H E engineering S 6
+A change has been approved to use a different cable type. On a project with planned installation and iterative control software, changes to hardware go through change control. The design drawings are updated. Two weeks later the project manager finds that the test procedures, spares list and training notes still refer to the old cable. What should she improve?
++ The way approved changes are traced to every affected document and plan that depends on them :: Integrated change needs impact to be followed through, not only approved.
+- The speed of approval, so that changes reach the drawings office several days earlier :: Approval speed did not cause the omissions.
+- The rule on changes, so that no further change to materials is permitted on this project :: Blocking change ignores legitimate needs.
+- The drawings, by adding a note that other documents may now be out of date :: A warning note does not correct them.
+= Maintain consistency across the whole plan after each approved change.
+~ An impact checklist names each document owner to confirm the update.
+! Change follow-through
+
+# R1 A V healthcare S 5
+A clinical team asks for a firm delivery date for a set of twenty stories. The team has completed four iterations with velocities of 18, 25, 21 and 24. What is the most useful answer?
++ A date range based on the spread of past velocity, with the assumptions stated :: A range reflects real variation and lets the clinicians plan sensibly.
+- The date obtained from the highest velocity, since the team is still improving its methods :: The best result is not the likely one.
+- A refusal to give any date, because agile teams do not forecast delivery :: Forecasting from data is normal practice.
+- A single date from the average, presented as a commitment that will not change :: An average is missed about as often as it is met.
+= Forecast with ranges and say what could change them.
+~ "Between five and seven iterations, if the team and scope stay as they are."
+! Range forecasting
+
+# R1 A I general S 5
+Two experts give very different estimates for the same work package. The team works in short iterations. What should the project manager do?
++ Compare the assumptions behind each and resolve the differences before estimating again :: Wide gaps usually reveal different ideas of the work.
+- Take the average of the two figures and record that as the agreed estimate for the package :: Averaging hides the disagreement about scope or method.
+- Choose the lower figure, as a tight estimate will encourage the people doing the work :: Optimism is not a basis for selection.
+- Choose the figure from the more senior expert without asking either to explain :: Seniority does not show which assumptions are right.
+= Differences between estimates are information about the work.
+~ One expert included testing and the other did not.
+! Reconciling estimates
+
+# R1 P B manufacturing K 4
+Which item is a subsidiary plan that may form part of the integrated project management plan?
++ The quality management plan :: It describes how quality will be managed and is integrated with the other plans.
+- The signed project charter that authorised the work :: The charter is an input to planning.
+- The weekly work performance report :: Reports show progress against the plan.
+- The issue log of current problems :: This is a project document used during delivery.
+= Subsidiary plans say how each area will be managed.
+~ Quality checks in this plan must appear in the schedule.
+! Subsidiary plans
+
+# R1 H V manufacturing S 6
+A robotics cell has a fixed installation plan and iterative programming. Test data from iteration three shows that the robot cannot reach one fixture position that the civil drawings have already fixed. What should the project manager do?
++ Bring both streams together to assess options and update the plans through change control :: A finding in one stream changes the baseline of the other, so the decision must be joint.
+- Ask the programmers to keep trying alternative code until the robot can somehow reach the fixture :: A physical limit may not be solvable in software.
+- Tell the installation team to move the fixture on site and record the change after commissioning :: Unassessed changes may create further clashes.
+- Log the finding in the software backlog, where it will be picked up in a later iteration :: The concrete work may be done before then.
+= Feed learning from the adaptive stream into the predictive baseline promptly.
+~ Moving the fixture 200 mm is cheap before the slab is poured.
+! Cross-stream learning
+
+# R1 A V it N 6
+A data warehouse project collects 45 status measures. The team works in iterations. Team members spend a day a week gathering them, and no one can recall a decision based on most of them. What should the project manager do?
++ Cut back to the measures that drive decisions or meet obligations and stop collecting the rest :: Data collection has a cost and should earn it.
+- Automate all 45 measures so that gathering them no longer takes team time :: Automating unused data still adds noise and cost.
+- Keep all 45, in case one of them turns out to be important later in the project :: Possible future use does not justify a day a week.
+- Stop measuring altogether and rely on the team's sense of how things are going :: Some measures are still essential.
+= Collect the data you will act on.
+~ Eight measures and two compliance records replace the long sheet.
+! Lean measurement
+
+# R1 A E finance N 2
+A firm wants to use agile delivery for a new trading screen. Users are available only one hour a month, releases need a six-week approval, and the team is split across two vendors. What should the project manager do?
++ Assess what limits fast feedback, then tailor the approach and negotiate the changes that matter :: Agile benefits depend on conditions that must be created or allowed for.
+- Adopt a standard agile framework in full, as the conditions will correct themselves once sprints begin :: Constraints rarely disappear by themselves.
+- Choose a fully predictive approach at once, since no agile method can work with any constraint :: Constraints call for tailoring, not automatic rejection.
+- Ask the team to hold all the usual agile events and leave user access and approvals as they are :: Events without feedback give little benefit.
+= Readiness of the environment is part of choosing an approach.
+~ A product owner proxy and a quarterly approval of low-risk releases could help.
+! Organisational readiness
+
+# R1 P I government S 1
+A project to digitise land records involves twelve agencies, unclear data ownership and a change in the law still before parliament. Which conclusion is most sound?
++ The project is complex and needs planning that handles interdependence and uncertainty :: Many parties, ambiguity and external change are marks of complexity.
+- The project is simple, because scanning documents is a routine and repetitive technical task :: The task may be routine while the project is not.
+- The project is large but not complex, since complexity depends only on the size of the budget :: Complexity is not a matter of budget alone.
+- The project cannot be planned at all until parliament has passed the change in the law :: Planning can include scenarios and decision points.
+= Complexity comes from interdependence, ambiguity and change.
+~ Plan a decision point for the day the bill passes or fails.
+! Sources of complexity
+
+# R1 H E mining S 2
+A mine automation project mixes new haul road construction with trials of self-driving trucks. The sponsor wants one approval for the entire budget against one detailed plan. What should the project manager recommend?
++ Stage gates: detailed plans and funds for the road now, and trial results releasing later truck funding :: Governance can match certainty, releasing money as uncertainty falls.
+- One detailed plan for road and trucks now, with generous contingency to cover whatever the trials show :: Contingency cannot stand in for unknown scope and feasibility.
+- No formal plan or approval for either part, as trials make the whole project too uncertain to govern :: The road can be planned and all spend needs oversight.
+- Approval of the trucks first and the road only after the trucks have been fully proven in service :: Trials need a road and the order should follow dependencies.
+= Fit funding and approval to the level of uncertainty.
+~ Release two more trucks only after 500 trouble-free hours.
+! Staged governance
+
+# R1 H B it S 3
+A project manager wants to know what information the sponsor, users and support team will need from the project. The project mixes planned infrastructure with iteratively built software. What is the most direct way to find out?
++ Ask each group what they must decide or do, and what they need to do it well and on time :: Needs follow from the decisions and tasks of each group.
+- Send everyone the same full set of documents and let them pick out what is useful :: This overloads people and may miss needs.
+- Use the list of documents that the last project produced, without any changes at all :: The last project's audience may differ.
+- Wait for each group to complain that it lacks something and then supply it :: Gaps would be found too late.
+= Identify information needs from the user's purpose.
+~ The support team needs fault codes before go-live.
+! Identifying information needs
+
+# R1 A I engineering S 6
+A hardware team's burnup chart shows completed work rising steadily while total scope rises just as fast. What should the project manager do with this?
++ Show it to the product owner and agree how added scope affects the forecast and the priorities :: The finish recedes while scope grows at the same pace as delivery.
+- Ask the team to work faster until the completed line catches up with the total :: Pressure does not address scope growth.
+- Stop accepting any new item, because scope change is not allowed in agile work :: Change is allowed but its effect must be visible.
+- Take no action, since a steadily rising line of completed work shows good health :: The gap is not closing.
+= A burnup chart separates progress from scope change.
+~ The owner may drop lower items to keep the release date.
+! Burnup analysis
+
+# R1 P V finance S 4
+The integrated plan is ready for approval. The operations manager, whose staff must test the system at month end, has not seen it. Month end is their busiest time. What should the project manager do?
++ Review the testing plan with the operations manager and adjust it before approval :: A plan that depends on others needs their input and commitment.
+- Obtain approval first and send the manager the final plan so that staff can prepare :: Approval would lock in a possibly impossible commitment.
+- Assume that operations will cooperate, since the sponsor outranks their manager :: Authority does not create capacity.
+- Remove user testing from the plan and let the developers test at month end instead :: This drops a necessary verification by users.
+= Check plans with those whose resources they assume.
+~ Testing may move to mid-month with a smaller check at month end.
+! Validating the plan
+
+# R1 P E construction C 5
+A work package has a most likely duration of 20 days, an optimistic 17 and a pessimistic 35. Using the beta formula, the standard deviation is (pessimistic minus optimistic) divided by 6. What range is one standard deviation around the expected duration?
++ 19 to 25 days :: The mean is (17 + 80 + 35) ÷ 6 = 22 and the standard deviation is 3.
+- 17 to 35 days :: This is the full range from optimistic to pessimistic.
+- 17 to 23 days :: This centres the range on the most likely value.
+- 21 to 27 days :: This uses the simple average of 24 as the centre.
+= Beta mean is (O + 4M + P) ÷ 6; standard deviation is (P − O) ÷ 6.
+~ Quoting "22 days, give or take 3" is more honest than "20 days".
+! Estimate ranges
+
+# R1 H I government S 3
+A city transport project must report on carbon savings. Construction and ticketing software are run separately. What should planning establish for the carbon information?
++ One agreed measure, a baseline and who supplies the data from each stream :: Consistent data needs a definition, a starting point and owners.
+- A separate measure in each stream, chosen by that team to suit its own way of working :: The figures could not be combined.
+- A single estimate made at closure from published averages for similar transport schemes :: This would not show this project's results.
+- A promise in the communications plan that carbon savings will be reported when possible :: A vague promise gives no data.
+= Plan how critical information will be produced, not just that it will be.
+~ Record current bus fuel use before any change is made.
+! Measurement baseline
+
+# R1 P B construction S 6
+Which action best keeps the integrated plan useful during a long build?
++ Review it at set points and after significant changes, updating through the agreed process :: A maintained plan stays a reliable guide.
+- Keep it exactly as first approved, so that performance is always measured against the original :: Approved changes must be reflected.
+- Let each supervisor edit the shared copy whenever the situation on site differs from it :: Uncontrolled edits destroy the baseline.
+- Rewrite it from the beginning each month so that it always matches what has happened :: A plan rewritten to match events cannot control them.
+= Maintain the plan deliberately, with version control.
+~ A quarterly review confirms that assumptions about access still hold.
+! Plan maintenance
+
+# R1 A V it S 4
+Three teams will build one product. Each plans its own iterations well, but integration problems keep appearing at the end. What planning change is most helpful?
++ Plan together for the next increment, mapping cross-team dependencies and integrating often :: Shared planning and early integration expose conflicts while they are cheap.
+- Give each team a longer iteration so that it can perfect its own part before handing it over :: Longer separate work makes integration later and harder.
+- Appoint a tester to collect all the defects at the end and return them to the teams :: This keeps the late discovery.
+- Merge the three teams into one group of thirty people with a single daily meeting :: A very large group is hard to coordinate.
+= Integrate plans and products early when several teams share one outcome.
+~ Teams draw a string between cards that depend on each other.
+! Multi-team planning
+
+# R1 P V healthcare S 5
+A ward refit estimate assumed work could run all day. Infection control now confirms that noisy work is allowed only for four hours each afternoon. What should the project manager do?
++ Re-estimate the affected activities and update the schedule, cost and risk plans :: A broken assumption must be carried through every plan that used it.
+- Keep the estimates and ask the contractor to work twice as fast during the four hours :: Output cannot simply be doubled on request.
+- Record the new limit in the assumption log and take no other action for the moment :: Logging it does not correct the plans.
+- Ask infection control to relax the limit for the length of the project to protect dates :: Patient safety rules are not for the project to trade.
+= When an assumption changes, re-plan what depended on it.
+~ Quiet tasks such as painting move to the mornings.
+! Assumption change
+
+# R1 A I finance S 2
+A sponsor wants to outsource all of a reporting project to save effort. The project is to be delivered in iterations. The work depends daily on three internal experts who cannot be released to a vendor site. What should the project manager advise?
++ Weigh this dependency when choosing the sourcing and execution strategy , and plan expert time for it :: The strategy must be workable with the resources it relies on.
+- Outsource everything as asked, and let the vendor discover how much expert help it needs :: A known dependency would become a dispute.
+- Refuse to use any supplier, since internal knowledge is needed for part of the work :: A mixed arrangement may work.
+- Accept the plan and require the three experts to do their normal jobs and the project at night :: This is unsustainable.
+= Choose execution strategy with resource realities in view.
+~ A vendor might build on site two days a week with named expert slots.
+! Sourcing strategy
+
+# R1 H V engineering N 1
+A rail signalling upgrade has proven trackside hardware, new control software and a union agreement still under negotiation. Where should the planning approach allow the most flexibility?
++ In the software and the working practices, where knowledge is still emerging and feedback is possible :: Flexibility belongs where uncertainty is high.
+- In the trackside hardware, because physical items are the most expensive part to change later :: High change cost argues for early definition of proven items.
+- Equally in all three parts, so that no team feels it is being controlled more than the others :: Equal treatment ignores the different uncertainty.
+- Nowhere, since signalling is safety-critical and every part must be fixed before work begins :: Safety requires control, and uncertainty still has to be handled.
+= Identify where uncertainty sits before deciding where to stay flexible.
+~ Screen layouts are iterated with signallers while cabinets are ordered early.
+! Locating uncertainty
+
+# R1 P B general K 6
+Why should a project manager record the basis of each estimate?
++ So that it can be understood, checked and revised when conditions change :: The assumptions and data make the figure meaningful.
+- So that the estimate can never be questioned once it has been written down :: Recording it invites informed challenge.
+- So that the person who gave it can be disciplined if the work takes longer :: Estimates are forecasts, not promises to punish.
+- So that the sponsor does not need to approve the resulting cost baseline :: Approval is still required.
+= A figure without its basis is hard to trust or update.
+~ "Assumes two electricians, daytime access and materials on site."
+! Basis of estimates record
+
+# R1 A B general S 1
+Which clue most suggests that a piece of work is complex, not merely complicated?
++ Cause and effect become clear only after trying something and watching the result :: Complex work calls for experiments and feedback.
+- It has many parts, but experts can work out in advance exactly how they fit together :: That describes complicated work.
+- It is expensive and will need several levels of management to approve its budget :: Cost does not define complexity.
+- It follows a documented procedure that has worked reliably many times before :: That points to simple, known work.
+= Use probing and feedback when outcomes cannot be predicted by analysis alone.
+~ Changing how staff adopt a new tool rather than wiring a new socket.
+! Complex and complicated
+
+# R1 P V mining S 4
+Two plans conflict: procurement buys pumps in one lot to save money, while the schedule installs them in three stages over a year with no storage available. What should the project manager do?
++ Compare the saving with storage and warranty effects, then align both plans on the better overall choice :: Integration means judging the total effect and not each plan alone.
+- Follow procurement, since a documented saving should always take priority over convenience :: The saving may be lost to other costs.
+- Follow the schedule, since dates always matter more than the price paid for equipment :: Neither plan automatically outranks the other.
+- Leave both plans as they are and solve the storage problem when the pumps arrive :: A known conflict should be resolved in planning.
+= Optimise the project as a whole.
+~ One order with three call-off deliveries may keep the discount.
+! Whole-project trade-off
+
+# R1 H I healthcare S 6
+After a pilot, feedback suggests that the software part of a telehealth project needs new features, while the equipment rollout is on plan. Which update is appropriate?
++ Reprioritise the backlog and check whether the rollout or budget is affected :: Adapt the flexible part and test for knock-on effects.
+- Re-baseline the whole project, including the equipment rollout, around the new features :: Not every backlog change alters baselines.
+- Keep the backlog fixed until the equipment rollout has finished in every clinic :: Feedback would lose its value.
+- Add the features without looking at cost, since agile work absorbs change for free :: Added work uses capacity and money.
+= Update what has changed and verify what else it touches.
+~ A new video feature may need better tablets than those ordered.
+! Integrated updates
+
+# R1 P I manufacturing S 3
+A plant project's schedule depends on a customs clearance that usually takes two to six weeks. What information should the project manager arrange to receive?
++ Early status of the shipment and documents, with a named person reporting it :: Timely signals on a critical uncertainty allow action.
+- A note from the supplier when the equipment has arrived safely at the factory gate :: That is too late to respond.
+- The customs authority's annual statistics on average clearance times at all ports :: General statistics say little about this shipment.
+- A monthly summary of all purchase orders placed by the whole organisation :: This buries the item that matters.
+= Decide which uncertainties need early warning.
+~ Missing paperwork is spotted while the ship is still at sea.
+! Early warning information
+
+# R1 A E government N 6
+A team's velocity has doubled over three iterations, yet users report no improvement and defect reports are rising. What is the soundest reading?
++ The figure may reflect inflated points or weaker quality, so examine outcomes and the definition of done :: A single output measure can improve while value and quality fall.
+- The team has become twice as productive, and the complaints are a normal delay before users notice it :: The defects contradict that reading.
+- Users are resisting change, so the project manager should concentrate on persuading them :: The data points to product problems first.
+- Velocity should be raised further so that the defects can be fixed within the same iterations :: Pushing the number may worsen the cause.
+= Never read one measure in isolation.
+~ Stories counted as done without testing return as defects.
+! Metric distortion
+
+# R1 P V government S 6
+A grant-funded project's integrated plan was sound a year ago. The funder has since changed its priorities, although the deliverables are unchanged. What should the project manager do?
++ Check with the sponsor whether the planned outputs still serve the purpose and funding conditions :: Continued business value can change even when deliverables do not.
+- Carry on, because the plan and deliverables were approved and have not been altered since :: Approval does not guarantee continuing value.
+- Rewrite the deliverables to match the new priorities and inform the funder at the end :: Changes need authority before work begins.
+- Stop all work until the funder publishes detailed guidance on the new priorities :: Stopping is premature before assessment.
+= Reassess value when the context moves.
+~ A few outputs may need to show the new priority to keep the grant.
+! Context change
+
+# R1 P B healthcare K 3
+Which of these is a critical information requirement when planning a project to replace patient monitors?
++ The clinical safety standards the new monitors must meet :: Design, testing and acceptance all depend on it.
+- The colour of the packaging used by the monitor supplier :: This affects no project decision.
+- The names of staff who attended last year's supplier fair :: This is incidental information.
+- The number of pages in the previous project's final report :: This has no bearing on planning.
+= Critical information is what key decisions and obligations depend on.
+~ An alarm standard determines which models can be considered at all.
+! Critical information

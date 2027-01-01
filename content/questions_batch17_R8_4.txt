@@ -1,0 +1,139 @@
+# R8 P V engineering S 5
+The sponsor asks the team to baseline a schedule whose finish date is two months earlier than the analysis supports. What should the project manager do?
++ Show the gap and the options, and baseline only what is agreed as achievable :: A baseline should be credible.
+- Baseline the earlier date and hope that productivity turns out to be much better than planned :: The variance is built in from day one.
+- Baseline the analysed date and tell the sponsor that the earlier date was accepted :: It is untrue and will be discovered.
+- Shorten every activity in proportion until the network arrives at the date that was asked for :: Durations would have no basis.
+= Do not baseline a date you know to be unsupported.
+~ Offer a reduced scope that does meet the date.
+! Achievable baseline
+
+# R8 A I government S 5
+An auditor asks how an agile project can show progress against a plan when its backlog changes. What should the project manager show?
++ Release goals, their change history and delivery trends against them :: Stable aims and a record of change give a reference.
+- A statement that agile projects have no plans and therefore cannot be measured against one :: Agile work is planned and measured.
+- Only the latest backlog, with all earlier versions removed so that it looks consistent :: History is what shows control.
+- A task-level schedule written after the fact to match what the team actually did :: A plan made afterwards is not a reference.
+= Keep a traceable history of agile plans.
+~ Release goals are versioned each quarter.
+! Agile plan history
+
+# R8 H V engineering S 5
+A hybrid project sets a baseline for its hardware but none for software, and the sponsor cannot tell whether the whole is on track. What should be added?
++ Software release targets linked to the hardware milestones :: The joint view needs reference points on both sides.
+- A detailed task baseline for every software developer covering each day of the entire project :: It would not survive the first sprint.
+- A second hardware baseline with later dates to absorb any software delay :: It blurs which plan is real.
+- A weekly statement from the software lead that the work is going well :: An assurance is not a measure.
+= Give every stream something to be measured against.
+~ Release two is due before factory acceptance.
+! Linked baselines
+
+# R8 P B finance S 5
+Who normally approves a project's schedule baseline?
++ The sponsor or the delegated governance body :: Approval rests with those holding authority.
+- Whichever team member most recently edited the scheduling file before it was circulated :: Editing gives no authority.
+- The supplier with the longest lead time among all those engaged by the project :: A supplier does not govern the project.
+- The end users, by voting on the finish date that they would most like to have :: Users inform but do not approve.
+= Baselines need authorised approval.
+~ The steering committee signs the plan.
+! Approving authority
+
+# R8 P V manufacturing S 5
+A change control board approves a design change but nobody updates the schedule baseline. Reports now show a variance that is not real. What is the best fix?
++ Make updating the baselines a required step in closing each approved change :: The process should carry the change through.
+- Explain at each meeting that part of the reported variance should be mentally ignored by readers :: Reports would stay unreliable.
+- Stop reporting schedule variance until the project has reached its final milestone :: It removes a needed measure.
+- Reject all further design changes so that the baseline never needs to be touched :: Needed changes would be blocked.
+= Integrate change control with baseline updates.
+~ A checklist item reads "baseline revised".
+! Baseline upkeep
+
+# R8 P B general K 5
+What is the main use of a schedule baseline during execution?
++ Comparing actual progress with the approved plan :: Variance is measured from it.
+- Recording the names of every stakeholder who has attended a project meeting :: That is meeting minutes.
+- Deciding which supplier should be awarded each of the project's contracts :: That is procurement.
+- Storing the lessons learned from earlier projects in the organisation :: That is a repository.
+= The baseline is the yardstick.
+~ Planned finish against forecast finish.
+! Purpose of baseline
+
+# R8 A V it S 5
+A team is asked to commit to a fixed scope and date for a product whose needs are still unclear. What is the best offer?
++ A fixed date and budget with an ordered scope that can be adjusted :: One constraint must flex where needs are uncertain.
+- A fixed scope and date, with the intention of reducing testing if the work runs late :: It trades quality covertly.
+- No commitment of any kind until every requirement has been written and signed off :: Needs will not settle that way.
+- A date chosen by doubling the team's first rough guess and then fixing all features :: Padding does not remove uncertainty.
+= Choose what to hold and what to flex.
+~ Must-have features are guaranteed; others are ranked.
+! Flexible commitment
+
+# R8 P I healthcare S 5
+The approved baseline shows a theatre handover in May. A team member's working schedule has quietly moved it to June. What should the project manager do?
++ Restore control: confirm the forecast, report the variance and use change control if needed :: Working plans must not silently redefine commitments.
+- Accept June as the new baseline, since the team member knows the work better than others do :: No change has been approved.
+- Change the entry back to May and require that nobody ever forecasts a later date again :: The forecast may be right.
+- Leave both versions in circulation and let each stakeholder use the one they prefer :: Confusion would follow.
+= Forecasts may move; baselines move only by approval.
+~ Report "forecast June, baseline May".
+! Forecast against baseline
+
+# R8 P B mining S 6
+Which two facts should a schedule variance report give besides the size of the slip?
++ Its cause and its expected effect on key dates :: These support a decision.
+- The colour of the chart and the software used to draw it :: Neither informs a decision.
+- The names of people to blame and their grades in the organisation :: Blame does not help recovery.
+- The date the project started and the sponsor's job title :: Both are already known.
+= Explain variance, not merely state it.
+~ "Nine days late; late steel; handover moves a week."
+! Variance reporting
+
+# R8 A I finance S 6
+A release is forecast two sprints late. The product owner wants the team to drop code review to recover. What should the project manager advise?
++ Keep the quality standard and recover by reducing or reordering scope :: Cutting quality stores up delay.
+- Drop review until the release, then go back and review everything once it is in use :: Defects would reach users.
+- Keep the scope and date and ask the team to report a higher velocity than it has :: It falsifies the forecast.
+- Lengthen each remaining sprint so that the number of sprints to the date is unchanged :: The date is not changed by renaming time.
+= Do not trade quality for the appearance of schedule.
+~ Two reporting features move to the next release.
+! Recovery without cutting quality
+
+# R8 P E construction S 6
+A schedule shows two critical paths after a recovery plan was applied. The project is forecast on time. What should the project manager highlight?
++ Risk has risen because a delay on either path now moves the finish :: More critical work means less tolerance.
+- Risk has halved, because two separate paths can share any delay between them equally :: Delays are not shared.
+- Nothing needs saying, since the forecast finish date still meets the baseline :: Exposure has changed.
+- One path can be dropped from monitoring, as only one can be critical at a time :: Both can be critical together.
+= Multiple critical paths raise schedule risk.
+~ Monitor both chains weekly.
+! Multiple critical paths
+
+# R8 H E government S 6
+A hybrid programme tracks SPI for construction and burn-up for software. The board asks for a single schedule number. What should the project manager do?
++ Present both measures with a milestone view that shows their combined effect :: One blended number would mislead.
+- Average the SPI with the percentage of backlog completed and report that as the status :: The two scales are not alike.
+- Report only the SPI, since construction has the larger share of the total budget :: Software delay would be hidden.
+- Convert story points to money by guesswork and add them into the earned value :: It invents precision.
+= Do not blend unlike measures into one figure.
+~ A milestone chart shows both converging in October.
+! Combined reporting
+
+# R8 P I engineering S 6
+A project recovers a two-week delay by approving overtime. A month later, output per hour has fallen and errors have risen. What should the project manager do?
++ Reassess the overtime, measure its net effect and consider other recovery options :: Sustained overtime can erode the gain.
+- Increase the overtime further so that the falling output per hour is made up by volume :: Fatigue would deepen.
+- Keep the overtime and stop measuring errors until the milestone has been passed :: It hides the harm.
+- Blame the team for the errors and require them to correct the work in their own time :: It worsens the cause.
+= Check whether a schedule response is actually working.
+~ Errors add rework that cancels the extra hours.
+! Overtime effects
+
+# R8 A I manufacturing S 6
+A team's burn-up shows steady completion but a scope line rising just as fast. What should the project manager discuss with the product owner?
++ How added work is being accepted and what it means for the release date :: Scope growth is cancelling progress.
+- Why the developers are completing so little work in each of the recent sprints :: Completion is steady.
+- Whether the scope line can be removed from the chart to make the trend clearer :: It would hide the cause.
+- Whether the team should skip its retrospective to add capacity for the new items :: It does not address growth.
+= A burn-up separates progress from scope change.
+~ Release date moves unless additions displace items.
+! Scope growth in burn-up

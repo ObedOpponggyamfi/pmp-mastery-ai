@@ -1,0 +1,649 @@
+# B3 P I general S 1
+A project has no written change process, and requests are reaching team members directly. Planning is still under way. What should the project manager do?
++ Agree a change management plan setting out how requests are raised, assessed, decided and reported :: Rules are best settled before requests pile up.
+- Wait for the first serious dispute and then design a process that would have prevented it :: The damage would already be done.
+- Tell team members to use their own judgement about which requests are worth doing :: This invites uncontrolled scope.
+- Announce that no changes will be accepted until the product has been delivered :: A blanket ban is unrealistic.
+= Define the change process during planning.
+~ Thresholds, roles and response times fit on two pages.
+! Change management plan
+
+# B3 P V finance S 1
+A change board meets monthly, and requests wait so long that teams have started to bypass it. What should the project manager propose?
++ Delegate small, low-risk changes within set limits and meet more often for the rest :: A proportionate process is one people will actually use.
+- Punish the teams that bypass the board until every request is submitted for the monthly meeting :: It leaves the cause of the bypassing in place.
+- Abolish the board and let every team alter the baselines whenever it sees a need :: This removes control entirely.
+- Keep the schedule as it is, since a slow process usefully discourages people from asking :: Delay loses value and encourages workarounds.
+= Fix a process that is too slow instead of tolerating bypasses.
+~ Changes under a set value are decided within two days.
+! Streamlining change control
+
+# B3 A I general S 1
+A product owner is often away, and developers have begun accepting stakeholder changes themselves. What should the project manager help to arrange?
++ A named stand-in with clear authority to order the backlog during absences :: Decisions keep a single, known point of authority.
+- A vote among developers on each request that arrives while the owner is away :: Voting does not supply product authority.
+- A freeze on all stakeholder contact until the product owner is back at work :: This cuts off valuable feedback.
+- A rule that whoever hears a request first decides whether it will be built :: This guarantees inconsistent priorities.
+= Keep backlog authority clear and available.
+~ A business analyst holds the delegation for two weeks.
+! Delegated backlog authority
+
+# B3 H V engineering S 1
+A hybrid product team disputes whether a change to a safety interlock, which takes only one day of coding, needs board approval. The plan puts safety functions under formal control. What is the ruling?
++ It needs formal approval, since the control depends on what is changed, not on the effort :: Small effort can carry large risk.
+- It goes in the backlog, since anything that can be coded in a day counts as a minor item :: Size does not remove a safety function from control.
+- It can be built now and approved in a batch with other items at the end of the release :: Approval after the fact defeats control.
+- It is for the developer to decide, as the developer knows the code better than the board :: Knowledge of code is not authority.
+= Classify changes by risk and baseline status as well as by size.
+~ One altered threshold can change when a machine stops.
+! Safety-critical change
+
+# B3 P I mining S 1
+A mine manager, who is not the sponsor, orders a project engineer to add a second access ramp. What should the project manager do?
++ Acknowledge the need and take it through change control, informing the sponsor :: Operational seniority does not replace project authority.
+- Build it, as the mine manager is senior on this site :: The order bypasses the agreed process.
+- Tell the engineer to ignore the order and say nothing :: Ignoring a senior stakeholder creates conflict.
+- Ask the engineer to design it in spare hours and see whether anyone objects later :: Hidden work consumes capacity.
+= Redirect direct instructions into the agreed channel respectfully.
+~ The request is logged with the manager as requester.
+! Bypass by a senior manager
+
+# B3 A E government N 1
+An agile supplier works under a contract with a fixed price and a fixed list of features. The agency wants to add a feature of similar size to one it no longer needs. What is the best route, if the contract allows swaps by agreement?
++ Agree the swap in writing under that clause, confirming that sizes, price and dates are unaffected :: It uses the contract's flexibility and records the agreement.
+- Let the product owner exchange the two backlog items and say nothing to the contract officer :: The contracted list would no longer match the work.
+- Insist on a new tender for the added feature, since any alteration voids a fixed price agreement :: The contract already provides for swaps.
+- Deliver both features and absorb the cost of the extra one to maintain a good relationship :: This gives away work and may overload the team.
+= Use contractual swap provisions formally.
+~ Both parties sign a one-page swap note with estimates.
+! Change for free swap
+
+# B3 P B general K 1
+Which statement about corrective action raised as a change request is accurate?
++ It aims to bring future performance back in line with the plan :: Corrective action realigns performance.
+- It is a way of repairing a defect in a deliverable that has already failed inspection :: That is defect repair.
+- It is taken only to reduce the chance of a problem that has not yet begun to appear :: That is preventive action.
+- It is any alteration made to the project charter after the sponsor has signed it :: This is not what the term means.
+= Distinguish corrective, preventive and defect repair requests.
+~ Adding a second shift to recover a slipping milestone.
+! Corrective action
+
+# B3 P V manufacturing N 1
+Trend data shows a press drifting towards its tolerance limit, though all parts still pass. The project manager's team wants to alter the maintenance interval in the baseline plan. What is this?
++ A preventive action, to be raised as a change :: It acts before any nonconformity occurs.
+- A defect repair, to be recorded against the parts that the press has produced so far :: No part is defective.
+- A corrective action that can be made without any record because nothing has failed :: The plan is baselined and performance has not yet deviated.
+- A scope reduction, since the press will be stopped more often than before for upkeep :: Maintenance frequency does not reduce product scope.
+= Preventive action also alters plans and needs control.
+~ The interval moves from 500 hours to 350.
+! Preventive action
+
+# B3 H I construction K 1
+What is a sensible basis for deciding which changes on a hybrid project a team may approve itself?
++ Agreed limits on cost, time, risk and what is affected :: Clear thresholds give speed without losing control.
+- Whether the change was suggested by a team member rather than by an outside stakeholder :: The source does not indicate the impact.
+- Whether it happens to arise in the early weeks of the project or nearer to the end :: Timing alone is not a sound rule.
+- How confident the person proposing it appears when explaining it to the others :: Confidence is not a measure of effect.
+= Write delegation thresholds in measurable terms.
+~ "Under two days, no interface, no safety item."
+! Change thresholds
+
+# B3 P E it N 1
+A change request is approved on condition that it does not move the release date. During analysis of the work, the team finds it will move the date by a week. What should the project manager do?
++ Treat the condition as unmet and return to the approver before going further :: A conditional approval lapses if the condition fails.
+- Carry on, because the log still shows "approved" :: The condition was part of the decision.
+- Remove testing time so that the date holds and the condition appears to be satisfied :: This trades hidden quality risk for a date.
+- Move the release date and tell the approver after the new version has been delivered :: This ignores the approver's condition.
+= Conditions on an approval are binding.
+~ The approver may accept a week or drop the change.
+! Conditional approval
+
+# B3 A I healthcare S 1
+Mid-iteration, a ward manager reports that a screen about to be released could lead nurses to pick the wrong patient. The iteration plan is full. What should happen?
++ Bring it to the product owner and team at once and reshape the iteration :: A serious safety issue justifies immediate change.
+- Record it at the bottom of the backlog to be considered at the next quarterly planning :: The risk is immediate.
+- Release as planned, since iterations never change :: Iterations protect focus, not hazards.
+- Ask the ward manager to warn nurses to be careful and raise it after the release :: A warning is a weak control.
+= Urgent risk can justify changing an iteration openly.
+~ The release is held and the patient photo added first.
+! Urgent iteration change
+
+# B3 P I government S 2
+A change board has approved, rejected and deferred several items today. What is the most useful thing to send out afterwards?
++ A short decision summary showing outcome, reason, owner and date for each item :: Affected people can act on clear decisions.
+- A recording of the whole meeting, so that everyone can hear exactly what was discussed :: Few will search a recording for a decision.
+- A note saying that the board met and that details are available if anyone asks :: It communicates nothing of substance.
+- The approved items only, so that no requester is discouraged by a refusal :: Others need to know outcomes too.
+= Publish decisions promptly and completely.
+~ Four rows, one per request.
+! Decision summary
+
+# B3 A E it N 2
+A product roadmap is public to customers. The product owner has decided to drop a long-advertised item. The sales team has not been told. What should the project manager advise?
++ Brief sales and agree the customer message before the roadmap is changed :: Those who face customers need to be ready for a visible change.
+- Remove it quietly and see if any customer notices :: Customers who relied on it will feel misled.
+- Leave the item on the roadmap indefinitely with a date that keeps moving further away :: A false promise is worse than a clear withdrawal.
+- Publish first and let sales learn from questions :: Sales would be caught unprepared.
+= Sequence change announcements so that front-line staff hear first.
+~ A short script explains the alternative on offer.
+! Roadmap change communication
+
+# B3 H I mining S 2
+A hybrid programme has one steering report. The plant build reports approved variations, while the control software team reports nothing about its reprioritised items. The sponsor is surprised by a missing dashboard. What should change?
++ Include significant software reprioritisations in the report beside the variations :: The sponsor needs to see material change from both streams.
+- Require the software team to submit every backlog edit to the sponsor for signature :: This is far more detail than is useful.
+- Remove the variations from the report so that both streams are treated in the same way :: This makes the picture worse.
+- Ask the sponsor to attend every iteration planning session of the software team :: It is an unrealistic burden.
+= Report material change whichever method produced it.
+~ "Dashboard moved to release two; reason: sensor delay."
+! Hybrid status reporting
+
+# B3 P B general K 2
+What does a change request status of "deferred" mean?
++ The decision or the work is put off to a later point :: It remains open and should have a review date.
+- The request has been refused and may not be submitted again by anybody :: That would be a rejection.
+- The work has been completed and is waiting for the customer to accept it :: That is awaiting acceptance.
+- The request was lost before it could be entered in the change log :: A deferred item is on record.
+= Give each deferred item a date or trigger for review.
+~ "Revisit after the budget round in April."
+! Deferred status
+
+# B3 P V construction S 2
+The same change is described in three ways by the designer, the cost manager and the site manager in their own reports to the client. What should the project manager do?
++ Agree one reference, description and status that all reports draw from :: A common record removes contradictions.
+- Let each discipline keep its wording, since each sees the change from its own angle :: The client cannot tell whether they are the same item.
+- Stop the three from reporting and give the client no news until the change is finished :: This removes needed information.
+- Let the client decide which account to believe :: The project should resolve its own records.
+= Use one change identifier across all reporting.
+~ Every report cites VO-27 with the same value.
+! Consistent change reference
+
+# B3 A I finance S 2
+Stakeholders ask for a weekly list of "all changes" on an agile project where the backlog is edited daily. What is a helpful response?
++ Find out what decisions they need to make, and report the changes that bear on them :: Reporting should serve a purpose.
+- Export every edit to every backlog item and send it to them without any summary :: Volume hides what matters.
+- Refuse, on the ground that agile projects do not report changes to stakeholders :: Transparency is central to agile work.
+- Freeze backlog edits on all days except the one on which the list is prepared :: This harms the work to ease reporting.
+= Shape change reporting around the audience's decisions.
+~ They care only about items moving in or out of the next release.
+! Purposeful reporting
+
+# B3 P E healthcare N 2
+A project manager learns that a change she reported as approved was in fact approved for one site only, not all five. The other sites are preparing for it. What should she do?
++ Correct the message to all five sites straight away and say what each should now do :: Prompt, plain correction limits wasted effort and protects trust.
+- Let the four sites continue preparing, since the board will probably extend it in time :: This relies on a decision nobody has made.
+- Mention the limitation in the next quarterly newsletter under a general heading :: Too late and too easy to miss.
+- Ask the four site leads to guess from the board minutes whether they are included :: The duty to correct is hers.
+= Correct status errors quickly and openly.
+~ "Site 1 proceeds; sites 2 to 5 please stop."
+! Correcting a status error
+
+# B3 H V government S 2
+Union representatives are entitled by agreement to be consulted before changes to working patterns. A backlog item in a hybrid project would alter shift allocation logic. What should the project manager ensure?
++ They are consulted before it is committed to an iteration :: The consultation duty applies whatever delivery method is used.
+- They are informed after release, as backlog items are routine and need no consultation :: The agreement requires consultation first.
+- The item is renamed so that it does not appear to concern shift patterns at all :: This is deliberate concealment.
+- The team builds it now and consults only if representatives happen to complain :: Committing first makes consultation hollow.
+= Agile flexibility does not remove consultation duties.
+~ The item carries a "consult first" flag in refinement.
+! Consultation before change
+
+# B3 P I engineering S 2
+A testing lead complains that she hears of approved changes only when a test fails. What is the best fix to the process?
++ Add her team to the assessment and the decision notices :: Testers both inform impact and need the outcome.
+- Ask her to read every drawing each morning to spot anything that looks different :: This is wasteful and unreliable.
+- Tell developers to mention changes to her if they remember to do so at lunch :: Informal habit fails.
+- Have her sign off all test results whether or not the tests reflect the changes :: This hides the problem.
+= Build notification into the change process.
+~ The change form lists "test" as a required reviewer.
+! Notification list
+
+# B3 A V manufacturing S 2
+A cell team has accepted a change to its layout that will affect the material handlers, who are not part of the team. What should happen before it is made?
++ The handlers are shown the proposal and asked how it affects their routes :: Affected neighbours should shape the change.
+- The team moves the machines over the weekend :: Surprise provokes problems and resistance.
+- The handlers are sent the team's retrospective notes and left to work out the effect :: Notes do not ask for their view.
+- The team waits for the handlers to report a collision before adjusting the layout :: Waiting for harm is unsafe.
+= Communicate proposed changes to those outside the team who feel them.
+~ A trolley route needs another 300 millimetres.
+! Consulting adjacent teams
+
+# B3 P B it S 3
+An approved change has been coded. Where should the new version of the source code be controlled?
++ In the version control repository, linked to the change reference :: This keeps the implementation traceable.
+- In a folder on the developer's laptop named with the developer's initials and the date :: It is unshared and easily lost.
+- In an email to the project manager, who keeps all versions in the mailbox :: Email is not configuration control.
+- In the minutes of the change board meeting that approved the request :: Minutes do not hold code.
+= Control the product's versions, and link them to approvals.
+~ The commit message cites CR-42.
+! Configuration control
+
+# B3 P V engineering N 3
+A vessel passes inspection, but the welder used an approved change that the inspector's checklist did not include. What weakness should the project manager correct?
++ Inspection criteria were not updated as part of implementing the change :: The check must match the current design.
+- The welder should have refused the change until the inspector personally asked for it :: The change was approved and properly used.
+- The change board should include every inspector in the company as a voting member :: Voting membership is not the gap.
+- Inspection should stop relying on checklists and use each inspector's memory instead :: This would reduce reliability.
+= Acceptance checks must be updated with the design.
+~ The checklist now lists the new weld size.
+! Updating acceptance criteria
+
+# B3 A I general S 3
+A team's accepted change to a report needs input from a finance expert who is only available for one day. How should the team handle it?
++ Prepare questions and examples beforehand and swarm the item on that day :: Planning around the scarce expert keeps the item moving.
+- Build the report on guesses now and hope the expert agrees when she finally sees it :: Rework is likely.
+- Drop it, as the expert is outside the team :: External expertise is common.
+- Start the item and leave it half finished until the expert becomes free again :: This raises work in progress.
+= Organise implementation around constrained expertise.
+~ Three sample reports are ready when she arrives.
+! Swarming
+
+# B3 H E healthcare N 3
+An approved change affects a hybrid system: a predictive hardware package and an agile app. The app can be ready in two weeks; certified hardware needs ten. The change is useless unless both are live. How should implementation be planned?
++ One integrated plan with shared milestones, with app work timed to meet certified hardware :: The value depends on both arriving together.
+- Release the app after two weeks and report the whole change as implemented at that point :: Users would gain nothing and be misled.
+- Let each team plan separately and discover the alignment when both happen to finish :: Integration risk would be unmanaged.
+- Skip the hardware certification so that both parts can go live inside the two weeks :: This breaches a mandatory requirement.
+= Plan linked changes as one, across methods.
+~ The team brings other backlog items forward in the gap.
+! Integrated implementation plan
+
+# B3 P I it S 3
+A patch is approved for a production system. What should the project manager expect before it is applied?
++ It has been tested in a representative environment and a way back is ready :: These limit the risk of implementation.
+- It has been applied directly to production once so that the team can see how it behaves :: Production is not a test environment.
+- The users have each written a statement accepting any outage that the patch causes :: Users cannot be asked to carry delivery risk.
+- The change log has been closed so that nothing further can be recorded about it :: Results still need recording.
+= Test before deploying and keep a rollback route.
+~ A snapshot is taken just before installation.
+! Safe deployment
+
+# B3 P E construction N 3
+After an approved design change, a subcontractor says it has already fabricated ductwork to the old design. The change order is signed. What should the project manager do?
++ Assess the fabricated material, agree reuse or cost under the contract and adjust the plan :: Implementation must deal fairly with work already committed.
+- Insist that the subcontractor bears the whole cost, since the signed order replaces all earlier drawings :: Liability depends on timing, notice and contract terms.
+- Cancel the signed change so that the old ductwork can be installed and no argument arises :: Reversal needs its own authority and loses the benefit.
+- Accept the old ductwork for now and plan to replace it after the building has been handed over :: This delivers a known nonconformity.
+= Sunk and committed work is part of change impact and implementation.
+~ Half the sections can be reused on another floor.
+! Work in progress at change
+
+# B3 A B general K 3
+Which practice helps an agile team implement frequent changes with confidence?
++ Automated tests run on every integration :: They reveal quickly when a change breaks something.
+- Testing everything by hand once, just before the product is finally released :: Defects surface late.
+- Giving one person the sole right to alter the code of the whole product :: This creates a bottleneck.
+- Keeping each developer's work separate until the end of the final iteration :: Late integration is risky.
+= Fast feedback makes change cheaper and safer.
+~ A failing test stops a faulty merge within minutes.
+! Continuous integration
+
+# B3 P V government S 3
+A change is approved with funding from a separate grant that expires on 31 March. Implementation planning shows completion on 15 May. What should the project manager do?
++ Raise the funding gap before starting and propose options to the approver and funder :: The approval cannot be carried out as assumed.
+- Begin now and claim all of the spending as if it had been incurred before 31 March :: This would be a false claim.
+- Charge the April and May work to the main budget without telling anyone about it :: That spends funds without authority.
+- Start the work and hope that the grant's end date is extended when the time comes :: Hope is not a funding plan.
+= Check that funding timing supports the implementation plan.
+~ Options include a smaller phase one before March.
+! Funding constraint on change
+
+# B3 H I it S 3
+A hybrid team is implementing an approved change that has both a fixed regulatory piece and an optional usability piece. Capacity turns out to be tight. What is the sensible order?
++ Deliver the regulatory piece first and let the optional piece flex :: The mandatory element carries the deadline and consequence.
+- Build the usability piece first because users will see it and feel that progress is made :: Visible work may crowd out the obligation.
+- Split each developer's day equally between both :: Both may end up unfinished.
+- Postpone both until everything fits one release :: The regulatory date may be missed.
+= Order implementation by obligation and value.
+~ Usability tweaks move to the following iteration.
+! Implementation sequencing
+
+# B3 P I manufacturing S 3
+An operator finds that an approved new tooling arrangement cannot be fitted as drawn. He can make it work with a small alteration of his own. What should happen?
++ He reports it so the design owner can assess the alteration and revise the drawing :: The fix may be good but must be controlled.
+- He makes the alteration and keeps quiet, since the finished tool will work as intended :: The drawing would no longer match.
+- He stops using any new tooling and returns permanently to the previous arrangement :: This abandons an approved change.
+- He alters the drawing himself in pencil and carries on with the rest of the order :: Unauthorised marking breaks control.
+= Problems found in implementation are fed back, not patched silently.
+~ A slot is lengthened and the drawing reissued that day.
+! Field feedback on change
+
+# B3 A E it N 3
+A release contains eight accepted changes. One fails testing the day before release, and the others depend partly on a shared refactoring inside it. What is the best course?
++ Establish the dependencies, then release what is safely separable or delay the whole set :: Partial release is sound only if the remaining items work without the failed one.
+- Delete the failing code and release the other seven changes without running the tests again :: Removing shared code may break them.
+- Release all eight as planned and repair the failing change after users have reported it :: Knowingly releasing a failure harms users.
+- Cancel all eight changes permanently and ask stakeholders to request them again :: This discards sound work.
+= Check dependencies before splitting a release.
+~ Five items prove independent and go out on time.
+! Release dependency
+
+# B3 P B healthcare S 3
+A training change for staff has been approved. Who should normally be assigned to carry it out?
++ A named owner with the skills and time to do it :: Clear ownership drives completion.
+- Everyone in the department at once, so that no single person carries the burden :: Shared duty with no owner often stalls.
+- The person who chaired the board, whatever other duties that person may have :: Chairing does not imply ownership of the work.
+- Nobody in particular until it becomes clear who is least busy later in the year :: The change would drift.
+= Give every approved change an owner.
+~ The practice educator owns it, due 30 June.
+! Change owner
+
+# B3 H V construction S 3
+A client's approved change adds smart sensors to rooms. The building work follows a baseline schedule, while sensor software is built iteratively. Wiring must go in before plastering next week. What should be prioritised?
++ Confirm the cable routes now so the wiring precedes plaster, leaving software to evolve :: The irreversible step has the nearest deadline.
+- Finish the software design in full before any wiring decision is made on the building :: The plaster will be up first.
+- Plaster as scheduled and decide later whether the sensors can be made wireless somehow :: This forces a design change by default.
+- Stop all building work until the software team has completed its final iteration :: Most of the work is unaffected.
+= Sequence implementation around irreversible physical steps.
+~ Spare conduit is cheap before plastering.
+! Irreversible steps first
+
+# B3 P I finance S 4
+A change removes a deliverable from a project. Which two things should the project manager make sure are brought up to date first?
++ The scope baseline and the work breakdown structure :: They define what is and is not to be done.
+- The team's holiday calendar and the office seating arrangement for the next quarter :: Neither defines the scope.
+- The kick-off presentation and the photograph of the team that appears on it :: These are not controlling documents.
+- The lessons learned register and the catering order for the monthly review :: Neither records current scope.
+= Remove descoped work from the baseline that defines it.
+~ Work package 3.4 is retired and its budget released.
+! Scope baseline update
+
+# B3 P V healthcare S 4
+A change introduces a new category of patient data into a system. Besides design documents, what should the project manager check is updated?
++ The data protection assessment and access rules :: New data changes legal and security obligations.
+- The project team's list of preferred working hours for the coming release :: This is unaffected by a new data category.
+- The original estimate, which should be overwritten to match the new actual effort :: Estimates are history and should not be rewritten.
+- The sponsor's job description, to add the new data category to her duties :: Project changes do not rewrite job descriptions.
+= Changes can affect compliance records as well as plans.
+~ Mental health notes need a narrower access group.
+! Compliance document update
+
+# B3 A I engineering S 4
+A team's accepted change introduces a manual calibration step. Where is it most useful to record it so that it is followed?
++ In the working instructions and the definition of done that the team uses :: The step is then part of normal work.
+- In the chat channel, where it will scroll out of view within a few days :: It would soon be lost.
+- In the sprint review slides that are filed away after the meeting ends :: Slides are not working instructions.
+- In the memory of the engineer who proposed it, who can remind the others :: It depends on one person.
+= Put changes to practice into the documents people work from.
+~ "Calibrate probe" appears on every test card.
+! Working instructions
+
+# B3 H E mining N 4
+A hybrid project's approved change replaces a conveyor control method. The baseline design, cost forecast, operator procedures and software backlog are affected. The team has updated only the backlog. Which gap is most dangerous at start-up?
++ Operator procedures still describe the old method :: Operators acting on old procedures can cause immediate harm.
+- The cost forecast still shows the earlier figure for the remaining months of the project :: This misleads budgeting but does not endanger people at start-up.
+- The baseline design has not yet had its revision number raised on the title page :: The content matters more than the number.
+- The backlog shows finished items that nobody has yet moved to the archive column :: This is housekeeping.
+= Prioritise updates by the harm stale information can cause.
+~ A stop sequence that has changed must be in the control room before power-up.
+! Critical document updates
+
+# B3 P B general K 4
+Which document most directly records what the team now intends to do, and by when, after an approved delay?
++ The updated project schedule :: It shows activities and their dates.
+- The business case written before the project was authorised by the sponsor :: It records the reason for the investment.
+- The stakeholder register listing names, roles and communication needs :: It does not schedule work.
+- The team charter setting out how the members have agreed to behave :: It holds no delivery dates.
+= Keep the schedule current after approvals.
+~ The handover milestone moves from 3 to 17 June.
+! Schedule update
+
+# B3 P I government A 4
+An approved change alters how progress will be measured for a work package. What must be updated so that reports stay meaningful?
++ The performance measurement baseline and the measurement rules :: Reports compare actuals with these.
+- The project's name and logo, so that readers know that something has changed :: Branding has no effect on measurement.
+- Only the next report, by adding a footnote that the figures may look unusual :: A footnote does not fix the basis.
+- The archive of last year's reports, which should be recalculated and reissued :: History should not be rewritten.
+= Change the measurement basis formally, going forward.
+~ Weighted milestones replace percent complete.
+! Measurement baseline
+
+# B3 A V finance S 4
+An accepted change makes one of the team's non-functional targets stricter: payments must now clear in one second instead of three. What should be updated?
++ The definition of the quality target and the tests that check it :: A stricter target needs matching verification.
+- Only the sprint burndown, which will show whether the team is working fast enough :: Burndown does not measure system speed.
+- The stakeholder register, to show which person first asked for the faster speed :: Origin is less important than the target.
+- The team's velocity, which should be raised by a third to match the new target :: Velocity is not set by decree.
+= Update non-functional criteria and their tests together.
+~ The load test now fails any result above one second.
+! Non-functional criteria
+
+# B3 P E engineering N 4
+An approved change is reflected in the drawings and the schedule, but the spare parts list handed to maintenance is unchanged. The project closes next week. What should the project manager do?
++ Correct the list and confirm maintenance receives it before closure :: Handover documents must describe what was actually built.
+- Close on time and let maintenance discover the difference when a part first fails :: This creates avoidable downtime.
+- Record it as a lesson learned and leave the handover list as it currently stands :: A lesson does not correct the list.
+- Reverse the approved change so that the existing spare parts list becomes correct :: Reversing a sound change to fit paperwork is perverse.
+= Check handover information against the as-built state.
+~ The seal kit part number has changed.
+! Handover documentation
+
+# B3 H I manufacturing S 4
+A hybrid team keeps interface definitions in a wiki and baselined mechanical drawings in a controlled system. An approved change alters both. How should the project manager make sure they stay aligned?
++ Make one change item list both records and close only when both are revised :: A single checklist covers both repositories.
+- Move every mechanical drawing into the wiki so that anybody can edit it at any time :: This removes necessary control.
+- Update drawings and hope someone fixes the wiki :: Unowned updates are often missed.
+- Keep the two records different until the product is finished, then reconcile them :: Teams would build to conflicting data.
+= Close a change only when all its records agree.
+~ Both revisions quote the same change number.
+! Closing a change
+
+# B3 P V it S 4
+A project manager finds that the work breakdown structure was updated for an approved change, but the WBS dictionary was not. What problem is most likely?
++ Teams will lack the description and acceptance details of the new work :: The dictionary defines each package.
+- The cost of the whole project will double when the next report is produced :: A missing description does not change cost.
+- The change will be automatically reversed by the scheduling software overnight :: Software does not reverse approvals.
+- Stakeholders will no longer be allowed to submit any further change requests :: The process is unaffected.
+= Update companion documents together.
+~ The new package has a code but no stated deliverable.
+! WBS dictionary
+
+# B3 A B general K 2
+Which is a simple way for a kanban team to show that a requested item is waiting on a decision?
++ Mark the card as blocked, with the reason :: The status is visible to anyone looking at the board.
+- Remove the card from the board until the decision has eventually been made :: The item disappears from view.
+- Move the card to done so that the board does not look congested to visitors :: This is false.
+- Keep the information in the head of the person who happens to own the card :: Others cannot see it.
+= Make waiting states visible to everyone on the board.
+~ A red tag reads "awaiting legal".
+! Blocked card
+
+# B3 P E finance C 1
+A requested change costs $30,000. It is expected to save $1,000 a month in operation, and the board approves only changes that pay back within two years. Ignoring the time value of money, what should the analysis conclude?
++ It fails the rule, as payback takes 30 months :: 30,000 / 1,000 = 30 months, which exceeds 24.
+- It passes the rule, as payback takes only 20 months of operating savings :: The division gives 30 months, not 20.
+- It passes the rule, since any change that eventually saves money qualifies :: The board set a time limit.
+- It fails the rule, as the payback period works out at 36 months in total :: 36 months would need a cost of 36,000.
+= Test changes against the stated decision criteria.
+~ Raising savings to $1,250 a month would just meet 24 months.
+! Payback for a change
+
+# B3 P V manufacturing C 1
+A change request would cost $18,000 and cut the probability of a $150,000 failure from 20% to 5%. Using expected monetary value alone, what is the net benefit of approving it?
++ $4,500 :: Expected loss falls from 30,000 to 7,500, saving 22,500; less 18,000 gives 4,500.
+- $22,500 :: This is the reduction in expected loss before subtracting the cost.
+- $12,000 :: This compares the original expected loss with the cost only.
+- $132,000 :: This subtracts the cost from the full impact and ignores probability.
+= Compare the fall in expected loss with the cost of the change.
+~ A $30,000 exposure drops to $7,500.
+! EMV of a change
+
+# B3 A V it C 2
+A release forecast had 200 points remaining and a velocity of 25 per sprint. Approved additions total 60 points and 10 points are removed. At the same velocity, how many sprints should the project manager now report?
++ 10 :: Remaining work is 200 + 60 - 10 = 250 points, and 250 / 25 = 10.
+- 8 :: This is the old forecast before the changes.
+- 11 :: This ignores the 10 points that were removed, then rounds up.
+- 12 :: This adds the removed points instead of subtracting them, then rounds up.
+= Re-forecast from the net change in remaining work.
+~ Two extra sprints are shown to stakeholders with the reason.
+! Reforecast after change
+
+# B3 P E it C 4
+A project's budget at completion is $800,000 and earned value is $320,000. An approved change adds $100,000 of new work, none yet done. What percent complete should now be reported, to the nearest whole number?
++ 36% :: 320,000 / 900,000 = 35.6%, which rounds to 36%.
+- 40% :: This uses the old budget of 800,000.
+- 47% :: This adds the new budget to earned value before dividing.
+- 44% :: This divides 400,000 by 900,000, counting new work as partly earned.
+= A larger baseline lowers percent complete without any loss of work.
+~ Explain the drop from 40% so it is not read as a setback.
+! Percent complete after rebaseline
+
+# B3 P I construction C 2
+Of 40 change requests logged, 10 are rejected, 5 are deferred and 5 are under analysis. The rest are approved, and 12 of those are implemented. How many approved changes are still to be implemented?
++ 8 :: Approved = 40 - 10 - 5 - 5 = 20, and 20 - 12 = 8.
+- 13 :: This leaves the under-analysis items among the approved ones.
+- 18 :: This treats rejected items as approved work.
+- 28 :: This subtracts only the implemented items from the total.
+= Keep status categories distinct when reporting.
+~ "20 approved: 12 done, 8 to go."
+! Change status counts
+
+# B3 A I government S 1
+A stakeholder insists that an agile project needs no change control at all, because "agile welcomes change". What is the best reply?
++ Change is welcomed and still managed, through backlog ordering, capacity and agreed limits :: Welcoming change does not mean accepting everything at once.
+- That is correct, so any stakeholder may give the developers new work at any moment :: This destroys focus.
+- That is wrong, as every backlog edit must go before a formal change control board :: This imposes needless bureaucracy.
+- That applies only to the first release, after which all requirements are frozen :: No such rule exists.
+= Adaptive control is lighter, not absent.
+~ New ideas wait their turn against everything else.
+! Managing change in agile
+
+# B3 P I healthcare S 1
+A project manager personally favours a requested change and wants it approved. What is the proper way to present it?
++ Give balanced analysis, and label the recommendation as such with its reasons :: Decision makers need to separate facts from advocacy.
+- Stress the benefits and leave the drawbacks to be raised by anyone who thinks of them :: This biases the decision.
+- Approve it first and let the board note it :: This usurps the board's authority.
+- Hold back rival options so that the members are not distracted from the preferred one :: Withholding options misleads.
+= Be transparent and even-handed in impact analysis.
+~ "I recommend option B; here is what it costs us."
+! Balanced recommendation
+
+# B3 P V mining N 2
+An approved change will close a haul road for two days. The production team, outside the project, has not been told the dates. Which is the most important action?
++ Agree the dates with production and confirm the closure notice in good time :: Operations must plan around the disruption.
+- Close the road on the approved days and let drivers find the barrier when they arrive :: This is unsafe and disruptive.
+- List the dates only in the project's own plan :: Production would remain unaware.
+- Tell production after the closure that the change had been approved by the board :: This is far too late.
+= Notify operations of changes that affect them before implementation.
+~ Ore stockpiles are built up in advance.
+! Operational notice
+
+# B3 A V healthcare S 4
+A team's accepted change alters what counts as a completed patient record. Several earlier stories were accepted under the old rule. What should the team and product owner do about those?
++ Decide whether they need rework and, if so, add it to the backlog visibly :: Existing work should be judged against the new rule deliberately.
+- Rework old stories silently between other tasks :: Hidden rework distorts capacity and status.
+- Assume that the new rule can never apply to anything finished before it was agreed :: Some records may now be non-compliant.
+- Remove the old stories from the completed list so that velocity history looks clean :: This falsifies history.
+= Handle the effect of new criteria on finished work openly.
+~ Two stories need a signature field; one item is added.
+! Retrospective effect of new criteria
+
+# B3 P B engineering K 4
+Which of the following is the usual reason for updating the assumption log after a change is approved?
++ The change may alter conditions that were taken as true :: Assumptions need to match the new situation.
+- The log must gain at least one entry each month to satisfy the reporting calendar :: There is no such requirement.
+- The log replaces the change log once a request has received formal approval :: They serve different purposes.
+- The log is where approvals are signed by members of the change control board :: Approvals are not signed there.
+= Revisit assumptions when a change alters the plan.
+~ "Existing foundations are adequate" may no longer hold.
+! Assumption log update
+
+# B3 H V finance S 2
+A project's audit committee meets quarterly, but an approved change affecting financial controls goes live next month. The team works in sprints. What should the project manager do about the committee?
++ Inform it through the agreed out-of-cycle route before the change goes live :: Oversight bodies should not learn of control changes after the fact.
+- Report it quarterly, once it is already live :: The committee loses its chance to raise concerns.
+- Leave the committee out, since sprint reviews are open to any person who wishes to come :: Open invitations do not discharge reporting duties.
+- Delay the change for a whole quarter without telling the sponsor that it has moved :: This alters an approved plan silently.
+= Match change communication to governance obligations, not just sprint rhythm.
+~ A two-page paper goes to the committee chair.
+! Governance notification
+
+# B3 P I it S 2
+A help desk will receive calls after an approved change to the login screen. When should the help desk be told?
++ Before release, with enough detail and time to prepare answers :: Support staff need to be ready when users call.
+- After the first wave of calls, once it is clear what users find confusing :: Users would get poor support.
+- Only if the change causes an outage that stops people from logging in at all :: Confusion generates calls without any outage.
+- At the next annual service review, along with the other changes of the year :: This is far too late.
+= Include support teams in change communication.
+~ Screenshots and a short script go out a week ahead.
+! Preparing support teams
+
+# B3 A E manufacturing N 1
+A team of operators and engineers makes small daily improvements. One proposal would save seconds at their station but change the part presented to the next station. How should it be handled?
++ Trial it only with the next station's agreement, as the effect crosses the team's boundary :: Local authority covers local effects only.
+- Let the team adopt it at once, since continuous improvement means acting without permission :: Improvement must not shift problems downstream.
+- Reject it, because any change that affects another station needs the project sponsor :: The two teams can usually agree it.
+- Adopt it and measure only the seconds saved at the team's own station afterwards :: This misses downstream harm.
+= Team-level change authority ends where others are affected.
+~ The part arrives rotated, costing the next station more time than is saved.
+! Local versus system change
+
+# B3 P V construction S 3
+Implementation of an approved change is 60% done when the schedule shows it will finish three weeks late. What should the project manager report?
++ The slip, its cause, the effect on objectives and the recovery options :: Approved changes are tracked like any other work.
+- Nothing yet, since the change might still catch up during the remaining 40% of the work :: Hoping delays the response.
+- That it is complete, as the hard part is done :: This is false.
+- That the original project is on time, leaving the change out of all progress reports :: The change is part of the project.
+= Monitor and report change implementation honestly.
+~ A second crew could recover two of the three weeks.
+! Tracking change implementation
+
+# B3 P I engineering S 2
+A design consultant has waited two weeks to learn whether its proposed change was accepted, and is holding engineers in reserve. The board decided last Friday. What should the project manager do now?
++ Send the recorded decision today and agree how outcomes will be issued in future :: The consultant needs the answer, and the gap in the process needs closing.
+- Wait for the consultant to ask, since the decision is already written in the project change log :: The consultant is paying to keep engineers idle.
+- Tell the consultant to release the engineers without saying what the board actually decided :: The consultant still cannot plan the work.
+- Send the minutes of all recent board meetings so that it can search for its own item :: This buries the answer.
+= Every decision should reach those waiting on it.
+~ A rule is added that outcomes go out within two working days.
+! Timely decision notice
+
+# B3 A V it S 3
+A team accepts a change to move from nightly batch updates to live updates. Users have built their morning routine around the nightly report. What should accompany the technical work?
++ Work with users on the new routine and switch when they are ready for it :: Implementing a change includes the way people work.
+- Release the live updates silently one evening and remove the nightly report at the same moment :: Users would arrive to a broken routine.
+- Keep building both methods indefinitely so that no user ever has to change a habit :: This doubles upkeep without limit.
+- Give users the technical design of the live update service and let them adapt themselves :: A design does not help them work differently.
+= Plan the transition for users along with the build.
+~ The old report runs alongside for one week.
+! Transition for users
+
+# B3 H I government S 3
+An approved change to a hybrid programme adds a language to a public service. The build team has finished the screens, but printed letters are handled by a supplier outside the sprints. What should the project manager do?
++ Track the letters as part of the same change until both are ready :: The change is whole only when every channel delivers it.
+- Declare the change implemented, since all of the items in the team's sprint backlog are now done :: Citizens would still receive letters in the old form.
+- Leave the letters to the supplier to raise if it happens to notice the new screens :: The supplier may never be told.
+- Remove printed letters from the service so that the screens are all that need to change :: That is a further, unapproved change.
+= Track an approved change across all delivery streams.
+~ The supplier's proof date appears on the team's board.
+! End-to-end implementation
+
+# B3 P I mining S 4
+A change has moved a planned tailings pipeline to a new corridor. Which project record should be checked for new or changed stakeholders?
++ The stakeholder register :: A new route may affect different landowners and groups.
+- The quality checklist used to inspect welds along each joint of the pipeline :: Weld checks do not identify people.
+- The team's working agreement about meeting times and how to raise concerns :: It does not list outside parties.
+- The invoice log that records payments already made to the pipe supplier :: Past invoices are unaffected.
+= A change can alter who is affected.
+~ A grazing association now lies along the route.
+! Stakeholder register update
+
+# B3 P V finance S 2
+A sponsor asks why the change log shows twenty approvals but the product seems no different. Most approved items are scheduled for later releases. What should the project manager do?
++ Show each approved item's target release and implementation status, not approval alone :: Approval and delivery are different states.
+- Remove the approval status from the log until each change has been built and released :: The decision history would be lost.
+- Explain that the sponsor should not expect approvals to have any visible effect at all :: This dismisses a reasonable question.
+- Bring all twenty changes forward into the next release so that they can be seen sooner :: This overloads the plan to answer a reporting question.
+= Status reporting should follow a change through to delivery.
+~ Three are live, five are in build, twelve are planned.
+! Approved versus delivered
+
+# B3 P B manufacturing K 1
+Why is impact analysis carried out before a change is decided?
++ So that the decision is informed by effects on objectives, risks and resources :: Knowing the consequences supports a sound choice.
+- So that the change can be started while the approvers are still considering it :: Work waits for approval.
+- So that the requester can be shown that the idea was their own responsibility :: Analysis is not about blame.
+- So that the project can avoid ever having to refuse a request from anyone :: Analysis often supports refusal.
+= Decide on evidence about consequences, not on first impressions.
+~ The estimate shows a week's delay that the requester had not expected.
+! Purpose of impact analysis

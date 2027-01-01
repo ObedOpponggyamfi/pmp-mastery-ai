@@ -1,0 +1,579 @@
+# P5 P I engineering S 1
+A desalination plant project groups all "local people" together, including fishers, hoteliers and inland households. What should the project manager do?
++ Separate them by how the plant affects each and what each wants :: Different effects produce different expectations.
+- Hold one large public meeting and treat whatever is said loudest there as the local view of the plant :: Loud voices may not represent each group.
+- Keep them as one group so that reporting on local opinion stays simple and quick to prepare :: Convenience hides real differences.
+- Let the municipal council speak for all of them :: The council may not know each concern.
+= Group people by how the project touches them.
+~ Fishers care about intake pipes; households care about tariffs.
+! Segmenting the public
+
+# P5 A I it S 1
+A team building a developer platform uses personas. A stakeholder says personas replace the stakeholder register. What is the best response?
++ Keep both, as personas describe users and miss others with a stake :: Funders, regulators and support staff are not user personas.
+- Agree and delete the register, since personas are newer and much easier for a team to read and remember :: Non-users would disappear from view.
+- Drop the personas and keep only the register :: Personas still aid design.
+- Add every stakeholder to the personas as a fictional user :: This distorts what personas are for.
+= Personas and stakeholder analysis answer different questions.
+~ A security auditor appears in the register, not as a persona.
+! Personas and register
+
+# P5 H E government S 1
+A health and transport programme finds that the same official is a funder for one workstream and merely a user in another. How should she be categorised?
++ Record her role and influence for each workstream and plan to suit both :: One person can hold different stakes in different parts.
+- Record only her funder role, since funding always outranks use, and engage her on that basis throughout the programme :: Her needs as a user would be missed.
+- Record only her user role, so that no funding interest can bias the way that she is engaged :: Her funding power would be overlooked.
+- Split the difference and rate her as medium in both :: An average misstates both roles.
+= Categorise by stake, which may differ by workstream.
+~ She approves rail spend but only consumes clinic reports.
+! Multiple roles
+
+# P5 P I finance K 1
+On a stakeholder engagement assessment matrix, what does a gap between current and desired engagement show?
++ Where action is needed to move a stakeholder's involvement :: The matrix compares present and needed engagement.
+- How much of the budget each stakeholder has already spent during the most recent reporting period :: The matrix does not track spend.
+- Which stakeholder has the highest rank :: Rank is not shown by the gap.
+- How many reports a stakeholder has failed to read since the project started :: It does not count reading.
+= The gap guides the engagement action.
+~ A sponsor is neutral but needs to be leading.
+! Engagement matrix
+
+# P5 A V healthcare S 1
+A digital triage team ranks stakeholders by influence alone. Patients with limited internet access rank at the bottom. Why is this a concern?
++ They may be badly affected even though they have little power to object :: Impact on people matters alongside influence.
+- Patients always have more formal power than clinicians or funders :: This is untrue.
+- Ranking by influence is not permitted on any adaptive project :: No such rule exists.
+- Low ranked groups must by definition be removed from the register, which would leave the team in breach :: Nothing requires removal.
+= Consider who is affected as well as who has power.
+~ A phone route is added for those without broadband.
+! Affected but weak
+
+# P5 H I construction S 1
+Subcontractors join a building project in waves. How should the stakeholder analysis handle this?
++ Update it ahead of each wave to cover who arrives and what they need :: Analysis should move with the project's phases.
+- Record every possible subcontractor at the start in full detail and make no further changes after that :: Much will be unknown or wrong.
+- Leave subcontractors out, since their written contracts already define all that they can expect :: Contracts do not capture expectations.
+- Add each one only after a dispute has arisen with it :: This is reactive.
+= Revisit the analysis as participants change.
+~ Before fit-out, the glazing and joinery firms are assessed.
+! Phased analysis
+
+# P5 P I manufacturing S 2
+A client's project lead says "our operators want touch screens". What should the project manager do before accepting this as a requirement?
++ Check with operators what they need to do and under what conditions :: A relayed wish should be tested at the source.
+- Order the screens at once, since the client's lead speaks for everyone on the site and knows them well :: The lead may be mistaken.
+- Reject it, as second-hand statements have no value :: It is still a useful clue.
+- Ask the supplier whether touch screens are popular :: Market popularity is not operator need.
+= Verify relayed expectations with those who hold them.
+~ Wet gloves make physical buttons the better choice.
+! Relayed needs
+
+# P5 A E finance S 2
+A wealth management product owner gets confident forecasts from advisers about what clients want. Trials show clients behaving differently. What should the team do next?
++ Set up direct observation and short tests with real clients :: Evidence from clients outranks advisers' predictions.
+- Give advisers more weight, because they have spent many years working closely with these clients :: Their view has just been contradicted.
+- Stop asking advisers for any input :: They still hold useful knowledge.
+- Build both versions in full and see which one sells more over the coming year :: Costly when small tests would serve.
+= Test assumptions about users with the users.
+~ Five clients try a paper version of the statement.
+! Proxy versus user
+
+# P5 H I mining S 2
+A processing plant upgrade team holds the sponsor's expectations in detail but has none from the laboratory that tests the plant's output. Why act now?
++ The laboratory may have needs that are costly to add after design :: Late discovery of needs drives rework.
+- Laboratory staff are required by law to approve every plant design :: No such general law exists.
+- A sponsor's expectations are void until every other group has spoken :: They remain valid.
+- The register cannot be saved while any group has an empty entry against it in the expectations column :: This is not so.
+= Gather expectations early enough to design for them.
+~ A sampling point is needed on the new line.
+! Early coverage
+
+# P5 P V it S 2
+Interviews for a billing replacement yield 200 statements, mixing needs, opinions and complaints. What should the project manager do next?
++ Sort them, trace each to its source and confirm the real expectations :: Raw statements must be analysed and validated.
+- Enter all 200 into the requirements baseline exactly as they were said, so that no stakeholder is overlooked :: Opinions and complaints are not requirements.
+- Discard the complaints altogether, since they look back at the past and not forward to the new system :: Seniority does not filter validity.
+- Discard the complaints, as they look to the past :: Complaints often reveal needs.
+= Analyse and confirm what was heard.
+~ "Bills are always late" becomes a dispatch time target.
+! Sorting input
+
+# P5 A B manufacturing S 2
+Which is the most useful way for an agile team to capture why a stakeholder wants a feature?
++ Record the intended benefit alongside the user story :: The benefit explains the expectation.
+- Record only the name of the person who asked for the feature and the date on which the request was made :: Source alone does not give the reason.
+- Record the number of lines of code it needs :: This says nothing of purpose.
+- Record the feature with no further detail :: The reason is lost.
+= Capture the reason, not just the request.
+~ "So that I can spot a jam before the line stops."
+! Story benefit
+
+# P5 P I construction S 3
+Two client managers give the project team opposite instructions about car park access. What should the project manager do?
++ Get both together with whoever owns the decision and settle one answer :: Conflicting instructions need one owned resolution.
+- Follow the instruction that arrived most recently until somebody on the client side objects to it :: Timing does not confer authority.
+- Record the lines of code it is likely to need, so that its size can be compared with other features :: This solves nothing.
+- Ask the site team to choose the easier option :: Site ease is not the decision basis.
+= Do not build on conflicting instructions.
+~ The estates director confirms one gate.
+! Conflicting instructions
+
+# P5 A I government S 3
+A facilitator wants stakeholders to rank ten competing outcomes for a tax service without endless debate. Which technique suits best?
++ Give each group limited points to spread across the outcomes, then discuss :: Forced allocation exposes real priorities.
+- Ask every group to rate each of the ten outcomes as high, medium or low on its own separate form :: Most items tend to be rated high.
+- Follow the instruction that the project team finds easier to build and tell neither of the managers :: Order has no meaning.
+- Let the most senior official rank them alone :: Others stay unaligned.
+= Make people choose between goods.
+~ Each group has 100 points and cannot rank all equally.
+! Point allocation
+
+# P5 H V healthcare S 3
+A clinical group wants every screen validated before release; managers expect rapid monthly changes. Both cite patient benefit. What is the best way forward?
++ Agree a risk tiering for changes, with validation depth for each tier :: Both aims are served when effort follows risk.
+- Validate nothing until the end of the year and then check all the monthly changes in one large exercise :: Unsafe changes could run for months.
+- Give clinicians a veto over every change :: This halts useful low risk work.
+- Release monthly and validate only after an incident :: This endangers patients.
+= Link the level of assurance to the level of risk.
+~ Dose screens get full validation; colour changes do not.
+! Tiered assurance
+
+# P5 P E it S 3
+A steering group approves two objectives that cannot both be met with the present budget. No member has noticed. What should the project manager do?
++ Show the conflict with evidence and ask the group to decide the trade-off :: Those who set objectives must resolve their conflict.
+- Quietly give priority to the objective that looks more valuable and report progress against both of them :: This misleads the group.
+- Wait until the budget runs short to raise it :: Options shrink with time.
+- Drop whichever objective was listed second :: List order is not a decision.
+= Make hidden trade-offs visible to decision makers.
+~ A chart shows that full resilience consumes the analytics funds.
+! Exposing trade-offs
+
+# P5 A I construction S 3
+A design workshop stalls because stakeholders cannot picture two layout options from the drawings. What should the facilitator do?
++ Let them walk through a simple physical or virtual mock-up :: Concrete experience enables real comparison.
+- Explain the drawing symbols again in more detail and then ask everyone present to vote on the two options :: They may still not picture the space.
+- Ask the architect to decide for them :: Their expectations stay untested.
+- Postpone the choice until the building is occupied :: Too late to change.
+= Give people something they can experience.
+~ Desks are marked out with tape in an empty hall.
+! Mock-ups
+
+# P5 H I finance S 3
+A bank's audit team and product team keep exchanging long emails about what an "audit trail" must contain. What should the project manager do?
++ Bring them together to work through sample records and agree the content :: A live session with examples settles meaning quickly.
+- Ask each side to write a fuller email setting out its position, copying in all senior managers for visibility :: This entrenches positions.
+- Wait until the money starts to run short and raise the conflict between the objectives at that point :: The need would be guessed.
+- Log every possible event to satisfy both sides :: Costly and may still miss the need.
+= Switch from written argument to joint working when meaning differs.
+~ Three sample entries are marked up on screen.
+! Leaving the email chain
+
+# P5 P B healthcare K 3
+What should a project manager record after a session that resolves competing expectations?
++ The decision, the reasons, who agreed and any open points :: A clear record keeps alignment from fading.
+- Only the names of those who attended the session :: Attendance does not capture the result.
+- A word for word account of everything that every participant said, with no summary of what was decided :: Detail buries the outcome.
+- The project manager's private view of each person :: This is not a decision record.
+= Record the outcome together with the reasons behind it.
+~ The note explains why triage came before billing.
+! Recording alignment
+
+# P5 A V engineering S 3
+A product owner settles stakeholder conflicts by promising each side its feature "soon". Tension keeps rising. What should the project manager encourage?
++ An open session where the trade-offs are shown and one order is agreed :: Honest trade-offs replace vague promises.
+- Firmer promises with exact dates for every feature requested, so that each stakeholder feels properly reassured :: Dates beyond capacity deepen the problem.
+- Fewer conversations between the product owner and stakeholders :: Silence fuels mistrust.
+- A rule that the project manager sets the backlog order :: This takes over the product owner's role.
+= Vague promises postpone conflict and enlarge it.
+~ Both see that only one feature fits this release.
+! Honest trade-offs
+
+# P5 H I government S 3
+Before a joint session on a contested road closure plan, what preparation helps most?
++ Learn each party's concerns and agree the facts they will all use :: Shared facts and known concerns focus the session.
+- Draft the final agreement and ask the parties to sign it when they arrive at the start of the meeting :: This removes any discussion.
+- Record only the names of those who attended, since the outcome will be obvious to them afterwards :: Publicity can harden positions.
+- Arrange seating with the opposing parties far apart :: Seating does not resolve the issue.
+= Prepare facts and concerns before facilitating.
+~ Traffic counts are circulated a week ahead.
+! Session preparation
+
+# P5 P I manufacturing S 4
+A client's new quality manager has never signed off a factory acceptance test. The test is in six weeks. What should the project manager do?
++ Arrange a walk through the test plan and criteria well before the date :: Preparation lets her sign with understanding.
+- Let her learn on the day, as the test script explains each step clearly enough for any competent manager :: Surprises may delay acceptance.
+- Ask the previous manager to sign in her place :: The authority has passed on.
+- Skip her signature and record the test as passed :: Not legitimate.
+= Mentor ahead of the moment when it matters.
+~ She rehearses two test cases with an engineer.
+! Preparing an approver
+
+# P5 A I it S 4
+A stakeholder new to agile treats the sprint review as an inspection and criticises developers personally. What should the project manager do?
++ Explain the review's purpose to him privately and show useful feedback :: Coaching changes behaviour without public shame.
+- Remove him from all future reviews and pass him a written summary of each one a week after it has been held :: His input is then lost.
+- Invite the local press to attend, so that all of the parties feel obliged to behave well in the room :: His concerns may be valid.
+- Correct him sharply in front of everyone at the next review :: This invites defensiveness.
+= Coach stakeholders in how to take part.
+~ "Tell us what you could not do" replaces "who wrote this?"
+! Review etiquette
+
+# P5 H V mining S 4
+A community monitoring committee must assess dust data for a new haul road but lacks the technical background. What is the best action?
++ Arrange training so members can read the data and question it :: Capability lets them hold realistic expectations and take part.
+- Send them the raw instrument files each week without explanation, which shows that nothing is being hidden :: Unreadable data does not inform.
+- Ask the manager who previously held the post to come back and sign the acceptance test in her place :: They cannot test the claim.
+- Ask them to leave the assessment to the mine's experts :: This removes their role and trust.
+= Build stakeholders' capacity to engage with evidence.
+~ Members learn what a daily limit means using last month's chart.
+! Capacity building
+
+# P5 P I government S 4
+A project manager sees that a deputy director is about to take over sponsorship and has little project experience. What is the best opportunity to take?
++ Offer a structured handover with regular coaching during early decisions :: A planned transition builds a capable sponsor.
+- Continue to take decisions to the outgoing director for as long as that person is still willing to answer :: Authority is moving.
+- Wait until the new sponsor makes an error, then advise :: Costly and damaging.
+- Hand over the full project archive and offer nothing more :: Volume is not guidance.
+= Plan mentoring into sponsor transitions.
+~ The first month includes a weekly half hour on open decisions.
+! Sponsor transition
+
+# P5 A E healthcare S 4
+A ward champion mentors colleagues on a new app but is passing on an outdated workflow. Her colleagues trust her. What should the project manager do?
++ Update her privately and equip her to share the change herself :: This corrects the content while keeping her standing.
+- Announce to the ward that the champion has been teaching it wrongly and should no longer be consulted about the app :: This destroys a useful ally.
+- Send them only a short statement each month confirming that dust has stayed within the legal limits :: Errors may affect patients.
+- Replace her with a member of the project team :: Loses her trust network.
+= Support the mentors you rely on.
+~ She gets a one-page note on what changed.
+! Supporting champions
+
+# P5 H I it S 4
+A department's representative sends requests as emails to individual developers. What is the most constructive response?
++ Show her how the intake works and help her log the first few requests :: Guidance builds the habit.
+- Tell developers to delete her emails without replying until she starts to use the intake form properly :: Hostile and loses information.
+- Accept the emails, as changing habits takes effort :: Requests escape prioritisation.
+- Ask her manager to discipline her for ignoring process :: Disproportionate.
+= Teach the process by doing it with the person.
+~ They enter two requests together and see them ranked.
+! Intake coaching
+
+# P5 P E finance S 4
+A sponsor asks the project manager to mentor a promising analyst to represent finance, but the analyst's line manager expects him on daily duties. What should be done first?
++ Agree with the line manager the time and purpose before starting :: Mentoring needs the consent and capacity to succeed.
+- Begin the mentoring outside office hours so that the line manager does not need to be told about it at all :: Concealment risks conflict.
+- Tell the line manager that the sponsor's wish overrides hers :: Damages the relationship.
+- Decline the request because of the competing duties :: A workable arrangement may exist.
+= Organise mentoring with those who control the person's time.
+~ Three hours a week are agreed for two months.
+! Securing mentoring time
+
+# P5 A I manufacturing S 1
+A team wants a quick way to revisit stakeholder needs at each increment. Which is the most practical?
++ Review a simple stakeholder map during planning and note any changes :: A light routine keeps the view current.
+- Rebuild the entire stakeholder analysis from first principles with fresh interviews before every sprint :: Too heavy to sustain.
+- Review it only if the sponsor asks :: Changes would be missed.
+- Keep the map in a locked folder to prevent edits :: A frozen map goes stale.
+= Light and regular reviews keep the analysis current.
+~ Five minutes at planning: who is new, who has changed?
+! Light refresh
+
+# P5 P V mining S 2
+A blasting redesign brief records what the engineering manager expects. Drill operators will work to the new patterns but were not consulted. What is the risk?
++ Practical limits they know of may only appear during execution :: Those doing the work hold expectations and constraints.
+- The operators could withdraw the project's operating licence :: Licences are not theirs to withdraw.
+- Replace her with a member of the project team, who can be relied on to teach the current workflow :: They remain valid but incomplete.
+- The brief will be too short to be accepted by the sponsor and will need to be written again in full :: Length is irrelevant.
+= Include those who do the work when identifying expectations.
+~ A pattern spacing proves awkward for the rig.
+! Operator knowledge
+
+# P5 H B it S 2
+What is a benefit of using several techniques to gather expectations?
++ Each can reveal things that the others miss :: Methods have different blind spots.
+- It removes the need to confirm any finding with the stakeholders who were consulted in the first place :: Confirmation is still needed.
+- It guarantees that no expectation will ever change :: Nothing guarantees that.
+- It lets the team skip ranking the results :: Ranking is still required.
+= Combine methods for fuller coverage.
+~ Interviews found goals; observation found workarounds.
+! Mixed methods
+
+# P5 P I healthcare S 1
+A scanner installation affects porters, who are not on the stakeholder register. A porter supervisor mentions route worries in a corridor. What should the project manager do?
++ Add the porters, explore their concerns and plan how to involve them :: A newly found group needs analysis and engagement.
+- Thank him and take no action, since porters do not use the scanner and have no part in its clinical work :: Routes affect their work and the project.
+- Tell the line manager that the sponsor's wish takes priority over the analyst's ordinary daily duties :: The project needs to understand it.
+- Note it as a complaint and close it after a week :: This does not address the need.
+= Bring newly discovered stakeholders into the analysis.
+~ Bed widths are checked against the new doorway.
+! Newly found group
+
+# P5 A I finance S 3
+Two product stakeholders agree on the goal but dispute the route. What should the project manager suggest?
++ Agree how each route would be tested against that goal :: A shared goal gives a fair test.
+- Let them argue until one of the two becomes tired and gives way to the other on the choice of route :: This produces resentment.
+- Choose a route at random to save time :: Chance is not a reasoned basis.
+- Ask them to revise the goal until the dispute stops :: The goal is already agreed.
+= Use agreed goals to compare routes.
+~ A two-week trial of each measures sign-up completion.
+! Testing routes
+
+# P5 H E construction S 3
+A heritage restoration has a conservation officer who expects original materials and an operator who expects modern energy performance. Neither will yield. What is the best next step?
++ Explore with both which elements truly need each standard :: Narrowing the conflict often opens workable options.
+- Apply modern materials everywhere and seek forgiveness from the conservation officer after the work is done :: Unlawful and destructive.
+- Apply original materials everywhere and drop performance :: Ignores a real need.
+- Halt the project until one of the two leaves their post :: Not a management action.
+= Narrow the area of real conflict.
+~ Windows stay original; the roof space is insulated.
+! Narrowing conflict
+
+# P5 P I engineering S 2
+What should the project manager do when a stakeholder says her expectations are "the same as last time"?
++ Confirm them one by one against this project's context :: Circumstances may have changed since.
+- Copy the previous project's requirements into the new baseline and begin the design work without further delay :: Assumes nothing has changed.
+- Record that she has no expectations this time :: Misreads the reply.
+- Ask a colleague who worked on that project to decide them :: Not the source.
+= Revalidate inherited expectations.
+~ The previous site had road access; this one does not.
+! Inherited expectations
+
+# P5 A V government S 2
+Stakeholders of a licensing service describe expectations as fixed screen designs. The team suspects the underlying process will soon change. What is the best approach?
++ Capture the outcomes they need and keep the designs open :: Outcomes survive process change better than screens.
+- Build the screens exactly as described, as this is what the stakeholders have clearly said that they expect :: Likely to be obsolete.
+- It removes any need for the team to rank the expectations once all of them have been collected :: Wastes time and loses insight.
+- Design for the process the team predicts, without telling anyone :: Acts on an unshared assumption.
+= Anchor on outcomes when the means are unsettled.
+~ "Renew in one sitting" outlasts any form layout.
+! Outcomes over designs
+
+# P5 H I manufacturing S 3
+A line changeover project must align planners, who want long runs, with sales, who want frequent small orders. What information would help the discussion most?
++ The cost and delivery effect of several run lengths :: Quantified trade-offs move talk beyond opinion.
+- The number of years that each department has existed within the company's current organisation structure :: Irrelevant to the trade-off.
+- A list of past arguments between the departments :: Reopens grievances.
+- The job grades of those attending from each side :: Rank should not decide.
+= Bring trade-off data to alignment talks.
+~ Weekly runs cost 4 percent more and halve lead time.
+! Quantified trade-off
+
+# P5 A I mining S 3
+A short session must align a survey team and planners on how often pit models are refreshed. Which opening is most productive?
++ Ask what decision each makes with the model and how soon :: Use of the model drives the needed frequency.
+- Ask each side to state the refresh frequency that it wants and then take the midpoint of the two figures :: A midpoint may serve neither.
+- Announce the frequency that the software supports best :: Lets the tool set the need.
+- Review who caused the last delay in the model :: Blame derails alignment.
+= Start from the decisions that depend on the output.
+~ Blast planning needs it daily; reporting needs it monthly.
+! Decision-driven needs
+
+# P5 H V it S 1
+A programme groups stakeholders once by department. A new privacy law then gives data subjects fresh rights over the system. What should follow?
++ Add data subjects and those who speak for them to the analysis :: A legal change can create stakeholders.
+- Keep the department grouping, because people outside the organisation cannot be stakeholders of its systems :: External parties can be stakeholders.
+- Ask the sponsor to set a midpoint between the two routes and have the team build that one instead :: The people affected still need analysis.
+- Pass the matter to the legal team and close it there :: Legal advice does not replace engagement analysis.
+= External change can create new stakeholder groups.
+~ A data access route is designed with a consumer body's input.
+! New stakeholder group
+
+# P5 P I government S 3
+A procurement project's users expect quick ordering; its auditors expect three approvals. The project manager has both groups in one room. What should she do first?
++ Have each explain the purpose behind its expectation :: Purposes show where flexibility lies.
+- Ask them to agree on two approvals, as this is the obvious compromise between one approval and three of them :: A numeric split ignores the purpose.
+- State that audit always wins :: Closes discussion.
+- Ask users to accept the delay and move on :: Leaves users unaligned.
+= Understand purpose before offering compromise.
+~ Low value orders may need only one approval.
+! Purpose first
+
+# P5 A B healthcare S 4
+Which is an example of a mentoring opportunity a project manager might organise?
++ Pairing a new clinical lead with an experienced one :: Pairing transfers practical judgement.
+- Sending the new clinical lead a bare list of the project's open issues with no further contact or support :: Information alone is not mentoring.
+- Recording the lead's attendance at project meetings :: Record keeping only.
+- Assigning the lead extra documents to approve :: Adds work without guidance.
+= Mentoring involves guided learning from another person.
+~ They meet after each steering group.
+! Pairing leads
+
+# P5 H E engineering S 4
+A client representative learning agile has become confident and now overrides the team's estimates. What should the mentoring turn to next?
++ The boundaries of each role and why estimates sit with the team :: Mentoring should develop sound judgement, including limits.
+- Nothing further, since a confident representative is the proof that the mentoring has succeeded in full :: Confidence without boundaries harms delivery.
+- Rebuild the screens for whichever process the team predicts will come, without telling anyone yet :: Too drastic.
+- Teaching the representative to produce all estimates :: Moves estimating away from those doing the work.
+= Mentoring continues as new gaps appear.
+~ She learns that she orders work while developers size it.
+! Role boundaries
+
+# P5 P V construction S 2
+A stadium client asks for "world class" facilities and refuses to define the term. The design budget is fixed. What is the best way to proceed?
++ Show reference venues and agree which features the budget supports :: Examples turn a vague ambition into choices.
+- Design to the architect's personal idea of world class and present it as the only reasonable interpretation :: Likely to miss expectations.
+- Record the phrase in the charter as the quality standard :: Untestable wording invites dispute.
+- Suspend design until the client writes a full definition :: Stalls work without helping the client.
+= Help clients define expectations through examples.
+~ The client picks seating comfort over a retractable roof.
+! Reference examples
+
+# P5 A I it S 2
+A team relies on a single enthusiastic user for all feedback. What should the project manager recommend?
++ Widen the set of users to cover different roles and habits :: One voice may not be typical.
+- Keep the single user, because consistent feedback from one person is easier for the team to act upon :: Consistency can mean narrowness.
+- Drop user feedback and rely on analytics alone :: Numbers do not explain needs.
+- Ask the user to guess what other users would say :: Guesses are weak.
+= Seek a representative range of users.
+~ A night clerk and a new starter join reviews.
+! Representative users
+
+# P5 H I healthcare S 2
+A surgical scheduling project has agreed a fixed integration date. Which expectation should the project manager draw out from surgeons early?
++ What they assume will work on that date, and what can follow later :: This exposes mismatched assumptions about scope at the date.
+- Which colour scheme they would prefer for the scheduling screens :: A minor matter at this stage.
+- Whether they would like the integration date to be moved each time that their rota changes during the year :: The date is fixed.
+- Which developer they would like to work with on screens :: Not relevant.
+= Clarify what stakeholders expect at a fixed milestone.
+~ Surgeons assumed mobile access on day one.
+! Milestone assumptions
+
+# P5 P E mining S 3
+A mine's owners expect output growth while its lenders expect capital restraint. Each has told the project manager its view privately. What should she do?
++ Ask the sponsor to convene them on options showing both effects :: Principals must reconcile their aims on shared evidence.
+- Tell each party privately that the design will satisfy it and settle the difference quietly in the engineering :: Deceptive and will surface later.
+- Follow the owners, since they own the mine :: Lender covenants may bind.
+- Follow the lenders, since money limits everything :: Owners' aims are ignored.
+= Bring conflicting principals to a common set of options.
+~ Three staged expansion cases are compared.
+! Principal alignment
+
+# P5 A I construction S 1
+A fit-out team works in two-week cycles. Which stakeholders should be invited to help shape a given cycle?
++ Those affected by or deciding on that cycle's work :: Involvement should follow relevance.
+- Every person on the register, so that no one can later say that they were not given a chance to take part :: Too large to be useful.
+- Wait until the next meeting and ask users to accept the extra approvals without further debate :: Users would be missed.
+- Whoever has attended most often in the past :: Habit is not relevance.
+= Select participants by relevance to the work.
+~ Kitchen staff join the cycle covering the canteen.
+! Relevant participants
+
+# P5 H V finance S 3
+Risk, operations and sales each signed a scope that names "real-time" balances. Testing approaches and they disagree on what it means. What should have happened?
++ The term should have been given a measurable meaning at agreement :: Ambiguity should be resolved before sign-off.
+- Testing should have been removed from the plan so that no differing view of the word could ever be exposed :: Hides the problem.
+- The term should have been left to the developers alone :: Stakeholders own the expectation.
+- Sales should have signed last so that its view prevailed :: Signing order is irrelevant.
+= Define key terms before sign-off.
+~ "Updated within five seconds of the transaction."
+! Defining terms
+
+# P5 P I it S 4
+A business lead keeps approving documents without understanding the data terms in them. What should the project manager do?
++ Offer short sessions on the key terms using her own examples :: Informed approval needs understanding.
+- Keep sending the documents, since her signature is what the governance process requires at this stage :: Uninformed approval is fragile.
+- Remove all data terms from the documents :: Precision would be lost.
+- Have the architect sign on her behalf :: Moves accountability wrongly.
+= Help approvers understand what they approve.
+~ "Master record" is explained with her own supplier list.
+! Informed approval
+
+# P5 A V manufacturing S 4
+A stakeholder coaching session keeps turning into a complaint about another department. How should the project manager handle it?
++ Acknowledge the concern, park it for the right forum and return to the goal :: Keeps mentoring focused without dismissing her.
+- Join in the complaint to build rapport, since agreement will make her more willing to learn from the sessions :: Damages neutrality.
+- End the coaching for good :: Gives up on a needed capability.
+- Tell her that complaints are not allowed :: Closes trust.
+= Keep mentoring purposeful and fair.
+~ The concern is added to the next joint session.
+! Focused coaching
+
+# P5 H I mining S 4
+A mine manager wants her supervisors able to act as product owners in later phases. How can the project manager best support this now?
++ Let them shadow and then lead parts of backlog sessions :: Graduated practice builds capability.
+- Hand them the role in full on the first day of the later phase and offer help only if something goes wrong :: Unprepared and risky.
+- Keep the role within the project team permanently :: Does not meet the manager's aim.
+- Send them the backlog to read once a month :: Reading is not practice.
+= Capability is best built in stages, with support.
+~ A supervisor orders three items while the owner observes.
+! Shadow and lead
+
+# P5 P B engineering S 1
+What does placing a stakeholder in the "monitor" quadrant of a power and interest grid mean?
++ Watch for changes, with minimal effort for now :: Low power and low interest call for light attention.
+- Hold weekly one to one meetings with the stakeholder to review every part of the project in detail :: That suits close management.
+- Remove the stakeholder from the register :: They remain stakeholders.
+- Give the stakeholder approval rights over scope :: The grid grants no rights.
+= Monitoring is light attention, not neglect.
+~ Promote them if their interest rises.
+! Monitor quadrant
+
+# P5 A I government S 3
+During a joint session a stakeholder says, "We already decided this last year." Others disagree. What should the facilitator do?
++ Find the record and check whether its basis still holds :: Facts and current validity should both be tested.
+- Accept the statement, since reopening any earlier decision would waste the time of everyone in the room :: The claim is disputed.
+- Suspend all design work until the client has written a full definition of the phrase and signed it :: The disagreement will persist.
+- Ask those who disagree to leave the session :: Silences necessary views.
+= Check disputed history before building on it.
+~ The minute shows only an option was discussed.
+! Disputed decisions
+
+# P5 H V healthcare S 2
+A maternity unit redesign gathers expectations from staff but not from recent patients, citing confidentiality. What is the best course?
++ Work with the proper approvals to hear patients in a protected way :: Confidentiality shapes the method but need not exclude them.
+- Leave patients out entirely, as any contact with them about the redesign is forbidden by confidentiality rules :: Safe methods usually exist.
+- Use patient records to infer what they wanted :: Misuses data and guesses.
+- Ask staff to speak for patients without any check :: Proxy views may be wrong.
+= Find a compliant way to hear affected people.
+~ A patient panel joins with informed consent.
+! Protected elicitation
+
+# P5 P I construction C 1
+Four stakeholders are scored for power and interest from 1 to 10, and "keep satisfied" means power above 5 with interest 5 or below. Which one fits?
++ A lender scoring 8 for power and 3 for interest :: Power exceeds 5 and interest is not above 5.
+- A tenant scoring 3 for power and 9 for interest :: Low power with high interest means keep informed.
+- A planner scoring 7 for power and 8 for interest :: Both high means manage closely.
+- A neighbour scoring 2 for power and 2 for interest :: Both low means monitor.
+= Apply both conditions of the quadrant.
+~ The lender receives a brief monthly summary.
+! Quadrant rules
+
+# P5 A E it S 3
+Stakeholders agree a ranked list, but a powerful absentee later rejects it. What should the project manager do, and learn?
++ Hear the objection now and secure that voice in future ranking :: Alignment needs those with power to take part.
+- Insist that the list stands because the absentee chose not to attend, and decline to discuss its contents :: Power remains, and conflict will grow.
+- Discard the list and let the absentee write a new one :: Dismisses others' agreement.
+- Keep two lists and let the team choose between them :: Creates confusion.
+= Make sure decisive voices are in the room.
+~ A delegate with authority attends next time.
+! Missing decision maker
+
+# P5 H I it S 1
+A warehouse system project includes a fixed hardware rollout and iterative software. How should stakeholder categories support both?
++ Note for each group which part affects it and how it will be involved :: Involvement may differ between the two parts.
+- Keep two unrelated registers and make sure that the two teams never compare what they contain :: Causes duplication and gaps.
+- Categorise only for the hardware, which is fixed :: Software users would be missed.
+- Categorise only for the software, which changes more :: Hardware concerns would be missed.
+= One view of stakeholders can carry different involvement by part.
+~ Electricians care about rollout; pickers care about screens.
+! Hybrid categorisation
+
+# P5 P V government S 1
+A stakeholder ranked "low" forwards every project update to an influential union. What does this suggest?
++ Her influence is indirect and should be reflected in the analysis :: Network links can give real influence.
+- She should be removed from the distribution list at once and given no explanation for the change :: Likely to provoke.
+- Nothing, since her own formal authority is unchanged :: Influence is not only formal.
+- The union should be recorded as a project risk and ignored :: Ignoring it is unwise.
+= Map connections as well as individuals.
+~ Updates are written knowing the union will read them.
+! Indirect influence
+
+# P5 A B mining S 3
+What is the main sign that a facilitated session has aligned stakeholders?
++ They can each state the same priorities and accept them :: Shared understanding and commitment show alignment.
+- The session finished ahead of its planned time and nobody raised an objection before leaving the room :: Silence and speed prove little.
+- Every participant was given an equal number of items :: Equal shares are not alignment.
+- The facilitator produced a long set of notes :: Notes do not show agreement.
+= Alignment shows in shared, accepted priorities.
+~ Each names the same top two outcomes the next week.
+! Signs of alignment

@@ -1,0 +1,119 @@
+# P1 P I government S 4
+A border agency and its software supplier argue whether a delivered module is "easy to use". Neither had described what that meant. What should the project manager do now?
++ Agree with both what a named officer must manage to do unaided :: A concrete task gives both parties one test of the intent.
+- Ask the supplier to prove that the module follows recognised interface design standards in every screen and menu :: Standards do not show what this client meant.
+- Rely on the agency's opinion, because the client alone decides what is easy :: This leaves no agreed measure.
+- Refer the argument to the contract managers :: A contractual route skips clarification.
+= Turn subjective vision words into observable behaviour.
+~ "A new officer clears a lorry in four minutes on her second day."
+! Subjective terms
+
+# P1 P V engineering S 3
+A telecoms rollout's vision names "coverage for every household". Survey results show the last three per cent would cost as much as all the rest. What should the project manager do?
++ Put the trade-off to the sponsor for a clear decision on the aim :: The meaning of "every" is a direction decision with large consequences.
+- Quietly plan to cover ninety-seven per cent, since that is what any sensible organisation would do with these figures :: Narrowing the vision without a decision is not the project manager's call.
+- Proceed to cover all households, because the wording of the vision leaves no room for any discussion at all :: The sponsor may not have known the cost.
+- Record the remaining households as a risk :: The issue is certain and needs a decision.
+= When a vision meets reality, the owner should decide deliberately.
+~ Satellite service may meet the intent for remote homes.
+! Vision trade-off
+
+# P1 A I manufacturing S 4
+A squad member says the product vision "means whatever the loudest person wants". What does the project manager most need to find out?
++ Where readings of the vision have differed in real decisions :: Specific episodes show what is unclear and why.
+- Who in the squad speaks most often during planning sessions, and how the others could be given more time :: Facilitation matters but is not the core complaint.
+- Whether the member has been present at every planning session since the product vision was first written :: Attendance does not explain the differing readings.
+- Whether the member would prefer another squad :: This avoids the concern.
+= Investigate concrete examples to find the cause of confusion.
+~ Two conflicting priority calls in one month are a good starting point.
+! Investigating confusion
+
+# P1 A B construction K 2
+Which is the best place for a design-build team to refer to its vision?
++ In the conversations where priorities are chosen :: The vision earns its value when it guides choices.
+- In a sealed appendix of the contract, where nobody can alter a single word of it without a formal process :: Safe storage is not use.
+- Only in the speech given at the opening of the finished building, when the public and press are present :: Far too late to guide design.
+- In the footer of the drawing register :: Few people read footers.
+= Use the vision at the moment of decision.
+~ A design option review is a natural point.
+! Vision in decisions
+
+# P1 H I finance S 1
+A hybrid treasury project's sponsor and users describe different futures. Which technique best draws out and combines them?
++ A workshop where each group describes a working day after the change :: Concrete future scenes reveal differences and common ground.
+- A detailed requirements traceability matrix that links every stated need to a planned deliverable and test :: Traceability comes after direction.
+- A stakeholder register that rates the power and interest of each group involved in the treasury work :: Analysis helps engagement but does not create a vision.
+- A variance report on the budget :: Cost data says nothing about the future wanted.
+= Imagining the future together builds a common picture.
+~ Users describe month end without spreadsheets.
+! Future-day technique
+
+# P1 H V healthcare S 4
+A hybrid theatre scheduling project's surgeons say the vision was "agreed by managers about managers". What should the project manager do?
++ Hear which parts they reject and rework those with them and the sponsor :: Their objection must be understood and their stake reflected.
+- Present the surgeons with usage statistics showing that most other staff groups already support the statement :: Others' support does not answer their objection.
+- Ask the medical director to remind surgeons that the statement has been approved and applies to all staff :: Authority will not produce ownership.
+- Proceed and expect support after go-live :: Resistance may prevent go-live.
+= Rework exclusion into involvement.
+~ "No patient is cancelled for want of a kit we could foresee."
+! Excluded group
+
+# P1 H E mining N 3
+A hybrid autonomous haulage project's vision stressed removing drivers from danger. The owner's new priority is throughput, announced informally. The team reports confusion. What should come first?
++ Confirm with the sponsor whether the priority has truly changed :: Informal signals must be verified before direction or plans move.
+- Replan both streams around throughput, as the owner's wishes override any earlier statement of vision :: An informal remark is not a confirmed change.
+- Tell the team that safety remains the only aim and that informal remarks must not be repeated at work :: This may be wrong and suppresses information.
+- Survey the team on which they prefer :: Preference does not decide strategy.
+= Confirm a change of priority before redirecting the work on it.
+~ Both aims may stand, with safety as a condition.
+! Verifying priority change
+
+# P1 P I it S 2
+A project manager must present the vision for a network renewal to a finance committee. What should she emphasise?
++ The business outcome it enables and the risk it removes :: The audience needs the vision in terms it values.
+- The full list of switches and cables to be replaced, with the technical standard that each item must meet :: Technical detail does not convey the aim.
+- The agile and predictive methods that her team intends to use in different parts of the renewal work :: Method is not the vision.
+- The names of the team members :: Staffing is not the purpose.
+= Keep one vision and choose the emphasis for the listener.
+~ "Branches keep trading when one link fails."
+! Tailoring emphasis
+
+# P1 A V finance S 2
+A team's product owner promotes the vision with great energy, but stakeholders outside the sprint reviews still describe an older idea of the product. What should be added?
++ A regular, simple way of reaching those stakeholders with it :: Promotion must extend to all who hold a stake.
+- Longer sprint reviews, so that the product owner has more time to repeat the vision to those who already attend :: The problem lies with those who do not attend.
+- A rule that stakeholders may only give feedback after reading the current vision statement in full :: A barrier to feedback does not promote anything.
+- More energy in the reviews :: The audience there already understands.
+= Check who the message is not reaching.
+~ A short monthly note with one user story can do it.
+! Reaching absent stakeholders
+
+# P1 A I it S 3
+A team learns that a new platform rule will stop its app from tracking location in the background, which its vision depends on. What should happen?
++ Reconsider the vision with the product owner in light of the constraint :: The promised experience may no longer be possible as described.
+- Find an undocumented way round the platform rule so that the vision can be delivered exactly as it is written :: Evading platform rules is improper and risky.
+- Carry on with other backlog items and return to location features if the platform rule is withdrawn later :: Work may build on an impossible aim.
+- Remove the location stories only :: The purpose itself may be affected.
+= A hard constraint can reshape what is achievable.
+~ Check-in on arrival may serve the same need.
+! Platform constraint
+
+# P1 P B construction S 3
+A footbridge project's vision is being reviewed at a phase gate. Which question matters most?
++ Does the intended outcome still meet a real need? :: A vision is current only if its outcome is still wanted.
+- Is the wording of the statement still the same as that which appears in the approved project charter? :: Matching text proves nothing about relevance.
+- Have all team members attended at least one presentation of the vision since the project was started? :: Attendance is not a test of currency.
+- Is the statement under twenty words? :: Length does not show validity.
+= Review relevance, not just form.
+~ A new road crossing nearby may change the need.
+! Gate review question
+
+# P1 H B general K 2
+What is the main purpose of promoting a project vision?
++ To help people make choices that serve the same outcome :: A shared direction aligns decisions.
+- To replace the schedule and budget as the means by which the progress of the project is controlled :: Controls are still needed.
+- To make sure that no stakeholder ever raises a concern about the direction that the work is taking :: Concerns remain valuable.
+- To advertise the project team :: The vision is about outcomes.
+= Promotion exists to align behaviour.
+~ Two people who never meet still make compatible choices.
+! Purpose of promotion

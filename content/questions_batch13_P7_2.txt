@@ -1,0 +1,579 @@
+# P7 P B construction S 2
+A façade installer has finished the first of four identical blocks. What should the project manager do before the second block starts?
++ Gather the crew's lessons from block one and apply them to the plan for block two :: Repeated work gains most from immediate learning.
+- File the block one records and start block two as first planned :: Errors would be repeated.
+- Wait for all four blocks and then write one lessons report :: The later blocks lose the benefit.
+- Replace the crew so that block two gets a fresh view :: This discards the learning.
+= Apply lessons as soon as similar work is due.
+~ Fixing brackets are now pre-set on the ground.
+! Applying lessons early
+
+# P7 P I it A 1
+A data centre move is planned for a single weekend. The project manager must decide which roles need a named deputy with enough knowledge to act. Which roles come first?
++ Those whose absence that weekend would halt the move :: Deputies are most needed where there is no time to recover.
+- Those held by the longest-serving members of staff :: Service length does not show criticality.
+- Every role on the project, each trained to the same depth :: This is costly and unnecessary.
+- Those whose holders have asked to have a deputy appointed for them :: Requests may miss the critical ones.
+= Provide cover where time leaves no room for recovery.
+~ The storage engineer has a trained second.
+! Deputies
+
+# P7 A I construction N 1
+A design-and-build team works in short cycles. Its planner keeps the look-ahead logic in her head, and the team waits for her each Monday. What should be done?
++ Make the planning logic visible and have another member run the next look-ahead with her :: Visibility and practice end the dependence.
+- Ask her to start earlier on Mondays so that the team waits less for the plan :: The knowledge stays with one person.
+- Replace the look-ahead with no plan, so that nobody depends on her any longer :: Removing planning creates disorder.
+- Ask her to email the finished look-ahead to everyone on Sunday evenings :: Output alone does not share the logic.
+= Transfer the method, not only its results.
+~ A site engineer prepares week six while she coaches.
+! Sharing the method
+
+# P7 H V government S 1
+A programme merges two agencies' licensing work. Leaders ask for all knowledge from both to be documented before design begins. What should the project manager advise?
++ Target the knowledge that design and continuity depend on, and gather it in priority order :: Selective capture delivers value within the time available.
+- Agree, since a complete record is the only safe basis for design work of this size :: A complete record is rarely achievable and delays design.
+- Refuse, because documentation has no place until the new service is running :: Some knowledge is needed now.
+- Ask each agency to choose what to document with no shared criteria :: Gaps and overlaps would follow.
+= Not all knowledge needs capture; choose by need.
+~ Fraud checks and appeal rules come first.
+! Selective capture
+
+# P7 P V engineering S 1
+During planning, the project manager learns that a key calculation method lives in a spreadsheet built years ago by one engineer. Nobody else understands its formulas. What is the best action?
++ Have the engineer walk a second engineer through it and verify its results independently :: This spreads understanding and tests correctness.
+- Lock the spreadsheet so that nobody can change the formulas by accident :: Protection does not create understanding.
+- Keep using it, as it has produced accepted results for many years :: Hidden errors and dependence remain.
+- Copy the file to the project's shared drive so that it is safely backed up :: A copy transfers no knowledge.
+= Opaque tools built by one person are a knowledge risk.
+~ A wrong unit conversion is found in review.
+! Hidden logic
+
+# P7 A B healthcare K 2
+A team records a short talk after solving each new integration problem. What is the main strength of this practice?
++ The reasoning is captured while it is still clear :: Fresh accounts retain detail and context.
+- It takes the place of all testing of the integration :: Talks do not test software.
+- It proves to auditors that every team member attended :: A recording is not attendance.
+- It removes the need for anyone in the team to ask a colleague a question again :: Questions still arise.
+= Capture learning soon after the problem is solved.
+~ A ten-minute screen recording.
+! Timely recording
+
+# P7 P I finance S 2
+A payments project is to gather knowledge from an outgoing supplier whose contract ends in five weeks. Relations are cool. What should the project manager do first?
++ Check the contract's handover duties and agree a dated transfer plan with the supplier :: Clear obligations and dates give a firm basis for cooperation.
+- Ask the supplier informally to send over anything that it thinks the team may need :: Vague requests get vague results.
+- Threaten legal action so that the supplier takes the handover seriously :: Escalating conflict reduces cooperation.
+- Wait until the final week, when the supplier will be keenest to close out :: Too little time would remain.
+= Start from contractual duties and plan the transfer.
+~ Weekly shadowing sessions are listed with dates.
+! Supplier handover
+
+# P7 H I it S 2
+Support staff will run a new platform. The project manager wants them to build real understanding before release. What is the best way?
++ Have them join the build team for defect fixing in the final iterations :: Working on real faults builds practical skill early.
+- Send them the architecture document on the release date :: Late documents give no practice.
+- Invite them to the release celebration and hand over the passwords there :: This is no transfer at all.
+- Book a one-hour presentation by the lead developer in the week after release :: Too little and too late.
+= Bring the receiving team into the work before handover.
+~ A support engineer fixes a queue fault with a developer.
+! Early involvement of operations
+
+# P7 P E healthcare N 2
+A radiology project gathers requirements from a lead radiographer. Her account is clear, but observation shows staff at other sites work differently. What should the project manager do?
++ Gather from each site and agree which differences are needed and which can be standardised :: One informant cannot represent varied practice.
+- Use the lead's account, since her role gives her authority over radiography practice :: Role authority does not describe actual practice elsewhere.
+- Combine every variation into the system so that no site has to change how it works :: This adds cost and complexity without judgement.
+- Standardise on the practice of the largest site and inform the others after go-live :: Hidden needs may be lost.
+= Sample widely enough to reveal variation.
+~ One site scans children with a different protocol.
+! Representative sources
+
+# P7 A I general S 2
+A new joiner reports that the onboarding notes are out of date. How should the team respond?
++ Ask the joiner to correct them as they learn, with a colleague checking :: The newcomer sees gaps that veterans miss.
+- Thank the joiner and plan a rewrite for some time next year :: The notes stay wrong meanwhile.
+- Tell the joiner to ignore the notes and ask people instead :: The problem persists for the next person.
+- Have the project manager rewrite all the notes alone over one weekend without consulting the team :: The manager may not know the detail.
+= Each newcomer can improve the onboarding material.
+~ The setup steps are fixed on day two.
+! Onboarding feedback
+
+# P7 P B mining S 2
+Which is the best source for lessons before planning a second tailings lift?
++ The records and people from the first lift :: Direct prior experience is the most relevant.
+- A general article about project management in the mining industry :: It lacks site detail.
+- The marketing brochure of the earthworks contractor :: It is promotional material.
+- The organisation's travel expense records for the period of the first lift :: Expenses do not hold lessons.
+= Start with the closest previous work.
+~ Wet-season compaction was the main problem.
+! Prior project knowledge
+
+# P7 H V manufacturing S 2
+A plant's process experts give tidy descriptions in workshops, yet new lines built from them underperform. What gathering method is most likely to close the gap?
++ Watch the experts at work and ask them to explain choices as they make them :: Thinking aloud during work reveals judgement they omit when recalling.
+- Hold longer workshops with more experts in the room at the same time :: Recall in a room keeps leaving out the same things.
+- Send a questionnaire asking the experts to rate how important each step is :: Ratings do not reveal unstated steps.
+- Use the equipment supplier's settings in place of the experts' descriptions :: Local conditions differ from supplier defaults.
+= Experts often cannot recall what they do automatically.
+~ "I lower the speed when the film feels dry."
+! Think-aloud observation
+
+# P7 A V finance S 2
+A product owner holds all knowledge of why backlog items matter. Developers build what is written and often miss the need. What should change?
++ Involve developers in talks with customers and record the reason with each item :: Direct exposure and stated purpose spread domain knowledge.
+- Require the product owner to write far longer acceptance criteria for every item :: Detail still omits the underlying need.
+- Have developers send their questions by email and wait for answers before starting :: This slows work and adds little context.
+- Move the product owner's decisions to the lead developer :: This relocates the knowledge, not shares it.
+= Spread domain knowledge, including the why.
+~ Two developers sit in on a customer call.
+! Domain knowledge
+
+# P7 P I construction S 2
+A heritage restoration team finds that a mason's technique for lime pointing is essential and undocumented. Which gathering plan is best?
++ Photograph and describe the steps while apprentices practise under the mason's eye :: Record and practice together preserve the craft.
+- Ask the mason to sign a statement that the technique is standard :: A statement records nothing of the method.
+- Replace the technique with modern cement so that no special skill is needed :: This may damage the building.
+- Buy a general textbook on masonry and issue it to the apprentices to read at home :: A book cannot teach his hand skill.
+= Craft knowledge passes through guided practice.
+~ Apprentices point test panels first.
+! Apprenticeship
+
+# P7 H I healthcare S 2
+After a go-live rehearsal, the project manager has notes from observers, users and the help desk. What is the best way to turn them into knowledge?
++ Group them by theme, agree actions with owners and share the results with those who contributed :: Synthesis and follow-through make raw notes useful.
+- Forward all notes unedited to every member of the programme :: Readers would be overwhelmed.
+- Keep only the help desk notes, as they come from the front line :: Other views would be lost.
+- Store the notes for the closure report and take no action until then :: The go-live would not benefit.
+= Process observations into actions.
+~ Three themes: logins, printing and labels.
+! Synthesising observations
+
+# P7 A I it S 2
+Architects and developers sit apart, and design knowledge is often lost in handoffs. What is the best way to reduce the loss?
++ Have architects take part in building, working through problems with developers :: Direct collaboration removes the handoff.
+- Require architects to issue a longer design pack before each sprint begins :: Documents still lose context.
+- Add a sign-off step so that developers confirm they have read the design :: Reading is not understanding.
+- Ask developers to send a monthly list of design questions to the architects :: Monthly batches are too slow.
+= Fewer handoffs mean less knowledge lost.
+~ An architect pairs on the first service.
+! Reducing handoffs
+
+# P7 P V manufacturing S 2
+A firm moves a product line abroad. The receiving plant has copies of all drawings, but first batches fail. What should the project manager arrange?
++ Exchange visits so that staff from both plants run the process side by side :: Tacit process knowledge moves with people working together.
+- A fresh set of drawings with larger print and translated title blocks :: The failures point beyond the drawings.
+- A stricter inspection at the receiving plant with rejection of all doubtful parts :: Inspection catches faults but teaches little.
+- A weekly report from the receiving plant listing the number of failed batches :: Counting failures does not transfer skill.
+= Drawings rarely carry all process know-how.
+~ The old plant pre-heats a mould, unrecorded.
+! Site-to-site transfer
+
+# P7 A B general S 2
+What is a simple way for a team to gather knowledge at the end of an iteration?
++ Ask what helped, what hindered and what to try next :: Three questions draw out usable learning.
+- Ask each member to rate colleagues out of ten :: Rating people harms openness.
+- Count the number of tasks that each person closed :: Counts do not gather learning.
+- Have the project manager state the lessons and ask the team to note them down :: The team's knowledge is then missed.
+= The retrospective is a routine gathering point.
+~ "Earlier test data would have helped."
+! Retrospective questions
+
+# P7 P I government S 2
+A policy adviser with key knowledge is on secondment elsewhere. The project needs her input on past consultations. What is the most practical approach?
++ Agree with her current manager a few short sessions on set questions :: A modest, agreed request respects her new role.
+- Demand her return to the project until all questions have been answered :: This is disproportionate.
+- Do without her input and repeat the past consultations from the start :: Repeating work wastes money and goodwill.
+- Send her a long list of questions at short notice and expect a full reply within two days :: Unagreed demands are likely to fail.
+= Former members can still be a source, if access is arranged.
+~ Three half-hour calls cover the main points.
+! Access to former members
+
+# P7 H V construction S 2
+A modular building firm wants factory and site teams to learn from each other. Each writes its own lessons, which the other never reads. What is the best change?
++ Run joint reviews of each delivered module and agree changes on both sides :: Learning moves when both discuss the same work.
+- Merge the two lessons files into a single large document stored centrally :: Merging does not make anyone read it.
+- Require each team to sign that it has read the other team's lessons monthly :: Signatures do not produce learning.
+- Have the project manager summarise each file and email it to the other team :: One-way summaries lose discussion.
+= Bring producers and users of knowledge together.
+~ Lifting points move after site feedback.
+! Joint reviews
+
+# P7 P I it S 1
+A project manager inheriting a half-finished project finds its former lead still in the company. What should she ask about first?
++ Decisions, promises and risks that are not written down :: These are the knowledge most easily lost.
+- The former lead's opinion of each member's personality :: Personal judgements are a poor start.
+- The text of the project charter, read aloud :: The charter can be read directly.
+- The history of how the project's name was chosen and who first suggested it :: This has little value.
+= In a handover, look for what documents do not hold.
+~ A verbal promise to finance about reports.
+! Inherited knowledge
+
+# P7 A E engineering S 2
+A research and development team moves fast and resists documentation, saying working prototypes are enough. A certification body will later ask for design reasoning. What should the project manager do?
++ Agree light records of key choices and test results, made within each iteration :: This meets the future need with little drag.
+- Accept the team's view and write the design history after the product is complete :: Reconstructed history is costly and unreliable.
+- Impose a full formal documentation process on every experiment from today onwards :: Excess weight slows the work.
+- Ask the certification body to accept the prototypes in place of written reasoning :: Regulated evidence is unlikely to be waived.
+= Right-size documentation to its future use.
+~ A one-page record per major choice.
+! Just enough documentation
+
+# P7 P B general K 2
+What does shadowing involve?
++ Following an experienced person as they work, to learn how it is done :: It transfers tacit knowledge through observation.
+- Checking a colleague's work in secret to find faults :: Shadowing is open and for learning.
+- Reading the procedure manual alone at a desk :: That is self-study.
+- Copying another project's plan without any change :: That is reuse of a document.
+= Shadowing is learning by watching and asking.
+~ A new buyer sits in on negotiations.
+! Shadowing
+
+# P7 H I mining S 2
+A haulage automation project combines a fixed installation plan with iterative tuning. Tuning insights are shared only by word of mouth on shift. What should be added?
++ A shared tuning log with conditions and results, reviewed at shift change :: A simple record carries insights across shifts.
+- A rule that tuning may only be done by a single named engineer :: This concentrates knowledge further.
+- A monthly summary prepared from memory by the shift supervisors :: Memory loses detail.
+- Extra radio channels so that shifts can talk to one another while working :: Talk alone still leaves no record.
+= Record evolving insights where the next shift will see them.
+~ "Reduce speed on ramp two after rain."
+! Shift logs
+
+# P7 P E finance N 2
+A post-project review asks why lessons were thin. Entries were collected by a form sent at closure, answered by a quarter of people, mostly in one-line replies. Which redesign is most effective?
++ Short facilitated sessions at key events through the project, with entries agreed on the spot :: Timely, guided capture brings both participation and depth.
+- The same form at closure, with a prize for the first people who send it back complete :: Timing and depth remain poor.
+- A longer form with many compulsory fields, so that one-line replies become impossible :: Burden lowers response further.
+- A single interview with the sponsor at closure in place of the form sent to everyone :: One view is too narrow.
+= Redesign capture around timing and dialogue.
+~ A 30-minute session after user testing.
+! Facilitated capture
+
+# P7 A V general S 2
+A distributed team's knowledge sits in private chat threads between pairs. What should the team agree?
++ Put work questions in an open channel and move lasting answers to the shared base :: Open asking spreads answers and preserves the useful ones.
+- Ban chat and require all questions to be raised at the weekly meeting :: Delay would stall work.
+- Have each person save their private threads to a personal folder for later :: Knowledge stays hidden.
+- Ask the project manager to be copied into every private thread between members :: This adds surveillance, not sharing.
+= Default to open channels for work knowledge.
+~ Three people learn from one answered question.
+! Open channels
+
+# P7 P V healthcare S 2
+A clinical project gathers workflow knowledge, but staff examples include real patient names. What should the project manager ensure?
++ Capture the cases with identifying details removed and access controlled :: Learning is kept while privacy is protected.
+- Record everything as told, because accuracy matters more than anything :: This breaches privacy duties.
+- Stop using real cases and rely only on the written procedures :: Valuable tacit knowledge would be lost.
+- Keep the recordings with names on a team member's personal laptop for convenience :: This is a serious data risk.
+= Gather knowledge within data protection duties.
+~ Cases are labelled A, B and C.
+! Privacy in capture
+
+# P7 H B it S 2
+A team is about to gather knowledge from an expert. What should the project manager prepare first?
++ The questions and tasks the knowledge must support :: Purpose guides what to ask and record.
+- A large video storage account for everything that is said :: Storage is secondary.
+- A certificate to present to the expert after the session :: Recognition helps but is not first.
+- A list of the software tools the expert has installed on her computer :: This rarely matters.
+= Know why the knowledge is needed before collecting it.
+~ "How do we recover a failed batch?"
+! Purposeful gathering
+
+# P7 P I engineering S 3
+A lead engineer answers every question herself and instantly. Juniors have stopped trying to solve problems. How should the project manager coach her?
++ Suggest she ask what they have tried and guide them towards the answer :: Guided discovery builds lasting capability.
+- Suggest she refuse all questions so that juniors must manage alone :: Abrupt withdrawal leaves them stranded.
+- Praise her speed and ask her to keep answering as she does now :: Dependence would continue.
+- Move the juniors to another project where questions are fewer :: This avoids building skill.
+= Teach people to reason, not only to receive answers.
+~ "What did the load test show you?"
+! Coaching
+
+# P7 A I construction S 3
+Site engineers think the daily coordination board is only for reporting progress to the client. How can it become a place to share knowledge?
++ Invite crews to post problems and fixes, and take them up together :: Using the board for mutual help changes its purpose.
+- Add more progress charts so that the board looks more complete :: This reinforces reporting.
+- Have the client's representative write on the board each morning :: Client presence may inhibit crews.
+- Photograph the board daily and file the pictures in the project archive for the record :: Archiving does not prompt exchange.
+= Make team spaces serve exchange.
+~ "Anchor drill jams at level three: use the longer bit."
+! Team spaces
+
+# P7 P V government S 3
+A director praises staff who solve crises alone and late at night. The project manager finds that fixes are rarely explained to others. What should she propose to the director?
++ Recognise those who also teach the fix, so that crises are less likely to repeat :: Rewards shape whether knowledge is shared.
+- Stop praising anyone, so that no one competes to be the hero of a crisis :: Removing praise does not encourage sharing.
+- Require late-night fixes to be approved by the director in advance :: This slows crisis response.
+- Publish a league table of the number of crises each person has solved alone :: This deepens the hero habit.
+= Reward sharing, not only heroics.
+~ A thank-you goes to the author of a clear fix note.
+! Recognition
+
+# P7 H I general S 3
+Two teams use different approaches, one plan-driven and one agile, and look down on each other's methods. Knowledge needed by both is not moving. What helps most?
++ Give them a shared problem to solve together with clear common aims :: Cooperation on real work builds respect and exchange.
+- Convert both teams to the same method immediately to remove the difference :: A forced change raises resistance.
+- Keep the teams apart and pass knowledge through written reports only :: Distance keeps the prejudice.
+- Ask each team to present why its method is better than the other's :: This sets up a contest.
+= Shared goals reduce barriers between groups.
+~ Both design the cutover checklist.
+! Shared goals
+
+# P7 A B mining S 3
+A young surveyor shares a better method, and an older colleague mocks it. What should the project manager do?
++ Address the remark and invite the team to test the method :: Ideas are protected and judged on evidence.
+- Stay silent so that the two can settle it between themselves :: Silence permits mockery to spread.
+- Tell the young surveyor to wait until more experienced before offering ideas :: This discourages sharing.
+- Adopt the new method at once without any testing, to show support for the young surveyor :: Support should not skip verification.
+= Protect people who contribute ideas.
+~ Both methods are run on one bench.
+! Respect for contributions
+
+# P7 P I healthcare S 3
+Staff fear that writing down how they work will be used to cut posts after an automation project. What should the project manager do?
++ Work with leaders to give an honest account of plans before asking for their knowledge :: Trust depends on truthful information about consequences.
+- Promise that no posts will ever change, so that staff feel free to help :: A promise she cannot keep destroys trust.
+- Avoid mentioning the automation while gathering the process details :: Concealment will be discovered.
+- Offer a small bonus for each page of process notes that staff hand in :: Payment does not remove the fear.
+= Be truthful about what knowledge will be used for.
+~ Leaders explain retraining options first.
+! Honesty about purpose
+
+# P7 A V it S 3
+A highly skilled developer shares readily but so tersely that others feel foolish asking twice. What should the project manager do?
++ Give private, specific feedback and help him adopt patient ways of explaining :: Behaviour change keeps his willingness while easing learning.
+- Raise his manner at the retrospective so that the whole team can tell him :: Public criticism may make him withdraw.
+- Ask others to be less sensitive about how he answers their questions :: The barrier remains.
+- Stop asking him to share and have others learn from documents instead :: A willing source would be wasted.
+= How knowledge is offered affects whether it is received.
+~ He shows the code instead of saying "it's obvious".
+! Feedback on sharing
+
+# P7 P B engineering S 3
+What can a project manager do in the first team meetings to encourage sharing?
++ Agree that asking for help is normal and expected :: Early norms make sharing comfortable.
+- Tell members to solve their own problems before speaking :: This discourages requests.
+- Rank members by expertise on a public board :: Ranking may silence juniors.
+- Leave norms unspoken and see how the members behave over the first few months :: Unhelpful habits may settle.
+= Set the expectation of open help early in the project.
+~ "Stuck for an hour? Ask."
+! Team norms
+
+# P7 H E government N 3
+A programme rewards each contractor only for its own milestones. Lessons that would save another contractor months are not passed on. What intervention addresses the cause?
++ Seek a shared outcome incentive and a duty to exchange lessons through programme governance :: The commercial structure must make sharing worthwhile.
+- Send each contractor a courteous letter that asks it to be generous with what it learns :: Goodwill cannot overcome the incentive.
+- Have programme staff attend contractor meetings and quietly note anything reusable :: Covert collection harms trust and is partial.
+- Create a central portal where contractors may upload lessons if they wish to do so :: A tool leaves the incentive unchanged.
+= Align incentives with the sharing you want.
+~ A joint milestone pays both for a clean interface.
+! Contract incentives
+
+# P7 A I finance S 3
+A team's internal talks are always given by the same three people. How can the project manager widen participation?
++ Invite others to share small items, with a colleague helping them prepare :: Low stakes and support build confidence.
+- Order each member to give a one-hour talk by the end of the month :: Pressure breeds reluctance.
+- Stop the talks, since they reach only those three people's interests :: A useful habit would be lost.
+- Ask the three speakers to talk for longer so that they cover more topics :: Participation narrows further.
+= Lower the barrier to contributing.
+~ A five-minute "one thing I learned".
+! Widening participation
+
+# P7 P I mining S 3
+A drilling project mixes employees and short-term contractors, and contractors are left out of lessons sessions. What should the project manager do?
++ Include contractors in the sessions and share results with them too :: They hold relevant knowledge and need the learning.
+- Keep sessions for employees, since contractors will soon leave anyway :: Leaving is a reason to gather from them now.
+- Ask contractors to email lessons to a supervisor if they think of any :: This signals low value and gets little.
+- Hold a separate session for contractors and keep its results away from employees :: Separation defeats transfer.
+= Everyone with relevant knowledge belongs in the exchange.
+~ A contractor explains a bit-wear pattern.
+! Inclusion of contractors
+
+# P7 A E it N 3
+A team runs blameless reviews, yet members still omit details. The written reviews are sent to executives, who have twice questioned individuals afterwards. What should the project manager do first?
++ Take up the follow-up questioning with the executives and agree how reviews will be used :: Safety is undone by what happens after the review.
+- Remind the team that the reviews are blameless and that full detail is expected of them :: Their experience says otherwise.
+- Stop writing reviews, so that executives have nothing on which to question anyone :: Learning would be lost.
+- Have the project manager remove awkward details from each review before it is sent on :: This distorts the record.
+= Psychological safety depends on how leaders react.
+~ Executives agree to raise questions with the team as a whole.
+! Leader reactions
+
+# P7 P I general S 3
+A project manager wants experts to coach others, but their line managers refuse to release time. What should she do?
++ Show the line managers the delivery risk and agree time for coaching :: Resource owners need a clear case to commit time.
+- Ask experts to coach secretly during their other work :: Hidden work breeds conflict.
+- Drop coaching and rely on hiring when someone leaves :: Hiring cannot restore lost local knowledge.
+- Complain to the sponsor that line managers are obstructing the project, without first talking to them :: Escalating before discussion harms relations.
+= Negotiate time for knowledge transfer with resource owners.
+~ Four hours a fortnight are agreed.
+! Negotiating time
+
+# P7 H V it S 3
+A hybrid programme's developers share freely, but the infrastructure group, working to tickets, will not explain anything without one. What is the best approach?
++ Agree with that group's lead a standing slot for joint problem solving :: An accepted channel fits their way of working and opens exchange.
+- Raise a ticket for every question and accept the queue as it is :: Transfer would be very slow.
+- Have developers learn infrastructure on their own and bypass the group :: This risks faults and conflict.
+- Report the group's behaviour as a failure of teamwork to the programme board :: Escalation first damages cooperation.
+= Create channels that suit the other group's constraints.
+~ A weekly hour with one engineer.
+! Cross-group access
+
+# P7 P B finance K 1
+Why should a project manager identify critical knowledge early?
++ So that there is time to spread it before it is needed or lost :: Transfer takes time.
+- So that those who hold it can be paid less :: This has no bearing.
+- So that no further documents need to be written later on :: Documents may still be needed.
+- So that the project charter can be approved without any review by the sponsor :: The two are unrelated.
+= Early identification buys time to act.
+~ Six months is enough to train a second person.
+! Early identification
+
+# P7 A I engineering S 1
+A team adopting a new simulation tool has one member who has used it before. What is the sensible first step?
++ Use that member to coach others on a real, small task :: Applied coaching spreads the skill quickly.
+- Give that member all the simulation work from now on :: This creates a bottleneck at once.
+- Send the whole team on a long external course before any work starts :: Costly and delays the work.
+- Ask each member to learn the tool alone from the help pages :: Existing expertise is wasted.
+= Use existing expertise to seed the team.
+~ Pairs model one bracket together.
+! Seeding skills
+
+# P7 P V it S 1
+The business analyst is the only link between the project and a key user group, and knows their unwritten priorities. What should the project manager do?
++ Bring a second member into those sessions and record the priorities and their reasons :: Two relationships and a record reduce fragility.
+- Ask the analyst to promise not to leave before the project has closed :: A promise is not a safeguard.
+- Replace the analyst's sessions with a survey sent to all users :: A survey loses relationship and nuance.
+- Keep things as they are, because users prefer to deal with a single person :: The dependence remains.
+= Relationships and user insight are critical knowledge too.
+~ A developer attends every second session.
+! Relationship knowledge
+
+# P7 H E healthcare N 1
+Two areas are at risk. A nurse's knowledge of a legacy interface is needed for only two more months, before it is switched off. A technician's knowledge of device calibration will be needed for ten years, and he retires in a year. Only one can be addressed now. Which, and why?
++ The nurse's, if her loss before switch-off would stop the service, with the technician's scheduled next :: Urgency and impact decide order, and the other still has time.
+- The technician's, because knowledge needed for longer is always more important than short-term knowledge :: Duration alone does not set priority.
+- The nurse's, because nursing knowledge outranks technical knowledge in any healthcare project :: Profession is not a criterion.
+- Neither, until both can be handled together under one combined transfer plan :: Waiting raises both risks.
+= Weigh urgency, impact and the time available to transfer.
+~ Calibration training starts in month three.
+! Sequencing transfer
+
+# P7 P I general A 2
+A project manager has gathered notes from many interviews. What should she do before treating them as reliable?
++ Play them back to the contributors for correction :: Confirmation removes misunderstanding.
+- Publish them at once so that errors surface in use :: Errors in use may be costly.
+- Shorten each to one line to keep the file small :: Meaning would be lost.
+- Remove any point that only one person raised, because it cannot be true :: A single source may be right.
+= Verify captured knowledge with its sources.
+~ An interviewee corrects a deadline.
+! Playback
+
+# P7 A I government S 2
+A service team builds with users in short cycles. What is the most direct way to gather users' knowledge of their own work?
++ Have them try each increment on real tasks while the team watches :: Use of the product draws out knowledge that talk misses.
+- Ask a manager of the users to describe their work once at the start :: Second-hand and one-off.
+- Read the users' job descriptions before each planning session :: Job descriptions are generic.
+- Wait for users to send written change requests after the final release :: Too late to shape the product.
+= Working software is a prompt for knowledge.
+~ A clerk shows that scanning comes before typing.
+! Learning from use
+
+# P7 P I engineering S 1
+A commissioning plan lists tasks and dates but no people with specific know-how. The project manager wants to add what is missing. What is most useful?
++ Name, for each critical task, who can do it and who is learning it :: This shows cover and gaps against the plan.
+- Add everyone's home address to the plan for emergencies :: This is not knowledge information.
+- List the total number of staff available on each date :: Numbers hide who knows what.
+- Attach all the equipment manuals to the schedule :: Manuals do not name capable people.
+= Link know-how to tasks in the plan.
+~ Task 14: Yaw can, Esi learning.
+! Knowledge mapping
+
+# P7 H V finance S 2
+A bank's project gathers knowledge about manual overrides in lending. Staff describe the official rule but, off the record, say overrides are often made differently. What should the project manager do?
++ Create a safe way to describe actual practice and raise any control concern properly :: Honest capture matters, and breaches still need handling.
+- Record only the official rule, as unofficial practice should not be written down :: The system design would rest on fiction.
+- Record the informal practice and build it into the system without further comment :: This may embed a control breach.
+- Report the staff members by name to audit before gathering anything further :: This ends candour.
+= Learn the real practice and handle compliance issues responsibly.
+~ Risk and operations review the override pattern together.
+! Actual versus official practice
+
+# P7 A B general K 3
+Which statement about a knowledge sharing environment is correct?
++ It depends on safety, time and visible support :: All three make sharing likely.
+- It is created by buying a collaboration tool :: Tools alone do not change behaviour.
+- It forms only in teams that sit in one room :: Remote teams can share well.
+- It needs every member to have the same level of skill before anyone starts to share :: Differences in skill make sharing useful.
+= Environment is about conditions, not tools alone.
+~ Time is reserved and leaders join in.
+! Sharing environment
+
+# P7 P E construction S 3
+A contractor's supervisors believe that recording a delay lesson will be used against them in a pending claim. The project needs the learning. What should the project manager do?
++ Take legal advice and agree a factual, forward-looking way to capture it :: This respects the claim while preserving learning.
+- Insist on a full written admission of what went wrong for the lessons register :: This ignores legal exposure.
+- Abandon all lessons gathering until every claim on the project has been settled :: Learning would be lost for years.
+- Record the supervisors' remarks privately and include them without telling them :: This is a breach of trust.
+= Legal context shapes how lessons are gathered.
+~ The note covers access sequencing, not blame.
+! Legal constraints
+
+# P7 A I healthcare S 3
+A ward champion gets good results by coaching peers, but her shifts leave no overlap with the night team. What should the project manager arrange?
++ Rostered overlap and a night champion whom she coaches :: Structural support lets coaching reach the night team.
+- A poster in the night staff room with her telephone number :: Passive and unlikely to be used.
+- A request that she come in on her days off to coach at night :: Unfair and unsustainable.
+- An email to the night team telling them to ask the day staff about the system :: No real contact is created.
+= Design rosters so that knowledge can cross shifts.
+~ Two overlapping shifts in go-live week.
+! Champions across shifts
+
+# P7 P I manufacturing S 3
+A project manager notices that people share problems in the canteen but not in meetings. What is the most useful response?
++ Ask what makes meetings feel unsafe and change how they are run :: The contrast points to something in the meeting setting.
+- Move all formal project meetings into the canteen from now on :: The place is rarely the whole cause.
+- Ask one person to listen in the canteen and report what is said :: This would end the informal talk.
+- Accept it, since informal talk is enough to spread knowledge across the project :: Those absent miss it.
+= Learn why informal settings work and carry that over.
+~ Meetings start with one open question.
+! Safe settings
+
+# P7 H I engineering S 2
+A defence-style project requires formal records, while the development team learns through daily collaboration. How should knowledge be gathered?
++ Keep the required formal records and use daily collaboration for the rest :: Each need is met without duplicating everything.
+- Record every conversation formally so that nothing is missed by either side :: Overhead would be crippling.
+- Drop the formal records, as collaboration already spreads the knowledge widely :: Contract duties would be breached.
+- Let the team choose, and explain any gaps to the customer at the final audit :: Gaps found late are costly.
+= Blend formal records with collaborative transfer.
+~ Design decisions are logged; tips stay in the team base.
+! Hybrid knowledge capture
+
+# P7 A V general A 2
+A team keeps an open list of "things only one of us knows". Which follow-up gives it real value?
++ Pick an item each iteration, plan its transfer and check that another can do it :: Action and verification shrink the list.
+- Review the list each quarter and congratulate people on how long it has become :: A long list is a risk.
+- Share the list with the sponsor as proof that the team is aware of its risks :: Awareness is not reduction.
+- Ask each holder to add more detail about their own item on the list :: Detail does not spread the skill.
+= Turn visibility into planned transfer.
+~ This sprint, certificate renewal.
+! Acting on knowledge gaps
+
+# P7 P B it A 2
+A tester finds an unusual setup step needed for a test environment. What is the best immediate action?
++ Add it to the shared setup notes that the team already uses :: Others will find it when they need it.
+- Remember it and mention it if someone asks later :: Others may struggle meanwhile.
+- Email it to one colleague for safekeeping :: Knowledge remains narrow.
+- Include it in the project closure report when that report is eventually written :: Much too late.
+= Share small discoveries at once.
+~ "Clear the cache before running the suite."
+! Immediate sharing
+
+# P7 A I mining S 1
+A fleet software team has no one who understands how dispatchers really assign trucks. What knowledge gap should be addressed and how?
++ Domain knowledge, by spending shifts beside the dispatchers :: Direct exposure builds the understanding the software needs.
+- Coding knowledge, by sending developers on an advanced language course :: The gap is in the domain.
+- Vendor knowledge, by reading the truck maker's service manuals :: Manuals do not explain dispatch.
+- Management knowledge, by appointing a second project manager to the team :: This adds no dispatch understanding.
+= Identify gaps in domain as well as technical knowledge.
+~ A developer sits in the control room.
+! Domain gap

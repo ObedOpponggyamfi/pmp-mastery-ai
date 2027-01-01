@@ -1,0 +1,409 @@
+# R1 H I engineering S 5
+A design team's estimates assume that a senior analyst will do the modelling. In a hybrid project, the analysis feeds both planned equipment design and software iterations. A junior analyst has now been assigned. What should the project manager do?
++ Revisit the estimates and agree support or review time for the analyst who will now do the modelling work :: Changed skills alter effort and risk.
+- Keep the estimates, since the work itself has not changed and the role title is still analyst :: The title hides a real difference in experience.
+- Keep the estimates and ask the junior analyst to report only if the first deadline is missed or if the design lead raises a concern :: Waiting for a miss loses time.
+- Stop the design work altogether until the senior analyst becomes free to take it on again :: This may delay far more than necessary.
+= Estimates depend on who does the work.
+~ Two days of senior review a week may be cheaper than waiting.
+! Resource assumptions
+
+# R1 A I finance S 1
+Before choosing how to run a new budgeting tool project, the project manager wants to judge how much the requirements are likely to change. Which evidence is most useful?
++ How well users can describe the need now, and how often similar needs have shifted before :: Both show likely volatility of requirements.
+- The number of developers available, and the programming languages that each of them knows :: This concerns capability, not change in requirements.
+- The size of the approved budget compared with other projects in the same department :: Budget does not indicate volatility.
+- Whether the sponsor has used the word agile in the meetings held to discuss the tool :: A preference for a label is not evidence.
+= Judge uncertainty from the need and its history.
+~ If finance rules were rewritten three times last year, expect more change.
+! Assessing requirement volatility
+
+# R1 H I manufacturing S 5
+A hybrid product launch needs estimates for tooling and for an app. The tooling vendor gives durations in weeks and the app team uses story points. How should resource needs be brought together?
++ Express each stream's demand on shared people and money over the same calendar periods :: A common view of demand by period allows comparison without forcing one unit.
+- Convert every story point into a fixed number of hours and add them to the tooling weeks :: A fixed conversion misstates relative estimates.
+- Ask the tooling vendor to restate its durations in story points like the app team :: Points have no shared meaning across teams.
+- Leave the two sets of figures apart and let each lead request people when needed :: Shared demand would not be visible.
+= Integrate by time period and shared resource, not by forcing identical units.
+~ Both streams show that testers are needed in week 14.
+! Integrating estimates
+
+# R1 P V government N 5
+A census preparation plan needs 600 interviewer-days in a 20-day window. Each interviewer can work all 20 days, but about one in six usually drops out early and training takes two weeks. How should resources be planned?
++ Recruit and train more than 30 to cover expected drop-out :: Thirty gives exactly 600 days only if nobody leaves, and late replacements cannot be trained in time.
+- Recruit exactly 30 interviewers, since 600 divided by 20 gives the precise number required :: This ignores the known drop-out rate.
+- Recruit 25 interviewers and ask those who remain to work longer days for the whole window :: This starts short and overloads people.
+- Recruit 30 interviewers and begin to hire replacements only when somebody has left the work :: Training takes too long for that.
+= Resource plans should reflect known attrition and lead time.
+~ With one in six leaving, 36 recruits would keep about 30 in the field.
+! Resource requirements with attrition
+
+# R1 H E it N 6
+A programme's integrated plan shows every milestone as met. The programme combines predictive and agile workstreams. A reviewer notices that several milestones were redefined shortly before their dates so that they could be passed. What is the most serious consequence?
++ Decision-makers can no longer trust the plan to show the project's real position :: Moving the definition hides variance and defeats the purpose of a baseline.
+- The milestone names will differ from those in the original charter, which may confuse new staff :: Naming is a minor matter.
+- The team will have to spend extra time updating the status report each month in future :: Reporting effort is not the serious issue.
+- The suppliers may ask for their payment terms to be rewritten to follow the new milestones :: Possible, but secondary to loss of truthful control.
+= Baseline items change only through agreed control, not to make performance look good.
+~ "Test complete" quietly became "test started".
+! Milestone integrity
+
+# R1 A I construction S 2
+A kitchen design service wants to learn what layouts customers prefer before building a full configuration tool. What is the best first step?
++ Show simple prototypes to customers and record their choices and the reasons they give for them :: Cheap prototypes reduce uncertainty before major build.
+- Write a detailed specification of the full tool based on the opinions of the sales staff :: Staff opinion may differ from customer behaviour.
+- Build the complete configuration tool and then survey customers on whether they like it :: Learning would come after most of the spend.
+- Estimate the full tool bottom-up so that the sponsor can approve its total cost today :: The content is not yet known.
+= Prototype to learn before committing.
+~ Paper layouts tested with ten customers show that most start from the sink.
+! Prototyping
+
+# R1 P B engineering K 5
+Which technique estimates each small component of the work and then adds the results?
++ Bottom-up estimating :: It builds the total from detailed component estimates.
+- Analogous estimating :: This works from the total of a similar project.
+- Parametric estimating :: This multiplies a quantity by a rate.
+- Top-down target setting :: This divides a given total among the parts.
+= Bottom-up estimates are detailed and take more effort.
+~ Each of 40 work packages is estimated by its own owner.
+! Bottom-up estimating
+
+# R1 H V finance S 6
+A branch refurbishment and a new teller app are run as one hybrid project. Data shows that refurbished branches take longer to serve customers than before. What should the project manager do with this?
++ Investigate with both streams whether layout, software or training is the cause :: The outcome depends on both, so the cause should be found before acting.
+- Pass the data to the app team, since service time is measured by software and is theirs to fix :: The layout or training could be responsible.
+- Wait until all branches are refurbished so that the sample is large enough to be certain :: Waiting repeats a possible fault everywhere.
+- Remove service time from the measures, as it is an operational matter after handover :: It is a key sign of whether value is delivered.
+= Analyse outcome data across the whole solution.
+~ The new counter layout may place the card reader out of reach.
+! Cross-stream analysis
+
+# R1 P B general S 6
+At a phase end, what should the project manager check about the plan for the next phase?
++ That it still fits the latest information, constraints and business case :: Phase ends are natural points to confirm the plan and its value.
+- That it is identical to the plan first approved, so that nothing has been allowed to drift :: Approved changes and learning should be reflected.
+- That it contains more detail than the previous phase plan, whatever its content may be :: More detail is not the test.
+- That every team member has signed each page to show that they have read all of it :: Signatures do not show the plan is sound.
+= Use phase gates to re-examine assumptions and value.
+~ Lessons from design change how the build phase is sequenced.
+! Phase gate review
+
+# R1 A V healthcare S 4
+An agile team building a patient reminder service has a roadmap, but the hospital's procurement of the text-messaging provider takes four months. How should planning handle this?
++ Start the procurement early and build meanwhile against a stand-in for the provider until the service is ready :: Long-lead items are planned ahead even in adaptive work, and a stub keeps learning going.
+- Raise the procurement in the iteration where messages are first to be sent to patients :: Four months of waiting would follow.
+- Delay all development until the provider has been selected and the contract has been signed :: Much of the work does not need the provider yet.
+- Have a developer use a personal messaging account so that real texts can be sent at once while the hospital's own contract is still pending :: This breaches data protection and procurement rules.
+= Adaptive teams still plan for long-lead dependencies.
+~ Messages are logged on screen until the real gateway arrives.
+! Long-lead dependencies
+
+# R1 P I manufacturing C 5
+Three past press installations took 400, 440 and 480 hours for presses of 100, 110 and 120 tonnes. A new 150-tonne press is to be installed. Using the same rate per tonne, and adding 10% because the floor must be strengthened, what is the estimate?
++ 660 hours :: The rate is 4 hours a tonne, so 150 × 4 = 600, plus 10% gives 660.
+- 600 hours :: This applies the rate but leaves out the floor adjustment.
+- 484 hours :: This adds 10% to the average of the three past jobs.
+- 528 hours :: This adds 10% to the largest past job.
+= Scale by a consistent rate, then adjust for known differences.
+~ Record that the rate came from presses of 120 tonnes or less.
+! Adjusted parametric estimate
+
+# R1 P I construction S 4
+A project manager has a schedule, a budget and a risk register, prepared in that order. A new risk response needs a temporary access road. What should she do?
++ Add the road to scope, schedule and budget through the proper process , so that it is planned, funded and tracked :: A response that needs work must appear across the plans.
+- Leave the road in the risk register, which is where the response was first thought of :: It would not be scheduled or funded.
+- Fund the road from wherever money happens to remain and leave the schedule as it is :: Unplanned spend weakens control.
+- Ask the site team to build the road informally when they have a quiet spell of time :: Informal work may not happen when needed.
+= Risk responses that require work belong in the integrated plan.
+~ The road must be ready before the crane arrives.
+! Integrating risk responses
+
+# R1 H E engineering N 2
+A vehicle maker's battery project has hardware that takes nine months per prototype and software that can change daily. A director proposes that both adopt two-week sprints "to move as one". What is the best counter-proposal?
++ Keep cadences suited to each, and align them at integration points where real learning is tested :: Synchronisation comes from shared integration, not identical iteration length.
+- Adopt nine-month cycles for both, since the slower part must always set the pace of the faster one :: Software feedback would be wasted.
+- Accept the proposal, and count partly finished hardware as done at the end of each sprint :: This creates a false picture of progress.
+- Run the two as separate projects with no shared dates, so that neither team constrains the other :: The product needs both to work together.
+= Align on integration, not on ceremony.
+~ Simulators let software progress between hardware prototypes.
+! Cadence alignment
+
+# R1 P I healthcare S 2
+A hospital must move its blood store to a new room in one weekend, with strict temperature limits and a known set of equipment. Which approach suits the move?
++ A detailed predictive plan with rehearsed steps and a fallback if a step should fail :: The work is well understood and errors are costly.
+- A series of sprints during the weekend, each reprioritising what should be moved next :: Order should be settled and rehearsed beforehand.
+- An exploratory approach in which staff find the best way as the equipment is carried across :: Experiments with blood stocks are unsafe.
+- A light checklist written on the morning of the move by whoever happens to be on duty :: The consequences call for more preparation.
+= High consequence and low uncertainty favour detailed planning.
+~ The cutover sheet times each fridge from unplugging to verified temperature.
+! Cutover planning
+
+# R1 A I it S 5
+A team plans its capacity for the next iteration. One member has two days of leave, and the team usually spends a fifth of its time on support calls. What should it do?
++ Reduce the planned work to reflect both the leave and the usual support load , and protect the iteration goal from both :: Realistic capacity protects the iteration goal.
+- Plan a full load and let members work longer hours to cover the leave and support calls so that the iteration goal can stay as first proposed :: Sustainable pace is lost.
+- Plan a full load on the expectation that support calls will be quieter this time :: History says otherwise.
+- Reduce the load for the leave only, as support work does not count as project work :: It still consumes time.
+= Plan each iteration to the capacity that really exists.
+~ Five people for ten days, less two days of leave and 20% support, is about 38 days.
+! Capacity planning
+
+# R1 P B government K 1
+Which of these would increase a project's complexity most?
++ Many interdependent parties with conflicting goals :: Interdependence and conflict make outcomes harder to predict.
+- A large number of identical items to be installed :: Repetition adds volume more than complexity.
+- A fixed end date that is comfortably far away :: This is a constraint but not a strong source of complexity.
+- A team that has done the same work many times :: Familiarity reduces complexity.
+= Volume is not the same as complexity.
+~ Installing 5,000 identical meters is large; agreeing one data standard among nine bodies is complex.
+! Complexity drivers
+
+# R1 P E finance S 6
+The integrated plan assumed a regulator's approval in March. Approval is now uncertain, possibly any time between April and September. What is the soundest way to keep the plan useful?
++ Replan with scenarios and decision dates, showing which work can proceed in each :: It turns uncertainty into prepared choices instead of one false date.
+- Keep March in the plan until the regulator formally announces a different date :: The plan would be knowingly wrong.
+- Move the approval to September and baseline the latest case without further comment :: This may waste months and hides the range.
+- Remove the approval from the plan, since an unknown date cannot be scheduled :: It remains a key dependency.
+= Plan for ranges where single dates are not credible.
+~ Training and testing continue; live onboarding waits for the decision.
+! Scenario planning
+
+# R1 H I mining S 6
+A mine's hybrid project tracks construction by earned value and software by iteration results. The steering group asks for one combined figure of percentage complete. What should the project manager offer?
++ Progress by shared milestones and outcomes, with each stream's own measure beneath them :: This gives one view without pretending that unlike measures add up.
+- A single percentage formed by adding the two percentages together and dividing by two :: The streams differ in size and meaning.
+- The construction figure alone, as it is the larger and better established of the two measures :: The software position would be hidden.
+- A statement that hybrid projects cannot report overall progress in any meaningful way :: A useful view can be built.
+= Integrate at the level of outcomes.
+~ "Pit camera network live and alerts accepted" is one milestone for both.
+! Combined progress reporting
+
+# R1 P V construction N 6
+Site reports show that rain days are running at twice the number assumed, but the schedule is still on time because float is being used up. What should the project manager do?
++ Act now on the trend, reassessing remaining float and weather assumptions :: Float consumption is an early warning before the end date moves.
+- Report the schedule as on time and take no action until the finish date actually slips :: By then the options are fewer.
+- Add the lost days to the finish date at once and issue a revised baseline to all :: A baseline is not changed before options and approval.
+- Tell the contractor to work through heavy rain so that the float is no longer consumed :: This risks safety and quality.
+= Watch leading indicators such as float, not only end dates.
+~ External works can be resequenced ahead of the wettest month.
+! Float consumption
+
+# R1 A I government S 3
+A benefits service team releases monthly. The sponsor wants to know after each release whether to keep funding it. What should planning put in place?
++ Outcome targets for each release and a way of measuring them soon after it goes live :: Funding decisions need evidence of value.
+- A count of story points completed, reported against the number planned at the start :: Points measure effort and not value.
+- A final benefits study to be carried out one year after the last release has been made :: Too late to inform each decision.
+- A satisfaction question put to the project team about how well the release went :: The team is not the measure of user value.
+= Plan the feedback that will drive investment decisions.
+~ "Share of claims completed online without help" is checked two weeks after release.
+! Outcome-based funding
+
+# R1 A I it S 5
+A migration estimate was based on 2 million records. An agile team is moving data release by release. Profiling now shows 5 million, many needing cleaning. What should happen to the estimate?
++ Redo it using the new volume and quality findings, and show the effect on time, cost and resources to the sponsor :: The basis has changed materially.
+- Multiply the original figure by two and a half and report it without looking at data quality :: Cleaning effort does not scale only with volume.
+- Keep it and record the larger volume as a risk that might or might not affect the work :: It is now a fact.
+- Keep it and reduce testing so that the larger migration fits within the same figure :: This hides the change and adds risk.
+= Re-estimate when key quantities change.
+~ A sample of 10,000 records gives a cleaning rate per record.
+! Re-estimation triggers
+
+# R1 P B manufacturing K 5
+What is a resource calendar used for in planning?
++ Showing when people and equipment are available :: Availability shapes realistic durations and dates.
+- Listing the dates on which the steering group meets :: That is a meeting schedule.
+- Recording the price agreed for each type of material :: That belongs to procurement and cost data.
+- Setting out the order in which deliverables are accepted :: That is part of acceptance planning.
+= Schedules must respect availability.
+~ A test rig is booked by another project for all of June.
+! Resource calendar
+
+# R1 H V healthcare S 1
+A hospital wants new theatres and a digital booking system. The building design is mature; surgeons disagree on how booking should work. What is the most useful assessment to present to the sponsor?
++ The building is suited to predictive planning, while booking needs discovery and iteration first :: It identifies where uncertainty and disagreement lie and tailors accordingly.
+- Both are ready for detailed planning, because the sponsor has approved the total budget for them :: Approval does not resolve disagreement about booking.
+- Neither can be planned until the surgeons agree, so the theatres should wait for the booking system :: The mature building need not wait.
+- The booking system is minor, so it can follow the building plan and be specified by the architect :: Architects do not resolve clinical workflow.
+= Assess each part of the need on its own terms.
+~ Surgeons try two booking prototypes during the foundation works.
+! Differential assessment
+
+# R1 P E mining N 3
+A mine must choose between two tailings methods. One costs less to build; the other needs less water and land, which matters to the operating licence and local community. How should planning treat this?
++ Compare whole-life cost, licence and community effects as stated decision criteria :: Sustainability and stakeholder factors are part of the information a sound recommendation needs.
+- Choose the cheaper method to build, as the project is measured on capital cost alone :: Licence and long-term effects could outweigh the saving.
+- Choose the method with less water use without analysis, as it is clearly the greener one :: A recommendation still needs evidence and feasibility.
+- Leave the choice to the contractor who offers the lowest price for either of the methods :: The contractor does not carry the licence.
+= Make non-capital consequences explicit in planning decisions.
+~ Closure costs after twenty years may reverse the ranking.
+! Whole-life criteria
+
+# R1 H I general N 6
+A report shows that 60% of the budget has been spent when 40% of the work has been completed. The project has planned building work and an iteratively developed control system. What should the project manager conclude?
++ Cost performance needs investigation before the forecast is updated and shared :: Spend is running ahead of progress, though timing of payments must be checked.
+- The project is ahead of schedule, as money is being used faster than was expected :: Spend does not show schedule position.
+- The project is certain to overrun by half, and the sponsor should be asked for funds now :: Advance payments could explain part of it.
+- Nothing is wrong, because only the final total spent matters to the sponsor :: Early signals allow correction.
+= Compare spend with work done, then find out why.
+~ A large equipment deposit paid early would change the picture.
+! Spend and progress
+
+# R1 A E engineering N 4
+Each iteration, a sensor team delivers working firmware, but certification testing has been left for the end and takes five months. The release roadmap shows launch one month after the last iteration. What is the flaw?
++ The plan omits a long dependency that must start earlier or be built into increments :: Certification drives the date and cannot be squeezed in after development.
+- Iterative development is unsuitable for any product that has to be certified by an outside body :: Iteration can work with early and staged certification.
+- The iterations are too short to produce firmware that a certification body would agree to examine :: Iteration length is not the issue.
+- The roadmap should not show a launch date, since agile teams do not plan as far ahead as that :: Roadmaps commonly show target launches.
+= Plan external verification into the timeline.
+~ Pre-compliance tests every third iteration reduce late surprises.
+! Certification dependency
+
+# R1 H V general S 4
+Two component plans set different tolerances for the same delivery date. A hybrid project keeps separate plans for its hardware and software streams. What is the best action?
++ Agree one tolerance with those affected and correct both plans :: A single consistent rule is needed for control.
+- Apply the tighter tolerance quietly in reporting and leave both documents as they are :: The documents would still conflict.
+- Let each plan owner apply his own tolerance and report exceptions in different ways :: Reports would disagree.
+- Delete the tolerance from both plans so that any delay at all is escalated to the sponsor :: This removes delegated control.
+= Integrated plans must not contradict one another.
+~ Five days' tolerance is written once and referenced elsewhere.
+! Consistent tolerances
+
+# R1 H E government N 5
+A programme shares four security specialists between a predictive data-centre move and three agile product teams. Each team asks for them "as needed", and the move is slipping. What planning change is best?
++ Reserve named specialist capacity by period, ranked by programme priority, and review it regularly with team leads :: A scarce shared resource needs explicit allocation tied to priority.
+- Hire contract specialists for every team at once so that nobody has to share anyone with anyone else :: Hiring takes time and may not be funded.
+- Give the data-centre move the four specialists permanently and tell the product teams to do without :: The product teams' security needs remain.
+- Ask the specialists to decide each morning which request seems most urgent and to work on that :: Reactive choice favours the loudest request.
+= Plan constraints on scarce skills explicitly across all streams.
+~ Two specialists are booked to the move for weeks 10 to 14.
+! Scarce resource allocation
+
+# R1 P I manufacturing S 2
+A food producer is replacing ovens. The design is standard, but installation must fit into four planned shutdowns. What execution strategy should the project manager propose?
++ Phase the installation to match the shutdown windows :: The strategy is shaped by the operating constraint.
+- Install all ovens in one extra stoppage that the plant has not agreed to, to finish early :: This ignores the operating constraint.
+- Install each oven whenever the supplier can deliver it, stopping the line as required :: Production losses would be unplanned.
+- Run the installation as weekly sprints, deciding each Monday which oven to remove next :: Ovens and shutdowns need advance planning.
+= Execution strategy follows constraints on access.
+~ One oven per shutdown also lets lessons carry forward.
+! Phased execution
+
+# R1 A I finance S 3
+A team needs to know early whether a new fraud rule is blocking genuine customers. What should it plan into the first release?
++ Logging of blocked payments and a quick route to review them :: The data needed to judge the rule is captured from the start.
+- A long user guide explaining to customers why the new rule has been introduced :: Useful perhaps, but it yields no evidence.
+- A yearly audit of the rule by a department that is not involved in the project :: Far too slow.
+- A larger server so that the rule can be applied to payments without any delay at all :: Performance does not show false blocks.
+= Build measurement into the increment.
+~ A daily list of blocked payments that customers dispute.
+! Instrumentation
+
+# R1 P V it S 2
+A sponsor asks for agile delivery of a network replacement because "it is faster". Equipment has a twelve-week lead time and the design must be fixed before ordering. What should the project manager say?
++ Fix and order the core predictively, and iterate only where change is cheap and feedback useful , which protects the lead time :: The recommendation follows the nature of the work while meeting the concern for speed.
+- Agree to run the whole replacement in sprints, ordering equipment a little at a time as needed :: Each order would wait twelve weeks.
+- Decline any adaptive element, as network projects are by their nature always wholly predictive :: Configuration and pilots can be iterative.
+- Agree to call the plan agile while keeping it exactly as it would otherwise have been :: A misleading label helps nobody.
+= Speed comes from fitting the method to constraints.
+~ Site configurations are piloted and refined while hardware ships.
+! Advising on approach
+
+# R1 H I construction S 3
+A smart building project must give facilities staff the data to run it after handover. When should those data needs be defined?
++ Early, so that both the equipment design and the software can provide them :: Data needs affect sensors, naming and interfaces.
+- At handover, when the facilities staff can see the finished building and decide then :: Missing sensors would be costly to add.
+- After the first year of operation, when the staff know which readings they have missed :: This guarantees gaps.
+- During software testing, since data is a matter for the software stream alone :: Physical design determines what can be measured.
+= Operational information needs are design inputs.
+~ Agreed equipment names let alarms identify the right pump.
+! Operational data requirements
+
+# R1 P E healthcare S 5
+An estimate for staff training uses 2 hours per person for 300 people. A pilot shows that night staff need separate small sessions and refresher help. What is the best revision?
++ Estimate the groups separately, using the pilot data for each and adding the support that night staff showed they need :: Different conditions need different rates.
+- Keep the single rate, since an average for 300 people will absorb the differences :: The pilot shows that it will not.
+- Raise the rate for all 300 people to that of the slowest group in the pilot :: This overstates most of the work.
+- Remove night staff from the estimate and ask their managers to train them unaided :: The need does not vanish.
+= Segment an estimate when the work differs materially.
+~ Day staff at 2 hours and night staff at 3.5 hours with ward support.
+! Segmented estimating
+
+# R1 P B engineering S 1
+What should the project manager examine to judge the size of a new project before planning it?
++ Its deliverables, effort, cost, duration and the groups affected :: Magnitude has several dimensions.
+- Only the approved budget, since money is the measure that every sponsor understands :: Cost alone misses effort and reach.
+- Only the number of people in the core team, since they will do nearly all of the work :: Many others may be affected.
+- The length of the charter, as a longer charter normally shows a much larger project :: Document length is not a measure.
+= Consider magnitude from several angles.
+~ A cheap change touching 4,000 users is not small.
+! Project magnitude
+
+# R1 A V manufacturing N 6
+A cumulative flow chart for an improvement team shows the "waiting for test" band widening each week. What is the best planning response?
++ Balance the flow by limiting new work and helping to clear testing before pulling anything further into development :: A growing queue marks a bottleneck.
+- Start more items so that developers are never idle while testing catches up with them :: This enlarges the queue.
+- Remove the testing column from the chart so that items count as done sooner :: Hiding the queue does not clear it.
+- Raise the velocity target for the developers in order to show faster overall progress :: Developers are not the constraint.
+= Use flow data to find and relieve constraints.
+~ Two developers take on test preparation for a fortnight.
+! Flow bottleneck
+
+# R1 P B it K 4
+Why is an integrated plan approved before the main execution work begins?
++ To give an agreed basis for carrying out and controlling the work :: Approval sets shared expectations and authority.
+- To prevent any change being made to the project from that point onwards :: Changes remain possible through control.
+- To move responsibility for delivery from the project team to the sponsor :: The team remains responsible.
+- To avoid the need to report progress until the project has been closed :: Progress is reported throughout.
+= Approval creates commitment and a reference point.
+~ The sponsor's approval releases the teams and funds.
+! Plan approval
+
+# R1 H V it S 5
+A hybrid plan shows the data-centre team's tasks in detail, but the software stream appears as one bar called "development". The two have several handovers. What should be improved?
++ Show the software releases and items that the handovers depend on , with owners and dates or ranges :: Enough detail is needed to manage interfaces, without tasking out the whole backlog.
+- Break the software bar into a daily task plan for every developer for the whole year :: This is false precision and hard to maintain.
+- Remove the software bar, as adaptive work has no place in an integrated plan :: Integration needs both streams.
+- Colour the bar to show the software team's own confidence in finishing on time :: Colour does not show handovers.
+= Give integrated plans the detail that coordination requires.
+~ "API release 2" feeds the data-centre load test.
+! Right level of detail
+
+# R1 P B finance S 4
+Who should contribute to developing the integrated project management plan?
++ The team and relevant stakeholders, coordinated by the project manager :: Those who know and must carry out the work should shape it.
+- The project manager alone, so that the plan has a single and consistent voice :: Key knowledge and commitment would be missing.
+- The sponsor alone, since the sponsor provides the money that pays for the plan :: The sponsor authorises rather than writes it.
+- An outside consultant, so that nobody in the organisation can later be blamed for it :: Ownership would be lost.
+= Plan with the people involved.
+~ The support desk adds the cutover cover that others forgot.
+! Collaborative planning
+
+# R1 A E government N 1
+A policy team calls its project "simple" because there are only five people on it. Their service depends on three other agencies' data, and public reaction is unpredictable. What is the most useful challenge?
++ Team size says little; the dependencies and uncertain reaction should shape the approach to planning and monitoring :: Complexity arises from the environment as much as the team.
+- Five people are too few, so the team should be doubled before any planning is attempted :: More people do not remove the dependencies.
+- The team is right, because small teams can respond quickly to anything that happens :: Agility does not remove complexity.
+- The project should be treated as large, with full predictive documents for all of it :: Heavier documents do not fit uncertainty.
+= Judge complexity by interdependence and uncertainty.
+~ A data-sharing delay in one agency could stall the whole service.
+! Hidden complexity
+
+# R1 P I mining C 5
+A haul road job has 36,000 cubic metres to move. One excavator moves 600 a day and is available 5 days a week. The work must finish in 6 weeks. How many excavators are needed?
++ 2 excavators :: Total needed is 60 excavator-days, and 30 working days are available, so 2.
+- 1 excavator :: One would take 60 working days, or 12 weeks.
+- 6 excavators :: This divides the 36,000 by one week's output for a single day.
+- 3 excavators :: This assumes only 20 working days in the six weeks.
+= Resources needed equal total effort divided by time available.
+~ Add allowance for breakdowns before fixing the figure.
+! Resource calculation
+
+# R1 H I government S 6
+A sponsor asks whether the project is likely to finish on budget. The project reports a construction stream and an agile software stream. What should the project manager base the answer on?
++ A forecast from actual performance, known changes and remaining risks :: Forecasts combine evidence and what lies ahead.
+- The original budget, which remains the official figure until the project has closed :: The baseline is not a forecast.
+- The team's general mood about the work, as gathered at the last monthly meeting :: Opinion alone is weak evidence.
+- The amount spent so far, on the basis that spending has not yet passed the total :: This says nothing about the remaining work.
+= Answer with a forecast, not the baseline.
+~ "Likely 4% over, mainly from the extra survey."
+! Forecasting

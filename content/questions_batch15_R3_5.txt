@@ -1,0 +1,229 @@
+# R3 A I healthcare S 3
+A nursing rota app could launch for one ward in six weeks or for the whole hospital in nine months. Ward managers doubt it will work at all. What is the best recommendation?
++ Launch on one willing ward, measure the effect and then decide how to extend :: Real evidence answers doubt and limits exposure.
+- Wait for the hospital-wide launch, so that doubting managers cannot judge the app from one small and unfinished trial :: Doubt grows while nothing is shown.
+- Require every ward to use the first version at once, so that resistance has no chance to organise against it :: Forced use of an early version damages trust.
+- Present a business case again with more detail :: Paper will not settle practical doubt.
+= A small real release builds evidence and confidence.
+~ Ward C cuts rota queries by half in a month.
+! Proof through release
+
+# R3 P I construction S 4
+A hospital car park project's forecast final cost has grown to exceed the expected income over its life. The sponsor asks for your advice. What should be included?
++ Options to redesign, phase or stop, each with future costs and benefits :: The sponsor needs a forward-looking choice.
+- A recommendation to carry on, since a car park is clearly useful and the excavation has already been completed by now :: Usefulness and sunk work do not establish value.
+- A plan to raise parking charges in the figures until the project shows a positive return again :: Unsupported income assumptions mislead.
+- Only the updated cost, without comment :: A figure alone does not support a decision.
+= Lay out alternatives on a future basis.
+~ One deck instead of two may restore a positive return.
+! Options on weakened case
+
+# R3 H I it S 1
+A sponsor says the new intranet must be "modern". Staff say they cannot find policies. What should the project manager use as the basis for value?
++ Time and success in finding policies, with modern design as a means :: It ties value to a real need.
+- The sponsor's wording, by adopting the latest visual style and animated features that competing organisations use :: Style alone will not help staff find anything.
+- The number of pages migrated from the old intranet, which is easy to count and report to the sponsor each week :: Moving pages can move the problem.
+- The team's own preference for a framework :: Technology is not the value.
+= Translate aspirations into outcomes users can feel.
+~ Finding the leave policy falls from five minutes to thirty seconds.
+! Outcome-based definition
+
+# R3 A V mining S 2
+A fleet app backlog holds a fix for data that occasionally goes missing, and several new reports that managers request. Trust in the figures is falling. What should the product owner most likely do?
++ Fix the data loss first, as the reports are worth little if the figures are doubted :: Reliability underpins the value of everything built on it.
+- Deliver the new reports first, because managers asked for them and the missing data affects only a small share of records :: More reports on doubted data add little.
+- Alternate one report and one partial fix per sprint, so that both the managers and the users see steady progress :: Partial fixes leave trust damaged.
+- Ask managers to check figures by hand :: This moves the cost to users.
+= Some defects destroy the value of other features and move to the top.
+~ Buffering records when the signal drops.
+! Reliability before features
+
+# R3 P B finance K 2
+In a benefit-cost comparison of projects of very different size, what should be remembered?
++ A higher ratio does not always mean a larger total net gain :: Ratios hide scale.
+- The ratio already includes the size of each project, so the higher one always adds more money to the organisation :: A small project can have a high ratio and small gain.
+- The larger project must always be preferred, whatever its ratio, because large investments matter more :: Size alone is not value.
+- Ratios cannot be used for projects at all :: They are widely used, with care.
+= Look at both ratio and net gain.
+~ 10 returning 30 nets 20; 100 returning 180 nets 80.
+! Ratio versus scale
+
+# R3 A I general S 1
+An online course team must decide what learners value: more videos or faster feedback on exercises. What should they do?
++ Try faster feedback with one group and compare completion with another :: A small experiment gives behaviour, not opinion.
+- Ask the course authors which they believe helps learners more, as they have taught the subject for many years :: Authors' belief is a hypothesis.
+- Build both fully over the next two terms and then survey all learners about which one they noticed most :: This spends much before learning anything.
+- Add videos, since they are easier to produce :: Ease does not indicate value.
+= Test competing value ideas cheaply.
+~ Tutors reply within a day for one cohort.
+! Value experiment
+
+# R3 H V government S 3
+A border agency's new system must replace passport checking at all posts. Posts differ greatly in traffic. Leadership wants benefit early but cannot accept failure at the main airport. What sequence is best?
++ Prove at a mid-sized post, then move to the airport once it is stable :: It gives early, meaningful learning at tolerable risk.
+- Begin at the main airport, because that is where the greatest volume and therefore the greatest benefit can be found :: A first failure there would be unacceptable.
+- Begin at the quietest post, where traffic is a few travellers a day and almost any fault would go unnoticed :: It would not test the system meaningfully.
+- Switch all posts together overnight :: This maximises exposure.
+= Balance early benefit against the cost of early failure.
+~ A regional airport runs it for two months first.
+! Rollout sequence
+
+# R3 P I manufacturing S 3
+A furnace replacement cannot be split, but new monitoring software for the old furnace could be fitted now and reused later. What should be considered?
++ Fitting the monitoring early to gain energy insight before the replacement :: A separable part can give value now.
+- Holding the software until the new furnace arrives, as predictive projects should deliver every element on one date :: Nothing requires a single date.
+- Cancelling the furnace replacement and relying on the monitoring software to deliver all the intended savings :: Monitoring cannot replace the asset.
+- Fitting it without a power isolation permit :: Safety rules still apply.
+= Look for separable elements with their own early benefit.
+~ Burner tuning from the data saves gas this winter.
+! Separable benefit
+
+# R3 A E finance S 5
+A product team reports that a new feature raised transactions by 10 percent. It was released in the same week as a large marketing campaign. What should the project manager ask before the figure goes to the sponsor?
++ How the feature's effect was separated from that of the campaign :: Without that, the claim is unsupported.
+- Whether the figure can be rounded up, since a larger number will make the case for the next round of funding stronger :: Inflation is dishonest.
+- Whether marketing would agree to leave its campaign out of the report so that the team's result is clearer :: Hiding a cause misleads.
+- How many story points the feature took :: Effort does not explain the rise.
+= Do not attribute a change to your work without a way to separate causes.
+~ Compare users with and without the feature during the campaign.
+! Confounded results
+
+# R3 H B construction K 4
+What is the purpose of reviewing value at a phase gate?
++ To decide whether to continue, change or stop :: Gates are decision points.
+- To check that every team member has recorded the hours worked during the phase in the correct timesheet system :: That is administration.
+- To approve the final payment to all suppliers before any of the later phases of the work have been started :: Payment follows contract terms.
+- To replace the need for a risk register :: Risks are still managed.
+= A gate asks whether further investment is justified.
+~ Design gate: costs, benefits and risks reviewed.
+! Gate purpose
+
+# R3 P I government S 2
+Mandatory, high-value and desirable requirements have been mixed into one unranked list. What should the project manager do first in ordering them?
++ Separate what is mandatory, then rank the rest by value :: Obligations are not optional, the rest compete.
+- Rank all of them together by the number of stakeholders who have mentioned each one during the requirements workshops :: Popularity cannot outrank a legal duty.
+- Ask the development team to order the list by technical difficulty so that the easiest items are delivered early on :: Ease is not value or obligation.
+- Deliver them in list order :: The list has no ranking.
+= Sort by necessity before comparing value.
+~ Data protection items go in first; conveniences are ranked.
+! Mandatory first
+
+# R3 A I it S 3
+A team can spend a sprint building a complete settings page or a rough version of the core search that users need daily. What should normally come first?
++ The rough core search, so users gain value and can guide its refinement :: Core use delivers value and feedback.
+- The complete settings page, because finishing one thing to a high standard is better than leaving anything rough :: A polished side feature adds little.
+- Half of each, so that the sprint review shows progress on both the central and the supporting parts of the product :: Neither half may be usable.
+- A design document for both :: Documents give no user value.
+= Deliver the core thinly before polishing the edges.
+~ Search by name only, then add filters.
+! Core first
+
+# R3 H V healthcare S 5
+A new discharge process cut average stay by half a day, but readmissions have risen. The project's only stated measure was length of stay. What should the project manager do?
++ Raise the readmissions with the sponsor and clinical owner and add it to the benefit review :: Value includes harmful side effects of the change.
+- Report the shorter stay as the benefit and leave readmissions out, since they were never listed in the project's measures :: Omitting them hides possible harm.
+- Reverse the whole process at once, before anyone has checked whether the new discharge steps are the cause of the rise :: The link needs investigation.
+- Wait for next year's annual report :: Patient harm may continue.
+= Look beyond the chosen measure for unintended effects.
+~ Check whether early discharges lacked follow-up calls.
+! Unintended effects
+
+# R3 P V it S 5
+A software replacement's benefit depends on staff using new automated matching, but many still match by hand. The project closes next month. What should the project manager do?
++ Agree adoption actions and measures with the operations owner before closing :: The benefit needs a plan and an owner beyond closure.
+- Close on schedule and leave adoption to chance, since the matching function has passed all of its acceptance tests :: An unused function yields no benefit.
+- Keep the project open indefinitely until every member of staff has given up matching transactions by hand :: Operations should own adoption.
+- Remove the manual option without warning :: This risks disruption and resistance.
+= Transfer the benefit, not just the product, at closure.
+~ Weekly automatic match rate reviewed by the team leader.
+! Transition of benefits
+
+# R3 A B general K 5
+What is a "vanity metric"?
++ A figure that looks impressive but does not guide decisions :: It flatters without informing.
+- A measure that shows how much each team member contributed to the success of the most recent delivery cycle :: That is not the meaning.
+- Any measure that is shown to the sponsor in a chart rather than being written out in the text of a status report :: Presentation does not make it vanity.
+- A metric with no numbers in it :: Vanity metrics are usually numbers.
+= Prefer measures that would change what you do.
+~ Total registrations rise while active users fall.
+! Vanity metric definition
+
+# R3 P I mining S 3
+A new explosives magazine must be complete to be licensed, but the access road upgrade is independent and would cut haulage delays now. What should the project manager propose?
++ Complete and hand over the road first while the magazine work continues :: The independent part can pay back early.
+- Use part of the unfinished magazine for storage while the remaining security works and licence checks are completed :: Unlicensed storage is unlawful and dangerous.
+- Hand over the road and magazine together, so that operations receive only one set of documents to file and maintain :: Convenience does not justify delayed benefit.
+- Drop the road upgrade :: This loses value without reason.
+= Release what can lawfully and safely stand alone.
+~ Trucks use the new road four months early.
+! Independent component
+
+# R3 A V government S 4
+After two releases of a grants system, applications have risen but so has the share that are ineligible, adding to assessors' work. What should the product owner consider?
++ Adding early eligibility checks, since the net value now depends on quality of applications :: Feedback shows where value is being lost.
+- Celebrating the higher number of applications and continuing with the features that will attract still more of them :: More ineligible applications add cost.
+- Asking assessors to work faster so that the planned roadmap does not need to change at this stage of the project :: Pressure does not address the cause.
+- Closing the online route :: This discards the benefit gained.
+= Reorder the backlog when results reveal a new constraint on value.
+~ A five-question screener before the full form.
+! Feedback-driven order
+
+# R3 H I finance S 2
+A payments backlog mixes features, security fixes and platform work. Each is argued for in different terms. What helps compare them?
++ Express each in terms of value gained, loss avoided and urgency :: A common language makes trade-offs possible.
+- Give each category a fixed third of every sprint for the whole project, whatever is waiting in that category at the time :: Fixed shares ignore changing value.
+- Rank features above all else, since only features can be shown to customers and can directly bring in new revenue :: Avoided loss is also value.
+- Let whoever argues longest decide :: This is no basis for value.
+= Translate different kinds of work into comparable value terms.
+~ A fraud fix avoids losses; a new wallet adds fees.
+! Common value terms
+
+# R3 P B engineering K 1
+Which document first sets out why a project is worth doing?
++ The business case :: It justifies the investment.
+- The work breakdown structure, which shows all of the deliverables that the project team has to produce :: That defines the work, not the reason.
+- The communications management plan, which sets out who is to receive information and how often they get it :: That covers communication.
+- The issue log :: That records current problems.
+= The business case states need, options, costs and benefits.
+~ Why replace the pumps: energy, failures and compliance.
+! Justification document
+
+# R3 A I engineering S 1
+A test-rig team asks whom their increments are for, since the final customer is two years away. What is the best answer?
++ The design engineers who use each result to make decisions now :: Internal users receive real value.
+- Nobody until the final customer takes delivery, so increments should be treated only as internal progress markers :: This loses near-term value and feedback.
+- The project manager alone, who needs regular evidence that the team is working hard and keeping to its plan :: Status is not the purpose.
+- The finance department :: It does not use the test results.
+= Identify who can act on each increment today.
+~ Early fatigue data changes the bracket design.
+! Internal users of value
+
+# R3 H E healthcare S 2
+A regional health programme can fund either a specialist centre that saves about 20 lives a year or a prevention app expected to save about 30, with much wider uncertainty, from 2 to 60. What should the project manager recommend?
++ Present both with their uncertainty and consider a staged trial of the app before committing :: A trial can narrow the uncertainty before the choice is locked in.
+- Choose the app, because its central estimate of 30 is higher than 20 and the range around it can safely be ignored :: The range materially affects the decision.
+- Choose the centre, because any option with uncertainty in its estimate should be rejected in health spending :: All estimates carry some uncertainty.
+- Let the better presenter decide :: Presentation quality is not evidence.
+= Show uncertainty and buy information where it could change the choice.
+~ Six months of app data from one district.
+! Uncertain value
+
+# R3 P I general S 4
+A lecture hall upgrade was justified by rising enrolment, which has now fallen for two years. Design is complete and tendering is next. What should the project manager do?
++ Ask the sponsor to confirm the need against current forecasts before tendering :: Tendering creates commitment.
+- Issue the tender as planned, as the design has already been paid for and would otherwise have to be set aside :: Design cost is sunk.
+- Reduce the hall size without approval so that the project better matches the lower number of students :: Changes need authority.
+- Wait silently for enrolment to recover :: The sponsor needs to know.
+= Check the need before making commitments.
+~ A smaller flexible room may meet the revised forecast.
+! Confirming the need
+
+# R3 A V manufacturing S 5
+A line-side dashboard's stated benefit is quicker response to faults. Response time fell sharply in month one and has drifted back by month three. What should the project manager arrange?
++ Find why the gain faded and agree with the line owner how it will be sustained :: Benefits must hold, not merely appear.
+- Record the month one figure as the achieved benefit, since it proves that the dashboard is capable of delivering it :: A temporary gain is not the benefit.
+- Replace the dashboard with a new design straight away, before asking supervisors how they have been using it :: The cause is unknown.
+- Stop measuring response time :: This hides the problem.
+= Check that benefits last, not only that they appear.
+~ Alerts were muted after too many false alarms.
+! Sustaining benefits

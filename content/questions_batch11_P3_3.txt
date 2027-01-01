@@ -1,0 +1,449 @@
+# P3 P I mining S 2
+A haul road project's survey lead has the skill to set daily survey priorities but has been told to send them to the project manager each morning. Crews often wait. What should the project manager change?
++ Let the lead set the daily priorities within the weekly plan and report exceptions :: Authority moves to the person with the skill, with a clear boundary.
+- Ask for priorities the evening before so that there is time to approve them :: The unnecessary approval remains.
+- Give the crews their own authority to pick survey points whenever they are waiting :: This bypasses the lead and may conflict.
+- Review the waiting time again in a month :: It delays an obvious remedy.
+= Remove approvals that add delay without reducing risk.
+~ Crews start at shift open with a published list.
+! Removing approval delay
+
+# P3 A V it S 3
+A team finds that a needed interface is owned by another team that will not reply. The developers propose building their own copy. What should the scrum master do?
++ Help the team weigh the cost of a copy while pursuing the owning team through the right channel :: It solves the dependency without creating blind duplication.
+- Approve the copy immediately, because a self-organising team may choose any solution it likes :: Duplication affects others and long-term cost.
+- Tell the team to stop the feature until the owning team eventually answers :: Passive waiting stalls value.
+- Ask the developers to use the interface by reading the other team's database directly :: It creates a fragile, unapproved coupling.
+= Weigh workarounds while actively clearing the dependency.
+~ Management agrees a contact and a date for the interface.
+! External dependency
+
+# P3 P B general S 4
+A team asks the project manager to tell the sponsor that the planned review dates are unworkable. What should the project manager do before taking this to the sponsor?
++ Understand the team's reasons and the evidence for them :: Accurate advocacy begins with knowing the case.
+- Promise the team that the sponsor will agree to move the dates as they have asked for them :: The outcome cannot be promised.
+- Change the dates in the schedule so that the sponsor sees the team's preferred version first :: This bypasses change control.
+- Ask each member to email the sponsor separately to show the strength of feeling :: A campaign is not a case.
+= Gather the facts before representing a concern.
+~ Review dates collide with a statutory inspection.
+! Informed advocacy
+
+# P3 H V engineering S 5
+On a hybrid vehicle programme, electrical engineers think in test cycles and marketing staff think in customer launches. Meetings end with each group restating its view. What should the project manager do?
++ Frame the discussion around shared decisions and ask each group to show what drives its view :: Making the underlying constraints visible turns difference into input.
+- Hold the meetings separately and pass each group's conclusions to the other in a summary :: It reduces mutual understanding.
+- Give marketing the final word, since the product exists to serve customers and must launch :: Rank between functions does not solve the problem.
+- Limit each group to five minutes :: Shorter restating is still restating.
+= Use differing perspectives by linking them to a common decision.
+~ Both see that a late test cycle moves the launch by a month.
+! Bridging perspectives
+
+# P3 A I manufacturing S 6
+A production improvement team is confident and skilled but has drifted into improving things that do not affect the project goal. What is the most suitable leadership response?
++ Restate the goal and let the team re-choose its work against it :: Direction is given on purpose while method stays with the team.
+- Take back the backlog and assign every item yourself until the goal has been reached :: It removes autonomy that is not the problem.
+- Leave the team alone, as skilled people will return to the goal in their own time without help :: Drift may continue.
+- Praise the improvements and extend the project's end date to fit them in :: This accepts scope drift.
+= Skilled teams still need a clear purpose.
+~ The team drops label redesign and returns to changeover time.
+! Purpose and autonomy
+
+# P3 P I finance S 2
+A treasury project's team members escalate every disagreement about design to the project manager. Each can be settled by the people involved. What should she do?
++ Agree with the team which matters they settle themselves and coach them in doing so :: It builds capability with clear limits.
+- Continue to decide each case quickly, since fast decisions keep the project on its schedule :: The dependency grows.
+- Refuse to hear any further disagreement, whatever its subject or the risk attached to it :: Some matters should reach her.
+- Appoint one senior member as the permanent judge for all design disputes that arise in the team :: It moves the dependency to another person.
+= Empowerment includes the authority to resolve disagreements.
+~ Two analysts settle a file format and record the reason.
+! Team-level resolution
+
+# P3 A B general K 5
+Which practice best helps a team make use of the different strengths of its members?
++ Making members' skills and interests visible and drawing on them when work is chosen :: Knowing who brings what lets the team draw on it.
+- Giving every member an identical share of each type of task so that work is strictly equal :: Equal shares ignore strengths and learning aims.
+- Keeping each member permanently on the one task that they already do best of all :: This blocks growth and creates dependency.
+- Letting the quickest volunteers choose first every time :: It favours speed over fit.
+= Use strengths deliberately while still allowing people to learn.
+~ A team skills matrix shows who wants to learn testing.
+! Skills visibility
+
+# P3 P V healthcare S 1
+A theatre equipment project manager learns that two team members believe they may leave early on Fridays under their old manager's custom. The project has Friday commissioning slots. What should she do?
++ Explain the Friday commitment, hear their constraints and agree a clear arrangement :: The expectation is reset openly and fairly.
+- Report both members to human resources for leaving early without any permission :: They followed a custom that nobody had withdrawn.
+- Quietly move all Friday commissioning to other days so that the subject never arises :: It may not be possible and avoids the issue.
+- Let the custom stand and ask others to cover :: Others carry an unagreed burden.
+= Do not assume that expectations carry over unchanged between managers.
+~ They stay on commissioning Fridays and take time back later.
+! Resetting expectations
+
+# P3 A E it S 3
+A team's velocity is steady, but the same kind of production fault returns every few weeks and is fixed quickly each time. The team is proud of its response speed. What should the project manager do?
++ Help the team see the pattern and give prevention a place in the backlog :: Fast repair is not the same as solving the problem.
+- Celebrate the response speed and make it the team's main measure of quality from now on :: It rewards recurrence.
+- Appoint a support person to handle each recurrence so that development is not interrupted :: The cause remains.
+- Require a written apology from the developer whose change brought the fault back again :: Blame discourages honest analysis.
+= Reward the removal of causes, not only quick recovery.
+~ A missing input check is added at the source.
+! Recurrence prevention
+
+# P3 P I construction S 4
+A client's representative asks a site team directly to add a canopy "while you are at it". The team feels unable to refuse. What should the project manager do?
++ Take the request on herself and handle it through change control :: The team is protected and the request gets a proper route.
+- Let the team build the canopy if the foreman judges that there is time to spare for it this week :: This is unapproved scope.
+- Tell the team to refuse firmly and to say that the client has no right to ask them anything :: It places a hard conversation on the team.
+- Ignore the request, as it was not made in writing and will probably be forgotten :: The client expects a response.
+= Stand between the team and pressure that it should not have to absorb.
+~ The representative is given a priced change option.
+! Shielding from scope pressure
+
+# P3 A V government S 2
+A benefits service team is asked to organise its own support rota. It produces one that leaves the newest member with most weekend cover. What should the project manager do?
++ Ask the team to check the rota against a fairness rule that it agrees :: It keeps ownership while surfacing the fairness problem.
+- Rewrite the rota herself, since the team has shown that it cannot be trusted with the task :: This withdraws empowerment.
+- Accept the rota, because a self-organising team's decisions should never be questioned at all :: Fairness still matters.
+- Tell the newest member to raise a formal grievance if unhappy with the weekend cover :: A newcomer is unlikely to feel able to.
+= Empowerment can be guided by principles without being revoked.
+~ The team adopts equal weekend counts per quarter.
+! Fair self-organisation
+
+# P3 P V it S 5
+A data centre project's night shift is mostly contractors whose first language differs from that of the written procedures. Steps are being misread. What should the project manager do?
++ Work with the shift to rewrite key steps visually and check them in practice :: It adapts the material to the people who use it.
+- Require the contractors to pass a language test before they are allowed on the next night shift :: It may exclude skilled people and takes too long.
+- Ask the day shift to leave longer written notes explaining each step in more detail :: More text adds to the difficulty.
+- Remind the whole shift that the written procedures are mandatory and must be read in full :: This does not aid understanding.
+= Design work instructions for the people who must follow them.
+~ Photographs and port colours mark each patching step.
+! Accessible procedures
+
+# P3 A I engineering S 6
+A team in its first weeks together agrees politely with every suggestion and rarely questions. What should the leader do to help it develop?
++ Invite challenge, show that it is welcome and model admitting uncertainty :: It builds the safety that honest debate needs.
+- Delegate all decisions at once so that members are forced to disagree with one another :: Forcing conflict early can backfire.
+- Enjoy the harmony and move quickly through decisions while everyone is still agreeable :: Untested agreement hides risks.
+- Assign one person to argue against every proposal made by anyone for the rest of the project :: A fixed role soon loses meaning.
+= Early teams often need the leader to make disagreement safe.
+~ The lead says, "What am I missing?" and waits.
+! Psychological safety
+
+# P3 P I general S 3
+A team is considering two suppliers' software tools to fix a scheduling problem and is about to choose on price. What should the project manager suggest first?
++ List what any solution must be able to do and then score both of the tools against that list :: Criteria tie the choice to the problem.
+- Buy the cheaper tool and replace it later if it turns out that it does not solve the problem :: Replacement may cost far more.
+- Buy the dearer tool, because a higher price usually means that more problems are covered :: Price does not show fit.
+- Ask each supplier which tool it would recommend :: Each will favour its own.
+= Agree the criteria before comparing solutions.
+~ Offline use turns out to be essential.
+! Solution criteria
+
+# P3 H V manufacturing S 4
+A factory hybrid project's operators say that sprint reviews are held in an office and use software screens, so they cannot judge the changes. What should the project manager do?
++ Move reviews to the line and demonstrate on the real equipment :: The team's and users' needs shape how they take part.
+- Send operators a recording of each review so that they can watch it in their own time at home :: It shifts the burden and removes dialogue.
+- Ask supervisors to attend in the operators' place and report what they think they would say :: This filters out first-hand knowledge.
+- Train all operators to read the software screens first :: It delays useful feedback.
+= Speak up for the conditions that let people contribute.
+~ An operator shows that gloves cannot use the touch screen.
+! Enabling participation
+
+# P3 P I it S 5
+A systems team has one member who joined from auditing. Colleagues ask why she is included when she cannot configure servers. What should the project manager do?
++ Give her a visible part in the design of controls and show the team how her work prevents rework :: Her different skill earns its place through real contribution.
+- Ask her to learn server configuration before she joins any further technical discussions :: It ignores the skill she brings.
+- Move her to the reporting stream so that colleagues no longer question why she is there :: This removes the needed perspective.
+- Tell colleagues that the sponsor insisted on including her :: It undermines her standing.
+= Help the team see what different expertise adds.
+~ Her early log review avoids a failed audit finding.
+! Valuing different skills
+
+# P3 A V healthcare S 2
+A clinical app team may decide its own sprint content with the product owner. A senior clinician outside the team keeps telling developers to drop items, and they comply. What should the project manager do?
++ Reaffirm who decides sprint content and give the clinician a route through the product owner :: It protects the team's authority while using the clinician's insight.
+- Let developers judge each request, as a senior clinician probably knows what patients need :: The agreed decision rights are being bypassed.
+- Bar clinicians from speaking to developers for the rest of the project :: Useful clinical contact would be lost.
+- Add the clinician to the development team so that the instructions become legitimate :: It does not settle who decides.
+= Empowerment needs defence against informal override.
+~ Requests are reviewed in refinement each week.
+! Protecting authority
+
+# P3 P E mining S 3
+A processing plant team has proposed a fix for a pump failure that will cost little and can be done today. It has not identified the cause, and the pump is safety critical. What should the project manager do?
++ Treat the fix as containment only, and require cause analysis before closing the problem :: Temporary action is separate from permanent correction.
+- Apply the fix and close the issue, since the pump runs again and production can continue :: The cause may strike again with worse effect.
+- Refuse any temporary fix and keep the pump stopped however long the analysis may take :: This ignores safe containment.
+- Record the fix as the root cause so that the report is complete :: It is false and misleading.
+= Separate containment from correction.
+~ A temporary seal holds while vibration data is examined.
+! Containment and correction
+
+# P3 A B finance S 1
+Members of a new agile team disagree about what "ready for review" means, and half-finished work keeps reaching reviewers. What should the team do?
++ Write a short shared checklist and apply it before work moves on :: A visible shared expectation removes the guesswork.
+- Leave each reviewer to set a personal standard and return work that does not meet it :: The standard would vary.
+- Have the scrum master inspect every item before any reviewer is allowed to see it :: It adds a gatekeeper.
+- Stop reviews until trust has improved :: Quality would suffer.
+= Make entry expectations explicit on the board.
+~ Tests pass and the description says what changed.
+! Ready for review
+
+# P3 P V engineering S 6
+A project manager's open-door, consensus style works for her local team. A newly added overseas group expects a clear decision from the leader and reads her questions as uncertainty. What should she do?
++ Explain how decisions will be made, and adjust how she leads the group as mutual trust grows :: It adapts to expectations while building shared understanding.
+- Keep her style unchanged and assume the group will come to understand it over time unaided :: Misreading may damage confidence.
+- Become directive with both teams so that no one can see any difference in how they are treated :: It disrupts a working team.
+- Ask for a local manager to lead the overseas group in her place :: This avoids adapting.
+= Leadership style should consider cultural expectations without stereotyping.
+~ She states options, gives her view and then invites challenge.
+! Cultural adaptation
+
+# P3 P I government S 4
+An archive project team has met a hard milestone after weeks of extra effort. The steering group's minutes mention only the remaining backlog. What should the project manager do?
++ Report the achievement, and the extra effort that lay behind it, to the steering group :: Decision makers should know what the team delivered.
+- Ask the team to clear the backlog quickly so that the next minutes sound more positive about them :: It adds pressure without recognition.
+- Tell the team that steering groups never notice effort and that it should not be expected :: This damages morale.
+- Add the milestone to the project archive :: Filing it does not inform anyone.
+= Carry successes upward as well as risks.
+~ A short note names the milestone and what it unlocks.
+! Recognising delivery
+
+# P3 A B general K 6
+What does a situational approach to leadership suggest?
++ Adjust the amount of direction and support to the person's readiness for the task :: Readiness differs between people and tasks.
+- Choose one style that suits your personality and apply it steadily to everyone you lead :: The approach argues for flexibility.
+- Always delegate, because people perform best when they are given complete freedom :: Some need more support.
+- Use directive leadership until the project has passed its midpoint :: Timing alone does not decide style.
+= Match leadership behaviour to the situation.
+~ A novice gets step-by-step help; an expert gets goals.
+! Situational leadership
+
+# P3 P E manufacturing S 2
+A paint line project team was told it owns quality decisions. When it rejected a batch, the operations manager shipped it anyway. What should the project manager do?
++ Take up with the operations manager who has authority to release rejected batches, and settle it :: Conflicting authority must be resolved for empowerment to mean anything.
+- Tell the team to keep rejecting batches and to ignore whatever happens to them afterwards :: This leaves the quality risk and the confusion.
+- Advise the team to relax its standard so that fewer of its decisions are overturned :: It lowers quality to avoid conflict.
+- Withdraw the team's quality role without telling it :: It hides the problem.
+= Make decision authority real and agreed across functions.
+~ Releases over a rejection now need a signed concession.
+! Conflicting authority
+
+# P3 A I it S 5
+A team plans a hackathon to improve onboarding. Only developers are invited, although support staff hear users' difficulties daily. What should the project manager suggest?
++ Include support staff from the start in forming the problem and the ideas :: Those with the experience help define what to solve.
+- Let developers build first and ask support staff to test the winning idea afterwards :: Their insight arrives too late.
+- Ask support staff for a ticket count and give it to the developers before the day :: Numbers alone lose context.
+- Run a second, separate event for the support staff next year :: The two views never meet.
+= Bring differing experience in when problems are framed.
+~ Support staff show where most users abandon set-up.
+! Inclusive problem framing
+
+# P3 H E it S 1
+A hybrid platform team has a plan-driven security group that expects two weeks' notice of releases, and an agile group that releases when ready. Releases are now being blocked. What should the project manager do?
++ Agree a release expectation both groups can meet, such as standard changes and a forecast calendar :: It sets a workable mutual expectation.
+- Instruct the agile group to release only once a quarter so that notice is always sufficient :: It sacrifices frequent delivery.
+- Instruct the security group to review releases on the same day, however large they are :: It ignores their real constraints.
+- Escalate every blocked release to the director :: Escalation does not fix the recurring gap.
+= Negotiate explicit expectations at the interface of two ways of working.
+~ Low-risk changes are pre-approved against a checklist.
+! Release expectations
+
+# P3 P I healthcare S 6
+A new graduate joins a validation team and is given the same brief instruction as the experts: "Write the protocol." She produces little. What should the project manager do?
++ Give an example, clearer steps and regular check-ins :: A novice to the task needs more direction and support.
+- Give her more time and freedom so that she can work out the approach in her own way :: Freedom without grounding stalls novices.
+- Pass the protocol to an expert and give her filing work until she has more experience :: It denies her a chance to learn.
+- Tell her that everyone received the same instruction and expect the same result from her :: Equal words do not mean adequate support.
+= Direct more when someone is new to a task.
+~ They agree a draft of section one by midweek.
+! Directing novices
+
+# P3 A V mining S 4
+Developers on a dispatch system say that the product owner changes priorities mid-sprint after calls from pit supervisors. They ask the scrum master to "do something". What should the scrum master do?
++ Coach the product owner on protecting the sprint and show the cost of the changes :: It addresses the source with the team's evidence.
+- Tell the developers to refuse every change until the sprint ends, whatever its urgency may be :: Genuine emergencies need a route.
+- Ask the pit supervisors to stop phoning anyone about the system for the rest of the release :: It cuts off important information.
+- Advise the developers to absorb every change without comment, as agile teams welcome change :: Welcoming change does not mean constant disruption.
+= Take the team's disruption to the person who can reduce it.
+~ Interrupted items are listed at the review.
+! Sprint focus
+
+# P3 P B general K 1
+Which is the best example of a clear team-level expectation?
++ "Reply to blocker messages within two working hours." :: It is specific and observable.
+- "Everyone should do their best to be responsive whenever other people need some help." :: It cannot be checked.
+- "Members are expected to be professional at all times and in all of their dealings." :: It is too general to guide action.
+- "Good communication matters." :: This is a sentiment, not an expectation.
+= Useful expectations are specific enough to observe.
+~ Anyone can tell whether the two hours were met.
+! Observable expectations
+
+# P3 H E government S 3
+A licensing project's team has a solution that works technically but breaks an accessibility obligation. The deadline is close and the team wants to release. What should the project manager do?
++ Keep the obligation as a condition of any solution and help the team find compliant options :: A solution that breaks a mandatory rule does not solve the problem.
+- Release on time and plan to correct the accessibility defects in a later phase of the project :: It knowingly breaches an obligation.
+- Let the team decide, since it is empowered to choose whichever solution it judges to be best :: Empowerment stays within legal limits.
+- Ask the sponsor to overlook the accessibility obligation this once so that the release date holds :: A sponsor cannot waive a legal duty.
+= Problem solving must respect mandatory constraints.
+~ A simpler form layout passes checks and ships on time.
+! Constraint-bound solutions
+
+# P3 A I construction S 5
+A site team uses a daily huddle where English is the only language used. Several skilled tilers say little but spot defects early. What should the project manager try?
++ Use sketches and a bilingual colleague, and invite the tilers to show issues at the work face :: It opens other routes for their knowledge.
+- Ask the tilers to report defects only through their foreman after the huddle has finished :: Detail and timeliness are lost.
+- Require all contributions in writing so that everyone has time to compose their English :: Writing may be a bigger barrier.
+- Shorten the huddle so that language matters less :: It reduces participation for all.
+= Find ways for skill to be shared beyond one language.
+~ A tiler points out an uneven substrate before laying starts.
+! Language inclusion
+
+# P3 P I it S 2
+A payroll upgrade team lead asks how much she can decide without the project manager. He answers, "Use your judgement." She keeps asking. What would help most?
++ Setting out together which decisions are hers, shared or his :: Named levels of authority remove uncertainty.
+- Repeating the assurance more warmly so that she knows that he has real confidence in her :: The limits are still unknown.
+- Refusing to answer her questions so that she is obliged to make up her own mind from now on :: It leaves her exposed.
+- Approving each decision quickly by message so that she is not kept waiting long :: The dependency continues.
+= Clarity about limits creates confidence.
+~ Vendor defects are hers; cutover dates are shared.
+! Delegation levels
+
+# P3 A V finance S 3
+A reporting team argues for an hour about why users ignore a dashboard. Nobody has spoken to a user. What is the most useful next step?
++ Observe a few users at work and test the team's assumptions against what is seen :: Direct evidence replaces guesses about the problem.
+- Redesign the dashboard with brighter visuals and release it in the next iteration to compare :: It builds on an untested assumption.
+- Have the team vote on the most likely reason and fix that one first of all :: A vote does not establish the cause.
+- Send a company-wide email urging staff to use the dashboard :: Urging does not reveal why.
+= Validate the problem with the people who have it.
+~ Users need the figures before the dashboard refreshes.
+! Validating the problem
+
+# P3 P V construction S 4
+A tunnelling team's estimate says a section needs ten weeks. The director asks the project manager to commit to seven and "motivate the team" to meet it. What should she do?
++ Show the basis of the estimate and discuss options that could truly shorten the work :: It represents the team's analysis and stays constructive.
+- Commit to seven weeks and tell the team that the director has complete faith in them :: It passes an unsupported target on.
+- Refuse to discuss any date other than ten weeks, because the team's estimate is final :: Estimates can be revisited with real options.
+- Record seven weeks in the plan but let the team work to ten :: Two plans deceive the director.
+= Defend sound estimates while offering real trade-offs.
+~ A second access shaft could save two weeks at added cost.
+! Defending estimates
+
+# P3 A B general S 6
+A coach notices that a scrum team can now handle its retrospectives well. What should the coach do next?
++ Let members take turns to facilitate the retrospective and offer them feedback afterwards :: Support is withdrawn as capability grows.
+- Keep facilitating every retrospective, since the team is used to the coach and results are good :: It holds back the team's growth.
+- Stop attending all team events immediately and move on without any discussion at all :: Withdrawal should be considered.
+- Introduce a stricter format that only the coach can run :: It increases dependency.
+= Good leadership reduces the team's need for the leader.
+~ A developer runs the next session.
+! Building independence
+
+# P3 P B engineering S 1
+When should a project manager revisit the expectations agreed with the project team?
++ When membership, work or circumstances change, and at regular intervals :: Expectations drift unless they are refreshed.
+- Only at project closure, so that they can be recorded with the other lessons learned :: Problems would go unaddressed.
+- Never, since changing agreed expectations would undermine the team's trust in them :: Fixed rules may stop fitting.
+- Only after a formal complaint has been made :: That is too late.
+= Treat expectations as living agreements.
+~ They are reviewed when commissioning begins.
+! Refreshing expectations
+
+# P3 H I mining S 5
+A tailings monitoring project has young data analysts and veteran dam operators. The analysts' model ignores signs that operators notice on foot. What should the project manager do?
++ Have both groups walk the dam together and turn what they observe into inputs for the model :: It combines field experience with analytical skill.
+- Trust the model, since sensor data is objective and the operators' impressions are not measured :: Sensors miss some conditions.
+- Drop the model and rely on the operators' daily walks as the only form of monitoring :: This discards useful capability.
+- Let each group report separately to the manager :: The insights stay divided.
+= Combine tacit and analytical knowledge.
+~ Seepage colour becomes a logged observation.
+! Tacit knowledge
+
+# P3 A V it S 2
+A team asks for permission to deploy to production without the release manager's approval. Its automated tests are still patchy. What should the project manager do?
++ Agree the evidence the team needs and widen its release authority in stages :: Authority grows as safeguards prove reliable.
+- Grant full release authority now, because trust is the most important part of empowerment :: The safeguards are not yet adequate.
+- Refuse the request permanently and keep the release manager's approval for every change :: It ignores how capability can grow.
+- Let the team deploy quietly at night without approval and review the results after one month :: Hidden releases carry unmanaged risk.
+= Extend empowerment progressively, matched to controls.
+~ Low-risk services come first.
+! Progressive empowerment
+
+# P3 P I finance S 6
+A regulatory filing is due tonight and a calculation error has just been found. The project manager usually decides by team discussion. What is the best approach now?
++ Take charge, assign the correction and the independent check, and review with the team afterwards :: Urgency calls for directive leadership followed by reflection.
+- Open a team discussion on how the error arose before anyone begins to correct the figures :: The deadline would be at risk.
+- Delegate the whole matter to the newest analyst as a chance to grow under real pressure :: The risk is far too high.
+- Miss the deadline so that the usual consensus process can be followed :: Process should serve the outcome.
+= Be directive in a genuine crisis.
+~ One person corrects, another verifies, and she files.
+! Crisis leadership
+
+# P3 A B healthcare K 4
+Why would a scrum master tell management that the team's test environment is repeatedly unavailable?
++ To get help removing an impediment that the team is not able to clear by itself :: Representing the team's obstacles is part of serving it.
+- To show that any missed commitment is management's fault and never the responsibility of the team :: The aim is not to assign blame.
+- To obtain a larger budget for the scrum master's own training and development plans :: That is unrelated.
+- To move the testing work out of the team :: It does not follow.
+= Escalate impediments that sit beyond the team's control.
+~ Management assigns an owner to the environment.
+! Escalating impediments
+
+# P3 H V healthcare S 6
+A hospital move combines a fixed relocation weekend with iterative design of new ward routines. How should the project manager lead across the two?
++ Direct tightly during the move and facilitate the ward teams in shaping routines :: Each kind of work calls for its own leadership behaviour.
+- Use one facilitative style throughout so that staff experience a consistent approach from her :: The move weekend needs clear command.
+- Use a directive style throughout, because patient safety rules out any experimentation at all :: Routines benefit from staff design and safe trials.
+- Let each ward choose its own move time and design its own routine without central coordination :: Moves must be coordinated.
+= Lead according to the nature of the work.
+~ Move weekend has a command desk; routines are trialled beforehand.
+! Dual-mode leadership
+
+# P3 P B engineering S 3
+A design team finds that two drawings of the same bracket disagree. Fabrication starts tomorrow. What should the project manager have the team do first?
++ Hold the affected part and confirm which revision is correct :: Contain the risk before fabricating from wrong data.
+- Fabricate from the newer file date and correct any misfit once the parts arrive on site :: A later date does not prove correctness.
+- Start a review of the whole document control process before touching either drawing :: It is useful later, not first.
+- Let the fabricator pick the drawing that is easier to make :: Design intent would be ignored.
+= Contain first, then fix the system.
+~ The designer confirms the revision within two hours.
+! Immediate containment
+
+# P3 A V general S 4
+A sponsor asks the scrum master which developer is slowest, so that he can be replaced. The team's data shows only team-level results. What should the scrum master do?
++ Explain that delivery is a team measure and ask what problem the sponsor is trying to solve :: It protects the team and addresses the real concern.
+- Rank the developers by the number of items each one closed in the last three sprints :: Item counts mislead and harm collaboration.
+- Name the newest developer, since newcomers are usually slower than their colleagues :: This is an unfounded judgement.
+- Promise to collect individual timesheets from next week :: It invites the same misuse.
+= Represent the team as a unit and redirect to outcomes.
+~ The real worry is a slipping release date.
+! Team-level accountability
+
+# P3 P E it S 5
+A global rollout team's members in one region never raise problems in group calls but share them candidly one to one afterwards. Issues surface late. What should the project manager do?
++ Provide ways to raise issues before calls, privately or anonymously, and act on them visibly :: It works with their comfort and builds trust to speak.
+- Insist that every problem be raised aloud in the group call or else not be considered :: Problems would stay hidden longer.
+- Stop inviting that region to calls and rely on one-to-one conversations alone from now on :: It separates them from the team.
+- Assume that silence means there are no problems and plan accordingly :: Experience already shows otherwise.
+= Offer more than one way to speak up.
+~ A pre-call form collects concerns by region.
+! Speaking-up channels
+
+# P3 A B manufacturing S 3
+A kaizen team has found five possible causes of label misprints. Time allows only one or two to be investigated now. How should it choose?
++ Use the team's defect data to rank the causes and start with the largest contributors :: A Pareto view directs effort where it matters most.
+- Take the cause that is simplest to investigate, whatever its likely share of the defects :: Ease alone may waste the effort.
+- Investigate all five lightly at once so that no team member's idea is left out :: Shallow work may settle nothing.
+- Let the line manager choose :: It ignores the evidence.
+= Prioritise causes by their contribution.
+~ Ribbon tension accounts for most misprints.
+! Pareto prioritisation
+
+# P3 P V government S 1
+A project manager finds that her team believes "on time" means the internal target date, while the sponsor reports against the later contractual date. What should she do?
++ State both dates, what each is for and which the team works to :: Removing the ambiguity lets the team plan honestly.
+- Hide the contractual date so that the team does not relax as the internal target approaches :: Concealment damages trust when discovered.
+- Use whichever date suits the audience at each meeting, without drawing attention to it :: Shifting definitions create confusion.
+- Delete the internal target and work only to the contract :: The margin may be needed.
+= Define key terms such as "on time" for everyone.
+~ The plan shows the target and the latest acceptable date.
+! Shared definitions

@@ -1,0 +1,339 @@
+# R7 P I healthcare S 3
+A ward refurbishment must meet infection control rules during works as well as on completion. The contractor's plan covers only the finished ward. What should the project manager require?
++ A construction-phase infection control plan agreed with the hospital before work starts :: Compliance applies to how the work is done too.
+- A deep clean of the ward on the last day before patients return to it :: It does not protect patients during works.
+- A statement that the contractor is experienced in hospital work :: Experience is not a plan.
+- A final inspection by infection control staff after handover :: Harm could already have occurred.
+= Regulation can govern the method as well as the product.
+~ Sealed barriers and negative air pressure are set up first.
+! Compliance during works
+
+# R7 A I government S 3
+A team releases a form that collects citizens' data. The law requires collecting only what is needed, but the backlog asks for many "nice to know" fields. What should the project manager do?
++ Ask the product owner to justify each field against its purpose and drop the rest :: Data minimisation is a design requirement.
+- Collect all the fields now and decide later which of them should be deleted :: Collection itself would breach the rule.
+- Keep the fields but mark them optional, which removes any legal concern :: Optional collection still needs a purpose.
+- Leave the choice to developers :: Purpose is a business and legal matter.
+= Build privacy duties into backlog decisions.
+~ Date of birth stays; marital status goes.
+! Data minimisation
+
+# R7 H V engineering S 3
+A certification body will audit a signalling project built with fixed hardware phases and software iterations. Team members cannot say which evidence the auditor expects. What should the project manager do now?
++ Agree an evidence list and timing with the body and assign each item to an owner :: Knowing expectations early prevents gaps.
+- Collect every document the project has ever produced and hand it all over at the audit :: Volume does not guarantee the needed evidence.
+- Wait for the audit findings and then create whatever is reported as missing :: Some evidence cannot be recreated.
+- Ask software staff to stop iterating until the audit has finished :: Iteration is not the problem.
+= Plan assurance evidence before it is needed.
+~ Test witness records must be made on the day.
+! Certification evidence
+
+# R7 P E mining S 3
+A tailings facility raise is designed to the legal minimum safety factor. Site data now suggest weaker ground than assumed. What should the project manager do?
++ Pause the affected work and have the design reassessed by qualified engineers :: Compliance rests on actual conditions.
+- Continue, because the design was approved and met the legal minimum when submitted :: The assumption behind approval has changed.
+- Add a little material to the slope on site judgement and carry on building :: Unengineered changes may worsen stability.
+- Note the data in the risk register and review it at the next phase gate :: The hazard may be immediate.
+= Approval based on wrong assumptions does not assure safety.
+~ New borehole results go to the designer the same day.
+! Design assumptions
+
+# R7 A V finance S 3
+A regulator announces a rule effective in nine months that affects a product being built in sprints. The detail is still under consultation. What should the product team do?
++ Design the affected area to be adaptable and track the consultation closely :: It prepares without guessing the final text.
+- Ignore the rule until the final text is published, then plan the work from nothing :: Nine months may prove too short.
+- Build the consultation draft in full now and treat it as certain to be final :: Drafts change.
+- Stop development of the whole product until the consultation has closed :: Unaffected work can continue.
+= Respond to uncertain regulation by preserving options.
+~ Fee disclosure wording is made configurable.
+! Pending regulation
+
+# R7 H I manufacturing S 3
+A packaging line project is about to accept a machine. It runs well, but its declaration of conformity and safety file are missing. What should the project manager do?
++ Withhold acceptance until the required conformity documents are supplied :: The machine cannot be shown compliant.
+- Accept it and start production, asking the supplier to post the documents later :: Leverage and legal standing are lost.
+- Write the declaration on the supplier's behalf using details from the purchase order :: Only the responsible party may declare it.
+- Accept it because the trial run showed that it performs as required :: Performance is not proof of safety.
+= Acceptance includes the compliance documents, not only performance.
+~ Payment milestone stays open.
+! Conformity documents
+
+# R7 P B construction K 3
+Which is the best time to identify the permits a building project needs?
++ During early planning, so that lead times shape the schedule :: Permits can be long and may constrain design.
+- After construction starts, when the exact work is clear :: Work may then be unlawful.
+- At closure, when the records are assembled :: It is far too late.
+- Only when an inspector asks to see them :: That invites stoppages.
+= Identify compliance needs early.
+~ A road closure permit needs eight weeks' notice.
+! Permit planning
+
+# R7 A I it S 3
+A team's product processes health data. The team wants to copy the live database into its test environment to get realistic results. What should the project manager support?
++ Use synthetic or properly anonymised data that keeps realistic patterns :: It protects privacy while keeping tests meaningful.
+- Copy the live data, since the test environment is used only by the team itself :: Access for testing may be unlawful.
+- Test with three invented records, which is enough to show that the code runs :: Coverage would be far too weak.
+- Copy the data but ask the team to promise not to look at patient names :: A promise is not a control.
+= Testing must itself comply with data protection rules.
+~ Generate records with the same age and code distribution.
+! Test data protection
+
+# R7 P V manufacturing N 4
+A plant's scrap and warranty costs are high, while it spends almost nothing on process design or training. The sponsor wants more final inspectors. What should the project manager propose?
++ Shift some spending to prevention and measure the effect on failure costs :: Prevention attacks causes that inspection only finds.
+- Hire the inspectors, since catching every defect at the end removes all quality costs :: Internal failure costs would remain.
+- Reduce inspection and training alike, because both add to the cost of the product :: Failures would rise.
+- Lengthen the warranty to reassure customers :: It increases external failure cost.
+= Move money from failure to prevention.
+~ A fixture redesign removes a common misalignment.
+! Prevention spending
+
+# R7 P I construction S 4
+A specified hardwood comes from a source that cannot show it was harvested legally or sustainably. It is the cheapest and matches the design. What should the project manager do?
++ Seek certified or alternative material and take the change through approval :: Sourcing is part of responsible quality.
+- Buy it, since the specification names the species and says nothing about its origin :: Legality and ethics still apply.
+- Buy it and leave the source out of the project's procurement records :: Concealment worsens the problem.
+- Cancel the timber element without consulting the client or designer :: It changes scope without authority.
+= Quality and sustainability include where materials come from.
+~ A certified species with similar grain is offered.
+! Responsible sourcing
+
+# R7 A V it S 4
+A data platform team can halve query time by running twice as many servers all day. Users would barely notice the gain. What should the project manager encourage?
++ Weigh the user value against money and energy use before adopting the change :: Performance beyond need carries cost.
+- Adopt it at once, because faster is always better quality whatever it consumes :: Fitness for use sets the target.
+- Reject any change that adds a server, whatever benefit it might bring users :: Some additions are justified.
+- Adopt it but leave the running cost out of the sprint review to avoid debate :: It hides a trade-off.
+= Quality targets should reflect need, including sustainability.
+~ Scale up only during the two busy hours.
+! Proportionate performance
+
+# R7 H V government S 4
+A new library can meet its energy target with costly equipment, or with shading and insulation that must be designed now. The interior fit-out is iterative. What should the project manager do?
++ Settle the passive design measures early, before the building form is fixed :: Some quality choices cannot be made later.
+- Leave all energy decisions to the fit-out iterations, when users can react :: Form and envelope will already be fixed.
+- Buy the costly equipment later if the finished building misses the target :: It is the dearer route.
+- Remove the energy target, since iterative work cannot commit to one :: Targets are compatible with iteration.
+= Make irreversible sustainability choices early.
+~ Window orientation is agreed at concept stage.
+! Early design decisions
+
+# R7 P B general K 4
+Which is an external failure cost?
++ Handling a warranty claim after delivery :: The defect reached the customer.
+- Inspecting goods before they are dispatched :: That is appraisal.
+- Training staff on a new procedure :: That is prevention.
+- Reworking a part found faulty in the workshop :: That is internal failure.
+= External failure costs include claims, returns and lost reputation.
+~ Sending an engineer to fix an installed unit.
+! External failure
+
+# R7 A I manufacturing S 4
+A team designing a phone case in iterations can glue it for a sleek finish or use clips that allow repair. Customers and company policy value repairability. What should the team do?
++ Prototype the clipped design and test finish and repair with users :: Evidence shows whether both aims can be met.
+- Choose glue, because appearance is the only quality that customers see in a shop :: It ignores stated values.
+- Choose clips without any test of finish, since policy settles every design question :: Users must still accept it.
+- Postpone the decision until production tooling has been ordered :: Tooling fixes the choice.
+= Test designs against both quality and sustainability aims.
+~ Two prototypes are handled by ten users.
+! Design for repair
+
+# R7 P V government N 4
+Two bids meet the specification for street lights. Bid A costs 800,000 and about 90,000 a year to run. Bid B costs 950,000 and 50,000 a year. Over ten years, what is true?
++ B is cheaper by 250,000 before discounting :: A totals 1,700,000 and B totals 1,450,000.
+- A is cheaper by 150,000, the difference in the purchase prices :: This ignores running costs.
+- B is cheaper by 400,000, the saving in running costs :: This ignores B's higher price.
+- The two cost the same over ten years of use :: The totals differ.
+= Compare whole-life cost, not purchase price alone.
+~ 150,000 more up front saves 400,000 in running costs.
+! Life-cycle cost comparison
+
+# R7 H I mining S 4
+A processing upgrade can recover more gold by using much more water in a dry region. The sponsor asks only about recovery. What should the project manager do?
++ Present water impact and community effect alongside the recovery figures :: Decision makers need the wider consequences.
+- Report recovery alone, since the sponsor did not ask about water or neighbours :: Material impacts would be hidden.
+- Drop the upgrade on personal judgement and tell the sponsor it was not feasible :: That misstates the facts.
+- Adopt the upgrade and deal with any water shortage after commissioning :: Harm may be hard to reverse.
+= Include sustainability effects in quality trade-offs.
+~ Show litres per ounce for each option.
+! Sustainability trade-off
+
+# R7 P E engineering N 4
+Prevention spending on a project has risen for three years. Failure costs fell sharply at first and have now barely moved. What should the project manager recommend?
++ Target further spending on the specific causes that still drive failures :: General spending shows diminishing returns.
+- Keep raising general prevention spending, which must eventually remove all failures :: The data show diminishing effect.
+- Cut prevention to zero, since the recent increases have had very little visible effect :: Earlier gains could be lost.
+- Stop recording failure costs, as they have stayed almost level for some time :: Measurement would be lost.
+= Use failure data to direct the next quality investment.
+~ Two root causes may account for most remaining rework.
+! Diminishing returns
+
+# R7 A B general K 4
+Why do agile teams fix defects soon after they are introduced?
++ Fixing is usually cheaper while the work is fresh and little depends on it :: Cost tends to grow with delay.
+- Defects found later always turn out to be harmless to users :: Late defects can be serious.
+- It removes the need for any testing before a release :: Testing is still needed.
+- It guarantees that no defect will reach a customer :: No practice guarantees that.
+= Early correction lowers the cost of quality.
+~ A bug fixed the same day takes an hour, not a week.
+! Cost of delay in fixing
+
+# R7 P V healthcare S 4
+A sponsor asks the project manager to add premium stone floors to a clinic "to raise quality". The stone is slippery when wet. What is the best response?
++ Explain that it raises grade but may reduce fitness for use, and offer safer options :: Quality is judged by need, not price.
+- Order the stone, since a premium material is by definition a higher quality choice :: Grade and quality differ.
+- Refuse to discuss finishes, as these belong only to the architect on the project :: The concern should be raised.
+- Order the stone and post signs warning patients whenever the floor is wet :: Signs do not remove the hazard well.
+= Higher grade is not always higher quality.
+~ A slip-rated vinyl meets the need.
+! Grade against fitness
+
+# R7 H I it S 4
+A device project's firmware is developed in sprints, and the hardware is ordered once. A cheaper chip would save money but end its security updates in two years; the product should last seven. What should the project manager do?
++ Show the lifetime security and replacement effect and recommend the supported chip :: Quality covers the whole intended life.
+- Buy the cheaper chip, because firmware sprints can replace any missing support later :: Chip support cannot be coded around reliably.
+- Buy the cheaper chip and reduce the advertised product life without telling anyone :: It changes the requirement covertly.
+- Delay the hardware order until all firmware sprints have been completed :: It stalls the project without resolving it.
+= Consider durability and support when choosing components.
+~ Replacing devices in year three would cost far more.
+! Product lifetime
+
+# R7 P I mining N 4
+A haul road can be built with a thinner base, saving money, but grading and truck tyre costs would rise for the road's life. How should the project manager frame the decision?
++ As a total cost comparison including maintenance, tyres and downtime :: Operating costs are part of the choice.
+- As a construction saving, since operating budgets belong to another department :: The organisation pays either way.
+- As a schedule matter only, because a thinner base is quicker to lay :: Speed is one factor among several.
+- As a design preference to be left to the earthworks contractor :: The contractor does not bear operating cost.
+= Look beyond project budgets to the cost of ownership.
+~ Model tyre life on both designs.
+! Cost of ownership
+
+# R7 A E healthcare S 4
+A team can meet its deadline by skipping refactoring in a clinical tool that will be maintained for years. Tests pass today. What should the project manager help the product owner understand?
++ The shortcut creates future cost and risk, so any deferral should be explicit and planned :: Maintainability is part of quality.
+- Passing tests show that quality is complete, so the structure of the code does not matter :: Poor structure raises later defect risk.
+- Refactoring is the developers' hobby and may always be dropped to meet a date :: It protects the product.
+- The team should hide the refactoring inside other estimates so no debate is needed :: Hiding work damages transparency.
+= Make technical debt visible with its consequences.
+~ A debt item is logged with a target sprint.
+! Technical debt
+
+# R7 P B finance K 4
+Which of these belongs to the cost of conformance?
++ Calibrating test equipment :: It is spent to ensure and check quality.
+- Paying compensation for a late correction to a client :: That is a failure cost.
+- Scrapping a batch printed with the wrong rates :: That is internal failure.
+- Losing customers after repeated errors :: That is external failure.
+= Conformance costs are prevention and appraisal.
+~ Annual calibration of a check-weigher.
+! Cost of conformance
+
+# R7 H V construction S 4
+Demolishing an old block is cheapest if everything goes to landfill. Careful sorting takes longer, and the client's charter includes a reuse target. What should the project manager plan?
++ Selective demolition with the reuse target built into the schedule and acceptance :: The charter target is a quality requirement.
+- Mixed demolition to protect the schedule, reporting the reuse target as not applicable :: It disregards an agreed objective.
+- Mixed demolition first, followed by sorting whatever can still be picked from the pile :: Mixing destroys reuse value.
+- A change to remove the target without putting it to the client for a decision :: It exceeds authority.
+= Plan the method that the sustainability requirement needs.
+~ Bricks and steel are removed separately.
+! Reuse targets
+
+# R7 P V it S 4
+Management praises a project for spending nothing on reviews or testing until the system was built. Fixing its defects then took a third of the budget. What is the lesson?
++ Saving on appraisal and prevention can cost far more in failure later :: Total cost of quality matters, not one line.
+- Testing should be removed altogether, since it was the stage that caused the cost :: Testing revealed the defects.
+- Defect repair should be funded from operations so that the project looks efficient :: It hides cost.
+- A larger contingency is the only change needed for future projects :: It funds failure without preventing it.
+= Spending little on conformance is not the same as low cost.
+~ A design review would have caught a wrong data model.
+! Total cost of quality
+
+# R7 A I construction S 4
+A site team meeting weekly finds that a third of plasterboard is wasted as offcuts. What should the project manager encourage?
++ Have installers try ordering sizes to suit the rooms and measure the waste weekly :: Those doing the work can test improvements.
+- Order a third more board so that the work is never held up for lack of material :: It funds waste.
+- Charge each installer for the offcuts found near his work area each week :: Blame discourages honest measurement.
+- Accept the waste, since offcuts are unavoidable on every building site :: Much can be designed out.
+= Treat waste as a quality and sustainability measure to improve.
+~ Waste falls when longer sheets suit the ceiling height.
+! Waste reduction
+
+# R7 H B government K 4
+Why should sustainability be considered when quality requirements are set, not afterwards?
++ Design choices made early largely fix later energy use, waste and durability :: Late changes are limited and costly.
+- Sustainability has no effect on cost, so it can be decided at any convenient time :: It often affects cost.
+- Regulators forbid any discussion of it after the charter has been signed :: No such general rule exists.
+- It can only be measured before work starts and never again :: It is measured throughout.
+= Early choices shape lifetime impacts.
+~ Insulation is hard to add after walls are closed.
+! Sustainability by design
+
+# R7 P I finance S 4
+A data centre move offers two suppliers with equal service levels. One is dearer but publishes verified energy data, and the organisation has a carbon goal. What should the project manager do?
++ Include verified energy performance in the agreed evaluation and show the trade-off :: Organisational goals belong in the assessment.
+- Pick the cheaper supplier, since carbon goals apply to the organisation and not to projects :: Projects deliver organisational goals.
+- Pick the dearer supplier privately and justify the choice after the contract is signed :: The evaluation must be transparent.
+- Ask both suppliers to promise that they care about the environment :: A promise is not evidence.
+= Bring strategic sustainability goals into supplier choice.
+~ Weight energy data at a stated share of the score.
+! Sustainable selection
+
+# R7 A V government S 4
+A team plans automated tests for every screen, including a one-off migration report used once. What should the project manager prompt it to consider?
++ Whether the effort of automating matches the risk and reuse of each item :: Quality spending should be proportionate.
+- Automating everything, since any manual check is a sign of poor engineering practice :: Some checks are cheaper by hand.
+- Dropping all automation, because the project has at least one item used only once :: Reused features still benefit.
+- Leaving the report unchecked, as items used once cannot cause lasting harm :: A migration error may persist.
+= Fit the quality method to the value it protects.
+~ Reconcile the report by hand with a second person.
+! Proportionate testing
+
+# R7 P V engineering C 4
+Without inspection, 5 per cent of 2,000 units fail in the field at 150 each. Inspection costs 6 per unit and leaves only 1 per cent to fail; each unit it catches costs 20 to rework. What is the effect of adding inspection?
++ Total cost rises by 1,600 :: Before: 15,000. After: 12,000 inspection, 1,600 rework and 3,000 field cost, or 16,600.
+- Total cost falls by 12,000 :: This counts only the fall in field cost.
+- Total cost falls by 1,400 :: This leaves out the remaining field failures.
+- Total cost rises by 12,000 :: This counts only the price of inspecting.
+= Add every cost on both sides before judging a quality measure.
+~ Preventing the fault at source may be the better option.
+! Inspection economics
+
+# R7 P I general S 5
+A monthly chart of late deliverables shows one point far above the upper control limit. What should the project manager do first?
++ Investigate what was different in that month :: A point outside the limits suggests a special cause.
+- Change the whole delivery process at once to bring the average down :: Redesign targets common causes.
+- Recalculate the limits so that the point falls inside them :: It hides the signal.
+- Ignore it, since one point can never mean anything :: It exceeds the limit.
+= Special causes call for specific investigation.
+~ A supplier strike may explain the month.
+! Special cause
+
+# R7 A I it S 5
+A retrospective blames production faults on "people not being careful". What should the project manager do to improve the discussion?
++ Guide the team to trace one real fault step by step and find where the process let it pass :: Evidence about the process leads to change.
+- Agree that everyone will try to be more careful and record that as the action :: It changes nothing.
+- Name the developer who wrote the faulty code so the lesson is clear to all :: Blame discourages openness.
+- Skip retrospectives until the fault rate falls on its own :: It removes the improvement forum.
+= Improve systems rather than exhort individuals.
+~ A missing null check had no test to catch it.
+! Blameless analysis
+
+# R7 P V manufacturing D 5
+Defects per week for a line were 12, 11, 13, 12, then 7, 6, 7, 6 after a change. Before adopting the change as standard, what should the project manager confirm?
++ That the gain holds and nothing else explains it or has become worse :: A short run needs checking for other causes and side effects.
+- That the change cost nothing to introduce on the line :: Cost matters but is not the test of effect.
+- That the line has now reached zero defects in at least one week :: Zero is not required to adopt a gain.
+- That operators prefer the new method to the old one, whatever the results :: Preference alone does not show effect.
+= Verify improvement before standardising it.
+~ Check that output volume did not also fall.
+! Confirming improvement
+
+# R7 H I engineering S 5
+A test finds vibration in a pump skid whose fixed design has passed review, while its control software is still in iterations. What should the team do first?
++ Analyse the cause jointly before deciding whether structure or control must change :: The symptom may arise from either.
+- Tune the software to hide the vibration, as software changes are the cheapest :: A structural fault could remain.
+- Reinforce the frame at once, as mechanical faults are the usual source of vibration :: Acting on habit may miss the cause.
+- Accept the vibration because the design passed its review some months ago :: Review does not override test results.
+= Find the cause before choosing the fix.
+~ Measure frequency at several pump speeds.
+! Cause before correction

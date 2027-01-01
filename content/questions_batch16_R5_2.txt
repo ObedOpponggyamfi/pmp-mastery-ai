@@ -1,0 +1,590 @@
+# R5 P V government S 1
+A ministry's procurement unit runs all tenders and needs ten weeks for each. The project schedule assumes three. What should the project manager do?
++ Agree the real procurement timetable with the unit and rebuild the schedule around it :: A plan must reflect the process that will actually be followed.
+- Run the tenders from within the project team so that the three-week dates can still be met :: This bypasses the body that has the authority.
+- Keep the three-week dates and report the unit as the cause when they slip :: This plans for failure and assigns blame.
+- Ask the sponsor to order the unit to skip its review steps for this project :: The controls exist for a purpose.
+= Procurement lead time, including internal steps, belongs in the schedule from the start.
+~ Each award milestone now has ten weeks of tasks before it.
+! Procurement timetable
+
+# R5 H I it S 1
+A hybrid programme buys network hardware to a fixed design and also buys app development that will evolve. How should the procurement plan handle them?
++ Give each its own sourcing approach and contract form, linked by shared milestones :: The two kinds of need differ, but they must still fit together.
+- Use one fixed price contract for both, so that the programme has a single commercial rule :: Evolving app work does not suit a fixed scope.
+- Use time and materials for both, so that the hardware design can change at any time :: A fixed design gains nothing and loses price certainty.
+- Plan the hardware only and let the developers buy the app work as they wish :: The app purchase would lack control.
+= Tailor procurement to each component and manage the joins.
+~ App releases are timed to follow each site's network installation.
+! Tailored procurement
+
+# R5 H I mining S 1
+A site needs explosives delivery. Only a licensed transporter may carry them. What should the project manager check before inviting offers?
++ That invited firms hold current licences for carrying and handling the material :: Legal eligibility is a threshold that price cannot offset.
+- That invited firms promise to apply for a licence soon after the contract is signed :: Unlicensed work would be unlawful.
+- That the cheapest firm in the district is on the invitation list :: Price is irrelevant if the firm cannot legally do the work.
+- That each firm has done some form of transport work before :: General haulage is not enough.
+= Set mandatory pass or fail criteria for legal and safety requirements.
+~ Bids without a licence copy are not scored.
+! Mandatory criteria
+
+# R5 P B engineering K 1
+Which is the best description of a statement of work for a procurement?
++ A description of what the seller is to provide, in enough detail to offer it :: Sellers use it to decide whether and how they can respond.
+- A statement of the money that the buyer holds back until the warranty period ends :: That is retention.
+- A list of the buyer's staff who will attend progress meetings with the seller :: This is not the substance of the work.
+- A formal record of why the project was approved :: That is found in the business case or charter.
+= A clear statement of work reduces queries, claims and disputes.
+~ It gives quantities, standards, location and completion dates.
+! Statement of work
+
+# R5 A V healthcare S 1
+A clinic wants a partner to improve its booking service over a year. It knows the outcome wanted but not the features. Which selection approach fits best?
++ Choose mainly on capability and collaboration, with agreed rates and short reviewable stages :: The partner's ability matters more than a price for unknown features.
+- Choose the lowest fixed price for the whole year's features, listed as well as can be guessed :: A guessed list gives false certainty.
+- Choose the firm that offers the most features in its opening proposal, whatever their value :: More features are not more outcome.
+- Choose without criteria, and correct any poor choice by renegotiating later :: This has no fair or reasoned basis.
+= For emergent work, select a team and a way of working, not a feature list.
+~ Bidders join a half-day working session on a real booking problem.
+! Selecting a delivery partner
+
+# R5 P B manufacturing C 1
+A part can be bought at 24 each, or made for a set-up cost of 30,000 plus 9 each. At what quantity do the two options cost the same?
++ 2,000 parts :: 30,000 divided by the saving of 15 per part is 2,000.
+- 1,250 parts :: This divides the set-up cost by 24 only.
+- 3,333 parts :: This divides the set-up cost by 9 only.
+- 909 parts :: This adds the unit costs instead of subtracting them.
+= Below the break-even quantity buying is cheaper; above it making is cheaper.
+~ For 1,500 parts, buy; for 5,000, make.
+! Quantity break-even
+
+# R5 H V it S 1
+A team plans to use an open-source library at the centre of a product it will sell. No purchase is involved. What should the project manager ensure?
++ The licence terms are checked to confirm that the intended use is permitted :: A free component can still carry binding obligations.
+- Nothing further, because software that costs no money falls outside procurement concerns :: Licences create duties whatever the price.
+- The library is renamed in the code so that its origin is not obvious to customers :: This can breach the licence.
+- The team buys a second, paid library and ships both to be safe :: This does not address the first licence.
+= Sourcing free components still needs licence and support checks.
+~ A licence requiring publication of source code would change the business plan.
+! Licence obligations
+
+# R5 P V construction S 1
+The plan transfers the ground risk to the contractor, but no site investigation has been done. Bidders are likely to add large sums. What should the project manager propose?
++ Commission an investigation and give all bidders the results before pricing :: Better information lets risk be priced fairly or shared.
+- Keep the transfer and accept whatever premium the most confident bidder chooses to add :: The buyer pays for uncertainty it could reduce.
+- Keep the transfer and hide known site history so that bidders do not raise their prices :: Concealment invites claims and is unethical.
+- Delete ground conditions from the contract so that nobody is named as carrying them :: Silence creates dispute.
+= Place risk with the party best able to manage it, and reduce uncertainty first where practical.
+~ Six boreholes narrow the bids considerably.
+! Reducing risk before transfer
+
+# R5 A E finance S 1
+A firm's adaptive teams depend on several suppliers, but the annual procurement plan fixes every purchase a year ahead. Urgent needs wait months. What should the project manager recommend?
++ Pre-approved suppliers and spending limits within which teams can call off work quickly :: Control stays in place while decisions move at the pace of delivery.
+- Letting each team buy from anyone it likes, with invoices reviewed at the end of the year :: This abandons control.
+- Keeping the annual plan and asking teams never to discover needs after it is approved :: Discovery is the nature of the work.
+- Splitting large needs into small expenses that avoid the procurement rules altogether :: This evades policy.
+= Adapt governance with guardrails rather than bypassing it.
+~ Each quarter has a capped pool for three approved firms.
+! Procurement guardrails
+
+# R5 P I healthcare S 1
+Equipment quotes look far apart in price. One excludes installation, training and five years of consumables. How should the project manager have them compared?
++ On total cost over the useful life, including the same items and services in each comparison :: Only like-for-like totals show the true difference.
+- On the purchase price alone, since that is the figure the capital budget will record :: Later costs would be ignored.
+- By removing installation and training from the fuller quotes and not replacing them :: The hospital will still need them.
+- By choosing the supplier with the shortest and simplest quotation :: Brevity is not value.
+= Life cycle cost gives a fair comparison.
+~ The cheapest machine needs the dearest consumables.
+! Total cost of ownership
+
+# R5 H I engineering S 1
+Two suppliers could each provide all the pumps. The project manager worries about one failing. What planning option balances this risk against cost?
++ Split the order between them, after weighing added coordination and any lost discount :: Dual sourcing adds resilience at a price that should be judged.
+- Give everything to one and assume that a signed contract prevents any failure to deliver :: A contract gives remedies, not pumps.
+- Order the full quantity from each and cancel one order when the first pumps arrive :: This wastes money and breaks faith.
+- Tell each supplier it has the whole order so that both keep their prices low :: This is deception.
+= Single or multiple sourcing is a risk and value decision.
+~ A 60/40 split keeps both lines tooled.
+! Dual sourcing
+
+# R5 P V it S 1
+A data platform supplier will process customers' personal records. The draft tender covers price and features only. What should the project manager add?
++ Data protection duties, breach notice, audit rights and handling of data at exit :: The buyer stays accountable for the data it entrusts.
+- A statement that the supplier alone is responsible, so the buyer need check nothing further :: Accountability cannot be fully passed away.
+- A request that bidders describe their office facilities and staff benefits in detail :: This does not protect the data.
+- Nothing yet, since security terms can be negotiated after the system is live :: Leverage is gone and data already exposed.
+= Security and privacy requirements must be in the tender, not bolted on.
+~ Bidders must report a breach within 24 hours.
+! Data protection terms
+
+# R5 H I general S 1
+A project manager drafts a responsibility chart for procurement. The legal, finance and technical teams all believe they approve the contract. What should be done?
++ Agree who advises, who approves and who signs, and record it in the plan :: Clear authority avoids delay and unauthorised commitments.
+- Ask all three to sign every document so that nobody can later claim to have been left out :: This slows decisions and blurs accountability.
+- Let whichever team replies first give approval on behalf of all three :: Speed does not give authority.
+- Have the project manager sign, since the project budget pays for the goods :: Budget ownership is not signing authority.
+= Define procurement roles and authority before documents start to flow.
+~ Legal advises, the finance director approves, the contracts head signs.
+! Procurement roles
+
+# R5 A V it S 2
+A tender for an agile development partner asks for a fixed plan of every sprint's content for a year. Good firms are declining to bid. What should the project manager do?
++ Reissue it asking for approach, team and a plan for the first increment, through the proper process :: This asks only for what can honestly be known.
+- Extend the closing date and keep the request, so that firms have longer to invent the plan :: More time cannot reveal unknown content.
+- Accept whatever is offered by the remaining firms, as they are clearly willing to commit :: Willingness to guess is not a strength.
+- Ring the firms that declined and privately tell them the detail will not be enforced :: Private assurances are unfair and unreliable.
+= If the market cannot respond well, fix the request openly.
+~ All firms receive the amended tender and a new closing date.
+! Amending a tender
+
+# R5 P B construction S 2
+The buyer changes a material specification halfway through the tender period. What should happen?
++ Issue a formal written addendum to all bidders and allow them time to adjust their prices :: Everyone must price the same, current requirement.
+- Tell the bidders expected to win, since the others are unlikely to need the information :: This prejudges the outcome.
+- Leave the tender as it is and raise a change order with the winner after award :: A known change should be priced in competition.
+- Announce it on the closing day so that nobody has an early advantage :: Bidders would have no time to respond.
+= Changes during tendering go to all bidders in writing.
+~ Addendum 2 moves the closing date by a week.
+! Tender addendum
+
+# R5 P V finance C 2
+Price carries 30 marks, and the lowest price gets full marks, with others scored in proportion. The lowest bid is 240,000. What price marks does a bid of 300,000 receive?
++ 24 marks :: 240,000 / 300,000 x 30 = 24.
+- 22.5 marks :: This deducts the 25 percent price difference from 30.
+- 30 marks :: Full marks go only to the lowest bid.
+- 37.5 marks :: This inverts the ratio and exceeds the maximum.
+= Under the inverse proportion method: lowest price / this price x maximum marks.
+~ A bid of 480,000 would receive 15 marks.
+! Price scoring
+
+# R5 H B general S 2
+References for the leading bidder are all supplied by the bidder and all glowing. What is the most useful further check?
++ Speak to recent clients with similar work, asking about specific problems and recovery :: Targeted questions to comparable clients reveal real performance.
+- Accept the references, because a firm would not offer any referee who might be critical :: That is exactly why they are limited evidence.
+- Count the references and prefer the bidder that has provided the greatest number :: Quantity does not show quality.
+- Ask the bidder to write a further page on why its clients are always satisfied :: This is more self-description.
+= Verify claims with independent and relevant evidence.
+~ "What went wrong, and how did they respond?"
+! Reference checks
+
+# R5 P B government K 2
+What is the purpose of a standstill or protest period after the intention to award is announced?
++ It lets unsuccessful bidders raise objections before the contract is signed :: Errors can be corrected while it is still practical.
+- It gives the winning bidder time to raise its price before signing the contract :: The tendered price is not reopened.
+- It allows the buyer to start a second secret competition among the other bidders :: That would be improper.
+- It is when the goods are delivered and inspected :: Delivery follows the contract.
+= Where rules provide one, do not sign until the period has ended.
+~ A notice goes out and signature is set eleven days later.
+! Standstill period
+
+# R5 A I engineering S 2
+A new supplier's engineers will work inside an agile team. The supplier wants to report only through its own account manager. What should the project manager arrange?
++ Daily working contact within the team, with commercial matters kept on the formal route :: Delivery needs direct collaboration, and contract control is preserved.
+- All questions and answers passed through the account manager to keep one clean channel :: This slows technical work badly.
+- All commercial changes settled directly between developers to save the account manager time :: Developers lack that authority.
+- No contact between the two groups until the supplier's work is ready to inspect :: Integration problems would surface late.
+= Separate technical collaboration from contractual authority.
+~ Engineers pair freely; price and scope changes go to the contract owner.
+! Communication with suppliers
+
+# R5 P I it S 2
+The preferred bidder asks to replace the proposed team after winning but before signature. The scores relied heavily on that team. What should the project manager do?
++ Reassess the offer with the proposed new team under the procurement rules before any signature :: The basis of the award has changed.
+- Sign as planned, because the winning company is the same whatever people it sends :: The scores were for specific people.
+- Sign, then reduce every later payment to make up for the weaker team :: Unagreed deductions breach the contract.
+- Reject the bidder permanently from all future work without asking for the reason :: This is disproportionate.
+= Do not sign if what was evaluated is no longer what is offered.
+~ The new lead has no experience of the platform.
+! Changed offer
+
+# R5 H V manufacturing S 2
+The technical team wants a bidder that failed a mandatory safety criterion, because its design is clearly best. What should the project manager do?
++ Uphold the mandatory criterion and record the lesson for future tender design :: A pass or fail rule cannot be waived for a favourite.
+- Waive the criterion for this bidder, since design quality matters most to the product :: Changing rules after bids is unfair and risky.
+- Give the bidder a private chance to revise its safety submission before scoring closes :: Others had no such chance.
+- Rescore safety as a weighted criterion so that the design marks can outweigh it :: Criteria cannot be changed after opening.
+= Apply the published criteria as written.
+~ If the rule was wrong, the remedy is a lawful re-tender, not a quiet exception.
+! Applying mandatory criteria
+
+# R5 P I general S 2
+A colleague leaves the organisation and joins a firm that is about to bid on the project he helped to specify. What is the main concern?
++ He may hold inside knowledge that gives his new firm an unfair advantage :: The buyer must assess and neutralise it.
+- The firm will be unable to meet the delivery dates because he has only just joined it :: Nothing suggests this.
+- The team will miss him during evaluation meetings and take longer to finish them :: This is minor beside fairness.
+- His former manager may feel let down and score the bid harshly :: A panel member's feelings are not the central issue.
+= Handle revolving-door situations with disclosure and equal access to information.
+~ All bidders receive the background papers he had seen.
+! Unfair advantage
+
+# R5 A E it S 2
+A buyer wants to pick between two vendors by paying each to build the same thin slice. One asks to keep ownership of its slice even if it loses. What should the project manager do?
++ Settle rights, fees and confidentiality in writing for both trials before either one begins :: Clear and equal terms avoid disputes over the ideas and code.
+- Agree to the request privately for that vendor, since it is likely to do the better work :: Terms should be equal and open.
+- Start the trials now and decide ownership once the winner has been announced :: Disagreement then is far harder to settle.
+- Let the winner use both slices without telling the losing vendor that this will happen :: This misuses another firm's work.
+= A competitive trial needs its own simple agreement.
+~ Each keeps its background tools; the buyer gets rights to what it paid for.
+! Competitive trial terms
+
+# R5 P B mining S 3
+A contract pays the contractor actual costs plus a fee of 10 percent of those costs. What is the chief weakness for the buyer?
++ The contractor earns more as costs rise :: There is no reason for the seller to economise.
+- The contractor carries all the risk of any overrun and will refuse to finish the work :: The buyer carries the overrun.
+- The buyer cannot ever ask for changes to the scope of the work once it has started :: Changes are usually easy under this form.
+- The price is fixed, so the buyer gains nothing if the work proves simple :: The price is not fixed.
+= A percentage fee rewards spending and is prohibited in many public bodies.
+~ Every extra 100 of cost brings 10 of extra fee.
+! Cost plus percentage of cost
+
+# R5 P V finance S 3
+A buyer needs a certain final price but can describe only the performance wanted, not the design. Sellers have done similar work often. Which is most suitable?
++ A fixed price for design and build against clear performance requirements :: Experienced sellers can price outcomes and carry the design risk.
+- Cost plus fixed fee, as the absence of a design rules out any kind of fixed price :: Proven performance work can be priced.
+- Unit prices for each drawing that the seller decides it needs to produce :: Payment for drawings does not secure the outcome.
+- Time and materials with no ceiling until the design becomes clear to everyone :: This gives no price certainty.
+= A fixed price can work where outcomes are testable and the market is experienced.
+~ A boiler house to deliver a stated steam output.
+! Performance-based fixed price
+
+# R5 A I government S 3
+An agency funds a team's work in quarterly blocks and wants to pay a vendor only for accepted results. Which arrangement supports this?
++ A fixed price for each increment, paid when it meets the definition of done :: Payment follows working results, in small and reviewable amounts.
+- One payment of the full year's fee in advance, reconciled after the final release :: The buyer would lose its leverage.
+- Monthly payment for each developer present, whether or not anything has been finished :: This pays for time, not results.
+- A single payment on the last day for the whole product, with no interim acceptance :: The vendor carries heavy cash risk and feedback comes late.
+= Incremental acceptance and payment limits risk for both sides.
+~ Four increments, each priced and accepted separately.
+! Payment per increment
+
+# R5 P E engineering N 3
+Contract terms are cost 200,000, target fee 16,000, 75/25 buyer/seller share, minimum fee 8,000 and maximum 24,000. Actual cost is 260,000. What fee is due?
++ 8,000 :: 16,000 - 25% of 60,000 is 1,000, so the minimum of 8,000 applies.
+- 1,000 :: This ignores the guaranteed minimum fee.
+- 16,000 :: The overrun reduces the target fee.
+- 31,000 :: This adds the seller's share instead of subtracting it, and passes the maximum.
+= Apply the share formula first, then the fee limits.
+~ Total paid is 268,000.
+! Fee limits
+
+# R5 H V healthcare S 3
+A finance lead insists on a firm fixed price for an integration whose interfaces are undocumented. What should the project manager advise?
++ Buy a short discovery stage first, then fix the price for the work it defines :: Certainty is sought once there is something to be certain about.
+- Accept the demand, as a fixed price protects the buyer from every surprise in the systems :: Surprises return as padding, claims or poor work.
+- Fix the price but leave the interfaces out of the scope without pointing this out :: The omission would surface later as extra cost.
+- Refuse any contract at all until the other suppliers document their own interfaces :: This may stall the project indefinitely.
+= Stage the commitment so that unknowns are reduced before pricing.
+~ Four weeks of paid analysis produces an interface specification.
+! Discovery before fixed price
+
+# R5 P B it K 3
+In a time and materials contract, what is usually fixed in advance?
++ The rate charged for each unit of labour or material :: Quantity, and so the total, remains open.
+- The total sum that will be paid, however many hours are eventually needed to finish :: That is a fixed price.
+- The number of hours that the seller will certainly work on the buyer's tasks :: Hours vary with need.
+- The buyer's profit from the work :: Contracts do not set it.
+= Rates are fixed and quantities vary, so a ceiling is a common safeguard.
+~ A consultant bills days at an agreed daily rate.
+! Time and materials
+
+# R5 H E construction N 3
+A buyer repeatedly redesigns a building under a firm fixed price contract, and change orders now absorb the project team's time. What lesson applies to the next phase?
++ Where change will be frequent, choose a form that prices it predictably, such as agreed unit rates :: The contract form should match how stable the scope is.
+- Use a firm fixed price again but forbid the client from ever changing its mind about design :: Needs will still change.
+- Use a firm fixed price again and insert a rule that all changes are to be done free :: Sellers will refuse or price this heavily.
+- Award the next phase without a contract so that changes need no paperwork at all :: This removes all protection.
+= A fixed price suits stable scope; frequent change erodes its certainty.
+~ Fit-out moves to a schedule of rates.
+! Matching form to change
+
+# R5 P V manufacturing S 3
+A seller under a firm fixed price contract finds that the job will cost it far more than expected, through its own estimating error. It asks for more money. What should the project manager do?
++ Hold to the price, while watching the seller's ability to finish and planning for failure :: The risk was the seller's, but its distress is now the buyer's risk too.
+- Pay the extra at once, since a seller that loses money will surely deliver poor work :: This removes the meaning of a fixed price.
+- Refuse and take no further interest, since the seller's finances are none of the buyer's concern :: A failed seller would harm the project.
+- Cancel the contract today and re-tender the whole job at whatever the market now charges :: There is no breach and this may cost far more.
+= A fixed price places the risk with the seller, but the buyer still monitors delivery risk.
+~ Progress is checked weekly and a fallback supplier is sounded out.
+! Seller distress
+
+# R5 A V general S 3
+A contract states "agile delivery" but also fixes scope, price and date, with penalties. What is the project manager's best concern to raise?
++ With all three fixed there is little room to adapt, so change terms are needed :: Agile working needs at least one dimension to flex.
+- Agile teams cannot work under a written contract of any kind, so it should be torn up :: Agile work is often contracted.
+- Penalties should be larger, because agile teams need more pressure than other teams do :: Pressure does not create flexibility.
+- The word "agile" gives the buyer the right to add scope at no cost to the price :: A label grants no such right.
+= Contract terms, not labels, decide whether adaptation is possible.
+~ Fix price and date, and let lower-priority scope vary.
+! Fixed scope, price and date
+
+# R5 H I government S 4
+A road contractor reaches a payment milestone on paper, but the required test certificates are missing. What should the project manager do?
++ Hold certification until the missing certificates show that the milestone criteria have been met :: The milestone includes proof of quality.
+- Certify payment now and ask the contractor to send the certificates when convenient :: The buyer loses its leverage.
+- Certify half of the sum as a compromise, whatever the contract says about the milestone :: Part payment needs a contractual basis.
+- Have the project office write the certificates from the site diary entries :: This fabricates evidence.
+= Milestone payments depend on the stated acceptance evidence.
+~ Compaction results are attached before the claim is signed.
+! Milestone evidence
+
+# R5 H I it S 4
+A supplier's monthly status reports are always green, but the project team sees slipping dates. What should the project manager do?
++ Agree objective measures and check them against delivered work with the supplier :: Shared facts replace opinion-based colour reports.
+- Accept the green reports, since the contract makes the supplier responsible for their accuracy :: Liability does not protect the schedule.
+- Publish a red rating for the supplier across the organisation without telling it first :: This damages trust and fixes nothing.
+- Stop reading the reports and rely entirely on the remedies at the final delivery date :: Problems would be found too late.
+= Base supplier status on verifiable measures.
+~ Items accepted against items due, shown on one chart.
+! Objective supplier reporting
+
+# R5 P V construction S 4
+A crane supplier claims that a storm was a force majeure event and excuses two weeks of delay. What should the project manager do first?
++ Check the clause, its notice requirements and whether the storm actually caused the delay :: Relief depends on the wording and the evidence.
+- Accept the claim, since bad weather is always outside the control of any supplier :: Not all weather qualifies.
+- Reject the claim, since a supplier should always plan for every possible kind of weather :: The clause may well cover extreme events.
+- Deduct the full delay damages now and let the supplier argue about it afterwards :: Entitlement has not been determined.
+= Force majeure is what the contract says it is, supported by facts and timely notice.
+~ Wind records and the date of the supplier's notice are checked.
+! Force majeure
+
+# R5 A E finance S 4
+A vendor's developers report high velocity, yet the buyer's accepted features are few. Story points are estimated by the vendor alone. What should the project manager change?
++ Track accepted, usable features against an agreed definition of done :: Points set by the seller cannot show value to the buyer.
+- Pay the vendor by story point so that rising velocity is rewarded more generously :: This invites inflated estimates.
+- Demand that the vendor's velocity rise by a fixed amount in every iteration :: Targets inflate points further.
+- Compare the vendor's points with another team's points and penalise the lower one :: Points are not comparable between teams.
+= Measure suppliers by outcomes the buyer can verify.
+~ Only features that pass buyer acceptance count towards payment.
+! Measuring vendor delivery
+
+# R5 P B manufacturing S 4
+Goods arrive at the plant with a packing list that does not match the purchase order. What should happen?
++ Record the discrepancy, hold acceptance of the affected items and notify the supplier :: A prompt written record protects both parties.
+- Sign for the full order and sort out any missing items if production later notices them :: A signature may waive the complaint.
+- Send the whole delivery back at once, including all the items that are correct :: This delays work without need.
+- Amend the purchase order to match the packing list so that the records agree :: This hides a shortfall.
+= Inspect and reconcile deliveries before accepting.
+~ The delivery note is marked short by four valves.
+! Receiving inspection
+
+# R5 H V mining S 4
+A drilling contractor is meeting targets, but its foreman and the buyer's superintendent argue daily and small claims are piling up. What should the project manager do?
++ Arrange a joint review to clear open claims and agree how issues are raised and closed :: The relationship and backlog are risks even while output is on target.
+- Do nothing while the targets are met, since contracts are judged only by their output :: Disputes tend to grow and to reach output.
+- Replace the buyer's superintendent with someone who will approve every claim made :: This gives up control of cost.
+- Warn the contractor that any further claim will count against it in future tenders :: This is improper and breeds resentment.
+= Manage the supplier relationship before friction becomes dispute.
+~ A fortnightly claims meeting with a shared log.
+! Supplier relationship
+
+# R5 H I finance S 4
+A supplier asks the project manager to approve an extra 8,000 of work by replying to an email. The project manager's authority for contract changes is nil. What should be done?
++ Refer it to the person authorised to change the contract, with a recommendation :: Only authorised people can bind the organisation.
+- Reply "approved" and tell the contracts officer afterwards, since the sum is small :: Small sums still need authority.
+- Reply that the work may start but that no payment is promised, and leave it there :: This may still create an obligation.
+- Delete the email so that no record exists of the request having been received :: Records must be kept and answered.
+= Know the limits of your contractual authority.
+~ The officer issues a signed variation two days later.
+! Change authority
+
+# R5 A V it S 4
+Mid-contract, a team finds that the next two planned modules are no longer valuable. The contract allows reprioritising. What should the project manager do?
++ Agree with the vendor what will replace them, and record it as the contract requires :: Value is protected and the commercial record stays accurate.
+- Let the vendor build both modules anyway, because they appear in the first roadmap :: Money would go on unwanted work.
+- Tell the developers quietly to work on something else and keep paying as before :: The record would no longer match the work.
+- Remove the modules from the invoice and expect the vendor to accept the reduction :: A one-sided cut is not reprioritisation.
+= Use contractual flexibility openly and record decisions.
+~ A signed backlog note swaps in two reporting features.
+! Reprioritising with a vendor
+
+# R5 P V healthcare S 4
+A sterile-supply vendor says it has been bought by a rival of your organisation. Service continues. What should the project manager do?
++ Review the assignment, change of control and confidentiality terms and assess the risk :: Ownership change may create rights and new exposures.
+- Carry on as before, as a change of owner can have no effect on an existing contract :: Contracts often address exactly this.
+- Stop all orders immediately and source from the first available alternative supplier :: This may breach the contract and disrupt care.
+- Ask the vendor to promise informally that the new owner will see none of your data :: An informal promise is weak protection.
+= Reassess supplier risk when circumstances change.
+~ Legal confirms a 60-day right to terminate if wanted.
+! Change of control
+
+# R5 H I government S 4
+Near contract end, only the supplier's staff know how to run the system it built. What should the project manager have arranged, and now pursue?
++ Knowledge transfer and documentation as accepted deliverables before final payment :: Handover is work that must be specified and verified.
+- A promise from the supplier to answer occasional questions for free after the contract :: Goodwill is not a plan.
+- A permanent extension of the contract, so that the knowledge never needs to move at all :: This locks the buyer in.
+- A single farewell meeting at which the supplier describes the system from memory :: One talk will not build capability.
+= Treat transition as a deliverable with acceptance criteria.
+~ Internal staff run two releases while the supplier watches.
+! Knowledge transfer
+
+# R5 H E construction S 4
+A contract is terminated for the buyer's convenience when the project is cancelled. What is the seller typically entitled to?
++ Payment as the termination clause sets out, usually for work done and reasonable costs :: The clause governs what is owed when there is no fault.
+- The whole contract price, including all profit on work that will now never be done :: Convenience clauses usually exclude this.
+- Nothing at all, because a cancelled project removes every obligation to pay :: Work performed must still be settled.
+- Only what the buyer chooses to offer after seeing its remaining budget :: Entitlement is set by contract, not budget.
+= Termination for convenience differs from termination for default.
+~ The seller claims completed work plus demobilisation.
+! Termination for convenience
+
+# R5 P B manufacturing K 4
+What is retention money in a supply or works contract?
++ Part of each payment held back until stated completion or defect conditions are met :: It secures the buyer against unfinished or faulty work.
+- A bonus paid to the seller for keeping the same staff throughout the whole contract :: Staff continuity is a different matter.
+- The deposit a bidder pays to obtain the tender documents before bidding :: That is a document fee.
+- The profit margin that the seller keeps :: That is the fee or margin.
+= Retention is released under the contract's stated conditions.
+~ Five percent is held, half released at handover.
+! Retention
+
+# R5 A I construction S 4
+A design supplier joins the team's reviews but brings only slides. The team needs to try the designs. What should the project manager ask for?
++ Clickable prototypes at each review that users can try and comment on :: Usable evidence gives faster and better feedback.
+- Longer slide decks with more screenshots, sent to the team a week ahead of each review :: Users still cannot try anything.
+- Fewer reviews, so that the supplier has time to finish every design before showing it :: Late feedback raises rework.
+- A signed statement from the supplier that users will like the finished designs :: Only users can show that.
+= Ask suppliers for feedback-ready output, not descriptions.
+~ Site staff try the sign-in screen on a tablet.
+! Reviewable increments
+
+# R5 P V it N 4
+A hosting supplier's contract gives small service credits for outages. Outages are frequent and the credits cost it less than fixing the cause. What should the project manager do?
++ Require a root cause plan now and seek stronger remedies at the next negotiation :: Present rights are used, and the weak incentive is corrected.
+- Keep collecting credits, as the buyer is being compensated for every outage that occurs :: Credits do not restore lost business.
+- Stop paying the monthly fee until the outages cease, without reference to the contract :: The buyer would be in breach.
+- Raise the credits immediately by issuing the supplier with a revised rate table :: Terms cannot be changed by one side.
+= Remedies should motivate the fix, not become a price for failure.
+~ Repeat outages later give a right to terminate.
+! Service credits
+
+# R5 P I engineering S 4
+A survey firm's final report is accepted, and it sends the last invoice. One item of borrowed buyer equipment is still with the firm. What should the project manager do?
++ Arrange its return and record it before the procurement is closed :: Closure includes buyer property held by the seller.
+- Close the contract now and write the equipment off to avoid reopening a finished task :: The asset is still the organisation's.
+- Refuse the whole final invoice for ever, even after the equipment has come back :: Payment is due once conditions are met.
+- Send the firm an invoice for a new replacement without asking for the old item back :: A return should be sought first.
+= Use a closure checklist: deliverables, claims, payments, property, records.
+~ The GPS base station is signed back in.
+! Closure checklist
+
+# R5 P B general K 5
+Which is a sign of a collaborative, value-creating negotiation?
++ Both sides share their priorities and look for trades that help each of them :: Differences in priorities create room for mutual gain.
+- Each side hides every need and treats any gain by the other as a loss to itself :: This is a purely positional contest.
+- One side sets a false deadline to force the other to agree before thinking :: Pressure tactics destroy trust.
+- The parties split every difference down the middle :: Splitting ignores what each side values most.
+= Look for trades across issues before dividing value.
+~ Early payment for one side is exchanged for longer warranty for the other.
+! Win-win negotiation
+
+# R5 P V government S 5
+After the award is decided, the winning bidder wants to reopen the price upwards during final talks. The scope is unchanged. What should the project manager do?
++ Hold to the tendered price and remind the bidder of the terms on which it was selected :: Reopening price would undermine the competition.
+- Agree a modest increase, since starting the tender again would take several more months :: This rewards the tactic and wrongs other bidders.
+- Agree the increase but record the extra money as a separate order to keep totals tidy :: This disguises a change to the award.
+- Offer a larger scope at the higher price so that the increase appears to be justified :: Scope not competed should not be added.
+= Post-award talks refine terms; they do not rerun the price competition.
+~ If the bidder withdraws, the rules say how to turn to the next ranked firm.
+! Post-tender price changes
+
+# R5 H I manufacturing S 5
+A supplier offers a 5 percent discount if the project doubles its order. The extra parts are not needed. What should the project manager do?
++ Decline the offer, unless there is a real use that justifies the extra spend and the storage :: A discount on unwanted goods is still added spend.
+- Accept, because a lower unit price always improves the project's financial position :: Total spend would rise sharply.
+- Accept and hope that a future project will find some use for the surplus parts :: Hope is not a business case.
+- Double the order and cancel the extra half once the discount has been applied :: This is acting in bad faith.
+= Judge a concession by total value to the project.
+~ 1,000 units at 100 cost 100,000; 2,000 at 95 cost 190,000.
+! Volume discount
+
+# R5 P I it S 5
+A vendor asks for a decision on new terms "by five o'clock or the offer lapses". The project manager has no authority to accept and has not reviewed them. What is the best response?
++ Say that review and authorised approval are needed and propose a realistic date :: A deadline does not justify an unauthorised commitment.
+- Accept before five o'clock and hope the approver agrees with the decision afterwards :: The organisation could be bound without authority.
+- Reply with a counter-offer at once so that the vendor sees you can also act quickly :: An unreviewed counter-offer also commits.
+- Let the time pass without replying and wait to see what the vendor does next :: Silence damages the relationship.
+= Do not let time pressure override authority and review.
+~ "We will answer by Thursday after legal review."
+! Deadline pressure
+
+# R5 A V healthcare S 5
+A vendor proposes to drop automated testing to meet a lower price. The team relies on frequent releases. What should the project manager do in the talks?
++ Protect the testing and look for savings elsewhere, such as lower priority features :: Quality practices underpin safe and frequent release.
+- Accept, because testing can always be added after the price has been agreed and signed :: It would then cost extra or never arrive.
+- Accept, and ask the buyer's staff to test every release by hand at weekends :: This moves cost and risk to the buyer.
+- End the talks at once and refuse all further contact with the vendor :: Other routes to saving remain.
+= Negotiate scope and terms without trading away essential quality.
+~ Two reporting features move out of the first year.
+! Protecting quality in talks
+
+# R5 H B mining S 5
+Talks with a haulage firm reach agreement on several points late on a Friday. What should happen before everyone leaves?
++ Summarise the agreed points and open items and confirm them in writing :: A shared record prevents different memories of the deal.
+- Trust that both sides will recall the points and draft the contract next month :: Memories diverge quickly.
+- Ask the haulage firm to start work on Monday on the strength of the discussion :: Nothing authorised has been signed.
+- Reopen each point once more to see whether any further concession can be gained :: This erodes goodwill.
+= Record negotiated outcomes promptly, marked as subject to approval.
+~ A one-page note goes to both leads that evening.
+! Recording agreements
+
+# R5 H E finance S 5
+A partner from a culture that builds trust before terms has grown cool after the team opened the first meeting with contract clauses. What should the project manager do?
++ Invest time in the relationship and let the terms follow at a pace both can accept :: Negotiation style should respect how the other side decides.
+- Send the full contract again with a shorter deadline to show that the matter is serious :: Pressure deepens the distance.
+- Replace the partner with a firm that prefers to talk about clauses from the first minute :: A valuable relationship is discarded over style.
+- Concede every disputed clause so that the partner becomes friendly again at once :: Giving away terms is not building trust.
+= Adapt negotiating approach to cultural expectations without giving up essential interests.
+~ A site visit and a shared meal precede the next session.
+! Cultural awareness in negotiation
+
+# R5 P V engineering S 5
+A dispute over a variation cannot be settled by the two site teams. The contract provides for senior review, then mediation, then arbitration. What should the project manager do?
++ Take it to senior review with an agreed statement of facts, as the contract provides :: The stepped process is followed, cheapest level first.
+- Go straight to arbitration so that a binding answer arrives with the least further talk :: This skips agreed steps and costs more.
+- Withhold all other payments to the contractor until it gives way on the variation :: This creates a new breach.
+- Let the matter lie until the end of the contract and settle everything together :: Evidence fades and notice periods lapse.
+= Use the contract's dispute steps in order.
+~ Two directors meet within fourteen days.
+! Stepped dispute resolution
+
+# R5 A I it S 5
+Renewal talks with a well-performing vendor are near. The team wants to keep it; finance wants a lower rate. What should the project manager bring to the talks?
++ Evidence of value delivered, market rates and options that could be traded :: Facts and options support a fair and durable deal.
+- A threat to move to a rival, even though no rival has been looked at or approached :: A bluff is easily exposed.
+- A private promise of renewal so that the vendor relaxes before the rate is raised :: This weakens the buyer and may be improper.
+- Nothing prepared, so that the vendor can propose whatever renewal terms it likes :: The vendor would set the agenda.
+= Prepare renewals with performance data and alternatives.
+~ Volume commitment is offered for a lower blended rate.
+! Renewal negotiation
+
+# R5 H E healthcare S 5
+A sole supplier demands a steep price rise, knowing there is no ready substitute. What is the best course?
++ Ask for the cost basis, trade on term or volume, and start qualifying another source :: Talks are informed now while dependence is reduced for later.
+- Refuse to pay and let supplies stop, to show the supplier that the buyer will not yield :: Patients and the project would bear the harm.
+- Agree to the rise permanently and remove the item from all future risk reviews :: The dependence remains unmanaged.
+- Share the supplier's confidential quotation with other firms to draw a rival offer :: This breaches confidence.
+= Negotiate the present and improve your alternative for the future.
+~ A two-year term caps the rise while a second firm is certified.
+! Sole-supplier leverage
+
+# R5 H V construction S 5
+A contractor asks to accelerate for a bonus, to recover delay that was its own fault. What should the project manager consider first?
++ Whether the contract already requires recovery at its cost, before offering any payment :: The buyer should not pay for an existing duty.
+- Whether the bonus can be paid from contingency without informing the sponsor about it :: Concealment breaks governance.
+- Whether a larger bonus would make the contractor even faster than it has proposed :: Entitlement must be settled first.
+- Whether the delay can be re-recorded as the buyer's fault to justify the payment :: This falsifies records.
+= Check existing obligations before negotiating new payments.
+~ The clause requires recovery measures at no extra charge.
+! Acceleration requests
+
+# R5 A V manufacturing N 2
+A team asks to engage a supplier it already likes through a quick extension of an old contract for unrelated new work. What is the main problem?
++ The new work falls outside the contract's scope and should be competed or justified :: Extensions cannot be used to avoid competition.
+- The supplier will be too busy to take on any work beyond what it is doing at present :: Nothing indicates this.
+- An extension always costs more in administration than running a completely new tender :: It usually costs less, which is the temptation.
+- Agile teams are not permitted to have preferences about who they work with :: Preferences are allowed but do not override rules.
+= Do not stretch an existing contract to cover new scope.
+~ A small competition takes three weeks and is clean.
+! Contract scope limits
+

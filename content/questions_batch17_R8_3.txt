@@ -1,0 +1,489 @@
+# R8 A I finance S 4
+A release plan assumes a velocity of 40. The team's last eight sprints averaged 31 and never exceeded 35. What should the project manager do?
++ Replan from the demonstrated velocity and discuss scope or date with stakeholders :: Evidence shows the assumption is unsound.
+- Keep 40 in the plan as a target that will encourage the team to work faster :: A target is not a forecast.
+- Ask the team to raise its point estimates so that velocity reaches 40 :: It changes numbers, not output.
+- Wait for three more sprints before mentioning the gap to anyone outside the team :: Eight sprints are already enough.
+= Forecast with what the team has actually achieved.
+~ At 31, a 310-point backlog needs ten sprints.
+! Demonstrated velocity
+
+# R8 P I construction S 4
+A published cost handbook gives a duration for a typical school wing. Your site has restricted delivery hours and occupied neighbouring classrooms. How should the figure be used?
++ As a starting point, adjusted openly for the access and occupancy limits :: The constraints differ from typical conditions.
+- As the baseline duration, since handbook figures already allow for every site :: Typical figures assume typical sites.
+- Not at all, because no two school buildings have ever been exactly alike :: Useful comparison remains possible.
+- Shortened, to show the client that this team performs better than average :: It is unsupported.
+= Adapt published data to local constraints.
+~ Deliveries only outside school run hours add weeks.
+! Adjusting benchmarks
+
+# R8 H V it S 4
+A hybrid project's data-centre work follows past durations closely, but the new mobile feature has no precedent. How should the schedule use history?
++ Apply records to the familiar work and plan short learning cycles for the new work :: Use history only where it is relevant.
+- Apply the data-centre records to the mobile feature so that both are consistent :: Unlike work gives poor analogies.
+- Ignore all records, because the project contains something that is new :: Familiar parts still benefit.
+- Delay the data-centre schedule until the mobile feature has been completed :: It is not necessary.
+= Match estimating evidence to the kind of work.
+~ A two-sprint trial produces the first mobile data.
+! Selective use of history
+
+# R8 P I government S 4
+A lessons review shows that tender evaluations ran late when evaluators were not booked in advance. A new tender is being scheduled. What should the project manager do?
++ Reserve the evaluators' time and show the evaluation in the schedule :: The lesson points to a specific action.
+- Add a general note asking evaluators to be as quick as they can manage :: A note secures no time.
+- Assume that the evaluators will be free, since they were told about the tender :: The same failure may recur.
+- Remove evaluation from the schedule so that it cannot be shown as late :: It hides the work.
+= Convert past causes of delay into planned safeguards.
+~ Three days are booked in each evaluator's diary.
+! Using lessons learned
+
+# R8 A B it K 4
+Which data would best help a flow-based team forecast how long a new item will take?
++ Cycle times of similar finished items :: They show the actual spread.
+- The number of people in the department :: Headcount gives no item duration.
+- The budget approved for the year :: Money does not give timing.
+- The date on which the team was formed :: It is not relevant.
+= Past cycle times support service forecasts.
+~ 85 per cent of items finish within six days.
+! Cycle time history
+
+# R8 P B engineering K 5
+Which dates in a schedule baseline are used to judge whether progress is on time?
++ The approved planned start and finish dates of activities and milestones :: Actuals are compared with these.
+- The actual dates recorded as each activity happens :: Actuals are what is compared.
+- The estimator's first rough guesses before any review :: They are not approved.
+- The list of people invited to the scheduling workshop :: It is not schedule data.
+= A baseline is the approved plan.
+~ Planned pour date: 12 May.
+! Baseline content
+
+# R8 P I construction S 5
+A project manager has finished the schedule and the team agrees that it is realistic. Work starts next week. What should happen now?
++ Obtain the required approval and set it as the baseline :: Approval makes it the measure of progress.
+- Begin work and set the baseline after the first month of real progress is known :: Early variance would be hidden.
+- Keep it as a draft throughout, so that it can be changed without any approval :: Nothing to measure against.
+- Publish only the finish date and keep the activities private to the planner :: The team needs the detail.
+= Baseline before execution starts.
+~ The sponsor signs version 1.0.
+! Baseline approval
+
+# R8 P I government S 5
+A project is slipping. A planner proposes saving a new baseline from current dates so that reports turn green. What should the project manager say?
++ Keep the approved baseline and report the variance with a recovery forecast :: Rebaselining must not hide performance.
+- Agree, because a baseline should always reflect what is currently happening :: It would erase accountability.
+- Agree, but keep the old version secret so that nobody can compare the two :: It is deceptive.
+- Refuse ever to rebaseline the project, whatever changes are later approved :: Approved changes can justify it.
+= A baseline changes only through approved change.
+~ The report shows three weeks behind baseline.
+! Baseline integrity
+
+# R8 P I it S 5
+An approved change adds two weeks of integration work to a project. What should happen to the schedule baseline?
++ Update it through change control to include the approved work :: The baseline should reflect authorised scope.
+- Leave it unchanged and record the two weeks as a delay caused by the team :: The work was authorised.
+- Let each developer change their own baseline dates whenever convenient :: Control would be lost.
+- Create a second project to hold the new work away from the baseline :: It is unnecessary.
+= Approved changes flow into the baselines.
+~ Version 2 records change request 14.
+! Rebaselining
+
+# R8 A I it S 5
+A stakeholder treats the first release forecast of an agile project as a fixed baseline and calls every revision a failure. What should the project manager do?
++ Agree how forecasts will be revised and what is actually committed :: Expectations must match the method.
+- Stop issuing forecasts so that nothing can later be compared with them :: Stakeholders need visibility.
+- Hold the first forecast unchanged even when the evidence shows it is wrong :: It would mislead.
+- Move to a fixed task plan to satisfy that one stakeholder :: The method should suit the work.
+= Distinguish commitments from forecasts.
+~ The quarter's goal is committed; later features are forecast.
+! Forecast or commitment
+
+# R8 H E manufacturing S 5
+A hybrid project has contractual milestone dates and an evolving software backlog. What should be baselined?
++ The milestones and committed outcomes, with backlog detail left to be refined :: Control what is committed.
+- Every backlog story and its sprint for the whole duration of the project :: Detail would churn constantly.
+- Nothing, because a hybrid project cannot hold any form of schedule baseline :: Fixed commitments can be baselined.
+- Only the dates of the daily stand-up meetings held by the software team :: They are not deliverables.
+= Baseline at the level of stability.
+~ Factory test in June is controlled; story order is not.
+! Hybrid baseline
+
+# R8 P V healthcare S 5
+Before approving a schedule, a sponsor asks how confident you are in the finish date. The critical path uses most likely estimates with no reserve. What should you do before baselining?
++ Analyse the main schedule risks and include a suitable reserve :: A most-likely plan may be optimistic.
+- State that the date is certain, since each activity uses its likeliest value :: Likeliest is not guaranteed.
+- Move the finish date a month later without explaining the reason to anyone :: It is unjustified padding.
+- Baseline first and consider the schedule risks after the work is under way :: The baseline would be weak.
+= Baseline a schedule that reflects risk.
+~ Add two weeks for approval uncertainty.
+! Risk-informed baseline
+
+# R8 P E mining S 5
+After a major scope cut, half the remaining activities in the baseline no longer exist, and variance figures are meaningless. What should the project manager do?
++ Seek approval to rebaseline, preserving the original for reference :: The old measure no longer fits.
+- Continue reporting against the old baseline until the project is closed :: Reports would mislead.
+- Replace the baseline privately and delete the earlier versions from file :: It destroys the audit trail.
+- Stop measuring the schedule for the rest of the project's duration :: Control is still needed.
+= Rebaseline when approved change makes the measure invalid.
+~ Version 3 is issued with a note on the scope cut.
+! Valid baseline
+
+# R8 A I general K 5
+What does a sprint commitment to a sprint goal give the team?
++ A stable short-term objective to plan and measure against :: It anchors the iteration.
+- A guarantee that every selected item will be finished :: Scope may be adjusted.
+- A fixed plan for all the later sprints in the release :: It covers one sprint.
+- Permission to extend the sprint until the goal is met :: The timebox is fixed.
+= The sprint goal is the short-term anchor.
+~ "Customers can pay by card."
+! Sprint goal
+
+# R8 P I engineering S 5
+A schedule is about to be baselined, but the contractor who will do 40 per cent of the work has not reviewed it. What should the project manager do?
++ Have the contractor confirm its activities, durations and links first :: An unagreed baseline is unreliable.
+- Baseline it now and ask the contractor to accept the dates after signature :: Problems would become disputes.
+- Baseline only the other 60 per cent and leave the remainder undated forever :: The plan would be incomplete.
+- Shorten the contractor's durations to cover later disputes :: It creates false dates.
+= Those bound by a baseline should help shape it.
+~ Their crane lead time changes the sequence.
+! Agreed baseline
+
+# R8 A I government S 5
+A product roadmap was shared with the public with exact feature dates. Priorities have now changed. What is the best way to prevent this recurring?
++ Publish outcomes by broad horizon and mark what is still subject to change :: Precision should match certainty.
+- Keep publishing exact dates and deliver the old priorities whatever is learned :: It sacrifices value.
+- Stop telling the public anything about the product until it has been released :: Transparency is lost.
+- Publish exact dates with small print saying not to rely on them :: Readers will still rely on them.
+= Communicate uncertainty in roadmaps.
+~ "Now, next, later."
+! Honest roadmap
+
+# R8 P B finance K 5
+Why keep earlier versions of a schedule baseline after rebaselining?
++ To preserve the history of approved changes and performance :: Audit and learning need the trail.
+- To allow the team to report against whichever looks best :: That would mislead.
+- To let any person restore old dates without approval :: Changes need approval.
+- To avoid updating the current schedule any further :: Current data are still needed.
+= Keep a controlled baseline history.
+~ Versions 1 and 2 are archived with their change requests.
+! Baseline history
+
+# R8 H I construction S 5
+The baseline for a hybrid fit-out has been approved. A team lead wants to move a contractual milestone by a week to suit sprint planning. What is required?
++ A change request assessed and approved by those with authority :: Contractual dates are controlled.
+- The team lead's own decision, as the team organises its own work :: Self-organisation has limits.
+- A note at the next retrospective recording the new milestone date :: A retrospective cannot approve it.
+- A quiet edit to the schedule, provided that the end date is unchanged :: Milestones are still commitments.
+= Baselined commitments change only through control.
+~ The client's approval is needed too.
+! Controlled milestones
+
+# R8 P V it S 5
+A schedule was baselined with a critical path that assumed a server delivery date never confirmed by the supplier. What should the project manager have done?
++ Confirmed the date, or recorded it as an assumption with a risk response :: Unverified drivers must be visible.
+- Left the delivery out of the schedule until the servers had actually arrived :: The dependency would be invisible.
+- Assumed the earliest possible date so that the baseline looked attractive :: It builds in optimism.
+- Baselined two finish dates and reported whichever came true at the end :: A baseline must be definite.
+= Check critical assumptions before baselining.
+~ A written quotation gives a lead time.
+! Baseline assumptions
+
+# R8 A V healthcare S 5
+Midway through a sprint, a manager asks to add a large new feature and keep the sprint goal and date. What should happen?
++ The product owner weighs it against the goal, and any addition displaces other work :: Capacity in the timebox is limited.
+- The team adds it to the sprint and works extra evenings to finish everything :: It is unsustainable.
+- The sprint is extended by as many days as the new feature is likely to need :: Timeboxes are not extended.
+- The project manager assigns it to one developer without telling the team :: It bypasses the team and owner.
+= Protect the iteration commitment.
+~ The feature goes to the top of the backlog for next sprint.
+! Protecting the sprint
+
+# R8 P I manufacturing S 5
+What should a project manager check before saving a schedule as the baseline?
++ That logic, resources and calendars are complete and the dates are achievable :: A flawed plan makes a flawed measure.
+- That every activity has the same duration so that reporting is simple :: Durations differ naturally.
+- That no activity appears on the critical path anywhere in the network :: Every network has one.
+- That actual dates have already been entered for most of the activities :: Baselines precede actuals.
+= Quality-check the schedule before freezing it.
+~ Find and fix an activity with no predecessor.
+! Schedule health check
+
+# R8 H V government S 5
+A programme board wants one baseline date for "done" on a service that will keep evolving after launch. What should the project manager propose?
++ Define and baseline the launch scope, and plan later evolution separately :: "Done" needs a defined boundary.
+- Baseline a date for every future improvement that might ever be requested :: The future cannot be fixed.
+- Refuse to give a launch date, since the service will never be finished :: A launch can be dated.
+- Give a date but leave the launch scope undefined so that it always fits :: It cannot be verified.
+= Bound what a baseline date refers to.
+~ Launch means apply, pay and track.
+! Baseline boundary
+
+# R8 P B mining K 5
+Which document explains how the schedule will be developed, baselined and controlled?
++ The schedule management plan :: It sets the rules for scheduling.
+- The stakeholder register :: It lists stakeholders.
+- The quality checklist :: It verifies quality steps.
+- The team charter :: It records team norms.
+= Agree scheduling rules in advance.
+~ It states that a slip above five days is escalated.
+! Schedule management plan
+
+# R8 P E construction S 5
+A contractor submits a schedule that finishes on time only by using negative lags and out-of-sequence work that has no explanation. What should the project manager do before accepting it as the baseline?
++ Require each such link to be justified or corrected and assess the risk :: The logic may be artificial.
+- Accept it, because the only thing that matters is that the end date is met :: The date may be unachievable.
+- Remove all the links yourself and accept whatever end date then results :: The contractor owns its method.
+- Accept it and plan to challenge the contractor when the first date slips :: It is then the agreed measure.
+= Do not baseline logic you cannot defend.
+~ Painting shown before plastering is queried.
+! Baseline review
+
+# R8 A B it K 5
+In adaptive work, what is most often held steady for a single iteration?
++ The iteration goal and its end date :: They give focus for a short period.
+- The full product backlog for the year :: The backlog evolves.
+- The release date of every future feature :: Forecasts change.
+- The number of defects that users report :: It cannot be fixed.
+= Stability is short-term in adaptive delivery.
+~ A two-week goal.
+! Iteration stability
+
+# R8 H E healthcare S 5
+A device programme's baseline was set before a software spike showed the work is twice as large. The sponsor has not yet decided on scope. What should the project manager report?
++ Variance against the current baseline, the new forecast and the decision needed :: Facts and choices go to the decision maker.
+- Progress against a new baseline of your own that includes the larger estimate :: It has not been approved.
+- No change, until the sponsor has made a decision on the scope of the work :: The sponsor needs the facts to decide.
+- Only the hardware milestones, which remain on track against the baseline :: It omits a major problem.
+= Rebaseline after the decision, not before.
+~ Show options to trim or extend.
+! Pending rebaseline
+
+# R8 P B it S 6
+At the status date, planned value is 50,000 and earned value is 45,000. What are the schedule variance and schedule performance index?
++ SV of minus 5,000 and SPI of 0.90 :: SV = EV minus PV; SPI = EV divided by PV.
+- SV of plus 5,000 and SPI of 1.11 :: The subtraction and division are reversed.
+- SV of minus 5,000 and SPI of 1.11 :: The index is the wrong way up.
+- SV of plus 5,000 and SPI of 0.90 :: The sign of the variance is wrong.
+= Negative SV and SPI below 1 mean behind plan.
+~ 90 per cent of planned work has been done.
+! Schedule variance
+
+# R8 P E construction S 6
+A project reports an SPI of 1.08, yet its critical path activities are ten days late. How should this be read?
++ Non-critical work is ahead, but the end date is still at risk :: SPI mixes critical and non-critical work.
+- The project is ahead of schedule, so the critical delay can be ignored :: The end date follows the critical path.
+- The SPI must be wrong, since the two measures can never disagree :: They measure different things.
+- The delay is harmless because the index is above one for the project :: The index does not show float.
+= Read SPI together with the critical path.
+~ Easy interior work earned value early.
+! SPI and critical path
+
+# R8 P E engineering C 6
+Path A, B, E takes 3, 6 and 2 days. Path A, C, D, E takes 3, 4, 1 and 2 days. A and E are shared. C then slips by 3 days. What happens to the project finish?
++ It slips 2 days and A, C, D, E becomes critical :: The paths were 11 and 10 days; the second becomes 13.
+- It slips 3 days and A, B, E stays critical :: C had one day of float and is not on A, B, E.
+- It does not move, because C was not critical :: The delay exceeds its float of one day.
+- It slips 1 day and both paths are critical :: The second path becomes 13, two more than 11.
+= A delay beyond float creates a new critical path.
+~ Update the network after each significant slip.
+! Critical path shift
+
+# R8 P I manufacturing C 6
+The required finish is day 50, and the current forecast finish is day 56. What is the total float on the critical path?
++ Minus 6 days :: Float is the required date less the forecast date.
+- Plus 6 days :: The sign shows a shortfall, not spare time.
+- 0 days :: A critical path can carry negative float.
+- 106 days :: Adding the two dates has no meaning.
+= Negative float means the plan misses its required date.
+~ Six days must be recovered.
+! Negative float
+
+# R8 P E mining C 6
+Path X takes 20 days and path Y takes 19. An X activity can be shortened by up to 2 days at 500 a day, and a Y activity by up to 2 days at 300 a day. What is the least cost to finish in 18 days?
++ 1,300 :: Cut X by 2 days for 1,000 and Y by 1 day for 300.
+- 1,000 :: Path Y would still take 19 days.
+- 1,600 :: Path Y needs only one day removed, not two.
+- 600 :: Path X would still take 20 days.
+= Every path longer than the target must be shortened.
+~ Check the near-critical path before paying to crash.
+! Crashing parallel paths
+
+# R8 A I it C 6
+A release has 300 points. After four sprints, 120 points are done, and four sprints remain. If velocity holds, what is the shortfall at the release date?
++ 60 points :: At 30 a sprint, four more sprints give 120, for 240 in total.
+- 180 points :: This is the work remaining now.
+- 30 points :: This is one sprint of velocity.
+- 0 points :: The remaining 180 needs six sprints.
+= Compare forecast output with remaining scope.
+~ Agree which 60 points can wait.
+! Release burn-up
+
+# R8 P I finance C 6
+A task planned for 10 days is 40 per cent complete after 6 days of work. If the same rate continues, how many days late will it finish?
++ 5 days :: At 40 per cent in 6 days, the whole takes 15 days.
+- 2 days :: This compares 6 days with the 4 that 40 per cent implied, not the total.
+- 6 days :: This repeats the time already spent.
+- 0 days :: The current rate is slower than planned.
+= Forecast from the actual rate of progress.
+~ Ask whether the slower rate will persist.
+! Rate-based forecast
+
+# R8 P B general K 6
+What does a schedule performance index of 1.00 indicate?
++ Earned value equals planned value :: Work done matches work planned by value.
+- The project has spent exactly its budget :: That concerns cost.
+- Every activity is exactly on its dates :: Some may be early and others late.
+- The project is finished :: The index can be 1 at any time.
+= SPI compares value earned with value planned.
+~ 20,000 earned against 20,000 planned.
+! SPI meaning
+
+# R8 H V healthcare S 6
+A milestone trend chart shows the same commissioning date moving later at each of the last five reviews. The current slip is still within tolerance. What should the project manager do?
++ Investigate the repeating cause and act before the tolerance is breached :: The trend predicts a larger slip.
+- Wait until the tolerance is breached, since no action is yet required :: Options will narrow.
+- Widen the tolerance so that the milestone continues to appear acceptable :: It hides the problem.
+- Record the latest date as the baseline after each review from now on :: The trend would vanish.
+= Trends warn earlier than thresholds.
+~ Each move follows late vendor drawings.
+! Milestone trend
+
+# R8 A I engineering S 6
+A burndown is flat for five days and then drops sharply on the last day of every sprint. What should the team examine?
++ Whether items are too large or finished and checked only at the end :: Work is not flowing to done.
+- Whether the chart can be smoothed by entering estimated progress daily :: That would disguise the pattern.
+- Whether the sprint should be doubled so that the drop happens less often :: It worsens feedback.
+- Whether the pattern is ideal, since all the work is completed in time :: Late completion carries risk.
+= A burndown shape reveals how work flows.
+~ Split stories and test each as it is built.
+! Burndown shape
+
+# R8 H I government S 6
+A critical activity is forecast to finish a week late. What should the project manager do first?
++ Find the cause and measure the effect on later activities and milestones :: Diagnosis precedes the response.
+- Add staff to the activity at once before anyone has looked into the delay :: Staff may not address the cause.
+- Change the baseline by a week so that the activity appears on time again :: It hides the variance.
+- Tell every stakeholder that the project will be exactly one week late :: The effect may be recoverable.
+= Analyse variance before acting.
+~ The cause may be one missing approval.
+! Variance analysis
+
+# R8 H B manufacturing S 6
+A hybrid project's software iterations are on forecast, but a fixed tooling activity on the critical path is late. Where should attention go first?
++ To the tooling delay, since it now drives the launch date :: The critical item sets the finish.
+- To the software, since iterations give the most frequent progress data :: Frequency does not equal importance.
+- Equally to every activity, so that no team feels it is being singled out :: Effort should follow impact.
+- To neither, because the software is on forecast for its release :: Launch still depends on tooling.
+= Focus on what determines the end date.
+~ Ask the toolmaker for a recovery plan.
+! Critical focus
+
+# R8 P I it S 6
+Reports show each activity "90 per cent complete" for weeks on end. What is the best change to progress measurement?
++ Use objective rules, such as credit only for verified intermediate results :: Opinion-based percentages mislead.
+- Ask owners to report 95 per cent when the work is very nearly finished :: The same weakness remains.
+- Stop measuring progress and rely on the planned dates being achieved :: Delays would surface late.
+- Count each activity as complete once it has reached 90 per cent :: Unfinished work would be hidden.
+= Measure progress by verifiable achievements.
+~ Credit on design review passed, not on "nearly drawn".
+! Objective progress
+
+# R8 A I healthcare S 6
+A team's cumulative flow diagram shows the "in review" band widening steadily. What is the likely schedule effect, and what should be done?
++ Delivery will slow, so help clear reviews and limit new work entering :: Queues lengthen cycle time.
+- Delivery will speed up, so start more items to keep developers busy :: The queue would grow further.
+- Nothing will change, since items in review are already nearly complete :: They are not yet delivered.
+- The sprint will shorten itself, so no action by the team is needed :: Timeboxes do not self-adjust.
+= A widening band shows a bottleneck.
+~ Developers swap in to review for a day.
+! Cumulative flow
+
+# R8 P V mining S 6
+A delayed activity has 4 days of total float left and feeds the critical path. Its owner says there is no need to report anything. What should the project manager do?
++ Track the remaining float and agree a trigger for action :: Float is being consumed and can run out.
+- Ignore it, because only activities with zero float can ever affect the finish :: Float can reach zero.
+- Crash it immediately, since any delay anywhere must be recovered at once :: It may spend money needlessly.
+- Transfer the float to a critical activity to create more time there :: Float cannot be moved that way.
+= Watch near-critical paths before their float runs out.
+~ Act if float falls below two days.
+! Near-critical work
+
+# R8 P E engineering S 6
+A project is on time by dates, but resources planned for the next two months have been used to hit recent milestones. What should the project manager report?
++ That current dates were met by borrowing capacity, putting later work at risk :: Status should show the emerging problem.
+- That the schedule is fully healthy, because every milestone to date was met :: Future capacity has been consumed.
+- That the project is late, although no milestone has yet been missed at all :: The risk is not yet a delay.
+- That resource use is a cost topic and does not belong in schedule reports :: It affects the schedule.
+= Look forward, not only at dates already met.
+~ Show the resource gap for months two and three.
+! Hidden schedule risk
+
+# R8 A B general K 6
+What does a sprint burndown chart compare over time?
++ The work remaining against the days of the sprint :: It shows progress towards zero.
+- The money spent against the approved budget :: That is a cost chart.
+- The defects found against the defects fixed :: That is a defect chart.
+- The team members present against those planned :: That is attendance.
+= A burndown shows remaining work.
+~ Forty points falling to zero over ten days.
+! Burndown chart
+
+# R8 H E it S 6
+A hybrid rollout's site installations are a week behind, while the software team is a sprint ahead. The sponsor is told the project is "on average on time". What is the correct view?
++ The two do not offset unless the early work can actually recover the late path :: Schedule gains are not interchangeable.
+- The report is right, because a week gained always cancels a week lost :: It depends on the network.
+- The installations can be ignored while the software team remains ahead :: They may drive the end date.
+- The software team should stop work until the installations have caught up :: It wastes capacity.
+= Do not net off variances across unrelated paths.
+~ Software ahead does not get routers fitted.
+! Offsetting variances
+
+# R8 H V government S 6
+Analysis shows a three-week slip caused by slow client approvals, which the contract limits to five days. What should the project manager do?
++ Record the evidence, raise it with the client and agree how to recover :: Cause and responsibility need addressing.
+- Absorb the delay silently to keep the client relationship as smooth as possible :: The pattern will continue.
+- Stop all work until the client promises to approve everything the same day :: It is disproportionate.
+- Compress the team's activities without telling anyone why they are late :: It hides the cause.
+= Tackle the cause of variance with its owner.
+~ An approval log shows dates sent and returned.
+! Approval delays
+
+# R8 P I it S 6
+A fast-tracked design and build has caused rework, and the schedule is now slipping again. What should the project manager do?
++ Review which overlaps are causing rework and reduce or control them :: Overlap adds risk that has now occurred.
+- Overlap even more activities to win back the time lost to rework :: It would likely add more rework.
+- Stop all design work until the build has been completely finished :: The build needs the design.
+- Treat the rework as unrelated to the overlap and carry on unchanged :: It ignores the evidence.
+= Reassess compression when it backfires.
+~ Freeze interfaces before building against them.
+! Fast-tracking risk
+
+# R8 A V manufacturing S 6
+A team's cycle time has doubled in a month although throughput is unchanged. What does this indicate?
++ Work in progress has grown, so new starts should be limited :: By Little's law, the queue has lengthened.
+- The team is working twice as fast and should take on more items :: Items are taking longer.
+- The items have become half the size and need no further action :: Nothing supports that.
+- The forecast can be left alone, since throughput is what matters :: Each item now waits longer.
+= Rising cycle time with flat throughput signals more work in progress.
+~ Items in progress rose from 8 to 16.
+! Cycle time trend
+
+# R8 H V healthcare S 6
+A supplier's delay will push a critical activity out by two weeks. A different sequence could avoid most of it but needs clinical agreement. What should the project manager do?
++ Present the resequencing option and its effects to the clinical leads :: A logic change can recover time if accepted.
+- Change the sequence in the schedule and tell the clinicians when it starts :: Their agreement is required.
+- Accept the two weeks without looking at any other way of ordering the work :: A recovery option exists.
+- Pay the supplier more without confirming that this would move the date :: It may achieve nothing.
+= Consider resequencing alongside crashing and fast tracking.
+~ Train staff while equipment is awaited.
+! Resequencing
+
+# R8 P I construction C 6
+A wall activity should have 120 square metres built by today at the planned rate. Only 90 are built. Each square metre has a planned value of 80. What is the schedule variance?
++ Minus 2,400 :: Earned 7,200 less planned 9,600.
+- Plus 2,400 :: The work is behind, so the sign is negative.
+- Minus 30 :: This is the shortfall in area, not in value.
+- Minus 7,200 :: This is the earned value with a negative sign.
+= SV is expressed in value: EV minus PV.
+~ 30 square metres times 80.
+! Earned value from quantities
