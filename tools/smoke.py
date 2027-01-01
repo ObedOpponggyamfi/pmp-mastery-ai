@@ -47,7 +47,7 @@ press('Make a study plan', scroll=True); see('When is your exam'); press('60 day
 note('ok: old build set up with a study plan')
 r = sh('install', '-r', 'app/build/outputs/apk/release/app-release.apk').strip(); note(r)
 if 'Success' not in r: finish(1)
-start(); see('days to go', 180); shot('01-home-after-update'); note('ok: small build installs over the old one and keeps the study plan')
+start(); see('until your exam', 180); shot('01-home-after-update'); note('ok: small build installs over the old one and keeps the study plan')
 press('Practice', last=True); press('Quick 10', scroll=True); see('Skip', 60); shot('02-question')
 # choose the first answer row below the question text, then check it
 opts = [n for n in nodes() if n[3].get('clickable') == 'true' and 450 < n[2] < 1950]
