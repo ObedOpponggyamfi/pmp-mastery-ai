@@ -65,7 +65,13 @@ if not find('obstacles', 5): press('Send')
 see('obstacles', 30); shot('05-tutor'); note('ok: tutor answers')
 start(); press('Open menu', 90); press('Library', scroll=False); see('Add books', 30, True); press('Add books'); time.sleep(3)
 if not find('sample.pdf', 8):
-    press('Show roots', 10); press('Download', 10)
+    note('picker folder is empty; opening device storage. file: ' + sh('shell', 'ls', '-l', '/sdcard/Download').strip())
+    press('Show roots', 10); time.sleep(2); note('roots: ' + ' | '.join(x[0] for x in nodes() if x[0]))
+    r = find('sdk', 5) or find('x86', 5) or find('Android SDK', 5)
+    if r:
+        tap(r[1], r[2]); press('Download', 15, True)
+    else:
+        press('Recent', 10)
 press('sample.pdf', 20); time.sleep(2)
 for b in ('Select', 'Open'):
     n = find(b, 3)
