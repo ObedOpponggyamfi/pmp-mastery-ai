@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.pmpmastery.engine.IntelligenceTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-31T18:37:00.214Z" hostname="runnervmee2he" time="0.018">
+  <properties/>
+  <testcase name="oddQuestionsAreFlaggedOnlyWithEnoughAnswers" classname="com.pmpmastery.engine.IntelligenceTest" time="0.01"/>
+  <testcase name="retentionIsMeasuredOnlyAfterARightAnswer" classname="com.pmpmastery.engine.IntelligenceTest" time="0.001"/>
+  <testcase name="adviceAsksForMoreEvidenceThenNamesWeakTopics" classname="com.pmpmastery.engine.IntelligenceTest" time="0.006"/>
+  <testcase name="mistakeGuessesFollowTheEvidence" classname="com.pmpmastery.engine.IntelligenceTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.pmpmastery.engine.ContentTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-31T18:36:57.636Z" hostname="runnervmee2he" time="1.351">
+  <properties/>
+  <testcase name="aFullExamCanBeBuilt" classname="com.pmpmastery.engine.ContentTest" time="0.513"/>
+  <testcase name="report" classname="com.pmpmastery.engine.ContentTest" time="0.12"/>
+  <testcase name="tutorAnswers" classname="com.pmpmastery.engine.ContentTest" time="0.462"/>
+  <testcase name="questionsPassEveryCheck" classname="com.pmpmastery.engine.ContentTest" time="0.252"/>
+  <system-out><![CDATA[exam sections [40, 70, 70], predictive 72
+QUESTIONS 248
+domain B 76, P 75, R 97
+approach AGILE 66, HYBRID 66, PREDICTIVE 116
+difficulty ADVANCED 94, BEGINNER 22, EXPERT 32, INTERMEDIATE 100
+format MATCHING 7, MULTI 9, NUMERIC 5, ORDERING 7, POINT 7, SINGLE 213
+category ANALYSIS 8, APPLICATION 28, CALCULATION 11, CASE_STUDY 40, DATA 13, KNOWLEDGE 21, SITUATIONAL 127
+environment CONSTRUCTION 26, ENGINEERING 26, FINANCE 21, GENERAL 32, GOVERNMENT 26, HEALTHCARE 24, IT 35, MANUFACTURING 25, MINING 33
+task B1 10, B2 11, B3 10, B4 9, B5 9, B6 8, B7 10, B8 9, P1 9, P2 10, P3 10, P4 9, P5 10, P6 9, P7 9, P8 9, R1 9, R10 9, R2 8, R3 10, R4 9, R5 10, R6 10, R7 11, R8 10, R9 11
+cross-domain 7
+correct answer is the longest in 34 of 201 worded questions (16%), chance is 25%
+PMA-B8-003: WARNING The correct answer is much longer than the others
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

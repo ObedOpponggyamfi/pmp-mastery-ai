@@ -1,0 +1,4 @@
+V2 Signer: certificate DN: CN=PMP Mastery AI Debug
+V2 Signer: certificate SHA-256 digest: 57d4a94f761653ca1b2ca00a94f78f8949046e2539c0021a68a16919f35005ce
+V2 Signer: certificate SHA-1 digest: be98ac0ee480602e7cf62fa2ee8c068d0bed0b53
+V2 Signer: certificate MD5 digest: ea957ccc103896b0ddf68e34caed61bb

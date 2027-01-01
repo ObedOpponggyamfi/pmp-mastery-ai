@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.pmpmastery.engine.EngineTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-31T18:36:58.998Z" hostname="runnervmee2he" time="1.161">
+  <properties/>
+  <testcase name="nearDuplicates" classname="com.pmpmastery.engine.EngineTest" time="0.005"/>
+  <testcase name="spacing" classname="com.pmpmastery.engine.EngineTest" time="0.003"/>
+  <testcase name="scoresEveryFormat" classname="com.pmpmastery.engine.EngineTest" time="0.002"/>
+  <testcase name="planner" classname="com.pmpmastery.engine.EngineTest" time="0.036"/>
+  <testcase name="caseSetsStayTogetherAndComeFirst" classname="com.pmpmastery.engine.EngineTest" time="0.021"/>
+  <testcase name="fullExamFollowsTheOutline" classname="com.pmpmastery.engine.EngineTest" time="0.095"/>
+  <testcase name="readinessIsHonest" classname="com.pmpmastery.engine.EngineTest" time="0.024"/>
+  <testcase name="filtersAndExposure" classname="com.pmpmastery.engine.EngineTest" time="0.267"/>
+  <testcase name="importsAndExports" classname="com.pmpmastery.engine.EngineTest" time="0.03"/>
+  <testcase name="modelDraftsAreParsedAndChecked" classname="com.pmpmastery.engine.EngineTest" time="0.005"/>
+  <testcase name="criticalPath" classname="com.pmpmastery.engine.EngineTest" time="0.004"/>
+  <testcase name="shufflingKeepsTheAnswer" classname="com.pmpmastery.engine.EngineTest" time="0.003"/>
+  <testcase name="earnedValueFigures" classname="com.pmpmastery.engine.EngineTest" time="0.658"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
