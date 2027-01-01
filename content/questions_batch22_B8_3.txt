@@ -3,7 +3,7 @@ Which activity is the best way to learn of coming changes to a cloud provider's 
 + Follow the provider's notices and roadmap :: Providers announce changes in advance there.
 - Wait until a service stops working and then open a support ticket with the provider :: This gives no time to plan.
 - Read the project's own status reports from the last six months again with the team :: Internal reports do not announce provider changes.
-- Ask finance about the invoice :: A bill reveals little about future changes.
+- Check each monthly invoice for changed charges :: A bill shows changes only after they apply.
 = Watch the sources your dependencies publish.
 ~ A version retirement is spotted a year ahead.
 ! Provider notices
@@ -13,7 +13,7 @@ A new infection control regulation makes your ward design's open bays unacceptab
 + Redesign the bays now, with cost and time shown :: Change is cheapest before construction.
 - Build the open bays as approved and convert them after the ward has been handed over :: Conversion later costs much more.
 - Seek a verbal assurance from an inspector that the rule will not be enforced here :: An informal assurance is unreliable.
-- Suspend the hospital programme :: Regulations never stop changing.
+- Suspend the ward project until the rule has been tried in practice :: The rule already affects the design, and the walls can still be changed now.
 = Respond while the cost of change is low.
 ~ Two bays become four single rooms.
 ! Early redesign
@@ -21,8 +21,8 @@ A new infection control regulation makes your ward design's open bays unacceptab
 # B8 A I construction S 1
 Your team relies on a single monthly industry magazine to learn of change. A new planning rule took it by surprise. What is the best fix?
 + Add faster and more varied sources :: Breadth and speed reduce blind spots.
-- Subscribe to a second printed copy of the same magazine for the site office cabin :: The same source has the same delay.
-- Ask the magazine's editor to telephone the project whenever anything important happens :: This cannot be relied upon.
+- Have every team member read each monthly issue closely and report what they find :: More readers of one source do not shorten its delay or widen its coverage.
+- Discuss the latest issue at each weekly meeting instead of once after it arrives :: The source is still monthly and narrow.
 - Stop trying to follow changes and deal with each one when an inspector raises it :: Reaction costs more.
 = No single source gives enough warning.
 ~ Council alerts and a trade body feed are added.
@@ -83,7 +83,7 @@ Which document should be updated when an external change creates a new threat to
 + The risk register :: It records threats, owners and responses.
 - The team charter, which sets out how the members have agreed to behave toward one another :: Behaviour rules do not record threats.
 - The procurement records of contracts that have already been completed and fully closed :: Closed contracts are not affected.
-- The minutes of the kick-off meeting, edited to show that the threat was known at the start :: Altering past records is dishonest.
+- The lessons learned register, so that the threat can be reviewed when the project closes :: Waiting until closure leaves a live threat unmanaged.
 = Capture new threats where they are managed.
 ~ A new entry is given an owner and review date.
 ! Risk capture
@@ -101,9 +101,9 @@ Two external changes arrive together: a reporting rule due in three months and a
 # B8 H I construction S 2
 A labour law change shortens the permitted working week on sites from next quarter. What should your impact assessment examine first?
 + Which scheduled activities depend on longer hours :: These are where the effect on dates and cost arises.
-- Whether the site cabins have enough chairs for the whole workforce during the new shorter week :: This has no bearing on the law's effect.
-- Where new notice boards should go :: Presentation is irrelevant.
-- Which subcontractor first raised the subject of the new law at a site coordination meeting :: Who mentioned it does not matter.
+- Whether the project budget holds enough contingency to pay for the extra hours needed :: Money follows once the affected activities are known, and extra hours may not be lawful.
+- How many more workers each subcontractor could supply :: Resourcing options come after finding which activities are affected.
+- Which clause in each subcontract allows a claim when the law on working hours changes :: Claims matter, but first find what work the law actually constrains.
 = Trace a rule to the activities it constrains.
 ~ The concrete frame gang loses six hours a week.
 ! Working hours law
@@ -129,11 +129,11 @@ A web browser maker changes how it handles stored data, and a fifth of your user
 ! Browser change
 
 # B8 P E government S 3
-A treasury circular cuts all capital budgets by 10% from next year. Your project's remaining spend is 6 million, of which 4 million falls next year. Contracts for 3.5 million of that are signed. What is the problem?
+A treasury circular cuts all capital budgets for next year by 10%. Your project's remaining spend is 6 million, of which 4 million falls next year. Contracts for 3.5 million of that are signed. What is the problem?
 + The cut is 400,000 but only 500,000 of next year's spend is uncommitted :: Most of the flexibility sits in a small uncommitted sum.
-- The cut is 600,000 and can be shared evenly across every contract without any further checks at all :: The cut applies to next year's 4 million, and contracts bind.
+- The cut is 600,000, being 10% of all remaining spend, and must be found next year :: The cut applies only to next year's 4 million.
 - The cut is 400,000 and can be taken from the signed contracts, since government budgets override them :: Contracts cannot simply be cut.
-- The cut is 1 million because ten percent applies to the whole of the project's original budget :: Nothing supports a figure of 1 million.
+- The cut is 50,000, since ten percent applies only to the sum not yet under contract :: The cut applies to the whole of next year's capital budget, including signed amounts.
 = Check how much of the budget can still move.
 ~ Four fifths of the uncommitted sum would have to go.
 ! Committed spend
@@ -171,9 +171,9 @@ Regulators open a sandbox that lets firms trial new services under relaxed rules
 # B8 H I healthcare S 2
 A health ministry announces a national record system that overlaps with part of your project. What should you find out first?
 + Its scope, timing and whether use is compulsory :: These decide how much of your work is affected.
-- The names of the companies that bid unsuccessfully for the ministry's contract last year :: This does not show the overlap.
-- Who might apply to work on it :: This is not the impact question.
-- How much the ministry spent on publicity for the announcement of the national system :: Publicity spend has no bearing.
+- Its budget and the supplier that the ministry has chosen to build it :: These do not show how much of your work is affected.
+- Whether your sponsor wants to carry on as planned :: The sponsor needs the facts of the overlap before giving a view.
+- Which of your deliverables could be dropped to avoid duplicating it :: Removing work before knowing the system's scope is premature.
 = Establish the facts of an overlapping initiative.
 ~ Use is compulsory for admissions only.
 ! National system
@@ -311,9 +311,9 @@ A study suggests that your app's daily-reminder feature, not yet built, may incr
 # B8 P I finance S 3
 A new rule requires transaction records to be kept for seven years, not five. Your archive design is nearly complete. What is the impact to assess?
 + Storage capacity, cost and deletion rules :: Longer retention directly changes these.
-- The colour and layout of the login page that staff use to reach the archived records :: This is unaffected.
-- The holiday entitlement of the developers who are working on the archive component :: Unrelated.
-- The bank's product branding :: Unrelated to record retention.
+- The method used to encrypt records as they move between the bank's systems :: Retention length does not change how records are sent.
+- The checks applied to each new transaction before it is accepted :: The rule concerns how long records are kept, not acceptance.
+- Who may approve large payments :: Payment approval is not affected by retention.
 = Identify the parts of the design a rule touches.
 ~ Capacity grows by about 40%.
 ! Retention rule
@@ -321,7 +321,7 @@ A new rule requires transaction records to be kept for seven years, not five. Yo
 # B8 H I mining S 4
 Community opposition to mining traffic has been growing slowly for a year. Each monthly review rated it unchanged from the month before. What is the flaw?
 + Comparing only with last month hides a steady trend :: Small changes add up and need a longer baseline.
-- Community matters should not appear in any review of the external environment of a mine :: They are highly relevant.
+- The reviews rely on community reports, which are too subjective to be given a rating :: Community signals can be tracked consistently and are highly relevant.
 - Monthly reviews are too frequent, so an annual review would have shown more accurate ratings :: Frequency is not the flaw.
 - Ratings should only ever change after a formal written complaint has reached the project :: This would delay recognition further.
 = Track trends against a fixed baseline.
@@ -361,9 +361,9 @@ A merger between two of your suppliers leaves one firm controlling a critical co
 # B8 P B finance S 2
 Why should the business case be revisited after a major external change?
 + The expected costs or benefits may have changed :: The case must still justify the work.
-- The business case expires automatically on the date of any outside event whatever its size :: There is no automatic expiry.
-- Revisiting it allows the project to change its original aims without anyone approving this :: Changes still need approval.
-- All documents expire with news :: Only significant changes matter.
+- Governance rules require a new case after any outside event, whatever its size :: Only changes that could alter the justification call for it.
+- It gives the project a chance to reset its baselines without a change request :: Baseline changes still need approval.
+- The original case must have been wrong :: The case may have been sound when written; it needs testing against new facts.
 = A business case is a living justification.
 ~ Demand falls and payback lengthens.
 ! Business case review

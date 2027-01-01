@@ -150,7 +150,7 @@ A backlog item is valuable but very large, and it will not fit in a sprint. What
 
 # R3 P V manufacturing S 4
 A new line was approved to meet forecast demand for a product. Before equipment is ordered, marketing reports that customers are shifting to a variant the line cannot make. What should the project manager do?
-+ Pause the order commitment and take the updated demand and options to the sponsor before money is committed :: The irreversible step should follow a fresh decision.
++ Pause the equipment order and take the updated demand and options to the sponsor before money is committed :: The irreversible step should follow a fresh decision.
 - Place the order to protect the schedule, and adapt the line later if the shift in demand continues :: Adapting later may be costly or impossible.
 - Change the equipment specification to suit the variant without seeking any further approval :: This bypasses change control.
 - Ignore the report, because demand forecasting belongs to marketing and not to this project :: It bears directly on the justification.

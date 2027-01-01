@@ -482,7 +482,7 @@ Four past houses took an average of 900 labour hours each for 150 square metres.
 Several estimators, asked together, quickly agree on the first figure that the most senior person states. What should the project manager do?
 + Have each estimate privately first, then discuss the differences and converge :: Independent views reduce anchoring.
 - Accept the senior figure, since experience makes it the most reliable one in the room :: Others' knowledge is lost.
-- Average the senior figure with itself to show that the group has reached consensus :: This adds nothing.
+- Record the figure as the team's consensus, since nobody in the room disagreed with it :: Quick agreement after a senior voice is weak evidence.
 - Ask the senior person to state a second figure and use whichever one is lower :: This keeps the same bias.
 = Use a structured method to get independent judgement.
 ~ Planning cards reveal a wide spread on integration.
@@ -513,7 +513,7 @@ Progress and cost data are collected on different dates each month. Variances sw
 + Use a common data date for earned value, planned value and actual cost :: Figures must describe the same period.
 - Average the swings over a year, so that the reports appear to be much smoother :: This hides the cause.
 - Report only the months in which the figures happen to look reasonable and stable :: This is selective reporting.
-- Replace cost data with the team's opinion of how the spending feels each month :: Opinion is not measurement.
+- Delay every report by a month so that late figures have time to catch up with the rest :: Later reports would still mix figures from different dates.
 = Align the measures to one status date.
 ~ Both cut off on the 25th.
 ! Common data date
@@ -663,7 +663,7 @@ Which should contingency for a new bridge foundation be linked to?
 + The specific uncertainties found, such as ground and weather risks :: Reserve follows analysed exposure.
 - A figure copied from the last office refurbishment :: The risks are unlike.
 - The number of meetings planned :: It does not measure risk.
-- The amount the sponsor will not notice :: That is concealment.
+- A flat percentage used on every project :: A blanket rate ignores the exposure of this bridge.
 = Contingency should trace to identified risks on this project, so that it can be justified, drawn down and released.
 ~ Boreholes reduce one allowance.
 ! Linked contingency

@@ -11,7 +11,7 @@ A nursing rota app could launch for one ward in six weeks or for the whole hospi
 # R3 P I construction S 4
 A hospital car park project's forecast final cost has grown to exceed the expected income over its life. The sponsor asks for your advice. What should be included?
 + Options to redesign, phase or stop, each with future costs and benefits :: The sponsor needs a forward-looking choice.
-- A recommendation to carry on, since a car park is clearly useful and the excavation has already been completed by now :: Usefulness and sunk work do not establish value.
+- A recommendation to carry on, since a car park is clearly useful and the excavation has already been completed :: Usefulness and sunk work do not establish value.
 - A plan to raise parking charges in the figures until the project shows a positive return again :: Unsupported income assumptions mislead.
 - Only the updated cost, without comment :: A figure alone does not support a decision.
 = Lay out alternatives on a future basis.

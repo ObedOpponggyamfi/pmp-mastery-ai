@@ -60,10 +60,10 @@ A team building a dispatch dashboard has one story that depends on a data feed f
 
 # R1 P I manufacturing C 5
 Installing a machine takes one fitter 120 hours. Two fitters can share the work, but coordination adds 20% to the total hours. Each fitter works 8 hours a day on the task. How many days will two fitters need?
-+ 9 days :: Total effort is 120 × 1.2 = 144 hours, and 144 ÷ 16 = 9.
++ 9 working days :: Total effort is 120 × 1.2 = 144 hours, and 144 ÷ 16 = 9.
 - 7.5 working days :: This ignores the extra coordination effort.
 - 18 working days :: This uses the increased hours for only one fitter.
-- 12 working days :: This adds the 20% to duration incorrectly and rounds upwards.
+- 15 working days :: This is one fitter working alone, with no coordination hours.
 = Effort and duration differ; adding people can add coordination work.
 ~ Three fitters might save even less if the space is tight.
 ! Effort and duration
@@ -79,7 +79,7 @@ A tax office must replace its payment engine before a legal deadline, and also w
 ! Constraint-led approach
 
 # R1 H I healthcare S 4
-A hospital project combines building works with new patient software. Which should the project manager do first when building the integrated plan for a new outpatient wing?
+A hospital project combines building works with new patient software. What should the project manager do first when building the integrated plan for a new outpatient wing?
 + Gather the inputs, including the charter, constraints and stakeholder needs that frame the work :: The plan must be built from what the project has been authorised and asked to do.
 - Set the schedule baseline, so that every other plan can be fitted around the agreed dates :: Dates cannot be baselined before the work is understood.
 - Write the risk responses in detail, since risks will shape everything else in the plan :: Detailed responses need an outline of the work first.
@@ -90,7 +90,7 @@ A hospital project combines building works with new patient software. Which shou
 
 # R1 A V manufacturing S 3
 Operators testing a new packing interface say little in review meetings, but the team must decide what to change next. Which source of information is likely to help most?
-+ Observation and usage logs from real shifts , gathered with the operators' knowledge and reviewed with them :: What people do often shows problems that they do not report.
++ Observation and usage logs from real shifts, gathered with the operators' knowledge and reviewed with them :: What people do often shows problems that they do not report.
 - A longer review meeting held with the same operators and the same agenda :: The format already fails to draw out problems.
 - The developers' own opinions about which screens are the hardest to use :: Developers are not the users.
 - A comparison with the interface that a competing factory is said to use :: Hearsay about another site is weak evidence.
@@ -150,7 +150,7 @@ A public library wants to try a new booking service but is unsure whether anyone
 
 # R1 P B mining C 5
 Survey records show that one crew drills 240 metres in a 5-day week. A new programme needs 3,600 metres and will use three such crews. What duration should be estimated?
-+ 5 weeks :: Three crews drill 720 metres a week, and 3,600 ÷ 720 = 5.
++ 5 working weeks :: Three crews drill 720 metres a week, and 3,600 ÷ 720 = 5.
 - 15 working weeks :: This is the duration for one crew alone.
 - 45 working weeks :: This multiplies by the number of crews instead of dividing.
 - 3 working weeks :: This assumes 1,200 metres a week, which the records do not support.
@@ -189,9 +189,9 @@ A clinical team asks for a firm delivery date for a set of twenty stories. The t
 ! Range forecasting
 
 # R1 A I general S 5
-Two experts give very different estimates for the same work package. The team works in short iterations. What should the project manager do?
+Two experts on a team that works in short iterations give very different estimates for the same piece of work. What should the project manager do?
 + Compare the assumptions behind each and resolve the differences before estimating again :: Wide gaps usually reveal different ideas of the work.
-- Take the average of the two figures and record that as the agreed estimate for the package :: Averaging hides the disagreement about scope or method.
+- Take the average of the two figures and record that as the agreed estimate :: Averaging hides the disagreement about scope or method.
 - Choose the lower figure, as a tight estimate will encourage the people doing the work :: Optimism is not a basis for selection.
 - Choose the figure from the more senior expert without asking either to explain :: Seniority does not show which assumptions are right.
 = Differences between estimates are information about the work.
@@ -299,7 +299,7 @@ A work package has a most likely duration of 20 days, an optimistic 17 and a pes
 ! Estimate ranges
 
 # R1 H I government S 3
-A city transport project must report on carbon savings. Construction and ticketing software are run separately. What should planning establish for the carbon information?
+A city transport project must report on carbon savings. Its construction is planned in advance, while its ticketing software is built separately in iterations. What should planning establish for the carbon information?
 + One agreed measure, a baseline and who supplies the data from each stream :: Consistent data needs a definition, a starting point and owners.
 - A separate measure in each stream, chosen by that team to suit its own way of working :: The figures could not be combined.
 - A single estimate made at closure from published averages for similar transport schemes :: This would not show this project's results.
@@ -340,7 +340,7 @@ A ward refit estimate assumed work could run all day. Infection control now conf
 
 # R1 A I finance S 2
 A sponsor wants to outsource all of a reporting project to save effort. The project is to be delivered in iterations. The work depends daily on three internal experts who cannot be released to a vendor site. What should the project manager advise?
-+ Weigh this dependency when choosing the sourcing and execution strategy , and plan expert time for it :: The strategy must be workable with the resources it relies on.
++ Weigh this dependency when choosing the sourcing and execution strategy, and plan expert time for it :: The strategy must be workable with the resources it relies on.
 - Outsource everything as asked, and let the vendor discover how much expert help it needs :: A known dependency would become a dispute.
 - Refuse to use any supplier, since internal knowledge is needed for part of the work :: A mixed arrangement may work.
 - Accept the plan and require the three experts to do their normal jobs and the project at night :: This is unsustainable.
@@ -431,9 +431,9 @@ A grant-funded project's integrated plan was sound a year ago. The funder has si
 # R1 P B healthcare K 3
 Which of these is a critical information requirement when planning a project to replace patient monitors?
 + The clinical safety standards the new monitors must meet :: Design, testing and acceptance all depend on it.
-- The colour of the packaging used by the monitor supplier :: This affects no project decision.
-- The names of staff who attended last year's supplier fair :: This is incidental information.
-- The number of pages in the previous project's final report :: This has no bearing on planning.
+- The supplier's sales figures for these monitors elsewhere :: They do not shape requirements or acceptance.
+- The features of the monitors used before the current ones :: Old models do not set today's obligations.
+- The total spent on patient monitors in the last five years :: Past spend does not define what is needed.
 = Critical information is what key decisions and obligations depend on.
 ~ An alarm standard determines which models can be considered at all.
 ! Critical information

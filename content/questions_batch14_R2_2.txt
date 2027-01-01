@@ -12,7 +12,7 @@ A client's requirement says a tank "must not corrode". The engineers cannot desi
 A story for online statements is too big. Which split keeps each part valuable?
 + By customer need: view this month's statement, then search older ones, then export :: Each slice delivers something a customer can use.
 - By role: analysis first, then coding, then testing, each as its own story with its own estimate :: Phases are not usable increments.
-- By component: database, service and screen as three separate stories , delivered in that order :: No part works alone.
+- By component: database, service and screen as three separate stories, delivered in that order :: No part works alone.
 - By developer, giving each person the part that matches their skills :: Skills do not define value.
 = Split by value, operations or data, not by activity.
 ~ Viewing alone can go live while search follows.
@@ -159,7 +159,7 @@ A museum project has a fixed building brief and exhibits that curators want to t
 ! Hybrid scope definition
 
 # R2 H E finance N 1
-The scope statement says a system will "support all regulatory reports". The hybrid project has a fixed regulatory core and iterative screens. The team has priced twelve. The bank's compliance staff expect nineteen. What should the project manager conclude?
+A hybrid project with a fixed regulatory core and iterative screens has a scope statement saying the system will "support all regulatory reports". The team has priced twelve reports. The bank's compliance staff expect nineteen. What should the project manager conclude?
 + The statement was never specific, so the list must be agreed and its impact assessed :: An open phrase left each side with its own scope.
 - The team is right, because it priced the reports it knew about at the time of signing :: Its assumption was not recorded as a boundary.
 - Compliance is right, so the seven extra reports must be built at no change to cost :: The effect on cost still has to be decided.
@@ -218,7 +218,7 @@ Which check best shows that a work breakdown structure is complete?
 ~ "Roof" equals structure, covering and drainage.
 ! Completeness check
 
-# R2 H V government S 2
+# R2 P V government S 2
 A policy team agreed a scope in workshops. The IT supplier's contract annex lists a different, narrower set of functions. Delivery starts in a week. What should the project manager do?
 + Reconcile the two with both parties and correct the documents before work begins :: Conflicting agreements must be resolved into one.
 - Tell the supplier to build the workshop scope, since it was agreed with the users who took part :: The contract may not cover or pay for it.
@@ -239,7 +239,7 @@ A product owner hears only from managers, not from the porters who will use a ta
 ! User involvement
 
 # R2 H V engineering S 3
-A team finds that testing, documentation and training appear nowhere in its breakdown. A hybrid project has planned packages and a software backlog. Members say these are "part of everything". What should the project manager do?
+On a hybrid project with planned work packages and a software backlog, testing, documentation and training appear nowhere in the breakdown. Team members say these are "part of everything". What should the project manager do?
 + Make them visible, either as deliverables or explicitly within each package :: Hidden work is unfunded and easily dropped.
 - Leave them out, since skilled people will do them as a natural part of their jobs :: Effort and acceptance remain undefined.
 - Add them to the risk register in case there is no time left for them at the end :: They are required work, not risks.
@@ -279,7 +279,7 @@ A sponsor approved a clinic project's scope. Clinicians approve software increme
 ! Linked approvals
 
 # R2 A V manufacturing S 1
-A stakeholder's requirement states the solution: "install a second labeller". The team works adaptively. The goal is to meet peak demand. What should the project manager do?
+An adaptive team receives a requirement that states the solution: "install a second labeller". The goal is to meet peak demand. What should the project manager do?
 + Record the underlying need and evaluate options, including the one proposed :: Defining the need allows a better solution to be found.
 - Write the second labeller into scope, since the stakeholder has asked for it clearly :: It may not meet peak demand.
 - Reject the requirement because stakeholders must never suggest any solutions :: Suggestions are welcome as options.
@@ -393,7 +393,7 @@ A site manager approves features verbally at the shift change, and later denies 
 + Capture each decision briefly where both can see it, linked to the item :: Light, visible records support trust without heavy process.
 - Require a signed form in triplicate before any feature can be started :: Excessive for an adaptive team.
 - Stop consulting the site manager and rely on the team's own judgement :: Site input is needed.
-- Record conversations secretly so that the manager cannot deny them later :: This is unethical.
+- Ask the manager's superior to attend each shift change as a witness :: This is disproportionate and damages trust.
 = Make decisions traceable in a light way.
 ~ A note on the story: "Agreed 6 May, J. Owusu."
 ! Decision records

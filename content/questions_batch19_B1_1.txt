@@ -22,8 +22,8 @@ A small agile reporting project is being asked to follow the same governance as 
 A product team starts using two-week sprints inside a company that has never used them. Directors ask who will decide what gets built. What should the project manager clarify?
 + That the product owner orders the backlog within the limits the directors set :: It names the decision right and its boundary.
 - That the whole team votes on priorities at each sprint planning event :: Voting leaves no single accountable decision maker.
-- That the directors will approve each user story before it enters a sprint before any sprint planning work can begin :: This would stall delivery and remove the product owner's role.
-- That priorities will emerge as developers pick whatever is ready and let the product owner simply record the outcome :: Order must be deliberate and owned.
+- That the directors will approve every user story before any sprint planning can begin :: This would stall delivery and remove the product owner's role.
+- That priorities will emerge as developers pick whatever is ready, with the owner recording it :: Order must be deliberate and owned.
 = Agile governance still names who decides and within what limits.
 ~ Directors set the budget and goals; the product owner sequences the work.
 ! Backlog decision rights
@@ -31,8 +31,8 @@ A product team starts using two-week sprints inside a company that has never use
 # B1 H V healthcare S 1
 A hospital programme runs a building stream with stage gates and a software stream in sprints. Each stream has built its own reporting, and the board receives conflicting pictures. What should the project manager do?
 + Agree one governance framework with shared milestones and decisions, letting each stream keep its delivery rhythm :: Integration is needed at the decision level, not identical working methods.
-- Require the software stream to adopt stage gates so that every report has the same layout and drop its two-week sprints for the rest of the programme :: Forcing one method damages the adaptive work.
-- Ask the board to meet each stream separately so that the two pictures are never compared so that members never have to compare the two pictures side by side :: Separation hides dependencies.
+- Require the software stream to drop its sprints and adopt stage gates so all reports look alike :: Forcing one method damages the adaptive work.
+- Ask the board to meet each stream separately so members never have to reconcile the two pictures :: Separation hides dependencies.
 - Merge the two reports into one long document each month without changing either stream's milestones or measures :: Stapling reports together does not reconcile them.
 = Hybrid governance integrates decisions while allowing different delivery methods.
 ~ Both streams report against the ward opening date and one risk list.
@@ -41,7 +41,7 @@ A hospital programme runs a building stream with stage gates and a software stre
 # B1 H V government S 1
 A procurement rule requires three quotations above a set value. On a hybrid project, a trusted supplier could start a survey today, and splitting the order into two parts would keep each below the value. What should the project manager do?
 + Run the competition, or request a formal exemption through the stated process :: The rule can only be set aside by the people entitled to do so.
-- Split the order, since each purchase then complies with the written rule :: Splitting to avoid a threshold defeats the rule and is unethical.
+- Split the order, since each purchase then complies with the written rule on paper :: Splitting to avoid a threshold defeats the rule and is unethical.
 - Award the survey now and collect two quotations afterwards for the file :: This fabricates a competition.
 - Ask the supplier to lower the price until it falls under the value :: Shaping a price to dodge controls is still avoidance.
 = Do not engineer around a control; follow it or seek an exemption.
@@ -51,7 +51,7 @@ A procurement rule requires three quotations above a set value. On a hybrid proj
 # B1 P I engineering S 1
 A design consultant's contract requires client approval of drawings within ten days, but the project's governance gives the review board a fifteen-day cycle. What should the project manager do?
 + Raise the mismatch and align the board cycle or the contract term through proper change :: The two obligations must be made consistent before one is breached.
-- Apply the fifteen-day cycle, since internal governance outranks a contract and record the difference in the risk register for now :: A signed contract creates a legal duty.
+- Apply the fifteen-day cycle, since internal governance outranks a contract, and log it as a risk :: A signed contract creates a legal duty.
 - Approve the drawings herself whenever the board cannot meet in time :: She may not hold that authority.
 - Wait until the first late approval to see whether the consultant objects :: This invites a claim.
 = Governance procedures must be consistent with contractual commitments.
@@ -61,9 +61,9 @@ A design consultant's contract requires client approval of drawings within ten d
 # B1 A B general K 1
 Which of these best describes what a working agreement contributes to the governance of an agile team?
 + It records the rules the team has chosen for how it will work and decide :: A working agreement is the team's own layer of rules.
-- It replaces the organisation's policies for the duration of the project because an office director is senior to every project role :: Team agreements sit beneath organisational policy.
-- It states the fixed scope that the customer has signed off and should not submit the matter again through anyone else :: Scope is not the subject of a working agreement.
-- It lists the salaries and reporting lines of team members and leave it off the change log until someone raises it :: These are human resources matters.
+- It replaces the organisation's policies for the team for the duration of the project :: Team agreements sit beneath organisational policy.
+- It states the fixed scope that the customer has signed off and the team may not reopen :: Scope is not the subject of a working agreement.
+- It lists the salaries, grades and reporting lines of each of the team members :: These are human resources matters.
 = Team rules complement, and never override, organisational governance.
 ~ "Code is reviewed by one other person before merging."
 ! Working agreements
@@ -71,8 +71,8 @@ Which of these best describes what a working agreement contributes to the govern
 # B1 P B manufacturing K 1
 What is the main purpose of a stage gate in a predictive project?
 + To decide whether the project should continue, change or stop before further spending :: A gate is a decision point.
-- To celebrate the completion of a phase with the project team and have every reassignment confirmed by the product owner :: Recognition is useful but not the gate's purpose.
-- To allow the team to add new scope without using change control so that there is no event left for her to attend or to interrupt :: Gates do not bypass change control.
+- To celebrate the completion of a phase with the project team and reward those who contributed :: Recognition is useful but not the gate's purpose.
+- To allow the team to add new scope to the next phase without having to use change control :: Gates do not bypass change control.
 - To replace the need for risk reviews during the phase :: Risk management continues throughout.
 = A gate is a go or no-go decision backed by evidence.
 ~ Tooling is ordered only after the design gate passes.
@@ -81,8 +81,8 @@ What is the main purpose of a stage gate in a predictive project?
 # B1 H I mining S 1
 Before a gate review for a tailings pumping upgrade whose control software is built in sprints, the project manager finds that two entry criteria are not met. The sponsor wants the review held on the planned date. What should she do?
 + Present the true status against each criterion and let the gate authority decide :: The authority can defer, reject or approve with conditions when informed.
-- Mark the two criteria as met, as the work will be finished within a week :: This is false reporting.
-- Remove the two criteria from the checklist before the pack is issued :: Altering criteria to pass undermines the gate.
+- Mark the two criteria as met, as the work will be finished within a week of the review :: This is false reporting.
+- Remove the two criteria from the checklist before the pack is issued so that the gate can be passed :: Altering criteria to pass undermines the gate.
 - Cancel the review without telling the board why it will not happen :: The board must know the reason.
 = Gate packs report actual status against agreed criteria.
 ~ Approval might be conditional on a pump test.
@@ -91,7 +91,7 @@ Before a gate review for a tailings pumping upgrade whose control software is bu
 # B1 A V finance S 1
 Internal audit says an agile payments team has no evidence of who approved releases. The team says approvals happen verbally at sprint review. What is the best improvement?
 + Record each release decision and approver in the tool the team already uses :: It creates evidence with very little extra effort.
-- Introduce a separate approval committee that meets monthly before any release and then enter the bid evaluation with a clear conscience :: This adds delay the problem does not require.
+- Introduce a separate approval committee that meets monthly and must clear every release beforehand :: This adds delay the problem does not require.
 - Ask auditors to attend each sprint review and remember the decisions :: Memory is not an audit record and auditors should stay independent.
 - Explain to audit that agile methods do not produce approval records :: Agile work can and should be traceable.
 = Make agile decisions traceable within the normal flow of work.
@@ -101,9 +101,9 @@ Internal audit says an agile payments team has no evidence of who approved relea
 # B1 P B government S 1
 Which document typically gives a project manager the authority to apply organisational resources to a project?
 + The project charter :: It formally authorises the project and the manager.
-- The work breakdown structure because the quality of the scores is what really matters here :: It decomposes scope.
+- The work breakdown structure :: It decomposes scope.
 - The communications management plan :: It governs information flow.
-- The issue log and accept whatever result he records on the scoring sheet :: It records current problems.
+- The issue log :: It records current problems.
 = The charter is the source of the project manager's formal authority.
 ~ The charter names the manager and the sponsor.
 ! Charter authority
@@ -111,8 +111,8 @@ Which document typically gives a project manager the authority to apply organisa
 # B1 H I it S 1
 A hybrid project uses a fixed annual budget for infrastructure and sprints for applications. Developers ask whether they may move money from server purchases to extra testing. What should the project manager do?
 + Check the financial authority rules and seek approval if the transfer is outside her limit :: Budget movements are governed decisions.
-- Move the money, because sprint teams are self-organising and control their own work and ask the inspector to accept the page history instead :: Self-organisation does not grant budget authority.
-- Refuse at once, as budgets in a hybrid project can never be changed so that the team never has to reconcile two versions of it again :: Budgets can change through approval.
+- Move the money, because sprint teams are self-organising and control their own work and budget :: Self-organisation does not grant budget authority.
+- Refuse at once, as budgets in a hybrid project can never be changed after they are approved :: Budgets can change through approval.
 - Record the testing as server purchases to avoid a transfer request and place them in the project file as if signed at the time :: This misreports spending.
 = Self-organisation covers how to work, not unapproved reallocation of funds.
 ~ Finance may allow transfers under a set percentage.
@@ -131,7 +131,7 @@ A clinical director who is not on the project board asks the project manager to 
 # B1 A I general S 1
 A scrum team's sponsor wants to join every daily stand-up and reassign tasks. What should the project manager do?
 + Agree with the sponsor which decisions are hers and offer a better forum for her input :: It protects team authority while meeting the sponsor's need for influence.
-- Ban the sponsor from all team events for the rest of the project who approves every finished item from all three teams in turn :: This damages a key relationship.
+- Ban the sponsor from all team events for the rest of the project to protect the team :: This damages a key relationship.
 - Let her reassign tasks, because she funds the work and may direct it :: Funding does not make her the team's task manager.
 - Cancel the daily stand-up so there is nothing for her to join :: The team loses its coordination.
 = Clear roles keep sponsors engaged without micromanaging.
@@ -142,8 +142,8 @@ A scrum team's sponsor wants to join every daily stand-up and reassign tasks. Wh
 A vendor offers the project manager a paid trip to its user conference while the project is evaluating its product. Company policy limits gifts. What should she do?
 + Decline and record the offer as the gifts policy requires :: Accepting during evaluation creates a conflict of interest.
 - Accept and promise herself to stay objective during the scoring :: Intention does not remove the appearance of influence.
-- Send a team member who has a lower rank to take the place and record her reasons for doing so in the monthly report :: The conflict simply moves.
-- Accept only the travel and pay for the conference meals so that the sponsors avoid a debate they may find awkward :: Part of the gift is still a gift.
+- Send a more junior team member to take her place and report back on the conference :: The conflict simply moves.
+- Accept only the travel and pay for the conference meals out of her own pocket :: Part of the gift is still a gift.
 = Follow gift and hospitality rules, especially during selection.
 ~ The register shows offer, date and refusal.
 ! Gifts during evaluation
@@ -151,8 +151,8 @@ A vendor offers the project manager a paid trip to its user conference while the
 # B1 P E construction S 1
 A project manager learns that a subcontractor shortlisted by her team is owned by her cousin. She has not yet scored the bids and is confident she can be fair. What should she do?
 + Declare the relationship and step aside from the decision unless governance directs otherwise :: Disclosure lets others judge and manage the conflict.
-- Score the bids strictly against the criteria and mention the link only if asked without involving the users who will occupy the space :: Concealment is the breach, however fair the scoring.
-- Remove her cousin's firm from the shortlist without giving a reason so that iteration never escapes central control at any stage :: This unfairly harms a bidder.
+- Score the bids strictly against the criteria and mention the link only if someone asks :: Concealment is the breach, however fair the scoring.
+- Remove her cousin's firm from the shortlist without giving anyone a reason for doing so to the sponsor :: This unfairly harms a bidder.
 - Ask a team member to enter her scores under his own name :: This disguises her involvement.
 = Disclose conflicts of interest before acting.
 ~ A deputy chairs the evaluation.
@@ -171,9 +171,9 @@ A regulator's rules require a signed design record, while the delivery team's ag
 # B1 P B engineering S 1
 What does a responsibility assignment matrix add to project governance?
 + It shows who is accountable and who takes part for each piece of work or decision :: Clear accountability is a governance need.
-- It shows the sequence and duration of activities while leaving the contract budget entirely open for each sprint :: That is the schedule.
-- It shows the probability and impact of each threat so that the finance director is not troubled during delivery :: That is the risk matrix.
-- It shows the cost baseline spread over time and keep the explanations in a log that she may inspect later :: That is the budget curve.
+- It shows the sequence, dependencies and expected duration of each of the project activities :: That is the schedule.
+- It shows the probability and impact of each threat to the objectives of the project :: That is the risk matrix.
+- It shows how the cost baseline is spread over time across the whole life of the project :: That is the budget curve.
 = One accountable person per item avoids gaps and disputes.
 ~ Only one name carries the A for the test plan.
 ! Responsibility assignment
@@ -181,7 +181,7 @@ What does a responsibility assignment matrix add to project governance?
 # B1 A V manufacturing S 1
 Three agile teams on one product each define "done" differently, and integration keeps failing. What should the project manager help to establish?
 + A shared minimum definition of done that each team may strengthen :: A common floor gives integrity while leaving teams room.
-- One central manager who personally approves every finished item and mention nothing about the audit in the closure report :: This creates a bottleneck and weakens ownership.
+- One central manager who personally approves every item finished by each of the teams :: This creates a bottleneck and weakens ownership.
 - A rule that teams never integrate until the final release :: Late integration increases risk.
 - Three separate release trains that never depend on each other :: The product still has to work as one.
 = Multi-team governance needs common minimum standards.
@@ -191,7 +191,7 @@ Three agile teams on one product each define "done" differently, and integration
 # B1 P I finance S 1
 Two sponsors co-fund a project and each believes he approves changes. A change is waiting. What should the project manager do?
 + Ask them to agree and document how change decisions are made between them :: Ambiguous authority must be resolved at source.
-- Approve the change herself, since the sponsors cannot agree who should :: She would be taking authority she was not given.
+- Approve the change herself, since the sponsors cannot agree who should do it :: She would be taking authority she was not given.
 - Send the change to whichever sponsor is likely to say yes :: Shopping for approval is improper.
 - Implement it and let the sponsors settle the matter afterwards :: Unapproved change is a breach.
 = Define one clear decision route before decisions are needed.
@@ -211,9 +211,9 @@ A project manager is drafting the governance for a hybrid office fit-out with a 
 # B1 A V general N 1
 A review finds that decisions in an agile team's work are made quickly but nobody can later say why they were made. Which governance element is most clearly missing?
 + A decision log that records the choice, reasons, owner and date :: It preserves accountability and context.
-- A larger steering committee with members from more departments and hold the item until the next meeting after that one :: More members would not create a record.
-- A stricter change freeze for the remaining phases of work and record it in the minutes as an approval given by consent :: Freezing change does not explain past decisions.
-- A weekly team social event to improve trust and report them to the committee only if someone asks about them :: Trust does not record reasons.
+- A larger steering committee with members from many more departments of the organisation :: More members would not create a record.
+- A stricter change freeze covering all of the remaining phases of the team's work :: Freezing change does not explain past decisions.
+- A weekly team social event to build trust and openness between the team members :: Trust does not record reasons.
 = Record decisions and their rationale.
 ~ "Chose supplier B for local support, approved by sponsor on 4 May."
 ! Decision log
@@ -221,8 +221,8 @@ A review finds that decisions in an agile team's work are made quickly but nobod
 # B1 A I government S 1
 A public body's agile team must publish how it spends money. The finance director fears that sprints hide spending. Which arrangement gives her the most suitable control?
 + Fund by increment and review spend against delivered value at each release :: Regular funding checkpoints give visible control.
-- Fix every feature and its cost before the first sprint starts and have the product owner confirm it in the release notes :: This removes adaptability.
-- Share only the final total when the project closes and withdraw the change quickly if any harm is then reported :: Too late to steer.
+- Fix every feature and its cost before the first sprint starts and allow no later change :: This removes adaptability.
+- Share only the final total spent when the project closes, with a full cost breakdown :: Too late to steer.
 - Ask developers to justify each hour to finance every day :: The burden is out of proportion.
 = Incremental funding is a governance control in adaptive work.
 ~ The next quarter is released after a demonstration.
@@ -231,9 +231,9 @@ A public body's agile team must publish how it spends money. The finance directo
 # B1 P V it S 1
 An organisation's template asks for a formal quality audit at month six. The project will finish at month five. What should the project manager do?
 + Adapt the audit timing to the project and record the approved variation :: The intent of the control is kept and the change is visible.
-- Omit the audit, since the project will close before it falls due so that the board does not receive duplicated information :: The control's purpose would be lost silently.
-- Extend the project by a month so the template date still works because the finance system is the more reliable of the two sources :: The template should serve the project, not the reverse.
-- Hold the audit after closure when the team has already left so that every project in the organisation follows her version :: Findings could no longer be acted on.
+- Omit the audit without comment, since the project will close before it falls due :: The control's purpose would be lost silently.
+- Extend the project by a month so that the template's audit date still works :: The template should serve the project, not the reverse.
+- Hold the audit after closure, when the team has already moved on to other work :: Findings could no longer be acted on.
 = Apply the purpose of a procedure, and document any agreed variation.
 ~ The audit moves to month three.
 ! Adapting a template
@@ -251,7 +251,7 @@ Which body is usually set up to make decisions that cross departments on a large
 # B1 P I manufacturing S 1
 Steering committee members often send deputies who cannot decide, so items are carried over month after month. What should the project manager do?
 + Agree with the sponsor on quorum and delegated authority for any deputy :: This fixes the structural cause of the stalled decisions.
-- Keep presenting the items until the regular members attend and have the line operators log any concerns afterwards :: Delay continues.
+- Keep presenting the same items each month until the regular members attend :: Delay continues.
 - Treat a deputy's silence as the member's approval of the item :: Silence from someone without authority approves nothing.
 - Take the decisions within the project team to avoid further delay :: The team would exceed its authority.
 = A decision body needs quorum rules and empowered attendees.
@@ -261,8 +261,8 @@ Steering committee members often send deputies who cannot decide, so items are c
 # B1 A E healthcare S 1
 A clinical safety officer must sign off any change to dosage screens, but sprint reviews happen without her and sign-off often arrives weeks later. What is the best change?
 + Include her in refining those items and agree a short turnaround for sign-off :: Early involvement keeps the control and removes the delay.
-- Let the product owner sign off dosage screens to keep the flow moving because approval given before the directive cannot be changed :: The product owner cannot assume a safety authority.
-- Release dosage changes behind a switch and obtain sign-off once users report no harm and present the new ratings as though nothing had changed :: Patients would be the test.
+- Let the product owner sign off dosage screens so that the flow of releases keeps moving :: The product owner cannot assume a safety authority.
+- Release dosage changes behind a switch and obtain sign-off once users report no harm :: Patients would be the test.
 - Move all dosage changes into one large release at the end of the project :: This concentrates risk and delays learning.
 = Build required approvals into the flow early; never remove them.
 ~ She sees the screen design before coding begins.
@@ -271,9 +271,9 @@ A clinical safety officer must sign off any change to dosage screens, but sprint
 # B1 A I government S 1
 A project manager supporting an agile team notices that the reporting procedure asks for data that the finance system already sends to the board. What should she do?
 + Suggest to the procedure owner that the report draws on the finance data :: Improvement goes through the owner of the process asset.
-- Stop submitting that section and wait to see whether anyone notices :: Silent omission breaches the procedure.
+- Stop submitting that section and wait to see whether anyone notices over the next few months :: Silent omission breaches the procedure.
 - Enter rough figures, since the board has the accurate ones anyway :: Two conflicting figures would reach the board.
-- Rewrite the corporate procedure herself and circulate the new version :: She does not own it.
+- Rewrite the corporate procedure herself and circulate the new version to the whole team :: She does not own it.
 = Improve organisational assets through their owners.
 ~ The section becomes an automatic feed.
 ! Improving a procedure
@@ -291,9 +291,9 @@ A joint venture project draws staff from two firms with different expense, appro
 # B1 P B it K 1
 Which of the following is an organisational process asset?
 + A lessons learned repository from past projects :: It is knowledge held by the organisation.
-- Current inflation in the national economy and review the sheet informally when the project team has time :: That is an external environmental factor.
-- A new law on consumer protection before the team has agreed what the reporting rules should say :: That is an external environmental factor.
-- The market price of copper this week together with the lessons learned and closure recommendations :: That is a market condition.
+- The current rate of inflation across the national economy :: That is an external environmental factor.
+- A new national law on consumer protection :: That is an external environmental factor.
+- The market price of copper this week :: That is a market condition.
 = Process assets are the organisation's own procedures and knowledge.
 ~ An earlier rollout's risk list is reused.
 ! Process asset examples
@@ -301,8 +301,8 @@ Which of the following is an organisational process asset?
 # B1 A V it S 1
 A team lead says a "no documentation" agile approach means the project needs no governance plan. The product handles personal credit data. What should the project manager do?
 + Define light but explicit rules for decisions, access and release, sized to the data risk :: Agile governance is lean, not absent.
-- Agree, because working software is the only measure that governance needs and mention the matter to nobody outside the immediate team :: Sensitive data demands defined controls.
-- Copy the full governance pack from a large construction programme :: Poorly fitted governance wastes effort.
+- Agree, because working software is the only measure of progress an agile team needs :: Sensitive data demands defined controls.
+- Copy the full governance pack from a large construction programme without any changes :: Poorly fitted governance wastes effort.
 - Leave governance to be written after the first production release :: Risks exist before release.
 = Agile values reduce waste; they do not remove accountability.
 ~ A one-page release checklist names who may approve.
@@ -311,9 +311,9 @@ A team lead says a "no documentation" agile approach means the project needs no 
 # B1 P V construction S 1
 The client's representative gives a verbal instruction on site to upgrade the flooring. The contract requires written variation orders. The crew is ready to lay it. What should the project manager do?
 + Ask for the written variation before the upgraded work proceeds :: The contract's rule protects both parties.
-- Lay the floor and collect the paperwork when the project closes until all three agree or the teams give up asking the question :: Payment and liability become disputable.
-- Lay it, as the representative's word is enough when he is present which would take over the decisions of the other three bodies :: The contract says otherwise.
-- Refuse the upgrade because verbal requests are forbidden to discuss :: The request is acceptable once documented.
+- Lay the floor now and collect the signed paperwork when the project closes :: Payment and liability become disputable.
+- Lay it, as the representative's spoken word is enough when he is present on site :: The contract says otherwise.
+- Refuse the upgrade, because verbal requests are forbidden and cannot be discussed :: The request is acceptable once documented.
 = Follow the contractual form for authorising change.
 ~ A same-day variation note can be signed on site.
 ! Written variations
@@ -331,9 +331,9 @@ A new project manager is unsure whether her clinic project needs ethics committe
 # B1 H I manufacturing S 1
 Operators on a hybrid automation project may stop a sprint's software from going live on the line if they think it unsafe. The developers object. What should the governance arrangement state?
 + Who holds release authority for the line and what safety evidence is needed :: Clear criteria and authority prevent argument at the point of release.
-- That developers release whenever the sprint ends, whatever operators think so that the limits are respected without any further approvals :: This ignores operational safety.
-- That any operator may cancel the whole project at any time and have them countersigned later by whoever is then appointed :: Stop authority should be defined and proportionate.
-- That releases are decided by whoever speaks first at the review until the organisation happens to notice and appoints somebody :: That is no governance.
+- That developers release whenever the sprint ends, whatever the operators may think :: This ignores operational safety.
+- That any operator may cancel the whole project at any time without giving a reason :: Stop authority should be defined and proportionate.
+- That releases are decided by whoever happens to speak first at each review :: That is no governance.
 = Define release authority and criteria in advance.
 ~ Shift supervisor signs after a guarded trial run.
 ! Release authority
@@ -341,7 +341,7 @@ Operators on a hybrid automation project may stop a sprint's software from going
 # B1 P E finance S 1
 The project management office issues a directive that all projects use a new risk scale next week. Midway through, the project's board had approved the old scale in the project plan. What should the project manager do?
 + Assess the effect of converting and agree with the office and board how to transition :: Both authorities are legitimate, so the change should be managed.
-- Keep the old scale, because a board approval can never be overtaken because central control is the only safe form of coordination :: Organisational policy may apply to running projects.
+- Keep the old scale, because a board approval can never be overtaken by a later directive :: Organisational policy may apply to running projects.
 - Switch overnight and let the board discover the new ratings in its report :: Unexplained rating changes mislead.
 - Report both scales indefinitely so that neither body is upset :: Dual reporting confuses decisions.
 = Manage policy changes that hit a running project.
@@ -351,8 +351,8 @@ The project management office issues a directive that all projects use a new ris
 # B1 A B general K 1
 Who in an agile team is usually accountable for ordering the product backlog?
 + The product owner :: The role holds that accountability.
-- The newest developer and keep the director's instruction quietly in the project file :: Newness confers no such role.
-- The external auditor and send the regulator a full account of the director's conduct :: Auditors check controls.
+- The newest developer :: Newness confers no such role.
+- The external auditor :: Auditors check controls.
 - The office facilities manager :: The role is unrelated.
 = One named person owns backlog order.
 ~ The owner moves a legal item to the top.
@@ -371,9 +371,9 @@ At the start of a bridge inspection project, the project manager wants everyone 
 # B1 H V mining S 1
 A project manager finds that a popular supervisor routinely signs timesheets for contractors on a hybrid project whom he did not see working. No rule names timesheets in the project plan. What should she do?
 + Stop the practice and report it through the organisation's ethics or fraud channel :: Signing unverified hours is a conduct breach whether or not the plan mentions it.
-- Take no action, since the plan contains no rule about timesheet signing because the law sets no limit on how software may be governed :: Organisational ethics policy still applies.
-- Quietly correct future sheets and leave the past ones as they are and that difference in taste should decide how each one is run :: Possible overpayment stays hidden.
-- Praise him for keeping contractors paid promptly and move on even where neither kind of work carries any particular risk :: This rewards misconduct.
+- Take no action, since the project plan contains no rule at all about timesheet signing :: Organisational ethics policy still applies.
+- Quietly correct his future sheets and leave the past ones exactly as they are :: Possible overpayment stays hidden.
+- Praise him for keeping the contractors paid promptly and move on to other matters :: This rewards misconduct.
 = Organisational ethics rules apply even when a project plan is silent.
 ~ Gate access records can verify hours.
 ! Unverified sign-off
@@ -381,7 +381,7 @@ A project manager finds that a popular supervisor routinely signs timesheets for
 # B1 H V finance S 1
 A transformation project has a steering committee, an architecture board and an agile product council. Teams are unsure which body decides a database choice. What should the project manager produce with the sponsor?
 + A map of decision types showing which body or role settles each one :: It removes overlap and gaps between bodies.
-- A rule that every decision goes to all three bodies in turn and record the overtime as project work in the cost report :: This multiplies delay.
+- A rule that every decision goes to all three bodies in turn before work starts :: This multiplies delay.
 - A single new fourth board placed above the other three :: Another layer adds confusion.
 - A list of meeting dates for the three existing bodies :: Dates do not define authority.
 = Overlapping bodies need explicit decision allocation.
@@ -391,7 +391,7 @@ A transformation project has a steering committee, an architecture board and an 
 # B1 A I government S 1
 The sponsor leaves the organisation halfway through an agile records project, and no replacement is named. Several approvals are coming due. What should the project manager do?
 + Ask the appointing authority to name a sponsor or an interim approver :: Governance requires an accountable sponsor.
-- Approve the items herself until someone notices the vacancy because he is responsible for the work on the drilling site :: She cannot appoint herself.
+- Approve the items herself until someone else in the organisation notices the vacancy :: She cannot appoint herself.
 - Ask the former sponsor to keep signing from the new job :: He no longer holds the authority.
 - Pause all work and wait, without telling anyone that it has stopped :: Silence harms the project.
 = Restore the governance role promptly and formally.
@@ -401,8 +401,8 @@ The sponsor leaves the organisation halfway through an agile records project, an
 # B1 A I construction S 1
 A site team using a last-planner style weekly cycle wants authority to resequence trades without asking the project manager. What is the most sensible governance response?
 + Grant it for changes that leave milestones, cost and safety controls untouched :: Delegation with clear limits speeds decisions.
-- Refuse, because only the project manager should ever move an activity :: Central control wastes local knowledge.
-- Grant unlimited authority so that the team feels fully trusted :: Delegation without limits loses control.
+- Refuse, because only the project manager should ever move an activity on the site :: Central control wastes local knowledge.
+- Grant unlimited authority so that the team feels fully trusted to make any change :: Delegation without limits loses control.
 - Require a board paper for each change of sequence :: The overhead is out of proportion.
 = Delegate within explicit boundaries.
 ~ Painters and electricians swap floors by agreement.
@@ -411,9 +411,9 @@ A site team using a last-planner style weekly cycle wants authority to resequenc
 # B1 P E it S 1
 A programme's governance says vendors must pass a security review before contract. A director tells the project manager to sign now and review afterwards, saying he will "take the blame". What should she do?
 + Explain the rule and route any waiver to the authority that owns the control :: A director's offer to accept blame is not a valid waiver.
-- Sign, because the director has accepted personal responsibility aloud because photographs give the clearest record of progress :: Verbal blame-taking does not transfer the control.
-- Sign a contract with a private side note saying the director insisted so that activities are broken down into far smaller pieces :: This protects her, not the organisation.
-- Report the director to the regulator before speaking to anyone internally so that the client sees every approval in much greater depth :: Internal routes come first where no law has been broken.
+- Sign, because the director has said aloud that he accepts personal responsibility :: Verbal blame-taking does not transfer the control.
+- Sign the contract with a private side note recording that the director insisted :: This protects her, not the organisation.
+- Report the director to the regulator before speaking to anyone inside the firm :: Internal routes come first where no law has been broken.
 = Only the control owner can waive a control.
 ~ The security head may grant a conditional exception.
 ! Waiver authority
@@ -421,8 +421,8 @@ A programme's governance says vendors must pass a security review before contrac
 # B1 A I general S 1
 A project manager inherits a project with no written governance, although sprints have been running for two months. What is the best action?
 + Draft the decision, reporting and escalation rules and have the sponsor approve them :: It establishes governance now, with legitimate authority.
-- Carry on informally, as the project has survived two months without it and let the team set the legal minimum as it learns more :: Gaps surface when disputes arise.
-- Restart the project from the beginning with new documents and allow the developers to move the launch date if needed :: Out of proportion.
+- Carry on informally, as the project has managed without it for two months :: Gaps surface when disputes arise.
+- Restart the project from the beginning with a full new set of documents :: Out of proportion.
 - Publish rules of her own and enforce them from the next morning :: Without approval they lack authority.
 = Put governance in place as soon as the gap is found.
 ~ A two-page governance note is signed within a week.
@@ -431,8 +431,8 @@ A project manager inherits a project with no written governance, although sprint
 # B1 H B healthcare K 1
 Why might a hybrid project keep formal gates for equipment purchase but frequent reviews for software?
 + The two kinds of work differ in how costly their decisions are to reverse :: Governance intensity follows the nature of the decision.
-- Software never spends money, so it needs no approval and then ask the colleague to respond in a team meeting :: Software work has cost.
-- Equipment teams dislike meetings held more than once a year before taking the allegation seriously enough to record it :: Preference is not the basis.
+- Software never spends money, so it needs no formal approval from anyone :: Software work has cost.
+- Equipment teams dislike meetings that are held more than once or twice a year :: Preference is not the basis.
 - Law requires that software and equipment be governed by different people :: No such general law exists.
 = Match control to reversibility and risk.
 ~ An ordered scanner cannot be cheaply returned.
@@ -451,9 +451,9 @@ A plant manager asks the project manager to charge overtime from a maintenance j
 # B1 P I mining S 1
 A quarry extension project must seek approval from the board for any single contract above 200,000 dollars. The manager's own limit is 50,000 dollars and the sponsor's is 200,000. Who approves a 160,000 dollar drilling contract?
 + The sponsor :: The value exceeds the manager's limit and is within the sponsor's.
-- The project manager so that every member has seen the complete set of rules :: Her limit is 50,000 dollars.
-- The board so that the lesson is remembered because it was experienced :: Board approval starts above 200,000 dollars.
-- The drilling supervisor and will apply it correctly from the first day on the project :: No limit is given to this role.
+- The project manager :: Her limit is 50,000 dollars.
+- The board :: Board approval starts above 200,000 dollars.
+- The drilling supervisor :: No limit is given to this role.
 = Apply the authority level whose band contains the value.
 ~ A 40,000 dollar contract would stay with the manager.
 ! Authority bands
@@ -461,7 +461,7 @@ A quarry extension project must seek approval from the board for any single cont
 # B1 A I finance S 1
 A new agile team member asks why the team keeps a visible board when the company's rules require weekly status reports. What is the best arrangement for both?
 + Generate the weekly report from the board data in the form the rules require :: One source serves team and governance.
-- Maintain the report separately by hand so the board can stay informal and then report each approval to the members afterwards :: Duplicate records drift apart.
+- Maintain the report separately by hand so that the board can stay informal for the team's own use :: Duplicate records drift apart.
 - Stop the weekly report and send managers a link without agreement :: The rule still applies until changed.
 - Remove the board so that effort goes only into the report :: The team loses its coordination tool.
 = Satisfy reporting rules from the team's working data.
@@ -471,8 +471,8 @@ A new agile team member asks why the team keeps a visible board when the company
 # B1 P V construction N 1
 A post-project review shows that many changes were approved by people whose cost limits were lower than the change values. What should be improved first on future projects?
 + The authority matrix and a check of limits before any change is recorded as approved :: It targets the failed control directly.
-- The number of photographs taken on site each week and record the decision to follow the older internal rule :: Unrelated to approval authority.
-- The detail level of the work breakdown structure after comparing the likely cost of complying with each one :: Scope detail does not enforce limits.
+- The number of progress photographs taken on the site each week :: Unrelated to approval authority.
+- The level of detail in the project's work breakdown structure :: Scope detail does not enforce limits.
 - The length of the monthly status report sent to the client :: Longer reports do not stop improper approval.
 = Controls must be enforced at the moment of decision.
 ~ The change system blocks an approver above limit.
@@ -481,8 +481,8 @@ A post-project review shows that many changes were approved by people whose cost
 # B1 H I government S 1
 A permit system project has a fixed legal launch date and a flexible feature list. What should governance hold fixed and what should it delegate?
 + Fix the date and legal minimum; delegate the order of optional features :: Control sits where failure is unacceptable.
-- Fix every feature and delegate the choice of launch date :: The date is legally set.
-- Delegate both the date and the legal minimum to the developers :: They cannot change the law.
+- Fix every feature and delegate the choice of launch date during the build :: The date is legally set.
+- Delegate both the date and the legal minimum to the developers to settle between sprints :: They cannot change the law.
 - Fix the order of every task and delegate nothing at all :: This wastes adaptive capacity.
 = Separate non-negotiables from delegated choices.
 ~ Online payment is optional; licence issue is not.
@@ -491,9 +491,9 @@ A permit system project has a fixed legal launch date and a flexible feature lis
 # B1 P V general S 1
 A team member tells the project manager in confidence that a colleague is overstating test results. The organisation has a protected reporting procedure. What should the project manager do?
 + Follow the reporting procedure and protect the member's identity as it requires :: The procedure exists for fair and safe handling.
-- Confront the colleague and name the person who reported the matter because the remaining welds used the same approved procedure :: This exposes the reporter to retaliation.
-- Wait for a second complaint before taking any notice of the first with an informal understanding that the checks will follow :: False results may spread meanwhile.
-- Promise total secrecy and then keep the matter entirely to herself so that her own name does not appear on the certificate at all :: She cannot promise to ignore possible misconduct.
+- Confront the colleague and name the person who reported the matter :: This exposes the reporter to retaliation.
+- Wait for a second complaint before taking any notice of the first one :: False results may spread meanwhile.
+- Promise total secrecy and then keep the matter entirely to herself :: She cannot promise to ignore possible misconduct.
 = Use the protected channel for ethics concerns.
 ~ An independent person checks the raw test data.
 ! Protected reporting
@@ -501,7 +501,7 @@ A team member tells the project manager in confidence that a colleague is overst
 # B1 A B it S 1
 Which approach best shows a newly formed agile team what the project's rules are?
 + A short onboarding session with a one-page guide to decisions, reporting and conduct :: Rules work only when people know them.
-- A link to all corporate policies with an instruction to read them and that is what leads the board to overlook the delay :: Relevant rules get lost in volume.
+- A link to all of the corporate policies with an instruction to read them :: Relevant rules get lost in volume.
 - Waiting until someone breaks a rule and then explaining it :: Learning by breach is costly.
 - Assuming experienced staff already know every local rule :: Rules differ between projects.
 = Communicate governance in a usable form.
@@ -511,8 +511,8 @@ Which approach best shows a newly formed agile team what the project's rules are
 # B1 A E government S 1
 Elected members must approve changes to a public service design, but they meet only every six weeks while the team releases every two. What should the project manager propose to them?
 + A mandate setting boundaries within which officials may approve releases, with reporting back :: The members keep control while delegating routine decisions lawfully.
-- Releasing every two weeks and seeking approval in arrears at the next meeting including the routine choices made during each day's work :: Acting before approval breaches the requirement.
-- Slowing the team to one release every six weeks for the rest of the project because any outside approval would undo their self-organisation :: This gives up learning when delegation may solve it.
+- Releasing every two weeks and seeking approval in arrears at the next meeting :: Acting before approval breaches the requirement.
+- Slowing the team to one release every six weeks for the rest of the project :: This gives up learning when delegation may solve it.
 - Asking two friendly members to approve by text between meetings :: Informal approval by individuals has no standing.
 = Seek formal delegation when decision cycles do not match.
 ~ Text and layout changes are delegated; eligibility rules are not.
@@ -531,9 +531,9 @@ What should a project manager do when a procedure in the organisation's handbook
 # B1 H V it S 1
 Developers say the change advisory board's weekly slot blocks small, well-tested fixes. Operations staff fear outages. What is the best governance proposal?
 + Pre-approve low-risk change types that meet set test criteria, and review them later :: Risk-based approval keeps control and speeds routine work.
-- Abolish the board so that developers may release at any time and accept that a single template will suit every kind of work :: This removes control over risky changes.
-- Keep the weekly slot and ask developers to bundle fixes into larger releases and let the teams choose whether to apply any controls at all :: Larger releases raise outage risk.
-- Let developers label urgent fixes as emergencies to bypass the slot so that the structure and the retail units change together :: This abuses the emergency route.
+- Abolish the board so that developers may release whenever they judge it right :: This removes control over risky changes.
+- Keep the weekly slot and ask developers to bundle fixes into larger releases :: Larger releases raise outage risk.
+- Let developers label urgent fixes as emergencies so that they bypass the slot :: This abuses the emergency route.
 = Scale approval effort to change risk.
 ~ A typo fix passes automatically; a database change does not.
 ! Standard changes
@@ -541,8 +541,8 @@ Developers say the change advisory board's weekly slot blocks small, well-tested
 # B1 P I engineering S 1
 A client asks the project manager to sign a certificate stating that all welds were inspected. Two inspections are still outstanding. What should she do?
 + State exactly what has been inspected and sign full completion only when it is true :: A certificate is a statement of fact.
-- Sign now, as the remaining welds were done by the best welder and record in the lessons log that no action was required :: Skill is not inspection.
-- Sign and add the two inspections to next week's plan :: The statement would be false when signed.
+- Sign now, as the remaining welds were done by the firm's most experienced welder :: Skill is not inspection.
+- Sign and add the two inspections to next week's plan and treat the matter as closed :: The statement would be false when signed.
 - Ask a junior engineer to sign in her place :: This shifts a false statement to another person.
 = Never certify what has not been done.
 ~ A partial certificate lists the open items.
@@ -551,7 +551,7 @@ A client asks the project manager to sign a certificate stating that all welds w
 # B1 P V healthcare N 1
 Status reports on a hospital project are green every month, yet the board is surprised by a large delay. Which governance weakness most likely explains this?
 + No agreed rules define what makes a status amber or red :: Without criteria, colours reflect optimism.
-- The board meets in a room that is too small and place it in the file with a date from last quarter :: Venue does not affect accuracy.
+- The board meets in a room that is too small for everyone who attends :: Venue does not affect accuracy.
 - Reports are sent by email rather than on paper :: Medium does not explain false status.
 - The team uses a scheduling tool made by a well-known firm :: Brand is irrelevant.
 = Define objective status criteria.
@@ -581,8 +581,8 @@ An auditor asks for evidence that a phase was approved to proceed. The sponsor h
 # B1 H E construction S 1
 A developer's project office wants one template for every project. On a mixed-use build, the retail fit-out tenants change requirements weekly while the core structure is fixed. What should the project manager recommend to the office?
 + Common minimum controls for all, with different cadences and documents per work stream :: Consistency is kept where it matters while each stream is governed to its nature.
-- The same template unchanged, since consistency is the purpose of a project office :: Uniformity alone does not give good control.
-- No template for this project, as its mixed nature puts it outside the office's scope :: The office's minimum controls still apply.
+- The same template unchanged, since consistency is the purpose of a project office in this case :: Uniformity alone does not give good control.
+- No template for this project, as its mixed nature puts it outside the office's scope altogether :: The office's minimum controls still apply.
 - The tenants' preferred change method applied to the structure as well :: Weekly change to a structure is costly and risky.
 = Standardise the essentials and tailor the rest.
 ~ Both streams use one risk scale and one cost code list.

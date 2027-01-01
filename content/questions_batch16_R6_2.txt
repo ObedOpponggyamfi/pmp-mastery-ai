@@ -441,7 +441,7 @@ A hybrid project's first phase will be estimated in detail now and later phases 
 # R6 H V general S 1
 An estimator offers a figure with no notes on what it includes. Why should the project manager ask for the basis of estimates?
 + So that assumptions, exclusions and confidence can be checked and updated :: A number without its basis cannot be managed.
-- So that the estimator can be blamed personally if the final cost is different :: Blame is not the purpose.
+- So that the estimate can be matched to the figure the sponsor first had in mind :: Meeting a hoped-for figure is not the test of an estimate.
 - So that the figure can never be changed after it has once been written down :: Estimates are refined.
 - So that the sponsor can be told the estimate is certain to be correct :: No estimate is certain.
 = Record what the estimate assumes and excludes.

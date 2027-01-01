@@ -41,7 +41,7 @@ A hybrid programme keeps the clinical safety requirements under formal control w
 # B3 P B general K 1
 Which of these belongs in a change request so that it can be assessed properly?
 + What is to change, why, and the expected effect on objectives :: The board needs the proposal, the reason and the impact.
-- The names of everyone who disagreed with the original plan when it was first written :: This has no bearing on the decision.
+- The detailed work plan for carrying out the change, with every task already assigned to a person :: Detailed planning follows approval.
 - A signed purchase order for the materials that the change will require :: Buying comes after approval.
 - The minutes of the project kick-off meeting and the attendance list :: These do not describe the change.
 = A change request states the change, the reason and the likely effects.
@@ -323,7 +323,7 @@ Two change requests each look worthwhile alone. Together they would need the sam
 + Assess them jointly, showing the resource clash and options for sequencing or choosing between them :: Interactions between changes affect the real impact.
 - Submit them separately and let the board approve each one on its own merits as usual :: The clash would surface after approval.
 - Put forward only the one requested by the more senior stakeholder and hold back the other until the next board meeting :: Rank is not a sound selection basis.
-- Approve the first that arrived and reject the second because the specialist is now taken until the following year :: Order of arrival may pick the weaker change.
+- Approve the first that arrived and defer the second until the specialist happens to be free :: Order of arrival may pick the weaker change.
 = Consider combined effects of pending changes.
 ~ Doing one in May and one in June may save both.
 ! Interacting changes
@@ -343,7 +343,7 @@ In a hybrid project, what determines whether a new request needs formal approval
 + The agreed change approach for the part of the work it affects :: Tailoring is decided in advance and written down.
 - How loudly the requester argues that the matter is urgent and cannot wait for a meeting :: Pressure is not a criterion.
 - Whether the project manager happens to be present when the request is first mentioned :: This would make the process arbitrary.
-- The number of years of experience of the person who is making the new request :: Experience does not set the route.
+- Whether the request comes from a senior stakeholder or from a member of the team :: The source does not set the route.
 = Define the change routes before requests arrive.
 ~ Hardware goes to the board; screen wording goes to the backlog.
 ! Defined change approach
@@ -531,7 +531,7 @@ The product owner keeps a lively backlog, while the project's client sees only a
 # B3 P E mining N 1
 A change saves two weeks on the critical path but moves a blasting activity next to the crew installing pipework. The sponsor wants it approved today. What should the project manager do?
 + Include the safety exposure in the impact analysis and have it reviewed before the decision :: Schedule gains cannot be judged without the new hazard.
-- Approve it today because two weeks on the critical path is worth more than any other effect on this plan :: A serious hazard may outweigh the gain.
+- Approve it today because two weeks on the critical path outweighs any other effect of the change :: A serious hazard may outweigh the gain.
 - Reject it permanently, as any change that affects blasting is too dangerous to study :: Controls may make it acceptable.
 - Approve it and ask the pipework supervisor to keep an eye out for problems on the day of the blast :: Informal watching is not a control.
 = Impact analysis covers safety and new interactions, not just dates.

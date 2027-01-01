@@ -11,7 +11,7 @@ Which estimating method uses the actual cost of a similar past project as its ma
 # R6 P B construction C 1
 Past data show that flooring costs 45 per square metre. A new site needs 1,200 square metres. What is the parametric estimate?
 + 54,000 :: 45 x 1,200 = 54,000.
-- 26,667 :: This divides the area by the rate.
+- 5,400 :: This slips a decimal place in the multiplication.
 - 45,000 :: This uses 1,000 square metres.
 - 65,000 :: This adds an allowance that the question does not give.
 = A parametric estimate multiplies a reliable unit rate by the quantity.
@@ -23,7 +23,7 @@ A sponsor asks for a firm budget at the idea stage, when scope is only a paragra
 + A rough range with its assumptions, and a point at which it will be refined :: The stated accuracy matches what is actually known.
 - A single precise figure, since sponsors prefer certainty and can be told of changes later :: False precision sets a trap.
 - No figure at all until every work package has been fully designed and priced :: The sponsor needs something to decide with.
-- The highest figure imaginable, so that the project can never be accused of overspending :: Padding misleads investment decisions.
+- A figure with a large hidden margin, so that the project is unlikely ever to overspend :: Padding misleads investment decisions.
 = Early estimates are ranges that narrow as definition improves.
 ~ "Between 2 and 3.5 million, to be revised after discovery."
 ! Rough order of magnitude
@@ -118,7 +118,7 @@ Project X has the higher internal rate of return but is small. Project Y has a l
 ~ 30% of 50,000 is less than 18% of 900,000.
 ! Rate of return against value
 
-# R6 A I finance S 1
+# R6 H I finance S 1
 A team has spent six months on an approach that evidence now shows will not work. A director says too much has been spent to stop. What should the project manager say?
 + Judge the decision on future cost and value, since money already spent cannot be recovered :: Sunk cost should not drive the next investment.
 - Continue until the past spending has been fully repaid by the benefits that this same approach brings in :: The approach has been shown not to work.
@@ -273,7 +273,7 @@ Which audience usually needs a one-page summary of forecast, variance and decisi
 + The sponsor and steering group :: They govern and decide, so need the essentials.
 - The people booking hours to each task :: They need their own task detail.
 - The suppliers who have not yet been paid :: They need payment information only.
-- The public, unless the project is private :: Disclosure depends on rules, not this format.
+- The public affairs team, for release outside the organisation :: External release follows disclosure rules, not this summary.
 = Shape financial reports to the decisions the audience makes.
 ~ "Forecast 1.08m against 1.0m; approval needed by Friday."
 ! Audience-fit reporting
@@ -373,7 +373,7 @@ A project has spent 160,000 and reports a CPI of 1.25. What is its earned value?
 + 200,000 :: EV = CPI x AC = 1.25 x 160,000.
 - 128,000 :: This divides actual cost by the index.
 - 40,000 :: This is only the cost variance.
-- 285,000 :: This adds 125,000 to the spend.
+- 250,000 :: This multiplies 200,000 by the index a second time.
 = Since CPI = EV / AC, earned value is CPI times actual cost.
 ~ The work done was budgeted at 40,000 more than it cost.
 ! Finding earned value

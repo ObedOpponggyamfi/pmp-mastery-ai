@@ -91,9 +91,9 @@ A hybrid project will introduce a new case system in three stages. After stage o
 # B7 P B construction K 1
 Which question helps assess how a site organisation handles change?
 + What happened the last time a procedure was changed here? :: Recent experience reveals likely responses.
-- How many floors will the finished building contain? :: This is a scope fact.
-- Which supplier offers the cheapest concrete this month? :: This is a buying question.
-- When does the insurance policy for the site expire? :: This is an administrative date.
+- Which written procedure does the site manual tell people to follow today? :: A manual shows what is meant to happen, not how people respond to change.
+- Which trades will be on site in the month when the change is due to start? :: This helps with timing but not with how change is received.
+- Who has the formal authority to approve a new site procedure? :: Approval says nothing about how the workforce will respond.
 = Past responses are a guide to future ones.
 ~ A new permit form was quietly ignored until a foreman backed it.
 ! Change experience
@@ -132,7 +132,7 @@ A change of organisation policy now requires all new systems to be usable by sta
 Your company adopts a rule that new tools must be bought rather than built. Your team is midway through building one. What is the sensible step?
 + Compare finishing with buying for this case and put it to those who own the rule :: An informed exception or change can then be decided.
 - Carry on quietly, as the rule was announced after the work had already started :: Silence risks a later forced stop.
-- Delete the work done so far and buy the first tool that a web search returns :: Acting without comparison wastes value.
+- Stop the build at once and buy the best-known product on the market :: Acting without comparison may waste value and buy a poor fit.
 - Rename the tool as a configuration exercise so that the rule no longer applies :: This misleads leadership.
 = Put policy conflicts to the people with authority.
 ~ An exception is granted with a review in a year.
@@ -151,9 +151,9 @@ A plant has two strong groups: engineers who want automation and a long-serving 
 # B7 P B it S 2
 A company reorganises and your project's office moves under a new department. What should be reviewed first?
 + Reporting lines, approval rights and funding for the project :: These are what a departmental move most affects.
-- The programming language that the developers use to write the system :: This rarely changes with a move.
-- The colour of the status reports that are sent to stakeholders :: Formatting is trivial.
-- The warranty on the laptops that the team was given last year :: This is unaffected.
+- The technical design of the system that the developers are building :: A departmental move rarely changes the design.
+- The acceptance criteria agreed for each of the remaining deliverables :: A move does not change these by itself.
+- The team's working agreement on its meetings and hand-offs :: Internal habits are not what a new department affects first.
 = Check governance and money after a move.
 ~ Approval limits differ in the new department.
 ! Departmental move
@@ -213,7 +213,7 @@ What does an adoption rate that stays low after go-live most directly threaten?
 + The benefits that the project was meant to deliver :: Unused outputs produce no outcomes.
 - The accuracy of the project's earlier earned value reports :: Past reports are unaffected.
 - The legal validity of the contract signed with the supplier :: Low use does not void a contract.
-- The date on which the team members were first recruited :: This is a past fact.
+- The team's ability to close the project on its planned date :: Closure can happen on time while use stays low.
 = Outputs bring benefits only when people actually use them.
 ~ An unused portal saves no processing time.
 ! Benefits and adoption
@@ -231,9 +231,9 @@ A new permanent secretary wants visible results in 100 days. Your product's road
 # B7 H I finance C 3
 A new budgeting tool will make each manager's spending requests visible to peers. Finance is keen. What impact should the assessment consider most carefully?
 + How openness will change the way managers request and negotiate budgets :: Visibility alters behaviour and relationships.
-- How many gigabytes of storage the tool will need over the coming five years :: This is technical sizing.
-- Whether the tool's supplier has offices in the same city as the company :: Location has little bearing.
-- Which font the tool uses when budget reports are printed on paper :: This is cosmetic.
+- How the figures will be moved from the spreadsheets that finance uses now :: Migration matters, but it is not the main effect of showing requests to peers.
+- How many hours of training each manager will need to enter a request :: Training is real but small beside the change in behaviour.
+- How the tool will connect to the finance system that records spending :: This is technical design rather than an effect on people.
 = Assess behavioural effects, not only process steps.
 ~ Managers may pad requests to match peers.
 ! Behaviour change

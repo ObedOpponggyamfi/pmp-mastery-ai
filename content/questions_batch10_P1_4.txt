@@ -53,7 +53,7 @@ A vendor and an in-house team both endorse "a seamless customer experience" for 
 + Have both map a customer call end to end and agree what "seamless" must achieve :: A shared walk-through reveals and resolves the two meanings.
 - Accept the vendor's meaning, since the vendor has delivered many contact systems to other organisations :: Experience elsewhere does not define this organisation's aim.
 - Accept the in-house meaning and issue it to the vendor as a contract instruction without further talk :: Instruction without shared understanding invites dispute.
-- Keep the phrase undefined so that the contract stays flexible for both the parties :: Ambiguity in a contract relationship is costly.
+- Keep the phrase undefined so that the contract stays flexible for both parties :: Ambiguity in a contract relationship is costly.
 = Define shared slogans together before they become contractual disputes.
 ~ One screen may still leave customers repeating details after a transfer.
 ! Vendor alignment
@@ -325,7 +325,7 @@ A product owner changes the way the vision is described at every review, followi
 - Ask stakeholders to stop commenting at reviews until the product owner's view has become firmer :: Feedback is needed.
 - Take over presentation of the vision so that the description stays the same from review to review :: The project manager should not displace the owner.
 = A vision promoted inconsistently is not trusted.
-~ Keep a short note of why each actual revision was made.
+~ Keep a short note of why each revision was made.
 ! Consistency of message
 
 # P1 P B general S 2

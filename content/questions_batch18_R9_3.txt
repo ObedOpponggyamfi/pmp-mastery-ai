@@ -43,7 +43,7 @@ A shaft lining activity has BAC 800,000, EV 480,000 and AC 600,000. The cause of
 + 920,000 :: AC of 600,000 plus the remaining 320,000 at budget is 920,000.
 - 1,000,000 :: This assumes that the current CPI of 0.8 will continue.
 - 800,000 :: This ignores the overrun already incurred.
-- 720,000 :: This subtracts the overrun from the budget instead of adding it.
+- 680,000 :: This subtracts the overrun to date from the budget instead of allowing for it on top.
 = For a one-off variance, EAC = AC + (BAC - EV).
 ~ 600,000 + 320,000.
 ! Atypical variance
@@ -295,7 +295,7 @@ Month nine of a processing plant shows CPI 0.85 after 75% of the work. The team 
 - Replace it without discussion with the budget divided by the current index :: The formula may not suit what remains.
 - Report both figures to the sponsor without saying which is the more credible :: The sponsor needs a reasoned assessment.
 = Challenge forecasts that assume unexplained improvement.
-~ Remaining work would need CPI near 1.6.
+~ Remaining work would need CPI of about 2.1.
 ! Forecast credibility
 
 # R9 A I healthcare S 1

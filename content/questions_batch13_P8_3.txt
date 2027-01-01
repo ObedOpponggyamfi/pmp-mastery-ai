@@ -209,7 +209,7 @@ A facilitator collects anonymous feedback after each iteration. Some comments at
 ! Safe feedback rules
 
 # P8 H I engineering S 1
-A project manager on a hybrid project drafting a strategy finds that one regulator accepts only written submissions. How should this be reflected?
+A project builds in sprints but must win approvals at fixed stages. While drafting its communication strategy, the project manager finds that one regulator accepts only written submissions. How should this be reflected?
 + Record the required form and timing for that regulator :: Strategy must honour recipient constraints.
 - Use the same verbal briefing for the regulator as for others :: It would not count.
 - Send the regulator dashboard links and no documents at all :: Not an accepted form.
@@ -229,7 +229,7 @@ A hybrid project's sponsor wants one report showing both phase milestones and sp
 ! Linking views
 
 # P8 H E government S 3
-A hybrid project's feedback form is completed mainly by staff in headquarters. Regional offices, which will be hit hardest, rarely respond, saying earlier comments vanished. What should the project manager do?
+A project pilots in iterations before a fixed regional rollout. Its feedback form is completed mainly by staff in headquarters. Regional offices, which will be hit hardest, rarely respond, saying earlier comments vanished. What should the project manager do?
 + Visit or call the regions, show what will happen to their points and report back by a set date :: Rebuilding trust requires direct contact and kept promises.
 - Send regional managers a stronger reminder that states the form is compulsory for all offices :: Compulsion does not restore trust.
 - Weight headquarters replies less so that the few regional answers count for more in totals :: Arithmetic does not gather their views.
@@ -289,7 +289,7 @@ A project manager's plan assumes email for everything. A study shows that decisi
 ! Communication redesign
 
 # P8 H I general S 3
-A project manager on a hybrid project wants honest feedback on her own communication. What is the best approach?
+A project manager who reports to a stage-gate board and works daily with a sprint team wants honest feedback on her own communication. What is the best approach?
 + Ask several stakeholders for specific examples and act on them :: Concrete examples give usable insight.
 - Ask her closest colleague whether everything seems fine :: Narrow and possibly polite.
 - Rate herself against the plan and assume that others agree :: Self-view only.
@@ -339,7 +339,7 @@ A distributed team's senior members make decisions in side calls in their shared
 ! Remote-first decisions
 
 # P8 H I government S 1
-A hybrid project's communication strategy has aims such as "keep everyone informed". What would make it usable?
+The communication strategy for a project mixing phased procurement with iterative design has aims such as "keep everyone informed". What would make it usable?
 + State for each audience what they should know, feel or do :: Clear aims guide content and let success be judged.
 - Add a promise that information will be shared as often as possible :: Still vague.
 - List every channel the organisation has available to all projects :: Channels are not aims.
@@ -419,7 +419,7 @@ Stakeholders give lots of feedback at reviews, and the team accepts almost all o
 ! Weighing feedback
 
 # P8 H I it S 2
-A project manager on a hybrid project shares the risk register with stakeholders, but some entries describe named individuals' weaknesses. What should she do?
+A project manager shares with stakeholders one risk register covering both the phased build and the sprint work, but some entries describe named individuals' weaknesses. What should she do?
 + Reword them as project conditions and control sensitive detail :: Openness about risk need not harm people.
 - Stop sharing the register with any stakeholder from now on :: Loses transparency.
 - Share it unchanged, since accuracy matters more than feelings :: Unfair and possibly unlawful.
@@ -432,14 +432,14 @@ A project manager on a hybrid project shares the risk register with stakeholders
 Which item is typical of a project status report?
 + Progress against plan and key risks :: These show where the project stands.
 - The full text of the project's contracts :: Too detailed.
-- Each team member's home telephone number :: Private and irrelevant.
-- The organisation's history since it was founded :: Not relevant.
+- A line-by-line record of the hours each person has worked :: Timesheet detail is not project status.
+- The full business case that first justified the project :: This is background, not current status.
 = Status reports show progress, issues and risks.
 ~ One page each fortnight.
 ! Status report
 
 # P8 H V construction N 2
-A hybrid project's main contractor shares a detailed programme, but subcontractors receive only their own lines. Repeated clashes follow. What should the project manager seek?
+On a build with phased civil works and iterative systems tuning, the main contractor shares a detailed programme, but subcontractors receive only their own lines. Repeated clashes follow. What should the project manager seek?
 + Visibility for each trade of the activities that affect its work :: Relevant shared view enables coordination.
 - The whole programme with all commercial data given to every subcontractor :: Exposes sensitive information.
 - A clause making subcontractors liable for every clash that occurs on site :: Punishes a visibility gap.
@@ -479,7 +479,7 @@ A research phase run in iterations must still report to a quarterly funding revi
 ! Reporting research
 
 # P8 H I it S 1
-A project manager on a hybrid project must communicate a system change to users who range from experts to occasional users. What should she plan?
+A system change, developed in sprints and released on fixed dates, affects users who range from experts to occasional users. What should the project manager plan in order to communicate it?
 + Messages layered by group, with detail available to those who want it :: Different needs are met from one consistent base.
 - One technical bulletin, since experts will pass on what others need :: Occasional users are missed.
 - One very simple note that leaves out anything experts would require :: Experts are underserved.
@@ -499,7 +499,7 @@ A mine project manager learns that the site's safety figures exclude contractor 
 ! Complete data
 
 # P8 H I general S 2
-A project manager on a hybrid project holds useful weekly updates but posts them in a folder only the core team can open. What should she do?
+A project manager posts useful weekly updates on sprint results and phase milestones, but in a folder only the core team can open. What should she do?
 + Give access to those who need the updates :: Openness requires access for the right people.
 - Email the folder password to the whole company at once :: Uncontrolled access.
 - Keep the folder closed and read updates out on request :: Slow and unreliable.
@@ -579,7 +579,7 @@ A survey drone team asks pit supervisors for comments on its maps, but superviso
 ! Easy feedback
 
 # P8 H V finance K 4
-A project manager on a hybrid project is told that "the board needs a report". Which step best prevents wasted effort?
+The board of a project that delivers in sprints and is funded stage by stage tells the project manager that it "needs a report". Which step best prevents wasted effort?
 + Confirm which decisions the board must make and what evidence, format and date it expects :: Requirements become clear before drafting starts.
 - Draft a very full report covering every area, so that no question can be left unanswered :: Length does not ensure relevance.
 - Copy the report format of another project that the same board approved last year :: Its needs may differ.

@@ -78,7 +78,7 @@ A project manager finds that another department already has a contract with a su
 ~ The contract allows call-offs by any department.
 ! Existing agreements
 
-# R5 A E construction S 1
+# R5 H E construction S 1
 A buyer, designer and builder want to share gains and losses against a joint target, solving problems together. Which condition matters most for this to work?
 + Open-book costs and shared decision rules agreed by all the parties at the outset :: Joint risk sharing depends on visible facts and clear governance.
 - A clause that lets each party sue the others for any mistake made in good faith :: This drives the parties back into defence.
@@ -98,7 +98,7 @@ Imported motors are priced in a foreign currency and delivery is nine months awa
 ~ The finance team fixes a forward rate.
 ! Currency risk
 
-# R5 A V it S 2
+# R5 H V it S 2
 A vendor offers to start at once if the buyer signs the vendor's standard terms, which cap its liability very low. The team is eager. What should the project manager do?
 + Send the terms for legal review and weigh the cap against the harm a failure could cause :: Speed does not justify unexamined exposure.
 - Sign today, since standard terms are used by many buyers and so must be acceptable :: Common use does not make them suitable.
@@ -138,7 +138,7 @@ A preferred contractor asks to start on a letter of intent that has no spending 
 ~ Design only, up to 50,000, for six weeks.
 ! Letter of intent
 
-# R5 A I government S 2
+# R5 H I government S 2
 A short tender invites vendors to a working session with the team. One vendor gets more time because its flight was early. What should the project manager do?
 + Keep every vendor to the same time, materials and questions :: Equal conditions make the comparison fair.
 - Let the extra time stand, since a keen vendor deserves more chance to show its skill :: Punctuality does not earn an advantage.
@@ -158,10 +158,10 @@ Four bids must first meet a technical pass mark of 70, and the cheapest passing 
 ~ Had best value been the rule, Y might have been considered.
 ! Lowest priced technically acceptable
 
-# R5 A I finance S 3
+# R5 H I finance S 3
 A fintech team buys design support that will be needed in bursts with no clear volume. What is the main risk of a time and materials contract here, and its usual control?
 + Spend can drift upward, so set a ceiling and review usage often :: The buyer carries the quantity risk.
-- The seller can drift below its rate, so set a floor price and never review usage :: Rates are fixed by contract.
+- The rate can rise with demand, so fix the total price and stop reviewing usage :: Rates are agreed in the contract; the uncertainty is in the hours.
 - The scope cannot change, so freeze the backlog before signing :: The form is chosen for flexibility.
 - The seller bears all overrun, so no control is needed at all :: The buyer pays for the hours used.
 = Flexibility needs a spending guardrail.
@@ -308,7 +308,7 @@ A supplier asks to replace a specified steel grade with another that it says is 
 ~ Certificates and test results are compared.
 ! Substitution requests
 
-# R5 A V it S 4
+# R5 H V it S 4
 A supplier's contract is ending and a new one takes over a live service. What reduces the handover risk most?
 + An overlap with shared work, agreed exit duties and a tested list of what transfers :: Capability moves while service is still supported.
 - A clean cut on the last day, so that the two suppliers never need to speak at all :: Hidden knowledge would be lost.
@@ -348,7 +348,7 @@ A cloud vendor's releases change an interface that the project's fixed-date hard
 ~ A version is frozen for the pilot sites.
 ! Managing vendor releases
 
-# R5 A I general S 4
+# R5 H I general S 4
 A freelance writer on a project is being directed by four team members with conflicting comments. What should the project manager do?
 + Arrange one agreed route for feedback and priorities to reach the writer :: It ends conflicting direction and wasted paid time.
 - Ask the writer to follow whichever comment happens to be the most recent one :: Quality and cost would both suffer.
@@ -388,7 +388,7 @@ A supplier wants payment in advance; the buyer wants payment on acceptance. Whic
 ~ An advance for materials is backed by a bond.
 ! Payment terms trade-off
 
-# R5 A E general S 5
+# R5 H E general S 5
 A coaching supplier and the buyer disagree on success measures for renewal. Usage is easy to count; benefit is not. What should the project manager propose?
 + A few agreed outcome indicators, tried for a period and reviewed together :: It tests imperfect measures before money depends wholly on them.
 - Payment on usage alone, since anything that cannot be counted exactly should be ignored :: The purpose of the service would be lost.
@@ -451,8 +451,8 @@ A single remaining bidder's price is 15 percent above the estimate. The rules pe
 # R5 H I engineering S 5
 A seller cannot move on price but says its workshop is quiet in March. The project's need is flexible on date. What might the project manager propose?
 + Delivery in the quiet month in exchange for better terms elsewhere :: A low-cost concession on one side buys value for the other.
-- Delivery at the busiest time, to show that the buyer sets the dates :: This wastes a possible trade.
-- A price cut demanded again, ignoring what was said about the workshop :: The useful information is lost.
+- Delivery on the original date, since a date already planned should not be reopened :: The date is flexible, so this wastes a possible trade.
+- Another demand for a price cut, ignoring what was said about the workshop :: The useful information is lost.
 - Cancelling the order and waiting for the seller's prices to fall next year :: The project still needs the item.
 = Listen for trades that cost one side little and help the other.
 ~ A March slot earns an extended warranty.
@@ -468,7 +468,7 @@ A bidder's offer includes a note excluding all temporary works, which the tender
 ~ A compliance matrix marks the item as not met.
 ! Bid compliance
 
-# R5 A V finance S 1
+# R5 H V finance S 1
 A team is told to cut supplier spend and proposes moving all testing in-house over the next two weeks. What should the project manager ask about first?
 + Whether the team has the skills and capacity, and what the contract allows on reduction :: Insourcing has capability and contractual conditions.
 - Whether the supplier's staff can be hired directly before the supplier hears of the plan :: This may breach the contract and trust.
@@ -512,8 +512,8 @@ A bidder's site visit reveals a hazard that the tender documents did not mention
 A programme is about to list its purchases for the year. Which information is most useful for deciding when each tender must start?
 + The date each item is needed, less delivery, award and tender lead times :: Working back from need gives the latest safe start.
 - The date the financial year begins, so that all tenders can be issued together :: Needs arise at different times.
-- The alphabetical order of the suppliers expected to respond to each one :: This has no bearing on timing.
-- The order in which team members first mentioned that the items were wanted :: Mention order is not need.
+- The date each likely supplier last said that it would be free to take on new work :: Availability matters, but it does not set when the item is needed.
+- The value of each purchase, so that the largest tenders are always started first :: Value affects the route, but need date and lead time set the start.
 = Schedule procurement backwards from the need date.
 ~ A switch needed in June with 20 weeks of lead time starts in January.
 ! Procurement calendar

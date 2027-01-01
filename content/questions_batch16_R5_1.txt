@@ -88,7 +88,7 @@ One firm offers to do foundations, frame and fit-out. Splitting them among three
 ~ Three crews sharing one crane may need the buyer to referee daily.
 ! Contract packaging
 
-# R5 A I it S 1
+# R5 H I it S 1
 Teams across a programme will need cloud specialists at short notice many times over two years. Running a tender each time takes eight weeks. What is the best arrangement?
 + A framework agreement with a few approved suppliers, with capacity drawn down by short work orders :: Terms are agreed once and capacity is called off when needed.
 - One large fixed price contract today for all the work that might arise over the two years :: The work is unknown, so a fixed price would be padded or wrong.
@@ -128,7 +128,7 @@ A survey drone is needed for four months of a three-year project, and the firm h
 ~ Four months of hire costs a third of the purchase price.
 ! Lease or buy
 
-# R5 A V finance S 1
+# R5 P V finance S 1
 A start-up unit plans to run its core ledger on a supplier's subscription service. The price is attractive. Which planning step most protects the unit over the long term?
 + Agreeing at the outset how the data and service can be moved elsewhere if the relationship should end :: An exit route limits lock-in when it is hardest to add later.
 - Signing for the longest term offered, so that the attractive price is fixed for as long as possible :: A long term deepens dependence.
@@ -278,7 +278,7 @@ Three bids show nearly identical unusual arithmetic errors, and prices are well 
 ~ Legal staff take custody of the original files.
 ! Collusion warning signs
 
-# R5 A B general S 2
+# R5 P B general S 2
 A supplier of training content offers the team concert tickets during an open selection. What should the project manager do?
 + Decline the tickets, and record that they were offered as the organisation's ethics rules require :: Gifts during a selection can bias it or appear to.
 - Accept them but give that supplier no extra marks when the proposals are scored :: Intentions do not remove the appearance of bias.
@@ -628,7 +628,7 @@ The project manager will join talks about a crane hire extension next week. What
 ~ The schedule shows which two weeks truly need the crane.
 ! Negotiation preparation
 
-# R5 A I it S 5
+# R5 H I it S 5
 A vendor wants a higher day rate. The buyer has no more budget, but could offer a longer commitment. What should the project manager do?
 + Explore what the vendor needs and whether a longer term would meet it at the present rate :: Trading on interests can create value for both.
 - Refuse any discussion, because a budget limit means there is nothing that can be negotiated :: Terms other than rate can move.

@@ -11,8 +11,8 @@ Why should success measures be agreed before a project's work begins?
 # B1 A I healthcare S 2
 An agile clinic booking project lists "improve patient experience" as its only success measure. What should the project manager do?
 + Work with stakeholders to define observable indicators, baselines and targets :: An aim becomes measurable through indicators with a starting point and a goal.
-- Keep the phrase, because experience is personal and cannot be measured at all so that nobody spends effort on it :: Experience can be measured through surveys, waits and complaints.
-- Replace it with on-time delivery, which is simpler to report to the board and needs no further definition work :: Delivery on time does not show that patients are better served.
+- Keep the phrase, because experience is personal and cannot be measured at all in any useful way :: Experience can be measured through surveys, waits and complaints.
+- Replace it with on-time delivery, which is simpler to report to the board each month :: Delivery on time does not show that patients are better served.
 - Let the vendor decide after go-live what counts as an improvement :: The supplier should not set its own test of success.
 = Turn aims into indicators with baselines and targets.
 ~ Average wait for an appointment falls from 12 days to 5.
@@ -31,8 +31,8 @@ A new line must cut scrap from 8 percent to 5 percent. No one has recorded curre
 # B1 A I it S 2
 An agile team reports velocity to the board as proof of success. The board wants to know whether customers benefit. What should the project manager propose?
 + Report outcome measures such as task completion and repeat use alongside delivery data :: Velocity shows throughput, not value.
-- Raise the story point estimates so that velocity shows a steeper upward trend so that the board sees clear progress :: Inflated points mislead and prove nothing.
-- Report the number of lines of code written in each sprint instead as the measure of how much value was added :: Code volume is not customer benefit.
+- Raise the story point estimates so that velocity shows a steeper upward trend :: Inflated points mislead and prove nothing.
+- Report the number of lines of code written in each sprint as the measure of value delivered to users :: Code volume is not customer benefit.
 - Stop reporting to the board until the final release is complete :: The board needs information to steer.
 = Measure outcomes, not only output.
 ~ Online form completion rises from 40 to 70 percent.
@@ -41,8 +41,8 @@ An agile team reports velocity to the board as proof of success. The board wants
 # B1 H I construction S 2
 A hybrid hospital wing project has a fixed opening date and evolving ward software. Which set of success measures is most suitable?
 + Measures covering opening readiness, safety, cost and how well staff can use the ward systems :: It reflects both streams and the purpose they share.
-- The building's handover date alone, since that is the only fixed commitment so that reporting to the board stays simple :: This ignores whether the ward works.
-- The software team's velocity, because it changes most often and is easy to see and which the board already understands well :: Velocity is a planning aid, not a success measure.
+- The building's handover date alone, since that is the only fixed commitment made :: This ignores whether the ward works.
+- The software team's velocity, because it changes most often and is easy to see :: Velocity is a planning aid, not a success measure.
 - The count of meetings held between the builders and the developers :: Meeting counts show activity only.
 = Success measures should span the whole solution.
 ~ Nurses complete a medication round using the new system.
@@ -91,8 +91,8 @@ A hybrid water main replacement with new monitoring software will cut leaks, but
 # B1 H E it S 2
 A sponsor sets "go live by June" as success. Users say a June release without data migration is useless to them. What should the project manager do?
 + Facilitate agreement on success criteria that state what must work by June, and record it :: Date and usable content must be defined together.
-- Deliver on the June date without migration, as the sponsor holds the budget and deal with the missing data after launch :: A release nobody can use fails the purpose.
-- Delay the date on her own authority until every user request has been met and record the request as out of scope :: She cannot move the sponsor's date alone.
+- Deliver on the June date without migration, as the sponsor holds the budget :: A release nobody can use fails the purpose.
+- Delay the date on her own authority until every user request has been met :: She cannot move the sponsor's date alone.
 - Tell users that success is the sponsor's concern and their view is not needed :: Users' adoption determines value.
 = Reconcile differing views of success before committing.
 ~ June includes migrated open cases; archives follow.
@@ -101,8 +101,8 @@ A sponsor sets "go live by June" as success. Users say a June release without da
 # B1 P V mining S 2
 A haul road upgrade is measured by tonnes moved per shift. Midway, a new ore body changes the haul distance. What should the project manager do?
 + Propose a revised measure through change control, showing why comparison has broken :: A measure that no longer reflects the project needs an approved revision.
-- Keep reporting the old figure without comment until the project is closed and let the next project define a better one :: The board would draw false conclusions.
-- Quietly adjust the calculation each month so that the trend stays favourable until the board notices that something has changed :: This is manipulation.
+- Keep reporting the old figure without comment until the project is closed :: The board would draw false conclusions.
+- Quietly adjust the calculation each month so that the trend stays favourable until the review :: This is manipulation.
 - Drop performance measurement for the remainder of the road works :: Control is still needed.
 = Revise measures openly when conditions invalidate them.
 ~ Switch to tonne-kilometres per shift.
@@ -121,8 +121,8 @@ Which of the following is an outcome measure for a new self-service portal?
 # B1 A I finance S 2
 A sponsor wants forty success measures tracked on a six-month agile project. What should the project manager recommend?
 + Select a small set tied to the objectives and track other data only where useful :: Too many measures blur what matters and cost effort.
-- Track all forty, because more data always gives a clearer picture of success and assign one team member to maintain them :: Noise obscures priorities.
-- Track only one measure, so that no one can dispute whether it was achieved :: One measure rarely captures success.
+- Track all forty, because more data always gives a clearer picture of success :: Noise obscures priorities.
+- Track only one measure, so that no one can dispute whether it was achieved at all :: One measure rarely captures success.
 - Let each team member choose a favourite measure and report it in turn :: Measures must follow objectives.
 = Few, meaningful measures linked to objectives.
 ~ Five measures on one page.
@@ -141,7 +141,7 @@ Which of these is a leading indicator for a safety improvement project?
 # B1 H V government S 2
 A benefits payment system project is measured on defects found in testing. Testers report very few, yet pilot users cannot finish claims. What does this suggest the project manager should do?
 + Add measures of users completing real claims, agreed with the governance board :: The present measure does not test fitness for use.
-- Accept the low defect count as proof that the users need more training only and add no measures that might confuse the board :: The evidence shows a wider problem that should be examined.
+- Accept the low defect count as proof that the users simply need more training :: The evidence shows a wider problem that should be examined.
 - Ask testers to record more defects so that the figures match the complaints :: Numbers should not be manufactured.
 - Remove the pilot users and rely on the testers, who know the system better :: Removing evidence hides the problem.
 = Measure fitness for purpose, not only defects.
@@ -161,7 +161,7 @@ A contract states that a car park is complete when 300 spaces are usable and lig
 # B1 A E healthcare S 2
 A team building a triage app finds early data showing shorter queues but more patients sent to the wrong department. The agreed measure is queue time. What should the project manager do?
 + Bring both findings to governance and propose that routing accuracy joins the measures :: The agreed measure is hiding patient harm.
-- Report the shorter queues as success, since that is what the board agreed to track and mention the routing errors only if asked :: Honest reporting includes material side effects.
+- Report the shorter queues as success, since that is what the board agreed to track :: Honest reporting includes material side effects.
 - Wait for several more releases to see whether the routing errors disappear :: Patients may be harmed meanwhile.
 - Remove the triage step so that routing errors cannot be recorded any longer :: This hides the fault.
 = Escalate harmful side effects that the measures miss.
@@ -191,8 +191,8 @@ A dewatering project finished on budget and on schedule, but the pit still flood
 # B1 H I finance S 2
 A bank's hybrid project combines a regulatory report with customer app improvements. How should success measures be set?
 + Give each objective its own measures, with the regulatory ones treated as must-pass :: Mandatory and value objectives are judged differently.
-- Average all the measures into one score so that a miss can be offset by a gain so that there is only a single figure to report :: A regulatory miss cannot be offset.
-- Use only the app measures, since regulators will state whether the report passed :: The project must still plan to meet it.
+- Average all the measures into one score so that a miss can be offset by a gain for the board :: A regulatory miss cannot be offset.
+- Use only the app measures, since regulators will state whether the report passed or failed :: The project must still plan to meet it.
 - Use only the regulatory measure, because app improvements are merely optional :: The app objective still matters to the business.
 = Distinguish threshold measures from improvement measures.
 ~ The report must be filed; app ratings should rise.
@@ -253,7 +253,7 @@ What is a baseline in the context of success measurement?
 + The starting value against which later change is compared :: Improvement is judged relative to it.
 - The highest value the team hopes to reach by the end :: That is a stretch target.
 - The lowest value that the sponsor is willing to fund :: That concerns funding.
-- The final value recorded after the project has closed :: That is a result.
+- The final value recorded after the project has closed down :: That is a result.
 = A baseline anchors comparison.
 ~ Current call volume is recorded before launch.
 ! Measurement baseline
@@ -291,7 +291,7 @@ A records project's charter measures success by go-live. The clinical director n
 # B1 P E government S 2
 A project office proposes the same success measures for every project: on time, on budget, in scope. A flood warning project's aim is earlier alerts to residents. What should the project manager recommend?
 + Keep the common measures and add warning lead time and reach as outcome measures :: Organisational standards are retained while the purpose is measured.
-- Use only the office's three measures, so that projects can be compared fairly :: The purpose would be invisible.
+- Use only the office's three measures, so that projects can be compared fairly across the office :: The purpose would be invisible.
 - Replace the office's measures with alert lead time and drop cost reporting :: Cost and schedule control are still required.
 - Delay choosing measures until the first flood shows how well the system works :: Success criteria must be set beforehand.
 = Add purpose measures to standard delivery measures.
@@ -371,8 +371,8 @@ Which document commonly records a project's high-level objectives and success cr
 # B1 P I it S 2
 A migration's success criterion is "no data lost". How should the project manager make this verifiable?
 + Define the reconciliation checks, counts and sample tests to be run and who signs them :: A criterion needs a method and an owner.
-- Ask the developers to confirm verbally that they were careful during the move :: Assurance is not verification.
-- Wait for users to report missing records during the first year of operation :: Detection would be late and incomplete.
+- Ask the developers to confirm verbally that they were careful during the move of the records :: Assurance is not verification.
+- Wait for users to report missing records during the first year of operation after go-live :: Detection would be late and incomplete.
 - Compare only the total file sizes of the old and new databases on the night :: Size can match while records differ.
 = State how each criterion will be tested.
 ~ Row counts and balances match by account.
@@ -382,7 +382,7 @@ A migration's success criterion is "no data lost". How should the project manage
 A fleet system project delivers hardware in phases and software in iterations. The sponsor wants to know early whether the benefits are likely. What should the project manager set up?
 + Interim indicators at each phase, such as idle time on the trucks already fitted :: Early evidence allows correction.
 - A single benefits review held one year after the last truck has been fitted :: Too late to steer.
-- A report of hardware units purchased against the number planned for purchase :: Purchases are not benefits.
+- A report of hardware units purchased against the number planned for purchase for the year :: Purchases are not benefits.
 - A survey of the developers asking how confident they feel about the benefits :: Confidence is weak evidence.
 = Check benefit signals progressively.
 ~ Idle time is compared for fitted and unfitted trucks.
@@ -442,8 +442,8 @@ After each iteration a product board reviews: target defects per kilometre 2, re
 A fit-out team's users say what they value most is moving in without disruption. The team measures only tasks completed. What should it add?
 + A measure of lost working hours during each move, agreed with the users :: It reflects what users value.
 - A measure of how many tasks each worker completes on an average day :: This is still output.
-- A count of the design drawings issued to the site during each iteration :: Drawings are not user value.
-- A record of how early the site team arrives for its work each morning :: Attendance is unrelated.
+- A count of the design drawings issued to the site team during each iteration :: Drawings are not user value.
+- A record of how early the site team arrives for its work each morning over the fit-out period :: Attendance is unrelated.
 = Measure what the customer values.
 ~ Each floor move targets under half a day of downtime.
 ! Customer value measure
@@ -471,7 +471,7 @@ An accommodation camp project has an environmental success criterion on waste se
 # B1 H B general K 2
 Why might a hybrid project use both milestone measures and flow measures?
 + Each suits a different way of working and together they show overall progress :: Milestones fit planned work and flow measures fit iterative work.
-- Governance bodies require at least two kinds of measure on every project :: No such universal rule exists.
+- Governance bodies require at least two kinds of measure on every project board report :: No such universal rule exists.
 - Flow measures are only used to check the accuracy of the milestone dates :: Their purpose is different.
 - Milestones are used for cost and flow measures are used for hiring staff :: Neither statement is right.
 = Combine measures that fit each delivery method.

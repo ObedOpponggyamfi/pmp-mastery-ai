@@ -38,7 +38,7 @@ A client wants to cut cost by reducing roof insulation to the legal minimum. The
 ~ Payback on the thicker layer may be six years.
 ! Value over occupancy
 
-# R7 H I government S 4
+# R7 P I government S 4
 Volunteers will maintain a community water point after handover. A sophisticated pump performs best, but spare parts must be imported. What quality consideration matters most?
 + Whether local people can maintain it and obtain parts over its life :: Fitness for use includes upkeep.
 - Whether it has the highest flow rate of any pump available to the project :: Peak performance may go unused.
@@ -88,7 +88,7 @@ Site inspections record many small defects, and the contractor closes each withi
 ~ Most scratches come from unprotected finished floors.
 ! Acting on trends
 
-# R7 H E healthcare S 5
+# R7 P E healthcare S 5
 After go-live, a clinic system meets every specified test, yet nurses keep a paper list alongside it. What should the project manager do?
 + Observe why the paper is used and treat the gap as a quality finding to resolve :: Workarounds reveal unmet needs.
 - Ban paper lists, since the system has passed every test in the specification :: It suppresses the evidence.
@@ -138,7 +138,7 @@ Of 200 recorded faults in control cabinets, 90 are loose terminals, 60 wrong lab
 ~ Torque checks and printed labels come first.
 ! Pareto analysis
 
-# R7 H I manufacturing S 5
+# R7 P I manufacturing S 5
 A pilot shows that a new work instruction halves assembly errors on one shift. What should happen before the project closes the improvement?
 + Standardise it, train all shifts and monitor that the gain is maintained :: Gains fade unless embedded.
 - File the pilot result and let other shifts adopt the method if they choose to :: Variation would persist.
@@ -208,7 +208,7 @@ A crusher upgrade passed acceptance, but throughput is drifting down over six we
 ~ Liner wear may be faster than designed.
 ! Trend analysis
 
-# R7 H I finance S 5
+# R7 P I finance S 5
 Customers report errors that internal testers never see. Testers use clean sample data. What should the project manager have the team change?
 + Add the messy cases found in real use to the test data, suitably anonymised :: Tests should reflect reality.
 - Ask customers to tidy their data so that it resembles the samples used in testing :: It shifts the burden.
@@ -288,7 +288,7 @@ A retrospective produces one agreed change to how test data are prepared. How ca
 ~ The card sits at the top of the sprint backlog.
 ! Improvement actions
 
-# R7 H V manufacturing D 5
+# R7 P V manufacturing D 5
 A histogram of part lengths shows two separate peaks, although all parts come from one drawing. What should the team do first?
 + Separate the data by machine, shift or material to find two differing sources :: Two peaks suggest mixed populations.
 - Adjust every machine towards the middle value between the two peaks :: It may worsen both groups.

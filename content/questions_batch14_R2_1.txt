@@ -12,7 +12,7 @@ A client asks for a community hall "fit for sport". The designers assume badmint
 A story reads "As a customer I can manage my account" and the team cannot size it. What is the best next step?
 + Split it into smaller stories that each give a usable result to the customer, and size each one :: Smaller slices of value can be understood, sized and delivered.
 - Split it into a database story, a screen story and a testing story so that each specialist owns exactly one of them :: Layers give nothing usable on their own.
-- Give it the largest size available and carry it into the next sprint , finishing whatever part can be finished :: Size does not remove the vagueness.
+- Give it the largest size available and carry it into the next sprint, finishing whatever part can be finished :: Size does not remove the vagueness.
 - Ask the developers to start coding and learn its real size as they go :: Work starts without shared understanding.
 = Slice by user value, not by technical layer.
 ~ Change address, reset password and close account become three stories.
@@ -30,9 +30,9 @@ A hospital accepts a fixed scope for a new clinic building, but clinicians will 
 
 # R2 P B engineering K 3
 What does a work breakdown structure dictionary provide?
-+ A description of each component, including its work and acceptance criteria , owner and limits :: It explains what lies behind each box of the structure.
-- A list of technical terms and abbreviations used across the project , with an agreed meaning for each :: That is a glossary.
-- The sequence and duration of every activity in the project schedule , with links showing what depends on what :: That belongs to the schedule.
++ A description of each component, including its work and acceptance criteria, owner and limits :: It explains what lies behind each box of the structure.
+- A list of technical terms and abbreviations used across the project, with an agreed meaning for each :: That is a glossary.
+- The sequence and duration of every activity in the project schedule, with links showing what depends on what :: That belongs to the schedule.
 - The names of stakeholders with their level of interest and power :: That is the stakeholder register.
 = The dictionary stops work packages being read differently by different people.
 ~ "Pump base: includes excavation and bolts; excludes pipework."
@@ -61,8 +61,8 @@ Three agencies have each signed a scope statement for a shared case system. The 
 # R2 A I general S 2
 Before a team commits to a story, the product owner and developers disagree about what would make it acceptable. What is the best way to reach agreement?
 + Write concrete examples of the expected behaviour together and record them as acceptance criteria :: Examples expose differences and become testable criteria.
-- Let the developers build their version and judge it at the sprint review , changing it afterwards if needed :: Rework is likely.
-- Ask the Scrum Master to decide which of the two readings is correct , as a neutral person outside the disagreement :: The Scrum Master does not own the requirement.
+- Let the developers build their version and judge it at the sprint review, changing it afterwards if needed :: Rework is likely.
+- Ask the Scrum Master to decide which of the two readings is correct, as a neutral person outside the disagreement :: The Scrum Master does not own the requirement.
 - Vote among the whole team and record the winning view in the backlog :: A vote does not establish the need.
 = Agree acceptance through examples before building.
 ~ "Given an expired card, when the user pays, then a new card is requested."
@@ -80,7 +80,7 @@ A new packaging line needs civil works, machines and an operator app. The projec
 
 # R2 P I mining S 3
 A team has broken a crusher installation into deliverables. Under "electrical" one member lists "order cable" and "pull cable". What should the project manager point out?
-+ These are activities, which belong in the schedule beneath a deliverable , not as elements of the breakdown :: A work breakdown structure is organised around what will be delivered.
++ These are activities, which belong in the schedule beneath a deliverable, not as elements of the breakdown :: A work breakdown structure is organised around what will be delivered.
 - These are risks, which should be moved at once into the project risk register with an owner and response for each :: Nothing uncertain is described.
 - These are milestones, which should be shown with a zero duration in the chart :: They take time and effort.
 - These are requirements, which should be signed off by the client separately :: They describe actions, not needs.
@@ -100,8 +100,8 @@ A scope statement for a network upgrade says what will be installed. The client'
 
 # R2 A I healthcare S 1
 A team must understand what ward nurses need from a handover tool. Nurses find it hard to describe their needs in meetings. Which technique is most likely to help?
-+ Shadow handovers on the wards and note the problems that occur , then check the findings with the nurses :: Observation reveals needs that people do not put into words.
-- Send a long written survey asking nurses to list every feature they want , ranked in order of need :: It asks for what they already cannot describe.
++ Shadow handovers on the wards and note the problems that occur, then check the findings with the nurses :: Observation reveals needs that people do not put into words.
+- Send a long written survey asking nurses to list every feature they want, ranked in order of need :: It asks for what they already cannot describe.
 - Ask the ward manager to write the requirements on behalf of all the nurses on the three wards :: Second-hand accounts miss daily detail.
 - Copy the feature list of a handover tool sold to another hospital group :: Their work may differ.
 = Watch the work to uncover unspoken requirements.
@@ -120,7 +120,7 @@ The scope statement is drafted. Which action best obtains real agreement from th
 
 # R2 P E construction N 3
 A work breakdown structure has a branch for design, construction and testing but none for permits, training or project management. What is the most important concern?
-+ Work that is omitted will not be estimated, resourced or controlled , although the project will still need it :: The structure should capture the total scope, including management and transition work.
++ Work that is omitted will not be estimated, resourced or controlled, although the project will still need it :: The structure should capture the total scope, including management and transition work.
 - The structure has only three branches, while good practice always requires at least five :: There is no required number.
 - The chart will look unbalanced, which may reduce the sponsor's confidence in the plan :: Appearance is not the issue.
 - Permits and training are operational matters that never belong to any project scope :: They are project work if needed to deliver.
@@ -182,7 +182,7 @@ Stakeholders keep approving features in sprint reviews, yet the director says th
 A breakdown of a pump station gives estimates for its work packages: civil 420 hours, mechanical 310, electrical 180, and commissioning 90. Project management adds 10% of that total. What is the estimate?
 + 1,100 hours :: The packages total 1,000 hours and 10% adds 100.
 - 1,000 hours :: This omits the project management work.
-- 1,090 hours :: This adds 10% of the civil figure and rounds up part of the rest.
+- 1,042 hours :: This adds 10% of the civil package alone.
 - 1,010 hours :: This adds ten hours rather than ten per cent.
 = Roll up work packages, including management work.
 ~ Leaving out management hours is a common cause of overrun.
@@ -269,7 +269,7 @@ A licensing programme mixes a legally defined process with an experimental self-
 ! Differential decomposition
 
 # R2 A I it S 2
-A key user says the requirements document is too long and technical to review, and asks to sign it unread. An agile team is preparing its first release. What should the project manager do?
+An agile team is preparing its first release. A key user says the requirements document for it is too long and technical to review, and asks to sign it unread. What should the project manager do?
 + Present it through walkthroughs, prototypes or plain summaries before sign-off is requested :: Agreement is meaningful only if the content is understood.
 - Accept the signature, since responsibility for reading then rests with the user :: A signature without understanding fails at acceptance.
 - Remove the technical parts from the document so that the user can read the rest quickly and sign it :: The parts are needed by others.
@@ -330,7 +330,7 @@ The operations director signed the scope for a fatigue monitoring system. The pr
 
 # R2 P B general S 3
 How small should a work package generally be?
-+ Small enough to estimate, assign and track with confidence , without managing every minor step :: The right size is set by what can be managed.
++ Small enough to estimate, assign and track with confidence, without managing every minor step :: The right size is set by what can be managed.
 - Exactly eight hours, so that one person finishes one each day :: No fixed size applies.
 - As large as possible, so that there are fewer items to report :: Large packages hide problems.
 - Small enough that every keystroke of the work is described :: Excess detail wastes effort.
@@ -340,7 +340,7 @@ How small should a work package generally be?
 
 # R2 A I government S 3
 A team keeps breaking stories into tasks weeks ahead, then discarding most of the tasks when priorities change. What should it do?
-+ Keep distant items coarse and break into tasks only near the time of work , when more is known :: Detail is added just in time to avoid waste.
++ Keep distant items coarse and break into tasks only near the time of work, when more is known :: Detail is added just in time to avoid waste.
 - Freeze priorities for six months so that the task breakdowns remain valid and no rework is needed :: This sacrifices responsiveness.
 - Stop using tasks altogether, even for work that starts this week :: Near-term tasks can aid coordination.
 - Have one analyst write all tasks for the year to save the team's time :: The waste remains.
@@ -362,7 +362,7 @@ During scope review a senior stakeholder says "agreed, as long as it also covers
 A project's scope is split into five branches estimated at 200, 150, 120, 80 and 50 story-equivalent units. The sponsor removes the 120 branch. What proportion of the original total remains?
 + 80% :: The total is 600; removing 120 leaves 480, which is 80%.
 - 75% :: This would follow from removing the 150 branch.
-- 88% :: This does not match removing the 120 branch from the total of 600.
+- 67% :: This would follow from removing the 200 branch.
 - 20% :: This is the proportion removed, not the proportion left.
 = Use the breakdown to show the effect of scope choices.
 ~ Cost and dates are re-examined, as they may not fall in the same proportion.
@@ -379,12 +379,12 @@ At a sprint review for a site app, a foreman says a delivered feature is not wha
 ! Review feedback
 
 # R2 A V general S 1
-Two analysts gather requirements separately and produce lists that overlap and conflict. An agile team is preparing its initial backlog. Which step should come before the scope statement is written?
-+ Consolidate the lists and resolve conflicts with the stakeholders concerned before drafting :: Scope should rest on one consistent set of requirements.
-- Attach both lists to the scope statement so that nothing at all is left out :: Contradictions would be baselined.
+Two analysts gather requirements separately and produce lists that overlap and conflict. An agile team is about to build its initial backlog from them. What should happen first?
++ Consolidate the lists and resolve the conflicts with the stakeholders concerned :: Scope should rest on one consistent set of requirements.
+- Load both lists into the backlog so that nothing at all is left out :: Contradictions would be carried forward.
 - Use the list from the analyst with more experience and set the other aside to save time :: The other may hold valid needs.
 - Let the design team decide which of the conflicting items it will build :: Design should not settle stakeholder needs.
-= Consolidate and reconcile before defining scope.
+= Consolidate and reconcile before building the backlog.
 ~ Duplicate items merge; two conflicts go to a short workshop.
 ! Requirement consolidation
 
@@ -400,7 +400,7 @@ A team asked to cut truck queues at a crusher has been given a list of screen de
 
 # R2 P I healthcare S 3
 A project manager builds the breakdown structure alone from a template. What is the best improvement?
-+ Build it with the people who understand and will deliver the work , using the template only as a prompt :: Their knowledge finds missing and mistaken items.
++ Build it with the people who understand and will deliver the work, using the template only as a prompt :: Their knowledge finds missing and mistaken items.
 - Add more levels to every branch so that it looks thorough to reviewers and the sponsor :: Depth does not ensure completeness.
 - Turn it into a list ordered by date, so that it can be used as a schedule :: It is a scope tool, not a timeline.
 - Keep it private until delivery starts, to avoid long debates about wording :: Errors would surface late.
@@ -428,7 +428,7 @@ A team and product owner agree a sprint goal. Midway, the owner wants to swap in
 ~ The owner agrees to wait four days.
 ! Sprint goal agreement
 
-# R2 H V finance S 2
+# R2 A V finance S 2
 A bank's steering group approved outcomes and a budget for a digital lending service. A director later says a feature she expected is "in scope because it serves lending". What would best have prevented this?
 + Agreeing boundaries and who decides what enters the backlog :: Outcome-level approval needs decision rules to settle later claims.
 - Approving a complete screen-by-screen specification before any funding was released :: This removes needed flexibility.

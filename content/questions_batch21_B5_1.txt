@@ -31,7 +31,7 @@ A project manager wants to find risks hidden in the plan for a new tailings pump
 # B5 H I healthcare S 1
 During a clinic refit, a nurse mentions in passing that patient numbers usually double in the winter months. The risk register says nothing about this. What should the project manager do?
 + Log the seasonal surge as a source of risk to the phasing and assess it with the team :: Information from any source should feed identification.
-- Thank her and wait for the next quarterly risk review before writing it down anywhere at all :: A delay risks forgetting it or acting too late.
+- Thank her and wait for the next quarterly risk review before writing it down :: A delay risks forgetting it or acting too late.
 - Tell her that operational demand is outside the scope of the project's risk register :: Demand can clearly affect a phased refit.
 - Move all of the remaining works to the summer without looking at the effect on cost or logistics :: A response is chosen only after analysis.
 = New information should be captured when it arrives, then analysed.
@@ -273,7 +273,7 @@ A risk the team had listed and accepted now occurs: a machine needs an extra par
 + Use the contingency as planned, and update the register and the reserve balance :: This is exactly what the reserve was set aside for.
 - Raise a request to increase the budget before ordering the extra part for the machine :: Funds for this risk are already approved.
 - Charge the part to the management reserve, because the event has now occurred :: Management reserve is for unforeseen events.
-- Delay the order until the sponsor has formally approved the same risk a second time over :: The acceptance was already agreed.
+- Delay the order until the sponsor has formally approved this risk a second time :: The acceptance was already agreed.
 = Accepted risks are funded from contingency when they happen.
 ~ Record the actual cost for future estimates.
 ! Using contingency
@@ -311,9 +311,9 @@ A project manager wants to know whether the risk process itself is working. Whic
 # B5 A B it K 1
 Which agile practice is often where new risks and blockers first come to light?
 + The daily stand-up :: Team members share obstacles and concerns as they arise.
-- The release party :: This celebrates delivery and is not a working check.
-- The annual appraisal :: It is far too infrequent for delivery risk.
-- The invoice review :: It looks at payments, not daily work.
+- The iteration review :: It centres on the finished increment and comes only at the end.
+- The release retrospective :: It looks back after the work, too late for early warning.
+- The steering meeting :: It receives escalated matters rather than daily blockers.
 = Frequent team contact surfaces risk early.
 ~ "I still cannot reach the test server" points to a wider risk.
 ! Daily risk signals

@@ -181,8 +181,8 @@ A lab fit-out planned to complete 12 benches by today at 5,000 each. Ten benches
 # R9 H I finance S 2
 A merger integration project mixes legal filings with iterative system work. Filing deadlines are missed because they sit only in a lawyer's private calendar. What should the project manager do?
 + Put the statutory dates into the shared integrated schedule with owners and reminders :: Critical dates must be visible to all who depend on them.
-- Submit the old diagrams as they stand, since the review team is unlikely ever to compare them with the running system :: This still relies on one person's memory.
-- Redraw every diagram in full detail before the review, including those parts that have no bearing at all on safety :: A short-term board will not show long-range dates.
+- Ask the lawyer to send the team a reminder email shortly before each filing falls due :: This still relies on one person's memory.
+- Add each filing date to the software team's iteration board once it falls within the next two weeks :: A short-term board will not show long-range dates.
 - Leave the dates with the lawyer, because legal work lies outside project control :: The filings are part of the project.
 = Make critical information shared, not personal.
 ~ Filing due 30 April, owner and backup named.
@@ -211,7 +211,7 @@ A team's working agreements were agreed by people who have mostly left. New memb
 # R9 P I engineering S 4
 A sponsor asks whether a pipeline design phase is on course. The project manager has the schedule, cost data and a list of open design issues. What is the best way to assess?
 + Compare progress and spend with the baseline and judge the effect of open issues on the forecast :: Status combines measured performance with known problems.
-- Report the percentage of the planned duration for the design phase that has now passed since the recorded start date :: Elapsed time says nothing about achievement.
+- Report the percentage of the planned duration of the design phase that has now passed since the recorded start date :: Elapsed time says nothing about achievement.
 - Ask the lead designer whether things feel on track and pass that answer to the sponsor :: A feeling is not an assessment.
 - Send the sponsor all three sources and ask her to form her own view of the position :: The assessment is the project manager's job.
 = Assess status against baselines and current issues.
@@ -281,9 +281,9 @@ A migration team reports daily to one manager, weekly to another and monthly to 
 # R9 P V finance S 2
 A bank's project office asks for a benefits tracking sheet on a project that only replaces ageing hardware to avoid failure. What is the best tailoring approach?
 + Record the intended benefit as risk reduction, with a simple measure agreed with the office :: The artifact is adapted to the kind of value this project delivers.
-- Quote only the share of the current scope that is done, and say nothing at all about how the scope has been changing :: Invented benefits are false.
+- Put an estimated revenue gain on the sheet so that it looks like those of other projects :: Invented benefits are false.
 - Leave the sheet blank, since a replacement project cannot have any benefit at all :: Avoided failure is a benefit.
-- Fix the scope on paper for reporting purposes, while the teams in practice continue to change it as they learn more :: Borrowed figures are meaningless.
+- Copy the benefit measures from a recent project that launched a new service for customers :: Borrowed figures are meaningless.
 = Adapt artifact content to the nature of the value.
 ~ Unplanned outages per quarter.
 ! Risk-reduction benefit
@@ -401,7 +401,7 @@ An environmental monitoring project must show regulators continuous readings whi
 # R9 A V manufacturing S 4
 A team's iteration goals have been missed four times running, yet each status report says "broadly on track". What should the project manager do?
 + Report the pattern, its effect on the release forecast and the team's improvement actions :: Repeated misses are material information.
-- Keep the monthly report exactly as it is, on the grounds that its format was formally approved by the previous sponsor :: Hope is not a status.
+- Keep reporting broadly on track, as the team may well recover in a later iteration :: Hope is not a status.
 - Lower future iteration goals quietly so that the next report can honestly say met :: This hides the problem.
 - Replace iteration goals with a task count that the team is certain to achieve :: Changing the measure conceals performance.
 = Report trends honestly, with actions.
@@ -421,8 +421,8 @@ What does variance analysis do in project monitoring?
 # R9 H V it S 3
 A regulator requires signed release records, while developers deploy small changes several times a day. Manual signing cannot keep up. What should the project manager pursue?
 + Agree with the regulator's compliance lead that automated, auditable approval records will satisfy the rule :: The obligation is met with evidence that fits the delivery pace.
-- Keep using the same wording in each report, as the team may well recover in one of the iterations that are still to come :: Back-dated records are falsification.
-- Lower the goals for future iterations without announcing it, so that the next report can honestly say they were met :: This destroys the value of small releases.
+- Collect the manual signatures in a weekly batch afterwards and date them as at each release :: Back-dated records are falsification.
+- Bundle the changes into one large quarterly release so that manual signing can keep up :: This destroys the value of small releases.
 - Ask one manager to pre-sign blank release records for the developers to use :: Pre-signing defeats the control.
 = Design records that fit both obligation and flow.
 ~ Pipeline logs approver, tests and time.

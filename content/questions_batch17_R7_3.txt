@@ -48,7 +48,7 @@ A regulator announces a rule effective in nine months that affects a product bei
 ~ Fee disclosure wording is made configurable.
 ! Pending regulation
 
-# R7 H I manufacturing S 3
+# R7 P I manufacturing S 3
 A packaging line project is about to accept a machine. It runs well, but its declaration of conformity and safety file are missing. What should the project manager do?
 + Withhold acceptance until the required conformity documents are supplied :: The machine cannot be shown compliant.
 - Accept it and start production, asking the supplier to post the documents later :: Leverage and legal standing are lost.
@@ -148,7 +148,7 @@ Two bids meet the specification for street lights. Bid A costs 800,000 and about
 ~ 150,000 more up front saves 400,000 in running costs.
 ! Life-cycle cost comparison
 
-# R7 H I mining S 4
+# R7 P I mining S 4
 A processing upgrade can recover more gold by using much more water in a dry region. The sponsor asks only about recovery. What should the project manager do?
 + Present water impact and community effect alongside the recovery figures :: Decision makers need the wider consequences.
 - Report recovery alone, since the sponsor did not ask about water or neighbours :: Material impacts would be hidden.
@@ -212,7 +212,7 @@ A haul road can be built with a thinner base, saving money, but grading and truc
 A team can meet its deadline by skipping refactoring in a clinical tool that will be maintained for years. Tests pass today. What should the project manager help the product owner understand?
 + The shortcut creates future cost and risk, so any deferral should be explicit and planned :: Maintainability is part of quality.
 - Passing tests show that quality is complete, so the structure of the code does not matter :: Poor structure raises later defect risk.
-- Refactoring is the developers' hobby and may always be dropped to meet a date :: It protects the product.
+- Refactoring is optional polish that can always be dropped in order to meet a date :: It protects the product's future.
 - The team should hide the refactoring inside other estimates so no debate is needed :: Hiding work damages transparency.
 = Make technical debt visible with its consequences.
 ~ A debt item is logged with a target sprint.
@@ -228,7 +228,7 @@ Which of these belongs to the cost of conformance?
 ~ Annual calibration of a check-weigher.
 ! Cost of conformance
 
-# R7 H V construction S 4
+# R7 P V construction S 4
 Demolishing an old block is cheapest if everything goes to landfill. Careful sorting takes longer, and the client's charter includes a reuse target. What should the project manager plan?
 + Selective demolition with the reuse target built into the schedule and acceptance :: The charter target is a quality requirement.
 - Mixed demolition to protect the schedule, reporting the reuse target as not applicable :: It disregards an agreed objective.
@@ -258,11 +258,11 @@ A site team meeting weekly finds that a third of plasterboard is wasted as offcu
 ~ Waste falls when longer sheets suit the ceiling height.
 ! Waste reduction
 
-# R7 H B government K 4
+# R7 P B government K 4
 Why should sustainability be considered when quality requirements are set, not afterwards?
 + Design choices made early largely fix later energy use, waste and durability :: Late changes are limited and costly.
-- Sustainability has no effect on cost, so it can be decided at any convenient time :: It often affects cost.
-- Regulators forbid any discussion of it after the charter has been signed :: No such general rule exists.
+- Sustainability is verified at acceptance, so that is the natural point to define it :: Acceptance can only check what was already designed in.
+- It must be fixed in the charter, after which it cannot be refined in requirements :: Targets are detailed as requirements develop.
 - It can only be measured before work starts and never again :: It is measured throughout.
 = Early choices shape lifetime impacts.
 ~ Insulation is hard to add after walls are closed.
@@ -320,7 +320,7 @@ A retrospective blames production faults on "people not being careful". What sho
 
 # R7 P V manufacturing D 5
 Defects per week for a line were 12, 11, 13, 12, then 7, 6, 7, 6 after a change. Before adopting the change as standard, what should the project manager confirm?
-+ That the gain holds and nothing else explains it or has become worse :: A short run needs checking for other causes and side effects.
++ That the gain holds, has no other explanation and causes no new problem :: A short run needs checking for other causes and side effects.
 - That the change cost nothing to introduce on the line :: Cost matters but is not the test of effect.
 - That the line has now reached zero defects in at least one week :: Zero is not required to adopt a gain.
 - That operators prefer the new method to the old one, whatever the results :: Preference alone does not show effect.

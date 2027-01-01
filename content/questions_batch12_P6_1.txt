@@ -40,7 +40,7 @@ A packaging line is being replaced. The external buyer signs the contract, and t
 
 # P6 P V government S 1
 A contract for a records system states the functions in detail. The client has said nothing about response time, backup or accessibility. What should the project manager do?
-+ Raise these unstated quality expectations with the client now and agree each of them with her explicitly :: Unstated quality needs are often assumed.
++ Raise these unstated quality expectations with the client now and agree each of them explicitly :: Unstated quality needs are often assumed.
 - Deliver the listed functions only and treat other matters as outside the contract with the client :: The client may reject an unusable system.
 - Set demanding targets on the client's behalf and build to them without saying so, to be safe :: This adds cost without agreement.
 - Wait until acceptance testing to see whether any of them matter :: Late discovery is expensive.
@@ -152,7 +152,7 @@ A client for a solar farm expects a monthly view of whether the promised annual 
 A fixed-price client expects a feature that the project manager believes the contract excludes; the client reads it as included. Both readings are arguable. What should be done?
 + Review the wording and intent together and settle it formally before building :: An unresolved reading will surface at acceptance.
 - Build the feature without comment and absorb the cost, as a dispute would damage the relationship more :: This concedes and hides an unsettled point.
-- Refuse to build it and proceed :: The client may reject the delivery.
+- Refuse to build it and carry on with the rest on the team's own reading :: The client may reject the delivery.
 - Build half of it as a compromise :: A partial feature satisfies nobody.
 = Resolve disputed expectations openly and early.
 ~ "Reporting" is clarified by a signed addendum.
@@ -253,7 +253,7 @@ A client survey has 40 replies: 22 say satisfied, 8 very satisfied, 6 neutral an
 + 75 percent :: 30 of 40 replies is 75 percent.
 - 55 percent :: This counts only the 22 satisfied replies.
 - 70 percent :: This would be 28 of 40 replies.
-- 90 percent :: This wrongly adds the neutral replies to the total.
+- 90 percent :: This wrongly adds the neutral replies to the favourable ones.
 = Satisfaction percentage is favourable replies divided by all replies.
 ~ Track it monthly against a target of 80 percent.
 ! Satisfaction percentage
@@ -280,7 +280,7 @@ Which of these is a direct measure of how satisfied customers are with a service
 
 # P6 P I mining S 3
 A mine client raises the same question about equipment lead times at three monthly meetings. What does this most likely signal?
-+ That the client still has a concern which the earlier answers have not managed to settle for her :: Repetition shows an unmet expectation.
++ That the client still has a concern which the earlier answers have not managed to settle :: Repetition shows an unmet expectation.
 - That the client has not been reading the minutes and should be asked to do so :: Blaming the client misses the signal.
 - That the item can be removed from the agenda as it is now familiar :: Removing it hides the concern.
 - That the project is certain to finish late and should be replanned now :: The evidence does not show this.
@@ -342,8 +342,8 @@ A fit-out team asks an office client to describe the workspace she wants. Which 
 A medical device project has a distributor who buys the product and clinics that use it. Why should both be consulted on expectations?
 + Each judges success differently, and either can reject the product in its own way :: Buyer and end user expectations both bear on success.
 - The distributor is not a customer at all, but consulting it is a courtesy that costs little to offer :: The distributor is a paying customer.
-- Regulations require every project to consult exactly two customer groups :: No such rule exists.
-- It halves the number of requirements that the team needs to record :: It usually adds requirements.
+- Consulting two groups lets the project manager average their views into one requirement :: An average may suit neither group.
+- The distributor can speak for the clinics, so the two views will confirm each other :: Each has its own expectations.
 = Customer chains may contain several customers.
 ~ Distributors want small cartons; clinics want easy opening.
 ! Customer chain

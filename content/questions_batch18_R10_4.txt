@@ -101,9 +101,9 @@ Acceptance testing for an order system is passed by a test team using sample dat
 # R10 P B manufacturing S 3
 A packaging line handover includes equipment and procedures. Which item is most often overlooked and should be confirmed?
 + Stock and reorder arrangements for critical spare parts :: Without spares, the first failure can halt production.
-- The colour of the paint applied to the machine guards :: It has no bearing on running the line.
-- The seating plan used at the project's launch event :: It is unrelated to operation.
-- The version of the scheduling tool used by the team :: Operations does not need it.
+- The attendance record from the operators' training sessions :: It is useful evidence but does not keep the line running.
+- The minutes of the meetings at which the design was reviewed :: They explain decisions but do not keep the line running.
+- The earned value report for the equipment installation work :: It concerns project performance, not operation.
 = Transition includes what keeps the product running.
 ~ Two drive belts held on site.
 ! Spares readiness

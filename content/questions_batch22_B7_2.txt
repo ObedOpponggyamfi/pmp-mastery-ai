@@ -3,7 +3,7 @@ A project team wants to assess whether an organisation can take on a large chang
 + The other changes already landing on the same people and when they peak :: Capacity for change is shared across all initiatives.
 - The number of licences that the supplier has quoted for the new system in its proposal :: Licences show cost, not capacity to absorb.
 - Whether the project plan has a float of at least two weeks before go-live :: Schedule float does not measure people's capacity.
-- The popularity of the project's name among staff :: A name tells nothing about readiness.
+- How well staff scored in training on the last system :: Past training scores say little about how much change people can take on now.
 = Change saturation is a real limit on adoption.
 ~ Payroll staff already face a tax year change and an office move.
 ! Change saturation
@@ -93,7 +93,7 @@ A change survey of 80 staff shows 60 aware of the change, 44 wanting it and 20 w
 + Between wanting the change and knowing how to carry it out :: The fall from 44 to 20 is 24 people, the largest.
 - Between all staff surveyed and those who are aware of it :: That drop is 80 to 60, which is 20 people.
 - Between being aware of the change and wanting it to happen :: That drop is 60 to 44, which is 16 people.
-- Between knowing how and being aware, which is a rise :: Knowledge at 20 is below awareness at 60, not above it.
+- There is no clear largest drop, as each stage loses much the same share :: The shares lost are about 25%, 27% and 55%, so the last is far larger.
 = Direct effort to the stage where people are lost.
 ~ Hands-on practice is added before more publicity.
 ! Finding the gap
@@ -211,7 +211,7 @@ A department's culture values fairness between regions above speed. Your rollout
 # B7 P I healthcare D 2
 Where should the effect of a hospital reorganisation on your project's reporting lines be recorded once agreed?
 + In an updated governance and communications section of the project plan :: The plan holds who reports to whom and how.
-- In the minutes of the next team social event so that everyone can read about it :: Social minutes are not a control document.
+- In the issue log, with the new reporting lines noted against an open issue :: An issue log tracks problems to resolution, not the agreed governance.
 - In the risk register as a closed risk with no further action required from anyone :: Closing a risk does not record the new arrangement.
 - In the acceptance criteria of the product's next major deliverable :: Acceptance criteria describe the product.
 = Keep governance documents current after organisational change.
@@ -391,9 +391,9 @@ A cost programme removes the ward educator who was to train staff on your system
 # B7 P I manufacturing S 3
 Which item in a transition plan helps a factory avoid losing output during changeover to a new line control system?
 + A fallback procedure with clear criteria for using it :: It protects operations if the change fails.
-- A celebration event planned for the evening of the day that the system starts :: Celebration does not protect output.
+- A plan to switch off the old control system as soon as the new one first starts :: Removing the old system at once leaves nothing to fall back on.
 - A list of the features that the supplier may add in some future version :: Future features are not a transition control.
-- A copy of the original tender from every supplier who did not win the work :: Losing bids have no operational use.
+- A full set of test results from the supplier's own factory acceptance :: Factory tests lower the risk of failure but do not protect output if it happens.
 = Plan how to fall back before changing over.
 ~ Revert if the line stops for more than 30 minutes.
 ! Fallback plan

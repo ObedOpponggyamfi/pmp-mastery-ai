@@ -211,9 +211,9 @@ A data warehouse project sends a weekly newsletter as its engagement activity. O
 # P4 A I construction S 1
 A team designing a site safety app has named site managers and the safety officer. Who else should be identified because they can affect whether the app succeeds?
 + Subcontractors' workers, who would record hazards on their own phones :: They are the source of the data.
-- The company's travel booking agent :: There is no link to the app.
-- The landlord of the head office building :: Not affected by site reporting.
-- The firm that prints the annual report :: No stake in the app.
+- The software vendor's sales contact for the app platform :: A commercial contact who does not affect daily use.
+- Head office staff who will read the monthly safety summary :: They use the results but do not determine what gets recorded.
+- The client's public relations team, which reports safety figures :: Its stake is remote from whether the app is used.
 = Name those whose behaviour the product depends on.
 ~ Workers raise concerns about phone data costs.
 ! Behaviour dependency
@@ -321,9 +321,9 @@ A product has two customer groups whose needs now conflict so far that serving o
 # P4 P V manufacturing S 1
 A factory's new solvent process is assigned to a project manager. Her register has staff, suppliers and the environmental agency. A review of a past spill suggests one missing party. Which is it?
 + The local fire service, which would respond to an incident involving the new solvent :: Emergency responders are affected and must be prepared.
-- The marketing agency that handles the factory's trade show stands :: It has no stake in the process.
-- The catering firm for the staff canteen :: Its work is unaffected.
-- A customer's accounts payable clerk :: No connection to the process.
+- The trade body that publishes guidance on solvent handling in the sector :: It is a source of advice, not a party to an incident.
+- The customers who buy goods made with the new process :: Their stake is in the product, not in a spill.
+- The bank that finances the new equipment :: Its interest is financial and remote from a response.
 = Include those who act when things go wrong.
 ~ The service asks for the storage layout and quantities.
 ! Emergency responders

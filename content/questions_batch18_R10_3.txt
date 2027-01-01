@@ -32,7 +32,7 @@ A turbine upgrade's performance guarantee can only be proved at full load, which
 A hybrid pharmacy project is about to hand a dispensing robot and its software to the department. Which item shows that support is ready?
 + A fault raised in a trial run reaches the right supplier and is resolved within the agreed time :: Exercising the support chain proves that it works.
 - The support telephone numbers of both suppliers are printed and fixed beside the robot's control screen :: Numbers do not show the service responds.
-- The support contracts for the robot and the software have been drafted by the buyers :: Drafts provide no cover.
+- The support contracts for the robot and the software have been drafted but not signed :: Drafts provide no cover.
 - The department's staff say that they expect both suppliers to be helpful if asked :: Expectation is not evidence.
 = Test the support arrangement before relying on it.
 ~ Saturday jam cleared by the supplier in 40 minutes.
@@ -123,7 +123,7 @@ A new dewatering system is to be run by site operators. What should the project 
 + Confirmation, supported by demonstration, that they can run and isolate the system safely :: Safe operation and isolation are essential readiness conditions.
 - A list of the improvements that they would like to see in the design of a future system :: Useful, but not a readiness condition.
 - Their agreement to report any fault directly to the construction team for ever after :: Ongoing support must have a defined end.
-- A statement that they were satisfied with the food at the training sessions held :: This is irrelevant to competence.
+- A signed statement that they found the training sessions useful and well run :: Satisfaction with training does not show competence.
 = Competence to operate is part of transition.
 ~ Each crew performs a lock-out on the pumps.
 ! Safe operation
@@ -273,7 +273,7 @@ A project manager is asked to move to a new job a week before closure. Acceptanc
 + Agree a successor and hand over the open closure items with their status and owners :: Continuity protects the remaining obligations.
 - Sign the closure documents now, leaving the remaining items for whoever comes across them :: That certifies incomplete work.
 - Leave on the agreed date and answer questions from the new job if anyone asks them :: Open items would have no owner.
-- Refuse the new job until every closure item has been finished personally by you :: A managed handover can meet both needs.
+- Decline to move until you have personally completed every closure item :: A managed handover can meet both needs.
 = Hand over closure work with the same care as deliverables.
 ~ Closure tracker walked through item by item.
 ! Closure continuity
@@ -292,8 +292,8 @@ A library service project uses fixed building works and short software cycles. T
 A cutover plan for a new payroll system has no way back if the first pay run fails. What should the project manager add before approving readiness?
 + A rollback or fallback procedure with a decision point and owner :: Readiness includes the means to recover.
 - A note that the old system can probably be restored if someone asks :: Probably is not a procedure.
-- A longer celebration event for the team after the first pay run :: This has no bearing on recovery.
-- A list of the staff who built the new system and their start dates :: This does not provide a way back.
+- A second round of user training on how to read the new payslips :: This helps staff but gives no way back.
+- A list of the developers to telephone if the first pay run fails :: Contacts help, but they are not a planned way back.
 = Plan how to reverse before going live.
 ~ Decide by noon whether to pay from the old system.
 ! Rollback plan

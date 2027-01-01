@@ -203,7 +203,7 @@ An archive project team has met a hard milestone after weeks of extra effort. Th
 + Report the achievement, and the extra effort that lay behind it, to the steering group :: Decision makers should know what the team delivered.
 - Ask the team to clear the backlog quickly so that the next minutes sound more positive about them :: It adds pressure without recognition.
 - Tell the team that steering groups never notice effort and that it should not be expected :: This damages morale.
-- Add the milestone to the project archive :: Filing it does not inform anyone.
+- Record the milestone in the team's own project files and leave the minutes as they stand :: Filing it does not tell the decision makers anything.
 = Carry successes upward as well as risks.
 ~ A short note names the milestone and what it unlocks.
 ! Recognising delivery

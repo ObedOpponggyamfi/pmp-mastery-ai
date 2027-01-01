@@ -1,5 +1,5 @@
 # P8 H B government S 1
-A project manager on a hybrid project is about to write the communication management plan for a new court records system. What should she rely on most to decide who needs what?
+A new court records system combines hardware installed to a fixed plan with screens built in sprints. The project manager is about to write the communication management plan. What should she rely on most to decide who needs what?
 + The stakeholder analysis, checked with the groups concerned :: Needs come from knowing the people and confirming with them.
 - The plan used on the last project in the same department, copied unchanged :: Audiences and needs differ.
 - The list of people who have the authority to approve changes to the system :: This omits many who need information.
@@ -119,7 +119,7 @@ A bank's hybrid project reports to a plan-driven steering committee, while the d
 ! Hybrid reporting
 
 # P8 H I government S 1
-A project manager on a hybrid project learns that some stakeholders cannot use the planned web portal because they have poor connectivity. What should she do?
+Part of a project follows phase gates and part delivers in sprints. The project manager learns that some stakeholders cannot use the planned web portal, which was to serve both, because they have poor connectivity. What should she do?
 + Add a channel that they can use and update the plan :: The plan must fit real access constraints.
 - Ask them to travel to an office with a better connection :: This places an unfair burden on them.
 - Keep the portal as the only channel, since it is the cheapest option :: Some people would be excluded.
@@ -139,7 +139,7 @@ What does a visible task board chiefly promote?
 ! Task board
 
 # P8 H V manufacturing S 1
-A hybrid project spans a head office and a factory. Factory operators have no work email, and shift patterns mean many miss briefings. What should the communication plan include?
+A project installing line equipment to a fixed plan and developing its software in iterations spans a head office and a factory. Factory operators have no work email, and shift patterns mean many miss briefings. What should the communication plan include?
 + Shift-handover briefings by supervisors and a board at the line, with a route for questions :: Messages reach operators where and when they work.
 - Personal emails to operators' private addresses collected without any formal consent :: This raises privacy problems.
 - A monthly all-staff meeting at head office during normal office hours :: Most operators could not attend.
@@ -319,7 +319,7 @@ Two reports to the same client give different completion dates: one from the sch
 ! Consistent external reporting
 
 # P8 H I it S 1
-A project manager on a hybrid project must decide how to communicate a complex, sensitive change in roles to an affected team. Which method is best?
+A project moves offices to a fixed schedule while redesigning processes in iterations. It will bring a complex, sensitive change in roles to one team. Which method of telling them is best?
 + A face-to-face or live video session with time for questions :: Sensitive and complex matters need rich, two-way exchange.
 - A short message in the team chat late on a Friday afternoon :: This gives no space to respond.
 - A link to the revised organisation chart on the shared drive :: People may learn harshly and alone.
@@ -329,7 +329,7 @@ A project manager on a hybrid project must decide how to communicate a complex, 
 ! Rich communication
 
 # P8 H B healthcare S 2
-A project manager on a hybrid project hears that staff are sharing rumours about a system that will "cut jobs". It will not. What is the best response?
+A system is being built in iterations and rolled out on a fixed schedule. The project manager hears that staff are sharing rumours that it will "cut jobs". It will not. What is the best response?
 + Share the facts openly and give a place to ask questions :: Open facts and dialogue counter rumour.
 - Say nothing, since replying would give the rumour more attention :: Silence lets it grow.
 - Find out who started the rumour and report them to their manager :: This increases fear.
@@ -369,7 +369,7 @@ A mine's leadership wants one monthly project report; the shift supervisors need
 ! Tailored reporting
 
 # P8 H E it N 3
-A hybrid project's survey of stakeholders shows 90% satisfaction with communication, yet two critical departments repeatedly say they were surprised. The survey had a 20% response, mostly from the project's closest contacts. What should the project manager conclude and do?
+On a project that uses both phase gates and sprints, a survey shows 90% satisfaction with communication, yet two critical departments repeatedly say they were surprised. The survey had a 20% response, mostly from the project's closest contacts. What should the project manager conclude and do?
 + The result is unrepresentative; seek views directly from the surprised departments and adjust :: A biased sample hides the failing links.
 - Communication is working well; the two departments should be asked to read the updates :: The surprises contradict this.
 - The survey proves a general problem; double the frequency of every update to all groups :: The fault is specific, and more volume may not help.
@@ -459,7 +459,7 @@ Before a payment milestone, the client's contract requires a signed progress cer
 ! Contractual reporting
 
 # P8 H E healthcare S 2
-A project manager on a hybrid project learns that a vendor's weakness could delay a clinical system. The vendor's account manager asks that the client's board not be told while he "fixes it". The risk is material. What should she do?
+A clinical system is being configured in sprints against a fixed go-live date. The project manager learns that a vendor's weakness could delay it. The vendor's account manager asks that the client's board not be told while he "fixes it". The risk is material. What should she do?
 + Inform the board through the agreed route, stating the facts, the recovery work and confidence level :: Governance needs material risks, fairly described.
 - Agree to stay silent until the vendor reports whether the fix has worked or has failed to work :: The board loses time to act.
 - Tell board members privately and informally, without recording anything in the project :: This bypasses governance.
@@ -539,7 +539,7 @@ A grant funder asks for spending reports by category, but the project's accounts
 ! Reporting data
 
 # P8 H I general S 1
-A project manager on a hybrid project inherits a communication plan written a year ago. Several stakeholders have changed. What should she do?
+A project manager inherits a year-old communication plan for work that mixes phased construction with iterative software releases. Several stakeholders have changed. What should she do?
 + Review it with current stakeholders and update it :: The plan must reflect present needs.
 - Follow it as written, since it was approved at the start :: It is outdated.
 - Discard it and communicate whenever something happens :: Ad hoc messaging causes gaps.

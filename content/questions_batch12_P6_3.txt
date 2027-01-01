@@ -362,7 +362,7 @@ A client's satisfaction survey, run by the client, rates the project poorly on i
 A mine's operators are unhappy with a new dispatch screen though the fixed hardware passed all tests. What should the project team do?
 + Gather their specific difficulties and adjust the screen in the next iterations :: The adaptable part can respond to feedback.
 - Point out that the hardware passed, so the system as a whole is accepted :: The screen problem remains.
-- Replace the tested hardware in order to show that action is being taken :: Not the cause.
+- Ask the supplier to rerun the hardware tests to confirm that the system is sound :: The hardware is not the source of the concern.
 - Wait for the operators to adjust to the screen over the next year :: Risks rejection.
 = Direct the response to the source of dissatisfaction.
 ~ Larger buttons and fewer menus are tried.
@@ -442,7 +442,7 @@ A client's engineer raises a concern about pipe supports in passing on site. Wha
 A service team sees a rise in support calls after a release that users rated well. What should the team do?
 + Study what the calls are about and feed the findings into the backlog :: Call themes show unmet needs that ratings miss.
 - Trust the ratings and ask the help desk to shorten each of the calls :: Treats the symptom.
-- Hide the support number to bring the volume of calls down again :: Harms users.
+- Publish a longer user guide without first looking at what the callers are asking :: It guesses at the cause.
 - Roll back the release without looking at what callers are asking :: Acts without diagnosis.
 = Use several signals to judge satisfaction.
 ~ Most calls concern a renamed button.
@@ -572,7 +572,7 @@ A stakeholder expects every item she raised to appear in the next release. Some 
 A client's expected completion criteria differ between the contract and a later agreed change. The team works to the contract. What is the fault?
 + The approved change was not carried into the criteria the team uses :: Records must reflect current expectations.
 - Changes should never alter completion criteria once a contract is signed :: Approved changes can do so.
-- The client should restate every criterion at the end of each week :: Unnecessary.
+- The client should have issued a new contract instead of agreeing a change :: An approved change is enough to alter criteria.
 - The team should follow whichever document it finds easier to meet :: Not legitimate.
 = Keep criteria current with approved changes.
 ~ The test plan is reissued with the new clause.

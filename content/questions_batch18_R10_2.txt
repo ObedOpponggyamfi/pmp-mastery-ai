@@ -381,7 +381,7 @@ A product team proposes to declare success when all committed stories are done. 
 # R10 P B finance K 4
 Why should a project be formally closed and not simply allowed to fade out?
 + So that acceptance, obligations, records and resources are all properly settled :: Formal closure leaves nothing unowned or unrecorded.
-- So that the project manager can properly avoid being asked to take on the lead of any further projects :: This has nothing to do with closure.
+- So that the project manager and the team can be released to other work at the earliest possible date :: Release matters, but it does not settle what the project leaves behind.
 - So that the approved baselines can then be changed to match whatever the final actual results were :: Baselines are not rewritten at closure.
 - So that stakeholders are from that point no longer permitted to raise any concerns about it at all :: Closure does not silence concerns.
 = Closure settles what would otherwise linger.

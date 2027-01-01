@@ -11,7 +11,7 @@ What should a useful lesson learned entry contain besides a description of what 
 # B6 P I construction S 1
 A project manager plans the first lessons session halfway through a long dam project. The team asks why not wait until the end. What is the best reason to hold it now?
 + The project itself can still benefit from what is learned :: Early lessons improve the remaining work.
-- A session held at the end is forbidden by most project management standards :: End sessions are normal too.
+- Lessons gathered at the end are too unreliable to be worth writing down at all :: End sessions remain useful.
 - The sponsor will have less interest in hearing about problems at the end :: Interest is not the main reason.
 - It removes the need to prepare any closing report for the dam project :: Closing reports are still needed.
 = Lessons captured during a project can improve that same project.
@@ -201,8 +201,8 @@ When should organisational process assets be updated?
 # B6 A B finance S 1
 What is a good way for an agile team to check at the start of a retrospective whether it is improving?
 + Review what happened to last time's actions :: Follow-through shows whether change occurred.
-- Count how many people have joined the meeting :: Attendance is not improvement.
-- Read out the product vision statement in full :: This does not check actions.
+- Compare this iteration's velocity with the last :: Velocity moves for many reasons besides improvement.
+- Collect a fresh list of complaints from everyone :: This does not show whether earlier changes worked.
 - Ask the sponsor to rate each member from one to ten :: Rating people is harmful.
 = Follow up earlier actions before creating new ones.
 ~ Two done, one still blocked.
@@ -321,9 +321,9 @@ A retrospective action to "write more tests" was agreed three times and never do
 # B6 A B government K 3
 In agile work, which of these captures a team's learning as a reusable asset?
 + An updated testing checklist :: Others can apply it again.
-- A discussion nobody noted down :: It is soon forgotten.
-- A private thought about the work :: Others cannot use it.
-- A deleted board from last month :: The content is gone.
+- A spoken promise to take more care :: It fades and cannot be reused.
+- A fix made on one developer's laptop :: Others cannot see or apply it.
+- A chart of last iteration's velocity :: It shows pace, not what was learned.
 = Learning becomes an asset when it is recorded in usable form.
 ~ Share the checklist with sister teams.
 ! Team assets

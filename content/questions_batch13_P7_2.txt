@@ -72,7 +72,7 @@ A payments project is to gather knowledge from an outgoing supplier whose contra
 Support staff will run a new platform. The project manager wants them to build real understanding before release. What is the best way?
 + Have them join the build team for defect fixing in the final iterations :: Working on real faults builds practical skill early.
 - Send them the architecture document on the release date :: Late documents give no practice.
-- Invite them to the release celebration and hand over the passwords there :: This is no transfer at all.
+- Have them review the final test report and sign to accept the platform :: A signature builds no working understanding.
 - Book a one-hour presentation by the lead developer in the week after release :: Too little and too late.
 = Bring the receiving team into the work before handover.
 ~ A support engineer fixes a queue fault with a developer.
@@ -103,7 +103,7 @@ Which is the best source for lessons before planning a second tailings lift?
 + The records and people from the first lift :: Direct prior experience is the most relevant.
 - A general article about project management in the mining industry :: It lacks site detail.
 - The marketing brochure of the earthworks contractor :: It is promotional material.
-- The organisation's travel expense records for the period of the first lift :: Expenses do not hold lessons.
+- The approved design drawings and specification for the second lift :: They show intent, not what was learned building the first.
 = Start with the closest previous work.
 ~ Wet-season compaction was the main problem.
 ! Prior project knowledge
@@ -202,8 +202,8 @@ A modular building firm wants factory and site teams to learn from each other. E
 A project manager inheriting a half-finished project finds its former lead still in the company. What should she ask about first?
 + Decisions, promises and risks that are not written down :: These are the knowledge most easily lost.
 - The former lead's opinion of each member's personality :: Personal judgements are a poor start.
-- The text of the project charter, read aloud :: The charter can be read directly.
-- The history of how the project's name was chosen and who first suggested it :: This has little value.
+- A summary of the project charter and the approved plan :: These can be read directly.
+- A walk-through of every completed deliverable in the order it was produced :: Most of this is already recorded.
 = In a handover, look for what documents do not hold.
 ~ A verbal promise to finance about reports.
 ! Inherited knowledge
@@ -221,9 +221,9 @@ A research and development team moves fast and resists documentation, saying wor
 # P7 P B general K 2
 What does shadowing involve?
 + Following an experienced person as they work, to learn how it is done :: It transfers tacit knowledge through observation.
-- Checking a colleague's work in secret to find faults :: Shadowing is open and for learning.
+- Reviewing a colleague's finished work and sending back comments :: That is review, not learning by watching.
 - Reading the procedure manual alone at a desk :: That is self-study.
-- Copying another project's plan without any change :: That is reuse of a document.
+- Covering an experienced person's role while they are away :: That is standing in, not observing.
 = Shadowing is learning by watching and asking.
 ~ A new buyer sits in on negotiations.
 ! Shadowing
@@ -271,9 +271,9 @@ A clinical project gathers workflow knowledge, but staff examples include real p
 # P7 H B it S 2
 A team is about to gather knowledge from an expert. What should the project manager prepare first?
 + The questions and tasks the knowledge must support :: Purpose guides what to ask and record.
-- A large video storage account for everything that is said :: Storage is secondary.
-- A certificate to present to the expert after the session :: Recognition helps but is not first.
-- A list of the software tools the expert has installed on her computer :: This rarely matters.
+- Recording equipment and storage for everything the expert says :: Decide what is needed before how to store it.
+- A blank template for the expert to fill in before the session :: Format is settled after purpose.
+- A full history of the expert's previous roles and projects :: Background does not set what to gather.
 = Know why the knowledge is needed before collecting it.
 ~ "How do we recover a failed batch?"
 ! Purposeful gathering
@@ -551,7 +551,7 @@ A defence-style project requires formal records, while the development team lear
 # P7 A V general A 2
 A team keeps an open list of "things only one of us knows". Which follow-up gives it real value?
 + Pick an item each iteration, plan its transfer and check that another can do it :: Action and verification shrink the list.
-- Review the list each quarter and congratulate people on how long it has become :: A long list is a risk.
+- Review the list each quarter and confirm that each entry is still accurate :: Review alone moves no knowledge.
 - Share the list with the sponsor as proof that the team is aware of its risks :: Awareness is not reduction.
 - Ask each holder to add more detail about their own item on the list :: Detail does not spread the skill.
 = Turn visibility into planned transfer.

@@ -11,7 +11,7 @@ A turbine overhaul project is about to be planned. The project manager wants to 
 # P7 A I it N 1
 A product team wants to see where its knowledge is thin. Which tool gives the clearest picture?
 + A grid of members against system areas, marked to show who can work alone in each :: Empty or single-name columns expose the weak areas.
-- A burndown chart for the last three sprints, broken down by each day of every sprint :: It shows work remaining, not who knows what.
+- A burndown chart for each of the last three sprints, showing the work left day by day :: It shows work remaining, not who knows what.
 - A list of the training courses that each person attended during the past two years :: Attendance does not show present ability.
 - An organisation chart that shows job titles and reporting lines :: Titles say little about system knowledge.
 = A skills matrix shows at a glance where only one person can do the work.
@@ -102,7 +102,7 @@ Before a clinic relocation project begins, the project manager asks which outsid
 A team member resigns with four weeks' notice. What should the project manager establish first?
 + Which tasks and knowledge only this person holds :: Transfer effort must go where nobody else can cover.
 - Whether the person can be persuaded to stay for a further year :: This may not be possible and delays action.
-- Who will organise a farewell event for the person in the last week of work :: This does not protect the project.
+- When a request for a like-for-like replacement of the person can be raised :: Hiring matters but does not preserve knowledge now.
 - How the vacancy will affect next year's departmental budget :: Budget is not the first concern.
 = Find the unique knowledge before planning the handover.
 ~ Only she holds the supplier portal history.
@@ -282,7 +282,7 @@ A migration team is gathering business rules from a 20-year-old system whose aut
 A project team holds a lessons session, but the same senior surgeon speaks and others stay quiet. What should the project manager do next time?
 + Gather points in writing individually before any open discussion :: Private writing lets quieter views surface first.
 - Ask the surgeon to chair the session so that it stays orderly and on time :: Chairing strengthens his dominance.
-- Exclude the surgeon from all future sessions :: His knowledge is still needed.
+- Interrupt the surgeon openly whenever he begins to dominate :: A public check sours the session and does not draw others out.
 - Cancel open sessions and let the project manager write the lessons from personal observation :: One view loses most of the knowledge.
 = Use formats that draw out every voice.
 ~ Each person writes three notes before anyone talks.
@@ -311,7 +311,7 @@ A firm's wiki has 900 pages from many sprints. New staff find conflicting instru
 # P7 P I government S 2
 A department is closing a policy unit whose records feed a new project. Staff move in a month. What should the project manager arrange first?
 + Structured exit interviews on the areas the project depends on, alongside file transfer :: Files and the context behind them are both needed.
-- Transfer of the shared drive to the project, which gives the team all that the unit knew :: Files lack the reasoning and contacts.
+- Transfer of the whole shared drive to the project, with an index of its folders :: Files lack the reasoning and contacts.
 - A farewell meeting where staff may mention anything useful :: Unstructured talk misses key areas.
 - A promise from each person to answer emails from their new post :: Goodwill is unreliable as a plan.
 = Pair document transfer with focused interviews.

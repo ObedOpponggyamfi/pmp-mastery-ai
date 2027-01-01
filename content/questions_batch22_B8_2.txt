@@ -1,5 +1,5 @@
 # B8 P I engineering S 2
-A key component maker announces that the part in your design will be discontinued in eight months. Production continues for five years after your project. What should you do first?
+A key component maker announces that the part in your design will be discontinued in eight months. Your organisation will go on building the product for five years after the project ends. What should you do first?
 + Establish lifetime demand and compare a last-time buy with redesign for a successor part :: The decision depends on needs well beyond the project end.
 - Buy enough parts to finish the project and leave later supply to the operations team :: Operations would face an unplanned gap.
 - Redesign immediately around the first alternative part in a catalogue :: The alternative is untested.
@@ -121,9 +121,9 @@ Your project will replace a payment system. The industry announces a new messagi
 # B8 P B general S 3
 A project manager has found an external change that affects the project. What should the recommendation to the sponsor include?
 + Options, their effects and a preferred course :: Decision makers need a choice with consequences.
-- Only the news article :: This gives no analysis.
-- A list of the people who failed to notice it earlier :: Blame helps nobody.
-- A promise that nothing further will ever change :: No one can promise that.
+- A description of the change and a request for direction :: This leaves decision makers to do the analysis themselves.
+- A revised baseline that already reflects the change :: Baselines change only after approval.
+- A single response, so that the sponsor need only agree :: The sponsor should see alternatives and their trade-offs.
 = Bring options, not just alerts.
 ~ Continue, adjust or pause, with costs.
 ! Decision options
@@ -421,9 +421,9 @@ A water licence renewal will now require monthly testing that your processing pr
 # B8 P B manufacturing K 2
 Which of these describes assessing the impact of an external change?
 + Working out which objectives, deliverables and risks it affects :: Impact links the change to the project.
-- Finding out which newspaper was the first to report the change :: This is of no use to the decision.
-- Deciding who in the team should be blamed for not foreseeing it :: Blame is unhelpful.
-- Updating the team's social media pages about what has happened :: This is not analysis.
+- Recording the change and its source in the risk register :: Recording it is useful but does not show what it affects.
+- Rating how likely it is that the change will actually happen :: Likelihood is only part; impact concerns the effect on the project.
+- Preparing a change request to amend the project's baselines :: A request follows the analysis of what is affected.
 = Connect external events to project elements.
 ~ Two work packages and one milestone are affected.
 ! Impact assessment

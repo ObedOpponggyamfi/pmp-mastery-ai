@@ -201,7 +201,7 @@ What should each increment of a product ideally be?
 # R3 P V it S 2
 Two departments each want their module built first. One will use it every day to serve customers. The other needs it for an audit fourteen months away. The build takes four months per module. What should be recommended?
 + Build the customer module first, as the audit module can still be ready in time :: It brings value sooner with no loss to the audit.
-- Build the audit module first, because audit findings are serious and should never be left until the second place :: Month eight is well before month fourteen.
+- Build the audit module first, because audit findings are serious and should never be left until second :: Month eight is well before month fourteen.
 - Build both at the same time with half a team on each :: Both would arrive later, around month eight.
 - Draw lots, since both departments have a sound case :: The facts give a clear order.
 = Use timing: protect the deadline and bring forward the continuing benefit.

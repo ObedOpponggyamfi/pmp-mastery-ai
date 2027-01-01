@@ -3,7 +3,7 @@ A border agency project will replace paper clearances. The plan covers forms and
 + That judgement is critical knowledge that the new process could lose :: Value held in judgement must be identified before redesign.
 - Officers' instincts are personal matters that fall outside the scope of any project :: The instincts affect the outcome.
 - The new forms will replace the need for judgement, so nothing is at stake :: Forms rarely replace expert judgement.
-- It matters only if the officers object to the new paper forms being withdrawn :: Objection is a separate matter.
+- It matters only if the officers object to the paper clearances being withdrawn :: Objection is a separate matter.
 = Identify judgement-based knowledge, not only documented rules.
 ~ Odd routing is noticed before any rule flags it.
 ! Expert judgement
@@ -12,8 +12,8 @@ A border agency project will replace paper clearances. The plan covers forms and
 A team is about to split into two squads. What should it check before deciding who goes where?
 + That each squad will have people who understand the areas it will own :: The split should not strip knowledge from either squad.
 - That both squads contain exactly the same number of people, so that the split is seen as fair :: Equal size does not give equal knowledge.
-- That friends are kept together :: Friendship is not the main criterion.
-- That each squad has a new name and room :: These are secondary matters.
+- That each squad has an even spread of job titles and grades :: Titles do not show who knows which area.
+- That members have said they are content to work together :: Preference matters, but coverage comes first.
 = Reorganisation can break knowledge coverage.
 ~ Only one squad would have known the firmware.
 ! Coverage after reorganisation
@@ -142,7 +142,7 @@ At a project kick-off, the project manager wants subcontractors to report constr
 A team has a strong culture of helping, but interruptions leave experts unable to finish their own work. What is the best adjustment?
 + Set agreed help hours and rotate a first point of contact :: Help stays available while focus is protected.
 - Forbid questions to experts for the rest of the release :: Knowledge flow would stop.
-- Ask experts to work from home so that they are harder to reach :: Avoidance is not an agreement.
+- Let each expert choose when to answer and when to ignore requests :: Unpredictable help frustrates everyone.
 - Have experts finish their own work late in the evening instead :: This is unsustainable.
 = Sustain sharing by organising it.
 ~ Help desk duty changes daily.
@@ -411,9 +411,9 @@ A new tax system team gathers knowledge by asking "What do you do?" and gets the
 # P7 P I finance S 1
 A project's only data mapper has mapped half the fields. What should worry the project manager most about the other half?
 + No one else understands the mapping rules being applied :: Absence or departure would stall the work.
-- The remaining fields may be shorter to type than the first half :: Length has no bearing.
-- The mapper may prefer to work in the mornings rather than later :: Working hours are not the risk.
-- The spreadsheet used for mapping has not been formatted to the house style :: Format is cosmetic.
+- The remaining fields may take longer to map than the first half did :: A forecasting point, not the deeper exposure.
+- Progress on the mapping is not being reported as a percentage each week :: Reporting does not reduce the dependence.
+- The mapping spreadsheet has not yet been formally approved by the sponsor :: Approval does not remove the exposure.
 = Check who else understands work in progress.
 ~ A second analyst reviews each batch.
 ! Work-in-progress risk
@@ -471,7 +471,7 @@ A team's retrospectives are lively when the project manager is absent and guarde
 # P7 P B construction K 2
 Which method suits transferring how to negotiate access with a difficult landowner?
 + Shadowing visits and talking through them afterwards :: Relationship skill is learned by observing and reflecting.
-- A checklist of the landowner's postal details :: Details are not skill.
+- A written list of the landowner's past objections :: Facts help but do not show how to handle the talk.
 - A copy of the signed access agreement :: The agreement shows only the outcome.
 - A flowchart of the land registry procedure that applies to the plot :: It does not teach the conversation.
 = Interpersonal know-how transfers through observation.
@@ -591,9 +591,9 @@ A project manager wants to reuse lessons from a past programme but the entries a
 # P7 A B general S 1
 A team is asked what it would least like to lose. What is this question for?
 + To surface knowledge that is critical and poorly shared :: It reveals perceived dependencies.
-- To decide which person should receive a bonus :: It is not about reward.
-- To choose the office equipment that needs insurance :: Physical assets are not meant.
-- To rank members by how much they are liked by others :: Popularity is not the subject.
+- To decide which tasks could be dropped if time runs short :: That prioritises work, not knowledge.
+- To decide which records must be kept for legal reasons :: Retention rules are a different matter.
+- To judge which members could most easily be released :: The question is not about reducing the team.
 = Simple questions expose critical knowledge.
 ~ "The way Kojo calms the client."
 ! Surfacing critical knowledge

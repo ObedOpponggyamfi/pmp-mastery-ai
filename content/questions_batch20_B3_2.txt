@@ -1,7 +1,7 @@
 # B3 P I construction S 3
 A change to move a plant room has been approved. The site team is keen to start this morning. What should the project manager confirm first?
 + Revised drawings, plan and assigned owners have been issued to those doing the work :: Implementation must work from the approved, current information.
-- The requester has sent a note thanking the board for approving the change so quickly :: Thanks have no bearing on readiness.
+- The requester has confirmed that no further changes to the plant room are expected :: Later changes would go through the process; they do not govern readiness.
 - Every team member has signed a statement saying that they personally support the change :: Personal agreement is not a condition of implementation.
 - The final account for the whole project has been recalculated and audited :: That is not needed before starting.
 = Implement an approved change from updated, issued information with clear ownership.
@@ -23,7 +23,7 @@ A database change was approved and built. Before closing the change request, wha
 + It has been verified to deliver the intended result without unwanted effects :: Closure requires evidence that the implementation works.
 - The developer who built it says that the work went more smoothly than expected :: A remark is not verification.
 - The hours spent on it have been charged to the correct cost code in finance :: Useful, but it does not show the change works.
-- No further change requests have been raised by anyone during the same week :: Unrelated requests do not matter here.
+- The change board has reviewed the request again and still supports the original decision :: Support for the decision does not show that the build works.
 = A change is complete when it is implemented and verified.
 ~ Regression tests pass and users confirm the report totals.
 ! Verifying implemented changes
@@ -51,8 +51,8 @@ A product owner accepts a new requirement into the backlog and the team plans it
 # B3 P V manufacturing S 3
 A design change to a guard is approved while half of the machines are already assembled. What must the project manager settle for the implementation?
 + Which units are affected, and what happens to those already built :: The effective point and treatment of existing stock must be defined.
-- Whether the assembly team would prefer to have had the change approved somewhat earlier in the year :: Preference changes nothing now.
-- Apply it to new machines and leave earlier ones :: Existing units need an explicit decision, especially for safety parts.
+- How much time the change analysis took, so that later design changes can be approved sooner :: This is useful for process review, not for implementing this change.
+- Only how new machines will be built, leaving those already assembled as they are :: Existing units need an explicit decision, especially for safety parts.
 - Whether the change log can be closed at once because the approval has been formally granted :: Approval is not implementation.
 = State the effective point of a change and deal with work already done.
 ~ Units 1 to 40 are retrofitted; from 41 the new guard is fitted on the line.
@@ -181,7 +181,7 @@ An approved change to interest calculation must be released before month end. Te
 # B3 P I construction S 4
 Which record should reflect a field change to a buried pipe route once it has been approved and built?
 + The as-built drawings :: They show what actually exists for future work.
-- Use the original tender drawings and redraw them later :: Tender documents are kept as history.
+- The original tender drawings, kept unchanged until they are redrawn at project close :: Tender documents are kept as history.
 - The lessons learned register, which is the only place where site geometry is stored :: Lessons are not survey records.
 - The stakeholder engagement plan, so that neighbours are aware of the new position :: It does not record geometry.
 = Update as-built records as changes are built, not at the end.
@@ -251,8 +251,8 @@ A kanban team changes its work-in-progress limit from six to four after agreeing
 # B3 P I government S 3
 An approved change needs a specialist supplier whose contract does not cover the new work. What should happen before the supplier starts?
 + The contract is amended through the proper procurement process :: Project approval does not by itself change a contract.
-- Have the supplier start now and invoice later :: Work would have no contractual cover.
-- The project manager promises in an email that payment will follow without difficulty :: This may commit funds without authority.
+- The supplier is given a start date now and invoices for the work later :: Work would have no contractual cover.
+- The project manager confirms by email that payment will follow for the new work :: This may commit funds without authority.
 - The team does the specialist work itself, whether or not it has the needed skill :: Unqualified work creates risk.
 = An approved change may require a matching contract change.
 ~ Procurement issues an amendment with price and dates.
@@ -271,8 +271,8 @@ A digital team implements an approved change behind a feature switch. It passes 
 # B3 P B construction S 4
 Once a change is approved, why should the requirements traceability matrix be updated?
 + So each changed requirement remains linked to its design, build and test :: Traceability shows the change is carried through.
-- So that the total number of requirements can be compared between project teams :: Counting teams is not its purpose.
-- So that the sponsor can see the salary cost of each person working on the change :: It holds no salary data.
+- So that the change request can be closed as soon as the new requirement text is entered :: Entering the text does not show that it was built or tested.
+- So that the cost of each changed requirement can be charged to the person who requested it :: The matrix links requirements to deliverables, not costs to requesters.
 - So that earlier requirements can be erased and forgotten once replaced by newer ones :: History should remain.
 = The matrix follows requirements through delivery and change.
 ~ Requirement 12 now points to a new fire door test.
@@ -322,8 +322,8 @@ Two copies of the schedule are in use after an approved change: one on a shared 
 A change to move a data centre cut-over was approved. Which action best protects the implementation if the new date's cut-over fails?
 + A tested rollback plan with a clear decision point :: Teams need a safe way back and a time to choose it.
 - A promise from the team to stay until the problem has somehow been resolved :: Endurance is not a plan.
-- A message prepared in advance that blames the hosting supplier for the failure :: This protects nobody's service.
-- A rule that nobody may report problems during the first day after cut-over :: Suppressing reports is dangerous.
+- A message prepared in advance that tells users the hosting supplier is handling any failure :: A message does not restore the service.
+- A rule that any problems are collected and reviewed after the first week of live running :: Waiting a week is too late to go back safely.
 = Plan the way back before going forward.
 ~ "If reconciliation fails by 02:00, revert."
 ! Rollback plan
@@ -505,5 +505,5 @@ A 60-day schedule gets an approved change that adds 5 days to a critical activit
 - 60 days :: The critical extension must move the finish.
 - 64 days :: This adds the float to the original duration.
 = Apply changes through the network, not by simple addition.
-~ One day of float remains on the second path.
+~ The second path absorbs its three extra days without moving the finish.
 ! Schedule effect of change

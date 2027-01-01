@@ -41,9 +41,9 @@ A new laboratory system will change how results reach doctors. The project team 
 # B5 P B construction S 1
 Which document from earlier projects is most useful when starting risk identification on a similar building?
 + Their risk registers and lessons learned :: These show what actually threatened similar work.
-- Their signed procurement invoices :: Invoices record payments, not uncertainties.
-- Their staff holiday calendars :: These have little bearing on new risks.
-- Their opening ceremony plans :: These concern a single event.
+- Their final cost accounts :: These show what was spent, not what threatened the work.
+- Their as-built drawings :: These record what was built, not what might have gone wrong.
+- Their approved charters :: These hold only the high-level risks known at the start.
 = Historical information is a valuable input to identification.
 ~ Check what delayed the last foundation pour.
 ! Historical information
@@ -202,8 +202,8 @@ Where should the actions from an agreed risk response be placed so that they are
 A risk owner reports that an agreed response has been completed. What should the project manager update?
 + The register, including the remaining rating :: The record should show the current exposure.
 - The project charter, including its objectives :: A completed response does not change the charter.
-- The supplier list, including new quotations :: This is unrelated.
-- The team's job descriptions, including duties :: This is unrelated.
+- The cost baseline, including its reserves :: It changes only through change control.
+- The lessons register, with no other record :: The live risk record would then be out of date.
 = Record completed responses and reassess what remains.
 ~ The score may fall from twelve to four.
 ! Updating the register
@@ -281,9 +281,9 @@ At closure, a project manager finds that many issues had never appeared in the r
 # B5 A B finance S 1
 Where might a product owner hear of new market risks to a product?
 + From customers and stakeholders :: They see changes in needs and competitors.
-- From the office seating plan :: This carries no market information.
-- From the build server's clock :: This is a technical detail.
-- From last year's holiday list :: This is unrelated to the market.
+- From the build server's logs :: These show technical faults, not changes in the market.
+- From the team's velocity chart :: This shows the pace of delivery, not market change.
+- From the sprint's defect list :: This records faults in the product, not market risks.
 = Stakeholder contact is a source of risk information.
 ~ A customer mentions a rival's new feature.
 ! Market signals
@@ -505,7 +505,7 @@ A hospital's hybrid project has a response requiring a sprint team to build a ma
 - Accept the low ranking, because the product owner alone decides what is built :: Project risk is relevant to that decision.
 - Hire an outside firm to build the screen so that the backlog is not disturbed :: Talking about priority should come first.
 = Connect backlog priorities with project-level risk.
-~ Fix a latest sprint for the screen.
+~ Agree the last sprint in which the screen can be built.
 ! Cross-stream priority
 
 # B5 H I it S 5

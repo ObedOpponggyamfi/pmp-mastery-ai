@@ -483,7 +483,7 @@ A work item waits and is worked on for a total of twenty days, of which four are
 + 20%, so the biggest gain lies in reducing waiting :: Four active days out of twenty is one fifth.
 - 80%, so the people doing the work should be faster :: This is the share spent waiting.
 - 25%, so active work should be cut down first :: This divides active time by waiting time of sixteen days.
-- 400%, so the process is working better than planned :: This inverts the ratio.
+- 400%, so the process is working better than planned :: This divides waiting time by active time.
 = Flow efficiency is active time divided by total elapsed time.
 ~ Track where items sit idle.
 ! Flow efficiency calculation

@@ -2,7 +2,7 @@
 A project manager is about to start a project to digitise land records. The sponsor asks when a shared vision should first be developed with key stakeholders. What is the best answer?
 + Early in initiation, so that it can guide planning and later decisions :: A vision is most useful before plans lock in choices.
 - After the schedule baseline is approved, so that it reflects realistic dates and costs :: Planning would then proceed without a common direction.
-- Once the team has delivered a first result that people can see and react to, and comment upon :: Stakeholders need direction before delivery starts.
+- Once the team has delivered a first result that people can see and comment on :: Stakeholders need direction before delivery starts.
 - At project closure, once the benefits can be described :: This is far too late to guide anything.
 = A common vision comes early because it frames planning and trade-offs.
 ~ "Any citizen can confirm who owns a plot in one visit" can guide scope choices from the first week.
@@ -191,7 +191,7 @@ A sponsor hands the project manager a finished vision statement for an office re
 # P1 P V manufacturing S 4
 During planning for a paint shop upgrade, quality staff keep proposing inspection stations and production staff keep removing them. Both say they support "first-time quality". What should the project manager do?
 + Ask both to describe how quality would be achieved on a normal shift, then compare the accounts :: The descriptions reveal different beliefs about what the shared phrase means.
-- Include half of the proposed stations so that each side gets part of what it wants :: A split number of stations avoids the misunderstanding.
+- Include half of the proposed stations so that each side gets part of what it wants :: Splitting the number of stations leaves the misunderstanding unresolved.
 - Ask the plant manager to fix the number of inspection stations and close the matter :: A ruling leaves the two readings of the vision in place.
 - Remove the phrase "first-time quality" from the vision, since it is causing repeated argument in planning :: Deleting the words does not resolve the differing expectations.
 = Find the differing assumptions behind a shared slogan.

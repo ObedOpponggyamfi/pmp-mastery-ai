@@ -251,9 +251,9 @@ A blasting permit is delayed by three weeks. Options are: wait; resequence to do
 # B4 A B general K 4
 Why does an agile team keep reviewing impediments it has recently removed?
 + To confirm they stay removed :: Obstacles often return in another form.
-- To count how many the team lead has cleared for the annual performance review :: The purpose is not scoring people.
-- To make the daily stand-up long enough to fill the time reserved for it :: Length has no value.
-- To avoid ever having to take on new work until the old problems are forgotten :: Review does not replace delivery.
+- To show stakeholders a rising total of obstacles that the team lead has cleared :: The purpose is not to report activity.
+- To reopen the discussion of who was responsible for each obstacle in the first place :: Blame does not keep obstacles away.
+- To give every past obstacle the same attention as the ones blocking work today :: Current blockers deserve more attention.
 = Check over time that a removed obstacle has stayed removed.
 ~ The retrospective asks whether the build queue is still short.
 ! Checking fixes hold
@@ -293,7 +293,7 @@ A steel delivery will be a week late. The affected activity has 12 days of total
 + Whether the delay creates a crane clash that moves the critical lift :: Resource links can turn float into delay.
 - Nothing, since seven days is less than twelve of float :: Network float may ignore resource limits.
 - The finish moves seven days, as all lateness delays it :: Float may absorb it.
-- The supplier's apology and whether it includes an offer of a discount on a later order :: This does not measure project impact.
+- Whether the contract lets the project recover costs from the supplier for the late week :: Recovery matters, but it does not protect the dates.
 = Check resource dependencies as well as logic float.
 ~ Moving the steel lift may push the crane into the critical week.
 ! Hidden resource impact

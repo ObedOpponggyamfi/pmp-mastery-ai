@@ -150,7 +150,7 @@ Which is an example of a virtual team arrangement's added resource need?
 
 # R4 A E engineering S 1
 A product with hardware and firmware has one small team. Management proposes splitting it into a hardware team and a firmware team to raise utilisation. Integration is the main source of defects. What should the project manager advise?
-+ Keep one cross-functional team, since hand-offs would worsen the integration problem and grow skills within it :: Flow of working product matters more than busy specialists.
++ Keep one cross-functional team and grow skills within it, since a split would add hand-offs where integration already fails :: Flow of working product matters more than busy specialists.
 - Split as proposed, because each specialist would then be fully used for all of the working week :: High utilisation does not mean faster delivery.
 - Split into two teams and have them meet once at the end of the project to join the parts :: Late integration is the worst case.
 - Dissolve the team and assign individuals from a pool to each task as it arises on the plan :: This destroys team knowledge.
@@ -200,7 +200,7 @@ Four activities need a single database specialist: A takes 3 days, B takes 2, C 
 
 # R4 A I government S 2
 The team's velocity over the last four sprints was 18, 30, 22 and 26 points. How should capacity for planning be taken?
-+ Use a range around the average of 24 and adjust for known absences already known :: Recent performance and availability both count.
++ Use a range around the average of 24 and adjust it for any known absences :: Recent performance and availability both count.
 - Use 30, since the team has shown that it can reach that level and should now be held to it :: The best sprint is not typical.
 - Use 18, so that the team is certain to finish early in every sprint from this point onwards :: This understates capacity.
 - Use 96, which is the total of the four sprints, as the capacity of the next sprint :: That is four sprints of work.
@@ -210,7 +210,7 @@ The team's velocity over the last four sprints was 18, 30, 22 and 26 points. How
 
 # R4 P B engineering S 1
 A responsibility chart shows two people as accountable for procuring test equipment. What is the best correction?
-+ Name one accountable person and show the other in a supporting role for the procurement :: Single accountability avoids gaps.
++ Name one accountable person and show the other one in a supporting role for the procurement :: Single accountability avoids gaps.
 - Keep both, since shared accountability means that the task is twice as likely to be done :: It often means neither acts.
 - Remove both names and let the procurement department decide who should take it on later :: The gap would remain.
 - Add a third accountable person who can settle any disagreement between the first two :: More names dilute it further.
@@ -220,7 +220,7 @@ A responsibility chart shows two people as accountable for procuring test equipm
 
 # R4 H V it S 2
 On a hybrid project, a contractor developer with unique knowledge of an interface will finish her contract before integration testing. What should the project manager do?
-+ Extend her or transfer the knowledge, deciding early from the schedule and cost for each of the two choices :: The gap is foreseeable and needs a plan.
++ Extend her or transfer the knowledge, choosing early between the two on schedule and cost :: The gap is foreseeable and needs a plan.
 - Let the contract end as written and telephone her if integration testing turns up any problem :: She may not be available.
 - Bring integration testing forward by removing the earlier development work that it depends on :: Testing needs the development.
 - Ask her to leave the code uncommented so that the company is obliged to hire her again :: This is improper.
@@ -319,7 +319,7 @@ Calibration equipment used by the project is shared with the hospital laboratory
 ! Equipment fitness
 
 # R4 P E general N 2
-A project's peak need is 12 installers for two weeks; for the other ten weeks it needs 6. Hiring costs 3,000 per installer, and each costs 1,500 a week. Comparing 12 for all twelve weeks with 6 permanent plus 6 hired for the peak only, how much does the second option save?
+A project's peak need is 12 installers for two weeks; for the other ten weeks it needs 6. Hiring costs 3,000 per installer, and each costs 1,500 a week. Comparing 12 for all twelve weeks with 6 for all twelve weeks plus 6 more for the peak only, with every installer newly hired in either case, how much does the second option save?
 + 90,000 :: Six extra people for ten weeks at 1,500.
 - 108,000, being six installers for all twelve weeks at 1,500 a week :: The extra six are still needed for two weeks.
 - 72,000, being the 90,000 of wages saved less six further hiring fees of 3,000 each :: Both options hire twelve people.
@@ -473,14 +473,14 @@ A specialist costs 800 a day and would finish a task in 10 days. Two generalists
 + The specialist, by 4,000 :: 8,000 against 10,800 plus 1,200 of delay, which is 12,000.
 - The generalists, by 3,500, because each one of them has a much lower daily rate than the specialist :: Total cost, not rate, matters.
 - The specialist, by 2,800, comparing the two labour totals of 8,000 and 10,800 :: The delay cost is omitted.
-- The generalists, by 1,000, since their 450 day rate for 10 days comes to less :: There are two of them for 12 days.
+- The specialist, by 1,000, comparing 8,000 with two generalists at 450 a day each for 10 days :: The generalists need 12 days, and the delay cost is missed.
 = Include rate, duration, numbers and delay cost.
 ~ 2 x 450 x 12 = 10,800, plus 2 x 600 = 1,200.
 ! Resource choice cost
 
 # R4 H I finance S 2
 During a core banking migration, operations staff must also run the old system. Agile channel teams want the same staff for feedback. What should the project manager do?
-+ Agree how much of their time each workstream can have and plan to it, reviewed as peaks change :: Operational duties limit availability.
++ Agree how much of their time each workstream can have and plan to that, reviewing it as peaks change :: Operational duties limit availability.
 - Give all of their time to the migration, as predictive work is always more important than agile :: Neither approach ranks above by itself.
 - Give all of their time to the channel teams, as feedback cannot be obtained in any other way :: The migration would stall.
 - Leave the two workstreams to compete for them, and see which one gets the most of their time :: This invites conflict and overload.

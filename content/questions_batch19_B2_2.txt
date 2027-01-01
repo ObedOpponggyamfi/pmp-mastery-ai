@@ -40,10 +40,10 @@ What does a compliance checklist mainly help a team to do?
 
 # B2 P B healthcare S 3
 A clinic project requires all staff entering treatment areas to hold current vaccination evidence. Contractors arrive daily. Which method best supports compliance?
-+ Check evidence at site induction and issue access only when it is confirmed before anyone is let in :: The control acts before entry.
-- Ask contractors to confirm aloud at the door that their records are all up to date :: Unverified statements are weak.
++ Check evidence at site induction and issue an access pass only when it has been confirmed :: The control acts before entry.
+- Ask contractors to confirm aloud at the door that their records are all up to date as they arrive on site :: Unverified statements are weak.
 - Audit the records at project closure and report any contractor who lacked them :: Exposure would already have happened.
-- Put the rule in the contract and assume that every contractor firm will follow it :: A clause needs checking.
+- Put the rule in the contract and assume that every contractor firm will follow it without any further checks :: A clause needs checking.
 = Use gate controls for conditions of entry.
 ~ Passes expire with the certificate.
 ! Access control
@@ -101,7 +101,7 @@ A mine's hybrid project introduces autonomous water pumps. Which of these is a t
 # B2 P B it K 3
 Which of these is a preventive compliance control?
 + Requiring two-factor sign-in before access to sensitive records :: It stops unauthorised access in advance.
-- Reviewing access logs after a complaint has been received :: That is detective.
+- Reviewing access logs after a complaint has been received from a user :: That is detective.
 - Restoring deleted files from a backup after an incident :: That is corrective.
 - Writing a report on a breach that has already happened :: That is after the event.
 = Preventive controls act before a breach.
@@ -171,7 +171,7 @@ A project's compliance issues are mostly found by external inspectors, and rarel
 # B2 A V manufacturing S 2
 A team's product changes every iteration, but its electromagnetic compatibility test is costly and run once. What is the main compliance threat and a suitable response?
 + Later changes may void the result, so assess each change for retest need before it is relied on :: Certification applies to what was tested.
-- The test may be too strict, so lower the requirement for each new version of the product :: The team cannot lower a legal limit.
+- The test may be too strict, so lower the requirement for each new version of the product to lessen the risk of failure :: The team cannot lower a legal limit.
 - The lab may be busy, so skip retesting whenever a booking is not readily available :: Availability does not waive the rule.
 - No threat exists, since one pass covers any product that keeps the same name :: Design changes can alter emissions.
 = Keep certification valid as the design evolves.
@@ -301,7 +301,7 @@ A self-managing maintenance team wants to skip the equipment isolation check on 
 # B2 H E construction S 2
 A schedule compression plan adds a night shift to recover two weeks on a hybrid project. The plan has been costed and approved in principle. Which compliance threat is most likely to have been overlooked?
 + Breaches of working hour, noise and supervision conditions created by night work :: Compression can create new obligations and risks.
-- A fall in the team's enthusiasm for the weekly progress meeting held on Mondays :: Not a compliance matter.
+- A fall in the team's enthusiasm for the weekly progress meeting held on Mondays in the site office :: Not a compliance matter.
 - An increase in the number of pages in the schedule that the sponsor has to read :: Immaterial.
 - A change to the order in which the invoices from suppliers are filed by finance :: Unrelated to night work.
 = Check compliance effects of schedule compression.
@@ -392,7 +392,7 @@ A hybrid project must meet an archiving law. Developers deliver in sprints and r
 What is a quality or compliance hold point?
 + A stage beyond which work may not proceed without a required approval :: It protects against irreversible noncompliance.
 - A day on which the whole team takes leave from the project site :: Unrelated.
-- A reserve of money kept for paying any fines that may be imposed :: That is a financial reserve.
+- A reserve of money kept for paying any fines that may be imposed during the project :: That is a financial reserve.
 - A list of features that have been postponed to a later release :: That is a backlog.
 = Hold points stop work until verification.
 ~ Concrete is not poured until rebar is inspected.
@@ -413,7 +413,7 @@ A team adopts a new coding assistant that sends code to an outside service. The 
 + Stop its use on client code until contract and security review clear it :: Use may already breach the contract.
 - Allow it, because the assistant improves speed and the client benefits from faster delivery :: Benefit does not override the contract.
 - Allow it only for the most junior developers, who need the help more than the others do :: The disclosure is the same.
-- Keep using it and remove the clause from the next version of the contract unnoticed :: Deceptive and improper.
+- Keep using it and quietly drop the clause from the next version of the contract :: Deceptive and improper.
 = Check new tools against contractual duties.
 ~ Code already sent is reported to the client.
 ! Tool versus contract
@@ -430,9 +430,9 @@ Asbestos may be present in a building due for renovation. What should happen bef
 
 # B2 H V mining S 3
 A project relies on a contractor's own monthly reports to show dust limits are met on a hybrid mine upgrade. Readings are always just below the limit. What should the project manager do?
-+ Verify with independent sampling and check how the readings are taken at times the contractor does not choose :: Suspicious consistency calls for verification.
++ Verify with independent sampling at times the contractor does not choose, and check methods :: Suspicious consistency calls for verification.
 - Accept the reports, since each value shown has stayed inside the permitted limit :: Reports may not reflect reality.
-- Accuse the contractor in writing of falsifying the figures and withhold all payment :: No proof yet.
+- Accuse the contractor in writing of falsifying the figures and withhold all payment for the month :: No proof yet.
 - Ask the contractor to report less often, as the results do not seem to vary much :: Less data weakens control.
 = Independently verify self-reported compliance.
 ~ Sampling times are found to avoid crushing hours.
@@ -461,7 +461,7 @@ An agile website team will use photographs found online. What compliance threat 
 # B2 A V government S 3
 An agile team's compliance training is completed by all, yet the same data handling errors continue. What should the project manager do?
 + Find why the errors occur in the work and change the process or tools that cause them :: Training cannot fix a poor process.
-- Require everyone to repeat the identical online course each month until errors stop :: Repetition is unlikely to help.
+- Require everyone to repeat the identical online course each month until errors stop altogether and for good :: Repetition is unlikely to help.
 - Record the training as complete and treat the remaining errors as unavoidable :: Completion is not compliance.
 - Dismiss the next person who makes an error, as an example to the rest of the team :: Fear hides errors.
 = Look past training to causes in the process.
@@ -480,10 +480,10 @@ A crew using short work cycles finds that daily scaffold inspections are missed 
 
 # B2 A I finance S 3
 Which method best helps a project manager on an agile programme keep sight of many regulatory obligations and their controls?
-+ A matrix tracing each obligation to controls, owners and evidence and shows any that lack one :: Gaps become visible.
++ A matrix tracing each obligation to controls, owners and evidence, showing any gaps :: Gaps become visible.
 - A folder of regulations that each member may consult whenever the need is felt :: No link to controls.
 - A statement of intent signed by the sponsor at the start of the project :: No detail or tracking.
-- A Gantt chart that shows the start and finish date of every work package :: Schedules do not trace obligations.
+- A Gantt chart that shows the start and finish date of every work package in the programme plan :: Schedules do not trace obligations.
 = Trace obligations to controls and evidence.
 ~ An empty cell flags a missing control.
 ! Compliance traceability
@@ -520,9 +520,9 @@ A project introduces a new solvent. Which control should the project manager see
 
 # B2 H V engineering S 2
 Drawings on a hybrid plant project are revised often. A crew has just built to a superseded, non-approved revision. Besides correcting the work, what should the project manager fix?
-+ The document control that let an obsolete revision remain in use on site and stop it happening on later revisions :: Addressing the cause prevents recurrence.
-- The crew's attitude, by issuing a written warning to every person who was on shift :: Blame does not fix the system.
-- The frequency of revisions, by forbidding any further design change on the project :: Changes may be necessary.
++ The document control that allowed an obsolete revision to remain in use on the site :: Addressing the cause prevents recurrence.
+- The crew's attitude, by issuing a written warning to every person who was on shift when the error was made :: Blame does not fix the system.
+- The frequency of revisions, by forbidding any further design change on the project after the first issue :: Changes may be necessary.
 - The reporting, by leaving the incident out of the quality records once corrected :: Records are needed.
 = Control which document version is usable.
 ~ Site tablets show only approved revisions.

@@ -71,7 +71,7 @@ A supplier reports a fire at its factory. The parts for the next phase may or ma
 # B4 A B general S 2
 Which tool helps an agile team make impediments visible to everyone?
 + An impediment board showing each blocker, owner and age :: Visibility prompts action.
-- A private notebook that the scrum master keeps in a desk drawer :: Nobody else can see it.
+- A log of blockers that the scrum master maintains and shares on request :: Obstacles stay out of sight unless someone asks.
 - A burndown chart that shows only the hours of work completed :: It does not name obstacles.
 - A product roadmap listing the features planned for next year :: It is about future value.
 = What is visible is more likely to be fixed.
@@ -123,7 +123,7 @@ What is a fallback plan used for?
 + When the first risk response does not work :: It is the second line of defence.
 - When a stakeholder wants to add a new feature to the product after planning :: That calls for change control.
 - When the team has finished all work and needs to hand the product over :: That is transition planning.
-- When the project manager is on leave and someone must chair meetings :: That is delegation.
+- When a risk is first identified and has not yet been analysed or given an owner :: Analysis and ownership come first.
 = Prepare a second response for serious risks.
 ~ If the patch fails, restore the previous version.
 ! Fallback plan
@@ -223,7 +223,7 @@ Neighbours' complaints about noise have led the council to limit work hours from
 + Which activities are affected and what this does to the schedule and cost :: Impact drives the response.
 - Whether the complaints were fair, since unfair complaints need no response :: The limit applies regardless.
 - How to carry on with the present hours without the council finding out :: This breaches a lawful restriction.
-- Which neighbour complained first, so that the site can avoid that property :: This does not measure impact.
+- Whether to appeal to the council before looking at any effect on the plan :: The limit starts next week, so its effect is needed now.
 = Assess the effect of a new constraint on the plan.
 ~ Concrete pours must now start an hour later.
 ! New external constraint
@@ -331,8 +331,8 @@ In a daily stand-up, what is the best way to handle a blocker that needs a long 
 # B4 P E mining S 1
 A conveyor supplier says delivery may slip "a bit". The project manager must decide whether to act. What is the most useful thing to establish?
 + A dated estimate, its confidence and the latest date that does no harm :: Comparing the two shows whether and when action is needed.
-- A written apology saying the matter is serious :: Tone does not measure impact.
-- The supplier's share price and recent publicity :: This says little about this order.
+- A firm written promise from the supplier to do its best :: A promise gives no date to plan against.
+- The supplier's delivery record on earlier orders over the past year :: History helps but does not date this delivery.
 - Whether the purchase order allows the supplier to be removed from the approved list :: Sanctions do not tell the impact.
 = Convert vague warnings into dates and thresholds.
 ~ Anything after 3 August moves commissioning.
@@ -393,7 +393,7 @@ Flooding has closed the road to a site. What should the project manager assess f
 + People's safety and the effect on work and deliveries :: Safety and objectives come first.
 - Whether the risk register predicted the flood accurately enough :: That can wait.
 - Which subcontractor is likely to claim extra payment for the delay :: Claims come later.
-- How to present the news so that the sponsor stays in a good mood :: Accuracy matters more than mood.
+- How to recover the lost time by adding weekend shifts once the water drops :: Recovery planning follows the assessment.
 = Safety first, then impact on objectives.
 ~ Confirm everyone on site can leave safely.
 ! First assessment
@@ -452,7 +452,7 @@ Which is an example of an issue rather than a risk in an iteration?
 Two open issues have the same severity. One must be fixed within three days to avoid harm; the other within three months. Which should be first?
 + The three-day item, because its window closes sooner :: Urgency separates equal severity.
 - The three-month item, because a longer window allows a better fix :: There is time for it later.
-- Whichever has the shorter description in the issue log of the two :: Length is irrelevant.
+- Whichever was raised first, since it has already waited longer in the log :: Age does not show when harm will occur.
 - Neither, until a further issue arrives and all three can be ranked :: Delay risks harm.
 = Use urgency to order issues of equal impact.
 ~ The long-window item gets a planned date and owner.
@@ -531,9 +531,9 @@ A hybrid team finds its interim manual reconciliation is taking longer each week
 # B4 P B it S 1
 A user reports that the new system rejects valid postcodes. What should be recorded with the issue to help judge its impact?
 + Who is affected, how often and what they cannot do :: These show the size of the harm.
-- The user's opinion of the colour scheme on the entry screen :: Unrelated.
+- The user's suggestion for how the developers should rewrite the validation :: A proposed fix does not show the impact.
 - The number of developers who worked on the postcode field :: Does not show impact.
-- The date on which the project charter was originally signed :: Unrelated to this problem.
+- The name of the developer who last changed the postcode field :: This may help diagnosis but does not show impact.
 = Capture the effect, not just the fault.
 ~ About one customer in fifty cannot register.
 ! Impact details

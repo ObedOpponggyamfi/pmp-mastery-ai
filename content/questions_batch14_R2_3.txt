@@ -1,6 +1,6 @@
 # R2 P I government S 1
 A scope statement for a new weighing station lists the equipment but says nothing about how the client will decide it is acceptable. What should be added?
-+ Acceptance criteria for each main deliverable , with how each one will be checked :: They give both sides a test agreed in advance.
++ Acceptance criteria for each main deliverable, with how each one will be checked :: They give both sides a test agreed in advance.
 - The names of every installer who will be working on the station site :: Names do not define acceptance.
 - A fuller history of why the weighing station project was first proposed by the client :: Background does not set a test.
 - The payment dates that have been agreed with the equipment supplier :: Payment terms are not acceptance criteria.
@@ -62,7 +62,7 @@ The project manager wants to show which organisation unit is responsible for eac
 A scope review attracts detailed comments from junior staff but none from the two executives who must approve. The scope covers both new equipment and an evolving software service. The deadline is tomorrow. What should the project manager do?
 + Put the key choices to the executives briefly and move the date if needed :: Approval is needed from those with authority, on matters they understand.
 - Treat the volume of junior comments as evidence that the scope has been accepted :: Comments are not approval.
-- Approve it under delegated authority that has not actually been given to her :: She cannot assume authority.
+- Approve it under a delegated authority that the project manager has not actually been given :: Authority cannot be assumed.
 - Send a longer version of the scope to the executives late this evening :: More length reduces the chance of review.
 = Secure the right approvals, not just many comments.
 ~ A one-page summary lists three decisions.
@@ -83,7 +83,7 @@ Which of these is most likely to be a project constraint affecting scope definit
 + The line may be stopped only at weekends :: It limits what can be done and how.
 - The team hopes that operators will like the change :: This is an aspiration.
 - A supplier may possibly raise its prices next year :: This is a risk.
-- The sponsor enjoys reading about new technology :: This is not a limitation.
+- Operators would prefer a quieter line :: This is a wish, not an agreed limit.
 = Record limits that shape what can be delivered.
 ~ Weekend-only access excludes a full floor replacement.
 ! Constraints
@@ -99,7 +99,7 @@ A retailer wants one document defining scope for new shop hardware and an evolvi
 ! Scope for evolving work
 
 # R2 A I healthcare S 1
-The team will build the system in short iterations. Which technique helps quickly gather and organise many requirements from a mixed group of ward staff?
+A team will build a new ward system in short iterations. Which technique helps quickly gather and organise many requirements from a mixed group of ward staff?
 + A facilitated workshop with grouping of similar ideas :: It draws out needs and shows patterns together.
 - A parametric estimate based on the number of ward beds :: This estimates quantities, not needs.
 - A network diagram of the planned installation activities :: This sequences work.
@@ -129,7 +129,7 @@ A breakdown for a new magazine store has separate branches built by two teams, a
 ! No duplicate scope
 
 # R2 H E government N 1
-Requirements for a welfare system were gathered from head office only. The programme combines a fixed policy engine with iterative screens. The scope is approved. Regional offices handle cases differently, as rules allow. What is the greatest danger?
+A welfare programme combines a fixed policy engine with iterative screens. Its scope was approved using requirements gathered from head office only. Regional offices handle cases differently, as rules allow. What is the greatest danger?
 + A scope that is agreed but does not meet the real operating need :: Approval cannot make up for missing sources.
 - A longer approval process for any change raised by head office staff :: This is minor and not implied.
 - Regional staff receiving less training than the staff at head office :: Training is a later matter.
@@ -252,7 +252,7 @@ When is the best time to break a large backlog item into smaller ones?
 Ten of a project's work packages average 80 hours each. A review shows three were missed, each about half that average size. By what percentage does the total estimate rise?
 + 15% :: The original total is 800 hours and the three add 120, which is 15%.
 - 30% :: This treats the missed packages as full size and counts by number.
-- 12% :: This divides 100 hours by 800 and rounds down.
+- 23% :: This counts three of thirteen packages and ignores their smaller size.
 - 13% :: This divides 120 by the new total of 920, not the original.
 = Missing scope adds cost in proportion to its size.
 ~ Review the breakdown with the team before baselining.
@@ -361,7 +361,7 @@ A team's product goal is "increase engagement". After a year it has shipped many
 # R2 P I manufacturing S 3
 A project manager finds a work package that no one can estimate because its content is unclear. What is the next step?
 + Work with experts to decompose and describe it further :: Clarity comes before estimating.
-- Give it a large round figure and move on to the next one , adjusting it when the work begins :: The figure has no basis.
+- Give it a large round figure and move on to the next one, adjusting it when the work begins :: The figure has no basis.
 - Remove it until someone volunteers to provide an estimate :: The work still exists.
 - Estimate it at the average of all the other work packages :: Its content may be very different.
 = Decompose until the work is understood.
@@ -369,7 +369,7 @@ A project manager finds a work package that no one can estimate because its cont
 ! Unclear packages
 
 # R2 H V government S 2
-An important stakeholder group agrees the scope only if a low-priority item of theirs is added. The project has a fixed core and features delivered iteratively. Adding it would exceed the budget. What should the project manager do?
+On a project with a fixed core and features delivered iteratively, an important stakeholder group will agree the scope only if a low-priority item of theirs is added. Adding it would exceed the budget. What should the project manager do?
 + Present the trade-off to the sponsor with options, including what could be dropped :: The decision on budget and scope belongs to those with authority.
 - Add the item to gain agreement and hope that savings appear during delivery :: The budget would be knowingly exceeded.
 - Refuse the item without discussion and proceed on the other groups' approval :: The stakeholder may block acceptance.
@@ -381,7 +381,7 @@ An important stakeholder group agrees the scope only if a low-priority item of t
 # R2 A I healthcare S 2
 A clinic manager and product owner agree a release scope. A regulation then adds a mandatory feature. What should happen?
 + Add it, agree what moves out and tell stakeholders the effect :: Mandatory work changes the balance of scope and needs open agreement.
-- Keep the agreed scope and add the feature after the release is live , as a follow-up item in the next one :: The release may then be unlawful.
+- Keep the agreed scope and add the feature after the release is live, as a follow-up item in the next one :: The release may then be unlawful.
 - Add it silently and expect the team to finish everything as before :: Capacity is not unlimited.
 - Cancel the release and start planning the whole product again :: This is disproportionate.
 = Re-agree scope when obligations change.

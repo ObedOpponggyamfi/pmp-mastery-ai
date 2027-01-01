@@ -31,7 +31,7 @@ A hospital rollout keeps a baselined plan for equipment and a backlog for softwa
 # R9 P B general K 2
 Which artifact is the most suitable place to record who receives which project report, how often and in what form?
 + Communications management plan :: It sets out who needs what information, when and how.
-- Stakeholder engagement plan :: It identifies stakeholders and their interests, not the reporting schedule.
+- Stakeholder engagement plan :: It sets out strategies for engaging stakeholders, not the reporting schedule.
 - Issue log :: It tracks current problems and their owners.
 - Scope management plan :: It describes how scope is defined and controlled.
 = The communications plan governs report distribution.
@@ -51,7 +51,7 @@ A design package has a budget of 200,000. The plan says 50% of it should be comp
 # R9 A V finance N 1
 A team's velocity has risen by a third over four iterations, yet releases to customers are no more frequent and escaped defects have doubled. What should the project manager conclude?
 + Points are no longer a reliable sign of value, so flow and quality measures are needed too :: Rising velocity with worse outcomes suggests inflated estimates or cut corners.
-- The team has become a third more productive and should be praised for it and rewarded for the extra effort :: Velocity is not a productivity measure.
+- The team has become a third more productive and should be praised and rewarded for it :: Velocity is not a productivity measure.
 - The release process is the only problem, since development is clearly faster :: Doubled defects show development has problems as well.
 - The team should commit to still more points so that releases catch up :: Pushing points harder tends to worsen quality.
 = No single measure should be read without outcome measures beside it.
@@ -381,7 +381,7 @@ Developers report no problems at each daily meeting, yet the iteration burndown 
 # R9 P I government S 2
 A new reporting rule requires proof that each project risk was reviewed. The project holds a register but keeps no trace of reviews. What is the simplest adequate change?
 + Add review date, reviewer and outcome fields to the register and fill them at each review :: The evidence is captured in the artifact already in use.
-- Create a separate monthly report describing every risk discussion in full at a time that suits them :: This duplicates effort for little gain.
+- Create a separate monthly report that describes every risk discussion in full :: This duplicates effort for little gain.
 - Copy the whole register into a new dated file after each risk review has been held :: Many copies make evidence harder to follow.
 - Ask team members to confirm from memory when audited that reviews took place :: Memory is not proof.
 = Adapt existing artifacts before inventing new ones.

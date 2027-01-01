@@ -110,7 +110,7 @@ Three past press installations took 400, 440 and 480 hours for presses of 100, 1
 
 # R1 P I construction S 4
 A project manager has a schedule, a budget and a risk register, prepared in that order. A new risk response needs a temporary access road. What should she do?
-+ Add the road to scope, schedule and budget through the proper process , so that it is planned, funded and tracked :: A response that needs work must appear across the plans.
++ Add the road to scope, schedule and budget through the proper process, so that it is planned, funded and tracked :: A response that needs work must appear across the plans.
 - Leave the road in the risk register, which is where the response was first thought of :: It would not be scheduled or funded.
 - Fund the road from wherever money happens to remain and leave the schedule as it is :: Unplanned spend weakens control.
 - Ask the site team to build the road informally when they have a quiet spell of time :: Informal work may not happen when needed.
@@ -140,7 +140,7 @@ A hospital must move its blood store to a new room in one weekend, with strict t
 
 # R1 A I it S 5
 A team plans its capacity for the next iteration. One member has two days of leave, and the team usually spends a fifth of its time on support calls. What should it do?
-+ Reduce the planned work to reflect both the leave and the usual support load , and protect the iteration goal from both :: Realistic capacity protects the iteration goal.
++ Reduce the planned work to reflect both the leave and the usual support load :: Realistic capacity protects the iteration goal.
 - Plan a full load and let members work longer hours to cover the leave and support calls so that the iteration goal can stay as first proposed :: Sustainable pace is lost.
 - Plan a full load on the expectation that support calls will be quieter this time :: History says otherwise.
 - Reduce the load for the leave only, as support work does not count as project work :: It still consumes time.
@@ -259,10 +259,10 @@ Each iteration, a sensor team delivers working firmware, but certification testi
 ! Certification dependency
 
 # R1 H V general S 4
-Two component plans set different tolerances for the same delivery date. A hybrid project keeps separate plans for its hardware and software streams. What is the best action?
+A hybrid project keeps separate plans for its hardware and software streams, and the two set different tolerances for the same delivery date. What is the best action?
 + Agree one tolerance with those affected and correct both plans :: A single consistent rule is needed for control.
 - Apply the tighter tolerance quietly in reporting and leave both documents as they are :: The documents would still conflict.
-- Let each plan owner apply his own tolerance and report exceptions in different ways :: Reports would disagree.
+- Let each plan owner apply their own tolerance and report exceptions in different ways :: Reports would disagree.
 - Delete the tolerance from both plans so that any delay at all is escalated to the sponsor :: This removes delegated control.
 = Integrated plans must not contradict one another.
 ~ Five days' tolerance is written once and referenced elsewhere.
@@ -300,7 +300,7 @@ A team needs to know early whether a new fraud rule is blocking genuine customer
 
 # R1 P V it S 2
 A sponsor asks for agile delivery of a network replacement because "it is faster". Equipment has a twelve-week lead time and the design must be fixed before ordering. What should the project manager say?
-+ Fix and order the core predictively, and iterate only where change is cheap and feedback useful , which protects the lead time :: The recommendation follows the nature of the work while meeting the concern for speed.
++ Fix and order the core early to protect the lead time, and iterate only where change is cheap :: The recommendation follows the nature of the work while meeting the concern for speed.
 - Agree to run the whole replacement in sprints, ordering equipment a little at a time as needed :: Each order would wait twelve weeks.
 - Decline any adaptive element, as network projects are by their nature always wholly predictive :: Configuration and pilots can be iterative.
 - Agree to call the plan agile while keeping it exactly as it would otherwise have been :: A misleading label helps nobody.
@@ -360,7 +360,7 @@ Why is an integrated plan approved before the main execution work begins?
 
 # R1 H V it S 5
 A hybrid plan shows the data-centre team's tasks in detail, but the software stream appears as one bar called "development". The two have several handovers. What should be improved?
-+ Show the software releases and items that the handovers depend on , with owners and dates or ranges :: Enough detail is needed to manage interfaces, without tasking out the whole backlog.
++ Show the software releases and items that the handovers depend on, with owners and dates or ranges :: Enough detail is needed to manage interfaces, without tasking out the whole backlog.
 - Break the software bar into a daily task plan for every developer for the whole year :: This is false precision and hard to maintain.
 - Remove the software bar, as adaptive work has no place in an integrated plan :: Integration needs both streams.
 - Colour the bar to show the software team's own confidence in finishing on time :: Colour does not show handovers.

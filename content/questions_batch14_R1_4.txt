@@ -50,7 +50,7 @@ The project manager is writing how the project will be monitored. Which content 
 
 # R1 A V finance S 5
 A product owner needs a rough size for a large initiative of 60 items before deciding whether to fund discovery. What is the most suitable technique?
-+ Group the items quickly by relative size and give a wide range , stating that it will narrow with discovery :: Affinity sizing gives a fast, honest order of magnitude.
++ Group the items quickly by relative size and give a wide range, stating that it will narrow with discovery :: Affinity sizing gives a fast, honest order of magnitude.
 - Break all 60 items into tasks and estimate each one in hours before any decision is made :: Too much effort for a funding check.
 - Multiply 60 by the size of the smallest item the team has completed in the past :: This assumes all items are tiny.
 - Decline to estimate until the team has built at least half of the items in the list :: The decision is needed before building.
@@ -59,7 +59,7 @@ A product owner needs a rough size for a large initiative of 60 items before dec
 ! Affinity estimating
 
 # R1 A V manufacturing S 2
-A factory wants to adopt new inspection cameras. The development team works iteratively. The camera hardware is standard, but whether the image model can detect a rare defect is unknown. What should the project manager recommend first?
+A factory with an iterative development team wants to adopt new inspection cameras. The camera hardware is standard, but whether the image model can detect a rare defect is unknown. What should the project manager recommend first?
 + A short feasibility trial on real defect samples before full planning of the installation :: It resolves the largest uncertainty cheaply.
 - A full predictive plan and order for every production line, based on the vendor's claims :: A failed model would waste the spend.
 - Twelve months of sprints on all lines at once, adjusting the model as the defects appear :: Spending is high before feasibility is known.

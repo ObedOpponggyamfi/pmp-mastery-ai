@@ -1,6 +1,6 @@
 # R3 P I engineering S 1
 A utility is replacing pumping station controls. The sponsor has approved the budget but has never said which matters more, energy savings or fewer breakdowns, and design choices now pull apart. What should the project manager do?
-+ Ask the sponsor to rank the two aims, showing what each design favours for the sponsor's aims :: Design trade-offs need a stated value priority.
++ Ask the sponsor to rank the two aims, showing what each design option would favour in practice :: Design trade-offs need a stated value priority.
 - Let the design engineer optimise for whichever aim is technically more interesting to achieve :: Engineering interest is not business value.
 - Design for both aims in full and present the additional cost after the design is completed :: This may overspend before the sponsor has chosen.
 - Favour fewer breakdowns, because reliability is always more valuable than any saving in energy :: Relative value depends on the organisation.
@@ -60,7 +60,7 @@ A subscription product's team ships steadily, but the sponsor cannot tell whethe
 
 # R3 H I manufacturing S 2
 A factory upgrade mixes a fixed equipment installation with software built in sprints. The software backlog is ordered without regard to when each machine arrives. What should the project manager encourage?
-+ Order software items so that each is ready when the machine it serves is installed in the factory, not before :: Value appears only when both are present.
++ Order software items so that each is ready when the machine it serves is installed and commissioned in the factory :: Value appears only when both are present.
 - Keep the software backlog separate, since agile teams should not be affected by predictive schedules :: Ignoring dependencies strands finished software.
 - Have the equipment supplier delay all deliveries until the software is completely finished and tested :: This delays all value and may breach contracts.
 - Build the software for the most expensive machine first, whatever month it is due to arrive :: Price of the machine does not set timing value.
@@ -100,7 +100,7 @@ What is the main value reason for handing over a large project in phases?
 
 # R3 H V finance S 2
 A regulator's deadline, a revenue feature and a fix for frequent customer complaints all compete for the same two months. The revenue feature has the loudest sponsor. What should the project manager help the product owner do?
-+ Secure the deadline work first, then compare the other two by value and cost of delay for each week of waiting :: Fixed obligations and relative value set the order.
++ Secure the deadline work first, then compare the other two by value and cost of delay :: Fixed obligations and relative value set the order.
 - Start with the revenue feature, because its sponsor controls the most funding and will escalate otherwise :: Influence is not the measure of value.
 - Divide the team into three so that work on all of the items begins in the first week together :: Thin spreading risks missing the deadline.
 - Start with the complaints fix, because unhappy customers always matter more than a rule or new income :: This may put compliance at risk.
@@ -110,7 +110,7 @@ A regulator's deadline, a revenue feature and a fix for frequent customer compla
 
 # R3 P I it S 4
 An ERP project's business case assumed that 12 old systems would be switched off. Design now keeps five of them. What should the project manager do?
-+ Update the expected savings and show the sponsor the effect on the case on the business case before the design goes further :: A key benefit assumption has changed.
++ Update the expected savings and show the sponsor the effect on the business case before the design goes further :: A key benefit assumption has changed.
 - Record the design choice in the decision log and leave the savings figure as it was until closure :: The case would then mislead.
 - Insist that all twelve systems are switched off even if some business functions are then lost :: Forcing it may destroy more value.
 - Wait to see whether the five systems can be switched off by another project at some later date :: Hoping is not an updated case.
@@ -120,7 +120,7 @@ An ERP project's business case assumed that 12 old systems would be switched off
 
 # R3 A I government S 5
 A team's new online appeal form is live. Which approach will best show whether it is delivering value?
-+ Compare completion rate and processing time with the old paper route that it is meant to replace for the same type of appeal :: These show user and agency benefit.
++ Compare completion rate and processing time with those of the old paper route for the same type of appeal :: These show user and agency benefit.
 - Count the number of times the form's web page has been opened since the day that it was launched :: Page views do not show success.
 - Ask the developers to confirm that every acceptance criterion for the form was met in full :: This verifies the output, not its value.
 - Check that the form was released within the sprint in which the team had forecast to finish it :: Delivery timing is not value.
@@ -132,7 +132,7 @@ A team's new online appeal form is live. Which approach will best show whether i
 An automation costs 90,000 once and 10,000 a year to run. It saves 40,000 a year in processing. Over five years, ignoring discounting, what is the return on investment, taken as net gain divided by total cost?
 + About 43 percent :: Savings 200,000 less cost 140,000 is 60,000; divided by 140,000.
 - About 122 percent, being total savings less the purchase price, divided by the purchase price alone :: Running costs must be included.
-- About 67 percent, being five years of net yearly savings over the price of 90,000 :: This divides net gain by the wrong cost.
+- About 67 percent, being the net gain over five years divided by the price of 90,000 :: This divides net gain by the wrong cost.
 - About 143 percent, being total savings divided by total costs over the five years :: That is a benefit-cost ratio, not net gain over cost.
 = Include every cost and follow the definition given.
 ~ 60,000 / 140,000 = 0.43.

@@ -229,7 +229,7 @@ A smart building project includes a landlord who wants low running costs, a tena
 ! Finding common ground
 
 # P1 H I mining S 4
-Planners and a software squad on a fleet dispatch project mean different things by "real time". The planners expect hourly updates and the squad is building second-by-second tracking. What should have prevented this, and should now be done?
+Planners and a software squad on a fleet dispatch project mean different things by "real time". The planners expect hourly updates and the squad is building second-by-second tracking. What would have prevented this, and what should be done now?
 + Define the term through examples of the decisions it must support, and record the agreed meaning :: Anchoring words to decisions gives both groups the same expectation.
 - Accept the squad's meaning, because software specialists define technical terms :: The meaning must serve the users' decisions.
 - Accept the planners' meaning and require the squad to delete the work already completed :: Deleting work before discussing the need is premature.

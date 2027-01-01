@@ -3,7 +3,7 @@ Before drafting any plans for a river footbridge, the project manager learns tha
 + Assess how these factors add complexity, and scale the planning approach to match :: Understanding complexity first shapes how much planning and control are needed.
 - Start the schedule now and add the permit and supplier points to the risk log later so that no time is lost at the start :: The factors may change the whole structure of the schedule.
 - Apply the standard bridge plan template, since footbridges are routine work :: A template may not cover two authorities and a single source.
-- Ask the sponsor to move the crossing to a point inside one council area , which would remove one permit :: Changing the project to avoid complexity is not the first move.
+- Ask the sponsor to move the crossing to a point inside one council area, which would remove one permit :: Changing the project to avoid complexity is not the first move.
 = Assess need, size and complexity before deciding how to plan.
 ~ Two councils may mean two approval calendars that must be fitted into one schedule.
 ! Complexity assessment
@@ -78,11 +78,11 @@ After four iterations of a ward rota tool, ward managers report that the problem
 ~ Perhaps only the leave calendar is still needed, and it is already built.
 ! Continued business value
 
-# R1 H E finance N 3
+# R1 P E finance N 3
 A bank is planning a mortgage platform. The regulator will ask for evidence of every credit decision, and the board will ask each month whether the benefits case still holds. What should the project manager do about information needs when planning?
 + Identify which decisions need which data, then build its capture and ownership into the plans :: Critical information needs are set from the decisions and obligations they serve.
 - Collect every available measure from the start and decide later which ones are useful :: This creates effort and noise without ensuring the key data exist.
-- Wait until the regulator asks for evidence and then gather it from team records , since only then will the exact content be known :: Evidence not captured at the time may be lost for good.
+- Wait until the regulator asks for evidence and then gather it from team records, since only then will the exact content be known :: Evidence not captured at the time may be lost for good.
 - Give the reporting tool vendor the task of choosing the measures the board will see :: The vendor does not own the decisions.
 = Decide early what information must exist, who owns it and when it is needed.
 ~ Each automated credit decision stores the rule version used at that moment.
@@ -91,7 +91,7 @@ A bank is planning a mortgage platform. The regulator will ask for evidence of e
 # R1 H I mining S 3
 A mine's tailings upgrade has a corporate commitment to reduce water use. The upgrade combines planned civil works with iteratively developed monitoring software. The commitment is not mentioned in the draft plan. How should the project manager treat it?
 + Define the water measures the project must meet and include them in planning and acceptance :: Sustainability requirements are information and targets the plan has to carry.
-- Leave it to the environment department, since it is a company matter and not a project one , which already reports on it every year for the whole site :: The design choices that affect water use are made in the project.
+- Leave it to the environment department, which already reports water use every year for the whole site :: The design choices that affect water use are made in the project.
 - Add a general statement to the plan saying that the project supports sustainability :: A statement without measures cannot be verified.
 - Review water use after handover and suggest improvements to the operations team :: By then the design is fixed and costly to change.
 = Turn sustainability commitments into measurable project requirements.
@@ -121,7 +121,7 @@ During planning, a product owner asks the project manager to set the team's velo
 # R1 H I it S 6
 While reviewing a data centre plan, the project manager sees that server racks are due two weeks before the room's cooling will be ready. The project pairs a planned facility build with applications released in iterations. What should she do?
 + Resolve the dependency with both owners and update the affected parts of the plan :: A gap found in review should be fixed in the integrated plan before it bites.
-- Note it as a risk and wait to see whether either date changes on its own , then act when the delivery is confirmed by the supplier :: It is already a known clash, not a mere possibility.
+- Log it as a risk and act only once the supplier has confirmed the delivery date for the racks :: It is already a known clash, not a mere possibility.
 - Let the racks arrive as planned and store them wherever space can be found on site :: Unplanned storage brings cost and damage risk.
 - Bring the cooling date forward in the schedule so that the two dates match :: Changing a date on paper does not make the work faster.
 = Review plans for dependencies and gaps, then act on what you find.
@@ -170,7 +170,7 @@ Which technique estimates a duration by multiplying a quantity of work by a know
 
 # R1 P B manufacturing C 5
 A crew fits 14 metres of pipe per day. The project needs 490 metres, and two identical crews can work without getting in each other's way. How many working days should the estimate show?
-+ 17.5 days :: Two crews fit 28 metres a day, and 490 ÷ 28 = 17.5.
++ 17.5 working days :: Two crews fit 28 metres a day, and 490 ÷ 28 = 17.5.
 - 35 working days :: This is the duration for one crew only.
 - 70 working days :: This doubles one crew's duration instead of halving it.
 - 14 working days :: This confuses the daily rate with the duration.
@@ -231,7 +231,7 @@ A team places its work on a simple diagram that shows how certain the requiremen
 # R1 H I construction S 5
 A design-and-build firm has one structural engineer shared between the predictive tower project and an agile building-control app. Both plans assume she is fully available in May. What should the project manager do?
 + Agree with both teams how her May time will be split and adjust the plans to suit :: A shared resource must appear consistently in every plan that relies on her.
-- Tell the engineer to work evenings in May so that neither of the two plans has to change , and pay the overtime from reserve :: Planned overtime hides the conflict and risks errors.
+- Tell the engineer to work evenings in May so that neither of the two plans has to change, and pay the overtime from reserve :: Planned overtime hides the conflict and risks errors.
 - Give the tower priority without discussion, because predictive plans cannot be changed :: Predictive plans can be changed through control.
 - Leave each team to claim her time when needed and deal with clashes as they arise :: The clash is already visible and predictable.
 = Resource conflicts across approaches must be settled in the integrated plan.
@@ -291,7 +291,7 @@ What is a schedule dependency?
 # R1 H E it N 6
 A retailer's plan combines a predictive network rollout to 60 shops with agile development of the till software. The network team reports green, the software team reports a steady velocity, yet the pilot shop cannot open on time. What is the most likely planning weakness?
 + The dependencies between the two streams were not identified and tracked in one place :: Each stream can look healthy while the handover between them fails.
-- The software team's velocity is too low and should be raised by management, by adding two developers :: A steady velocity alone does not show a fault.
+- The software team's velocity is too low and should be raised by adding two more developers :: A steady velocity alone does not show a fault.
 - The network rollout should have been run in sprints like the software work :: The method for each stream is not the fault described.
 - Status colours are unreliable and should be replaced by percentage figures :: A different format would not reveal a missing dependency.
 = In hybrid delivery, manage the interfaces explicitly.
@@ -311,7 +311,7 @@ The project manager has estimated activity durations but not yet considered who 
 # R1 A I it S 6
 At the start of each iteration a team finds that it is waiting for access rights from another department. What planning change would help most?
 + Look ahead for access needs during refinement and request them before they are needed :: Making dependencies visible early removes repeated waiting.
-- Add a buffer day at the start of every iteration to absorb the expected delay , and record it as a standing item in the plan :: This accepts the waste and leaves its cause.
+- Add a buffer day at the start of every iteration to absorb the expected delay, and record it as a standing item in the plan :: This accepts the waste and leaves its cause.
 - Lengthen the iterations so that the waiting forms a smaller share of each one :: Longer iterations hide rather than remove the delay.
 - Ask developers to share their own access rights with colleagues while they wait :: This breaches security controls.
 = Surface and manage external dependencies ahead of the work.
@@ -323,7 +323,7 @@ A project to introduce electronic prescribing is described by its sponsor as "ju
 + Present the wider impact to the sponsor and agree a plan that covers the changes in working :: The true need includes adoption, and planning must reflect it.
 - Plan the installation only, as described, and raise other matters if staff complain after go-live :: Foreseeable impacts should not wait for complaints.
 - Add the extra activities to the plan quietly so that the sponsor's view of the project is not disturbed :: The sponsor must understand and authorise the real effort.
-- Ask the two suppliers to take full responsibility for changing how hospital staff work , writing this into their contracts as a condition of payment :: Suppliers cannot own the organisation's change.
+- Ask the two suppliers to take full responsibility for changing how hospital staff work, writing this into their contracts as a condition of payment :: Suppliers cannot own the organisation's change.
 = Assess project needs honestly before sizing the plan.
 ~ Nurses may need a new routine for checking doses at the bedside.
 ! Needs assessment
@@ -359,16 +359,16 @@ A team is developing a new adhesive. Lab trials take a day, but each full produc
 ! Tailored iteration
 
 # R1 H V it S 6
-The plan review shows every deliverable has an owner and dates, but there is nothing about who will run the new system after the project ends. A hybrid plan covers both equipment installation and software releases. What should the project manager do?
+A review of a hybrid plan, covering equipment installation and software releases, shows that every deliverable has an owner and dates. Nothing says who will run the new system after the project ends. What should the project manager do?
 + Treat it as a gap and plan the transition, including support roles and readiness :: A plan that ignores operation will not deliver lasting value.
-- Approve the plan, since operation begins only after the project has been closed down and the operations budget is held elsewhere :: Readiness work must happen within the project.
+- Approve the plan, since operation begins only after closure and is paid from the operations budget :: Readiness work must happen within the project.
 - Ask the team to continue supporting the system informally for as long as it is needed :: Informal support is not sustainable.
 - Add a line stating that the operations department is expected to take the system on :: An expectation without agreement or preparation is no plan.
 = Check plans for gaps at the edges, especially handover to operations.
 ~ Help desk training is scheduled before go-live, not after.
 ! Transition planning
 
-# R1 H V engineering S 3
+# R1 P V engineering S 3
 A wind farm project gathers hourly turbine data, weekly site reports and monthly finance figures. Decisions on crane booking must be made ten days ahead. Which information arrangement should the project manager set up?
 + A short forecast of weather windows, crew and parts readiness, updated in time for the crane decision :: Information should be shaped to the decision and its lead time.
 - The monthly finance pack, because it is the most carefully checked information the project produces :: It is too late and about the wrong things.

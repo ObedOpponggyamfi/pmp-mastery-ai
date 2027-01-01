@@ -143,7 +143,7 @@ A schedule is about to be baselined, but the contractor who will do 40 per cent 
 + Have the contractor confirm its activities, durations and links first :: An unagreed baseline is unreliable.
 - Baseline it now and ask the contractor to accept the dates after signature :: Problems would become disputes.
 - Baseline only the other 60 per cent and leave the remainder undated forever :: The plan would be incomplete.
-- Shorten the contractor's durations to cover later disputes :: It creates false dates.
+- Estimate its durations yourself and baseline them with a margin :: The party doing the work has not agreed them.
 = Those bound by a baseline should help shape it.
 ~ Their crane lead time changes the sequence.
 ! Agreed baseline
@@ -202,7 +202,7 @@ Midway through a sprint, a manager asks to add a large new feature and keep the 
 What should a project manager check before saving a schedule as the baseline?
 + That logic, resources and calendars are complete and the dates are achievable :: A flawed plan makes a flawed measure.
 - That every activity has the same duration so that reporting is simple :: Durations differ naturally.
-- That no activity appears on the critical path anywhere in the network :: Every network has one.
+- That every activity has some float, so that none is on the critical path :: Every network has a longest path.
 - That actual dates have already been entered for most of the activities :: Baselines precede actuals.
 = Quality-check the schedule before freezing it.
 ~ Find and fix an activity with no predecessor.
@@ -281,7 +281,7 @@ A project reports an SPI of 1.08, yet its critical path activities are ten days 
 # R8 P E engineering C 6
 Path A, B, E takes 3, 6 and 2 days. Path A, C, D, E takes 3, 4, 1 and 2 days. A and E are shared. C then slips by 3 days. What happens to the project finish?
 + It slips 2 days and A, C, D, E becomes critical :: The paths were 11 and 10 days; the second becomes 13.
-- It slips 3 days and A, B, E stays critical :: C had one day of float and is not on A, B, E.
+- It slips 3 days and A, B, E stays critical :: This ignores C's one day of float, and C is not on A, B, E.
 - It does not move, because C was not critical :: The delay exceeds its float of one day.
 - It slips 1 day and both paths are critical :: The second path becomes 13, two more than 11.
 = A delay beyond float creates a new critical path.
@@ -338,7 +338,7 @@ What does a schedule performance index of 1.00 indicate?
 ~ 20,000 earned against 20,000 planned.
 ! SPI meaning
 
-# R8 H V healthcare S 6
+# R8 P V healthcare S 6
 A milestone trend chart shows the same commissioning date moving later at each of the last five reviews. The current slip is still within tolerance. What should the project manager do?
 + Investigate the repeating cause and act before the tolerance is breached :: The trend predicts a larger slip.
 - Wait until the tolerance is breached, since no action is yet required :: Options will narrow.
@@ -358,7 +358,7 @@ A burndown is flat for five days and then drops sharply on the last day of every
 ~ Split stories and test each as it is built.
 ! Burndown shape
 
-# R8 H I government S 6
+# R8 P I government S 6
 A critical activity is forecast to finish a week late. What should the project manager do first?
 + Find the cause and measure the effect on later activities and milestones :: Diagnosis precedes the response.
 - Add staff to the activity at once before anyone has looked into the delay :: Staff may not address the cause.
@@ -438,7 +438,7 @@ A hybrid rollout's site installations are a week behind, while the software team
 ~ Software ahead does not get routers fitted.
 ! Offsetting variances
 
-# R8 H V government S 6
+# R8 P V government S 6
 Analysis shows a three-week slip caused by slow client approvals, which the contract limits to five days. What should the project manager do?
 + Record the evidence, raise it with the client and agree how to recover :: Cause and responsibility need addressing.
 - Absorb the delay silently to keep the client relationship as smooth as possible :: The pattern will continue.
@@ -468,7 +468,7 @@ A team's cycle time has doubled in a month although throughput is unchanged. Wha
 ~ Items in progress rose from 8 to 16.
 ! Cycle time trend
 
-# R8 H V healthcare S 6
+# R8 P V healthcare S 6
 A supplier's delay will push a critical activity out by two weeks. A different sequence could avoid most of it but needs clinical agreement. What should the project manager do?
 + Present the resequencing option and its effects to the clinical leads :: A logic change can recover time if accepted.
 - Change the sequence in the schedule and tell the clinicians when it starts :: Their agreement is required.

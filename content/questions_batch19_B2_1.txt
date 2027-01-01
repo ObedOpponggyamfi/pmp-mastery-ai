@@ -41,8 +41,8 @@ An agile team building a ticketing app has no one who knows accessibility law, w
 # B2 H V healthcare S 1
 A hybrid project installs scanners and builds scheduling software for a hospital. The team has listed electrical safety rules but nothing for the software. What is the most important gap to examine?
 + Obligations on patient data and clinical safety that apply to the software :: Software that handles patients carries its own duties.
-- Whether the scanner colour matches the hospital's interior design rules so that the devices blend into the wards :: This is not a material compliance gap.
-- Whether the developers' laptops were bought from an approved shop rather than being allocated from stores :: Minor compared with patient obligations.
+- Whether the scanners meet the hospital's interior design and colour standards :: This is not a material compliance gap.
+- Whether the software supplier's fees comply with the hospital's purchasing policy :: Minor compared with patient obligations.
 - Whether the sprint length complies with the organisation's calendar :: Sprint length is not a regulatory matter.
 = Identify obligations for every part of a hybrid solution.
 ~ A clinical safety case is required.
@@ -51,7 +51,7 @@ A hybrid project installs scanners and builds scheduling software for a hospital
 # B2 P B manufacturing K 1
 Which of these belongs in the health and safety compliance category?
 + A rule that machine operators wear hearing protection :: It protects people from harm at work.
-- A rule that invoices are approved before payment :: That is a financial control.
+- A rule that invoices are approved before payment by a manager :: That is a financial control.
 - A rule that customer data is encrypted :: That is a security and privacy control.
 - A rule that the logo uses the brand colour :: That is a brand standard.
 = Categories help route each obligation to the right expert.
@@ -61,7 +61,7 @@ Which of these belongs in the health and safety compliance category?
 # B2 P V government S 1
 A contract requires a standard "as current at contract signature", but the standard has since been revised. A designer wants to use the new edition. What should the project manager do?
 + Keep to the contracted edition unless a change is agreed with the client :: The contract fixes which edition binds.
-- Use the new edition, as the latest version of a standard always applies so the designer may adopt it freely :: Not where the contract names an edition.
+- Use the new edition, as the latest version of a standard always applies to live work :: Not where the contract names an edition.
 - Mix clauses from both editions to suit the easiest design in each case :: This meets neither reliably.
 - Use the new edition and say nothing, since it is likely to be stricter :: Silent departure breaches the contract.
 = The contract determines the applicable version; change it formally.
@@ -71,7 +71,7 @@ A contract requires a standard "as current at contract signature", but the stand
 # B2 P B mining S 1
 Before planning a haul road, the project manager wants to know the conditions attached to the mine's environmental permit. Where is the best place to start?
 + The permit itself, reviewed with the site's environmental officer :: The source document and its custodian give the binding conditions.
-- The recollection of the longest serving truck driver on the site :: Memory is not the authority.
+- The recollection of the longest serving truck driver on the site about the permit terms :: Memory is not the authority.
 - The project's draft schedule from the planning software :: The schedule reflects, but does not set, conditions.
 - A news article about mining rules in a neighbouring country :: It does not govern this site.
 = Read the source obligation rather than a summary of it.
@@ -81,8 +81,8 @@ Before planning a haul road, the project manager wants to know the conditions at
 # B2 A V finance S 1
 A product owner orders the backlog purely by customer demand. Several legal items with a fixed date sit near the bottom. What should the project manager do?
 + Help the owner place them so they are finished and proven before the date :: Mandatory work has a claim on capacity that demand alone does not show.
-- Move them to the top herself without consulting the product owner because legal dates do not affect value :: The owner orders the backlog and should understand why.
-- Leave the order, since customer value is the only basis for priority so customers get what they asked for first :: Avoiding legal breach is also value.
+- Move them to the top herself, without consulting the product owner, to protect the date :: The owner orders the backlog and should understand why.
+- Leave the order as it is, since customer value is the only basis for setting priority :: Avoiding legal breach is also value.
 - Transfer them to a separate list that no sprint ever draws from :: They would never be done.
 = Order compliance work against its deadline.
 ~ Items are scheduled three sprints ahead of the date.
@@ -101,7 +101,7 @@ What is the purpose of a compliance register?
 # B2 A I government S 1
 An agile project will collect residents' addresses. The legal team is busy. The project manager wants to avoid design rework. What should she do about privacy obligations?
 + Seek privacy advice before design is fixed, using a privacy impact assessment :: Early assessment shapes the design.
-- Finish the design first and send it to legal once everything is built for a single review before release :: Changes would then be costly.
+- Finish the design first and send it to legal for one review once everything is built :: Changes would then be costly.
 - Copy the privacy notice from another organisation's public website and adjust the wording for the project :: It may not fit the processing or the law.
 - Collect the data now and decide later whether protection is needed once the database has been filled :: Duties apply from collection.
 = Assess privacy before the design is fixed.
@@ -111,7 +111,7 @@ An agile project will collect residents' addresses. The legal team is busy. The 
 # B2 H I construction S 1
 A hybrid smart building project has building codes for the structure and cyber security rules for the control system. How should the requirements be handled?
 + In one view of obligations, with owners and checks suited to each area :: Nothing falls between the streams.
-- By the construction manager alone, as the building is the larger cost and take cyber advice only if asked :: Cyber expertise is also needed.
+- By the construction manager alone, as the building is the larger share of the cost :: Cyber expertise is also needed.
 - In two unrelated lists that each team keeps to itself until handover :: Interfaces between them would be missed.
 - By the software team alone, since control systems are mostly software :: Building codes need their own experts.
 = Hold one integrated picture with specialist ownership.
@@ -121,8 +121,8 @@ A hybrid smart building project has building codes for the structure and cyber s
 # B2 P E manufacturing S 1
 A product will be made in one country and sold in three. The team has certified it for the home market only. Launch planning for the other three has begun. What should the project manager do?
 + Establish each market's requirements and plan certification before launch dates are fixed :: Approvals differ by market and can drive the schedule.
-- Ship with the home certificate, since a certified product is safe everywhere and can be sold anywhere it is wanted :: Certification is often not mutually recognised.
-- Ask the sales team to confirm certification after the first customer orders and hold back deliveries if they object :: Selling before approval may be unlawful.
+- Ship with the home certificate, since a certified product is safe to sell anywhere :: Certification is often not mutually recognised.
+- Ask the sales team to confirm certification after the first customer orders arrive :: Selling before approval may be unlawful.
 - Certify for the strictest market only and assume the others will accept it :: Acceptance cannot be assumed.
 = Verify requirements per market.
 ~ One country needs local testing of eight weeks.
@@ -151,9 +151,9 @@ Who is the best person to confirm whether a new patient monitor counts as a regu
 # B2 H V mining S 1
 A hybrid project adds sensors and a dashboard to a crusher plant. A new electrical isolation rule takes effect during delivery. The construction plan was approved under the old rule. What should the project manager do?
 + Assess which unfinished work the new rule covers and raise the needed changes :: Transitional provisions decide what must change.
-- Continue under the old rule, since the plan was approved before the change and complete the remaining cabling to match :: Approval of a plan does not freeze the law.
-- Stop the whole project until every completed cable has been replaced until the new rule has been studied in full :: The rule may not be retrospective.
-- Apply the rule to the dashboard software only, as it is still changing because construction work is already planned :: The rule concerns electrical work.
+- Continue under the old rule, since the plan was approved before the change took effect :: Approval of a plan does not freeze the law.
+- Stop the whole project until every completed cable has been replaced to the new rule :: The rule may not be retrospective.
+- Apply the rule to the dashboard software only, as that is the part still being changed :: The rule concerns electrical work.
 = Check applicability and transition for new rules.
 ~ Two panels need lockable isolators.
 ! Rule change mid-project
@@ -161,7 +161,7 @@ A hybrid project adds sensors and a dashboard to a crusher plant. A new electric
 # B2 A I it S 1
 A government client asks an agile team for its system to be "secure". What should the project manager do to make this a compliance requirement that can be verified?
 + Identify the named standards and controls the client must meet and test against them :: Specific controls can be checked.
-- Write "the system shall be secure" in the requirements and sign it off and treat the requirement as closed :: It cannot be tested.
+- Write "the system shall be secure" in the requirements and have the client sign it off :: It cannot be tested.
 - Ask developers to add whichever protections they personally think best without agreeing them with the client :: No agreed basis for acceptance.
 - Wait for the first attack and then define what secure should have meant :: Too late and harmful.
 = Translate broad obligations into verifiable controls.
@@ -172,8 +172,8 @@ A government client asks an agile team for its system to be "secure". What shoul
 A subcontractor says its work is outside the project's environmental obligations because the permit is in the client's name. The work includes dewatering. What should the project manager do?
 + Confirm which conditions flow to the work and put them into the subcontract :: The activity is covered whoever holds the permit.
 - Accept the claim, as only the named permit holder can ever breach it :: A breach on site affects the project and the holder.
-- Transfer the permit to the subcontractor without asking the authority :: Permits cannot be passed on informally.
-- Leave the matter until the first water sample fails a laboratory test :: The breach would already have occurred.
+- Transfer the permit to the subcontractor without asking the authority and getting its consent :: Permits cannot be passed on informally.
+- Leave the matter until the first water sample fails a laboratory test after discharge begins :: The breach would already have occurred.
 = Flow obligations down to those doing the work.
 ~ Discharge limits appear in the scope of work.
 ! Flow-down
@@ -181,7 +181,7 @@ A subcontractor says its work is outside the project's environmental obligations
 # B2 A I government S 1
 At the start of an adaptive grants platform, how should compliance requirements be treated if the full feature set is not yet known?
 + Identify the standing obligations now and review for new ones as features emerge :: Some duties are known already and others arise with features.
-- Wait until the final release, when every feature has been fully defined and hold all design work until then :: Foundational design choices would be missed.
+- Wait until the final release, when every feature has been fully defined :: Foundational design choices would be missed.
 - Write every conceivable rule in detail before the first sprint may begin :: Wasteful and still incomplete.
 - Assume none apply until a feature has been released and then complained about :: Harm would precede action.
 = Start with what is known and keep looking.
@@ -191,8 +191,8 @@ At the start of an adaptive grants platform, how should compliance requirements 
 # B2 A I finance S 1
 An agile finance system team discovers that two regulations require different retention periods for the same records. What should the project manager do?
 + Obtain a formal interpretation from legal or compliance and record it :: Conflicting obligations need a qualified ruling.
-- Choose the shorter period, as it saves the most on storage charges which also reduces the volume of data held :: Cost cannot settle a legal conflict.
-- Let each developer apply whichever period seems right for the record and record no reason for the choice made :: Inconsistent treatment adds risk.
+- Choose the shorter period, as it saves the most on storage and reduces the data held :: Cost cannot settle a legal conflict.
+- Let each developer apply whichever period seems right for the record concerned :: Inconsistent treatment adds risk.
 - Delete the records on receipt so that neither rule can be broken :: Both require retention.
 = Get conflicting obligations interpreted by those qualified.
 ~ The longer period applies to one record class.
@@ -202,7 +202,7 @@ An agile finance system team discovers that two regulations require different re
 Which of these is an example of a contractual compliance requirement?
 + A clause requiring the contractor to hold a stated level of insurance :: The duty arises from the agreement.
 - A general hope that the neighbours will welcome the new building :: Not an obligation.
-- The team's habit of starting the site meeting with a safety story :: A practice, not a contract term.
+- The team's habit of starting the site meeting with a safety story each Monday morning :: A practice, not a contract term.
 - A forecast that steel prices may rise during the coming winter :: That is a risk.
 = Contracts create enforceable compliance duties.
 ~ Evidence of insurance is filed before mobilising.
@@ -231,9 +231,9 @@ A clinic refurbishment team has listed permits but not infection control rules, 
 # B2 A V it S 1
 A team's user stories never mention data protection, yet every feature handles personal data. What is the most effective remedy?
 + Add data protection criteria to the definition of done and to relevant stories :: It applies the rule consistently where work is done.
-- Write one large story called "data protection" for the final sprint to be completed just before the release :: Protection cannot be added cheaply at the end.
-- Ask one developer to remember the rules and check work when time allows without writing the rule down anywhere :: Reliance on memory is fragile.
-- Put a poster about the law on the wall of the team's working area and assume that developers will read it :: Awareness alone does not verify anything.
+- Write one large story called "data protection" and complete it in the final sprint :: Protection cannot be added cheaply at the end.
+- Ask one developer to remember the rules and check the work when time allows :: Reliance on memory is fragile.
+- Put a poster about the law on the wall of the team's working area as a reminder :: Awareness alone does not verify anything.
 = Build obligations into how every item is accepted.
 ~ Each story states what data it keeps and why.
 ! Privacy by design
@@ -301,8 +301,8 @@ A neighbour says the site is working outside permitted hours. The project manage
 # B2 A V finance S 1
 A project manager assumes that a cloud provider's security certificate makes the application her agile team is building compliant. Which statement should guide her?
 + The certificate covers the provider's controls; the project must still meet its own :: Responsibility is shared.
-- The certificate transfers every compliance duty from the project to the provider once the contract with it has been signed :: Accountability for the data stays with the organisation.
-- A certificate removes the need for access controls within the application provided the provider renews it each year :: Those remain the project's task.
+- The certificate transfers every compliance duty to the provider once the contract is signed :: Accountability for the data stays with the organisation.
+- A certificate removes the need for access controls within the application itself :: Those remain the project's task.
 - Certificates have no value and should never be considered in planning :: They are useful evidence for their stated scope.
 = Check what an assurance actually covers.
 ~ User permissions remain the project's job.
@@ -321,9 +321,9 @@ What is the difference between a regulation and a voluntary standard?
 # B2 H E healthcare S 1
 A hybrid programme has a compliance list of 200 items copied from a previous project. Teams ignore it. What should the project manager do?
 + Review each item for applicability with experts, then assign owners to what remains :: A relevant, owned list gets used.
-- Enforce all 200 items equally, as removing any one of them would be unsafe and report any unchecked item as a breach :: Irrelevant items bury the real ones.
-- Delete the list and let teams discover their obligations as they go along which keeps the plan short and easy to read :: Obligations would be missed.
-- Ask each team to choose the twenty items it finds easiest to satisfy and record the rest as outside the project :: Ease does not decide applicability.
+- Enforce all 200 items equally, as removing any one of them would be unsafe :: Irrelevant items bury the real ones.
+- Delete the list and let teams discover their obligations as they go along :: Obligations would be missed.
+- Ask each team to choose the twenty items it finds easiest to satisfy and drop the rest :: Ease does not decide applicability.
 = Confirm which obligations actually apply.
 ~ Forty items remain, each with evidence named.
 ! Applicability review
@@ -331,7 +331,7 @@ A hybrid programme has a compliance list of 200 items copied from a previous pro
 # B2 A I it S 1
 In a sprint, developers propose an open-source library whose licence requires that modified code be published. The product is meant to be proprietary. What should the project manager do?
 + Have the licence obligation assessed before the library is built into the product :: Licences are compliance obligations with lasting effects.
-- Use the library freely, because open source has no conditions attached to it :: Many licences carry conditions.
+- Use the library freely, because open source has no conditions attached to it of any kind :: Many licences carry conditions.
 - Remove the licence file from the code so that the condition is not noticed :: This is infringement.
 - Include it now and consider the licence if a competitor ever complains :: Removal later may be very costly.
 = Check licence terms as part of compliance.
@@ -341,8 +341,8 @@ In a sprint, developers propose an open-source library whose licence requires th
 # B2 A I construction S 1
 A fit-out team works in short cycles. Fire regulations require inspection before ceilings are closed. How should the team plan this?
 + Make the inspection a condition for closing each zone within the cycle :: The hold point sits where the rule requires it.
-- Close all ceilings first and book one inspection at the end of the job :: Hidden work could not be inspected.
-- Ask the installers to photograph their own work instead of inspection :: Photographs do not replace a required inspection.
+- Close all ceilings first and book one inspection at the end of the job before the handover :: Hidden work could not be inspected.
+- Ask the installers to photograph their own work instead of inspection of each zone :: Photographs do not replace a required inspection.
 - Delay every cycle until the inspector can examine the whole building :: Zone by zone inspection keeps flow.
 = Place regulatory hold points inside the workflow.
 ~ Zone two closes after sign-off.
@@ -351,7 +351,7 @@ A fit-out team works in short cycles. Fire regulations require inspection before
 # B2 P V manufacturing S 1
 A project manager learns that a supplier's material safety data sheet is eight years old. The material will be used daily by the team's operators. What should she do?
 + Obtain a current sheet and confirm the controls before the material is used :: Handling precautions may have changed.
-- Use the old sheet, because chemicals do not change their nature over time :: Hazard knowledge and rules change.
+- Use the old sheet, because chemicals do not change their nature while they are kept in storage :: Hazard knowledge and rules change.
 - Let operators rely on their experience of similar materials instead :: Experience is not hazard information.
 - File the sheet and request an update after the first production run :: Exposure would already have happened.
 = Keep safety information current.
@@ -361,8 +361,8 @@ A project manager learns that a supplier's material safety data sheet is eight y
 # B2 P B general S 1
 A project charter says nothing about compliance. The project manager is writing the plan. What should she include?
 + The obligations that apply, how they will be met and how they will be shown :: Planning covers requirement, action and evidence.
-- A single sentence promising that the team will always obey the law and repeating it in each status report :: A promise is not a plan.
-- Nothing, since compliance belongs to the organisation and not to projects :: Projects create obligations and must meet them.
+- A single sentence promising that the team will always obey the law :: A promise is not a plan.
+- Nothing, since compliance belongs to the organisation and not to individual project teams :: Projects create obligations and must meet them.
 - A copy of the entire national legal code as an appendix to the plan :: Unusable and unfocused.
 = A compliance plan links obligation, action and evidence.
 ~ Table: rule, activity, owner, proof.
@@ -371,8 +371,8 @@ A project charter says nothing about compliance. The project manager is writing 
 # B2 H V government S 1
 An election system project has a statutory certification that requires the software to be frozen for eight weeks. The team works in sprints and plans releases to the last day. What should the project manager do?
 + Plan the freeze as a fixed constraint and finish certifiable scope before it :: The legal window shapes the delivery plan.
-- Keep releasing during the freeze, since agile teams must deliver each sprint because stopping would waste team capacity :: Changes would void certification.
-- Ask the certifier to skip the freeze because the team's testing is thorough and record the ruling in the sprint notes :: The statute sets the requirement.
+- Keep releasing during the freeze, since agile teams must deliver something every sprint :: Changes would void certification.
+- Ask the certifier to waive the freeze because the team's testing is so thorough :: The statute sets the requirement.
 - Certify an early version and then deploy the later one on election day :: Deploying uncertified code breaks the law.
 = Let regulatory windows constrain the release plan.
 ~ Later ideas wait for the next certification.
@@ -381,8 +381,8 @@ An election system project has a statutory certification that requires the softw
 # B2 P E it S 1
 A team will transfer customer data to a support provider abroad. The contract with the provider is ready to sign and mentions confidentiality. What should the project manager confirm before signing?
 + That the transfer is lawful and the contract holds the data protection terms required :: Cross-border transfer often needs specific safeguards.
-- That confidentiality wording exists, since it covers every data protection duty including where the data may be sent and held :: Confidentiality is narrower than data protection.
-- That the provider's price is fixed for the length of the support period and for any later renewal of the agreement :: Price is not the compliance point.
+- That confidentiality wording exists, since it covers every data protection duty :: Confidentiality is narrower than data protection.
+- That the provider's price is fixed for the whole of the support period :: Price is not the compliance point.
 - That the provider will train its staff after the first year of service :: Safeguards are needed from the start.
 = Check transfer lawfulness and required terms.
 ~ Standard transfer clauses are added.
@@ -392,7 +392,7 @@ A team will transfer customer data to a support provider abroad. The contract wi
 Why classify compliance requirements into categories?
 + So that each can be given suitable expertise, controls and evidence :: Different categories need different handling.
 - So that some categories can be ignored when the budget is limited :: None of the obligations may be ignored.
-- So that the project needs only one person to understand every rule :: Categories usually spread expertise.
+- So that the project needs only one person to understand every rule across the whole project :: Categories usually spread expertise.
 - So that auditors will not need to see any evidence from the team :: Evidence is still required.
 = Categories guide ownership and method.
 ~ Privacy items go to the data officer.
@@ -401,7 +401,7 @@ Why classify compliance requirements into categories?
 # B2 A I manufacturing S 1
 A team iterating on a packaging design learns that food contact materials are regulated. Which action fits best?
 + Screen candidate materials against the rules before prototyping with them :: It avoids designing around a material that cannot be used.
-- Prototype with any material and check legality once the design is final :: Redesign may be needed late.
+- Prototype with any material and check legality once the design is final and ready to release :: Redesign may be needed late.
 - Choose the cheapest material and wait for a customer audit to judge it :: This risks consumer harm.
 - Assume that any material sold by a large supplier is legal for food use :: Supply does not prove suitability.
 = Filter options by obligations early.
@@ -411,9 +411,9 @@ A team iterating on a packaging design learns that food contact materials are re
 # B2 P V construction S 1
 Heritage rules protect the facade of a building being converted. The architect's preferred windows need a consent that takes twelve weeks, and the schedule allows four. What should the project manager do?
 + Present options including resequencing, a compliant window or a revised date :: The consent cannot be bypassed, so the plan must adapt.
-- Install the windows and apply for consent once the facade work is complete to avoid holding up the window contractor :: Unauthorised works to heritage property may be unlawful.
-- Apply and begin installation on the assumption that consent will be given and remove it again only if consent is refused :: An application is not consent.
-- Remove heritage items from the compliance list to protect the schedule date and record them as opportunities to revisit :: The obligation still exists.
+- Install the windows now and apply for consent once the facade work is complete :: Unauthorised works to heritage property may be unlawful.
+- Apply, and begin installation on the assumption that consent will be given :: An application is not consent.
+- Remove the heritage items from the compliance list to protect the schedule date :: The obligation still exists.
 = Adapt the plan to lawful approval times.
 ~ Interior work moves ahead of the facade.
 ! Consent lead time
@@ -431,8 +431,8 @@ A hybrid branch modernisation includes new cash rooms and new software. Who shou
 # B2 P E mining S 1
 A community agreement signed by the mine requires consultation before any new road crosses farmland. The legal permit has no such condition. The project holds the permit. What should the project manager do?
 + Carry out the agreed consultation before construction, as the agreement binds :: Obligations arise from agreements as well as permits.
-- Build under the permit, because only statutory conditions count as compliance and offer consultation only if farmers object :: The signed agreement is also a duty.
-- Inform the farmers once the road base has been laid across their fields once the road has been opened to vehicles :: Consultation must come first.
+- Build under the permit, because only statutory conditions count as compliance :: The signed agreement is also a duty.
+- Inform the farmers once the road base has been laid across their fields :: Consultation must come first.
 - Ask the permit authority to declare the community agreement void :: The authority does not govern the agreement.
 = Include negotiated commitments in compliance scope.
 ~ The route shifts to avoid a water point.
@@ -441,7 +441,7 @@ A community agreement signed by the mine requires consultation before any new ro
 # B2 A I government S 1
 A project manager wants to check that no compliance requirement has been missed from an agile backlog. Which approach is most reliable?
 + Review the list with legal, compliance, safety and security specialists and key users :: Several viewpoints reveal gaps.
-- Ask the newest team member to read it once and sign that it is complete and accept that as evidence of completeness :: One inexperienced view is weak.
+- Ask the newest team member to read it once and sign that it is complete :: One inexperienced view is weak.
 - Compare its length with that of lists from unrelated past projects :: Length shows nothing about completeness.
 - Assume it is complete if no one objects at the next status meeting :: Silence is not review.
 = Validate the obligation list with diverse experts.
@@ -461,8 +461,8 @@ When are compliance requirements best addressed in an adaptive project?
 # B2 A V it S 1
 A client in a regulated sector asks for a system that records who changed each record and when. The agile team considers this a nice feature to drop if late. What should the project manager clarify?
 + Whether the audit trail is a regulatory need, which would make it mandatory :: The source determines whether it can be traded.
-- That any feature may be dropped as long as the client receives a discount since the team decides what has value :: A discount cannot remove a legal duty.
-- That audit trails are technical details that clients never truly need and that developers can add them at any time :: Regulated clients often must have them.
+- That any feature may be dropped as long as the client receives a discount on the next invoice :: A discount cannot remove a legal duty.
+- That audit trails are technical details that clients never truly need :: Regulated clients often must have them.
 - That the feature can be added by the client's staff after handover :: It may not be possible and the duty may apply at go-live.
 = Find the source of a requirement before trading it.
 ~ It proves to be required by the sector regulator.
@@ -482,7 +482,7 @@ A pressure system project needs design approval by a notified inspection body be
 A payments project's vendor will store card numbers. Which is the most relevant obligation to confirm?
 + The card industry data security standard that applies to card data :: It governs storage and handling of card numbers.
 - The building code that applies to the vendor's reception area :: Not relevant to card data.
-- The vendor's internal dress code for its support staff members :: Not a project obligation.
+- The vendor's internal dress code for its support staff members when they visit the site :: Not a project obligation.
 - The tax rules for the vendor's annual staff social events :: Unrelated.
 = Identify the standard tied to the data handled.
 ~ Tokenisation reduces what is stored.
@@ -491,9 +491,9 @@ A payments project's vendor will store card numbers. Which is the most relevant 
 # B2 H V general S 1
 Halfway through a hybrid project, a team member mentions a rule that nobody listed. It may apply. What should the project manager do?
 + Have its applicability confirmed and, if it applies, update the plan and register :: A possible gap is assessed and then managed.
-- Dismiss it, since the requirements list was approved at the planning stage and treat the matter as closed from then on :: Approval does not make the list complete.
-- Apply it at once across all work without checking what it actually says before anyone has decided whether it is valid :: It may not apply, and effort would be wasted.
-- Note it in the final report as something that the next project may study and leave the register as it was approved :: The current project may be in breach.
+- Dismiss it, since the requirements list was approved at the planning stage :: Approval does not make the list complete.
+- Apply it at once across all work without checking what it actually says :: It may not apply, and effort would be wasted.
+- Note it in the final report as something that the next project may study :: The current project may be in breach.
 = Reassess the compliance list when new information appears.
 ~ The rule affects signage only.
 ! Late discovery
@@ -501,7 +501,7 @@ Halfway through a hybrid project, a team member mentions a rule that nobody list
 # B2 A E government S 1
 An agile team's public service must meet a legal accessibility level. A user group reports that a screen passes the automated check but cannot be used with a screen reader. What should the project manager conclude?
 + The tool result is partial evidence, so the screen must be fixed and tested with users :: The obligation concerns real accessibility.
-- The screen is compliant, since an automated tool has reported a clear pass and record the complaint as a usability idea :: Tools detect only some failures.
+- The screen is compliant, since an automated tool has reported a clear pass :: Tools detect only some failures.
 - The user group is not a regulator, so its report can be set aside for now :: The evidence shows a likely failure.
 - The legal level should be lowered until the automated check and users agree :: The team cannot change the law.
 = A passing check is not proof of compliance.
@@ -521,7 +521,7 @@ A line modification will change the noise level on the shop floor. What should t
 # B2 H B construction K 1
 Which of these is a sustainability compliance requirement?
 + A permit limit on the volume of water drawn from a river :: It protects an environmental resource and is binding.
-- A rule that the site office closes at six in the evening :: An office practice.
+- A rule that the site office closes at six in the evening on working days :: An office practice.
 - A preference for a particular brand of site radio :: A preference.
 - A target date for handing the keys to the tenant :: A schedule milestone.
 = Environmental limits are sustainability obligations.
@@ -571,8 +571,8 @@ A client says its internal standard is stricter than national code and must be f
 # B2 H V it S 1
 A hybrid project moves a records system to a new platform. The old system met a legal retention rule through settings that nobody documented. What should the project manager do?
 + Capture the old controls as requirements and verify them on the new platform :: Hidden compliance functions can be lost in migration.
-- Assume that the new platform keeps records correctly by its default settings and test them only if users report losses :: Defaults may delete data early.
-- Document the old settings after the old system has been switched off and use it to close the migration record :: The information would be lost.
+- Assume that the new platform keeps records correctly with its default settings :: Defaults may delete data early.
+- Document the old settings after the old system has been switched off :: The information would be lost.
 - Ask users to keep paper copies of anything they think may matter later :: Unreliable and incomplete.
 = Identify implicit controls before replacing a system.
 ~ A seven year hold is configured and tested.
@@ -582,7 +582,7 @@ A hybrid project moves a records system to a new platform. The old system met a 
 Before hiring plant operators for a site, what compliance check is most relevant?
 + That each holds a valid licence for the equipment to be used :: Competence certification protects people and is often required.
 - That each lives within walking distance of the project site :: Not a compliance matter.
-- That each has worked for the same contractor for five years :: Length of service is not certification.
+- That each has worked for the same contractor for five years or longer :: Length of service is not certification.
 - That each agrees to work whatever hours the schedule needs :: Working time rules may limit this.
 = Verify legally required competencies before work starts.
 ~ Two crane tickets have expired.

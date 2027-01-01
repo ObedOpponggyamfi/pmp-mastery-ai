@@ -81,7 +81,7 @@ A hybrid team's risk register and impediment board are reviewed by different peo
 # B4 P B healthcare S 4
 Why should the status of open issues be reviewed regularly?
 + To see whether impact, priority or the planned action has changed :: Issues do not stand still.
-- To give every team member an equal share of time to speak in meetings :: This is not its purpose.
+- To confirm that each owner is still attending the review meeting :: Attendance says nothing about the issue.
 - To increase the number of entries that appear in the monthly report :: Volume has no value.
 - To allow old entries to be deleted before an auditor has a look at them :: Records should be kept.
 = Regular review keeps the response fitted to reality.
@@ -112,7 +112,7 @@ A risk that a mould tool might crack had a response of ordering a duplicate earl
 Who in a scrum team is accountable for helping to remove impediments to the team's progress?
 + The scrum master :: Causing impediments to be removed is part of that accountability.
 - The product owner alone, because the owner orders the product backlog :: The owner may help but this is not the main duty.
-- The newest developer, who has the most time free from design decisions :: Experience and authority matter.
+- The developers alone, because a self-managing team needs no help with obstacles :: The scrum master is still accountable for helping.
 - The customer, who pays for the product and so must clear all obstacles :: The customer is not in that role.
 = The scrum master serves the team by getting obstacles removed.
 ~ The team still solves what it can itself.
@@ -121,8 +121,8 @@ Who in a scrum team is accountable for helping to remove impediments to the team
 # B4 A I government S 1
 A self-managing team brings its scrum master a blocker that it could easily solve itself by talking to a neighbouring team. What is the best response?
 + Coach them to approach the other team, offering help if they get stuck :: It builds the team's ability to clear its own path.
-- Handle it for them so developers can stay at work :: This creates dependence.
-- Decline, as self-managing teams get no help :: Support is still part of the role.
+- Handle it for them so that the developers can stay on their tasks :: This creates dependence.
+- Decline, as a self-managing team should clear every blocker unaided :: Support is still part of the role.
 - Escalate it to both department heads so that the neighbouring team is instructed :: Escalation is premature.
 = Remove impediments in a way that grows the team's capability.
 ~ A developer walks over and books a joint slot.
@@ -151,7 +151,7 @@ An issue has been escalated to the sponsor, who agreed to act. A week later noth
 # B4 H V manufacturing S 2
 A hybrid product launch has two open issues. A cosmetic app fault irritates beta users and is quick to fix. A slow certification query on the hardware needs one hour of the lead's time now and three weeks of waiting after. Which should the lead do first?
 + Send the certification reply first, because its long wait starts only once she acts :: Starting long lead items early shortens the overall path.
-- Fix the app fault first, because users can see it and it can be closed within the day :: An hour's delay to this costs far less.
+- Fix the app fault first, because users can see it and it can be closed within the day :: Delaying this quick fix by an hour costs very little.
 - Hold both until the next iteration planning so that they can be sized with other work :: The certification clock would not start.
 - Do the app fault first and send the certification reply once the sprint has ended :: Every day of delay adds to the three weeks.
 = Sequence actions by what delay each one causes.
@@ -283,7 +283,7 @@ Four open issues need the project manager's attention. Which should be treated a
 + An unsupported excavation next to a walkway in use :: People could be seriously hurt at any moment.
 - A dispute over an invoice that has been unpaid for longer than its terms :: Important but not a danger.
 - A paint colour that the client would now like to see in a second sample :: Low impact.
-- A monthly report template that does not show the new company logo :: Trivial.
+- A monthly status report that is likely to be issued two days late :: Inconvenient but not dangerous.
 = Immediate danger outranks commercial and cosmetic matters.
 ~ The walkway is closed while shoring is fitted.
 ! Hazard priority
@@ -322,8 +322,8 @@ A weighbridge fault stops automatic recording of truck loads. Trucks are still m
 What does it mean to swarm on an impediment?
 + Several members work on it together until it is cleared :: Focused effort shortens the block.
 - Each member records it separately and waits for someone else to act :: That is the opposite.
-- The team moves all of its work to a different room to avoid it :: Moving does not clear it.
-- The sponsor orders that every other task be cancelled for a month :: Swarming is a team practice.
+- The team switches to other work and leaves the obstacle until it clears itself :: Avoiding it is not swarming.
+- The most senior member takes it on alone while the others carry on as before :: Swarming is a shared effort.
 = Concentrating effort can clear a blocker fast.
 ~ Three developers pair and mob on a failed build.
 ! Swarm definition

@@ -50,7 +50,7 @@ An environmental permit officer has never stated what she expects from a pit exp
 
 # P5 A B healthcare K 2
 Which practice helps a team learn users' expectations early on an agile project?
-+ Explore that concern with the client and agree whether it should now become a requirement :: Joint writing surfaces needs and conditions.
++ Write user stories together with users and record their acceptance conditions :: Joint writing surfaces needs and conditions.
 - Keeping users away from the team until the first release is fully complete :: This delays learning.
 - Copying the stories used on a similar system built for another organisation :: Their users may differ.
 - Asking the architect to decide what users are likely to want from each screen :: The architect is not the user.
@@ -180,7 +180,7 @@ In a joint session, two groups argue about whether a feature belongs in the firs
 
 # P5 H E engineering S 3
 A power utility and a city authority share a cable tunnel project. The utility's expectations are contractual; the city's are political and shifting. What is the best way to keep them aligned?
-+ Arrange for them to weigh the goals together and agree an order, escalating if they still cannot :: Regular testing exposes drift while commitments stay visible.
++ Review the city's changing priorities with both parties at set points against the utility's commitments :: Regular testing exposes drift while commitments stay visible.
 - Freeze the city's expectations in the contract so that no later shift can affect the design :: Political priorities cannot be frozen.
 - Deal with each party separately so that the utility never hears the city's changing views :: Separation lets them diverge.
 - Redesign the tunnel each time the city announces a change in its priorities to the public :: Uncontrolled change.
@@ -280,7 +280,7 @@ An experienced predictive-project sponsor is sceptical of iterative delivery for
 
 # P5 P B mining S 4
 What is the best reason for a project manager to mentor a stakeholder who is new to projects?
-+ Invite her to help shape and review two short iterations and then compare the results herself :: Capability supports sound involvement.
++ So that the stakeholder can take part in decisions with real understanding :: Capability supports sound involvement.
 - So that she will stop asking questions of the team once the work has started :: Questions should continue.
 - So that the project manager can make every later decision on her behalf :: The opposite of the aim.
 - So that she will approve documents without needing to read them closely :: Uninformed approval is risky.
@@ -320,7 +320,7 @@ A project manager scores three stakeholders as power plus interest, each from 1 
 
 # P5 A E healthcare S 1
 A clinical trials platform groups stakeholders by department. Conflicts arise within departments between those who enter data and those who analyse it. What grouping would serve better?
-+ By which of them can most affect, or be most affected by, the outcomes at the current stage :: Expectations follow tasks more than reporting lines.
++ By what each person does with the data and needs from the platform :: Expectations follow tasks more than reporting lines.
 - Grouping by seniority inside each department, with department heads speaking for all :: Seniority does not explain the conflict.
 - Keeping departments as the groups and holding more meetings within each of them :: The structure causing confusion stays.
 - Grouping by the date on which each person first joined the clinical trial work :: Join date is irrelevant to needs.
@@ -341,7 +341,7 @@ A transport ministry's stakeholders give expectations freely in private but not 
 # P5 P V healthcare S 2
 A hospital kitchen rebuild has a brief that describes equipment in detail but says nothing about serving meals during the works. Why should this be raised?
 + Because ward staff and patients will almost surely expect meals to continue throughout the works :: Implicit expectations can be the most critical.
-- Equipment lists are never accepted as part of a brief by hospital boards of directors :: Untrue.
+- Because the equipment cannot be chosen until the number of meals served during the works is known :: Equipment for the finished kitchen does not depend on it.
 - A brief that omits any subject is invalid and must be withdrawn and then reissued :: Too extreme.
 - The supplier will be unable to order equipment until meal service is described :: Ordering does not depend on it.
 = Look for expectations so obvious that nobody wrote them down.
@@ -361,9 +361,9 @@ What is a good first question when asking a new stakeholder about her expectatio
 # P5 P I mining N 3
 A haul road project has a stated aim to "improve safety". The safety officer expects fewer vehicle interactions; the operations manager expects faster cycles. Why must this be settled before design?
 + Because the two different aims may well call for quite different road layouts to be designed :: Design choices depend on which outcomes are sought.
-- Safety aims cannot be included in a road design that also mentions speed :: Both can often coexist.
-- The operations manager's aim will lapse once the road design has been drawn :: It will not.
-- Designers are not permitted to consider more than one aim at a time :: Untrue.
+- Because safety aims always override speed, so the operations aim has to be removed first :: Safety matters greatly, but both aims can often be served.
+- Because the manager with the larger budget will otherwise be able to overrule the officer later :: Budget size does not settle the intended outcome.
+- Because designers need a single numerical target before they can start any drawing at all :: Early drawings can begin; the issue is which outcome is wanted.
 = Settle expected outcomes before they are built into the design.
 ~ Separate light vehicle lanes add safety but also cost.
 ! Outcome conflict
@@ -390,7 +390,7 @@ After an alignment workshop, a stakeholder who agreed says she felt pushed and n
 
 # P5 P B it K 1
 Which of these is an external stakeholder of a company's payroll system project?
-+ Hear her concern, test whether anything was missed and reopen it with the group if needed :: It is outside the organisation.
++ The tax authority that receives the payroll filings :: It is outside the organisation.
 - The payroll clerks who will run the system each month :: They are internal users.
 - The head of human resources who sponsors the work :: An internal sponsor.
 - The company's own service desk that will support it :: Internal support.
@@ -440,7 +440,7 @@ A housing client's representative asks why the foundations follow a fixed plan w
 
 # P5 A V it S 2
 Stakeholders give long feature lists when asked what they expect. Which follow-up best shows what they truly need?
-+ Take the options and their likely effects to whoever has authority to settle such disputes :: Consequences separate needs from wishes.
++ Ask what would happen to their work if each item were missing :: Consequences separate needs from wishes.
 - Ask them to add as many further features as they can think of before the deadline :: Lengthens the list without insight.
 - Ask the developers to estimate all items and discard the most expensive ones :: Cost does not show need.
 - Ask for each item to be marked as essential by the person who proposed it :: Everything is likely to be marked essential.
@@ -490,7 +490,7 @@ What is the most direct way to learn what a pharmacy manager expects from a stoc
 
 # P5 A I engineering S 1
 On an adaptive hardware project, what should prompt the team to update its view of stakeholder groups?
-+ Show him what each milestone actually proves and why that is a firmer signal of progress :: Analysis is continuous.
++ A new increment, discovery or change that brings in or affects different people :: Analysis is continuous.
 - Only a formal instruction from the sponsor, issued in writing to the team :: Too restrictive.
 - The closing of the project, when lessons are gathered from all of those involved :: Too late to be useful.
 - A fault found in a prototype during the most recent round of bench testing :: A fault alone changes no stakeholder.
@@ -530,7 +530,7 @@ A pilot ward wants features tailored to its routine; other wards expect a standa
 
 # P5 P I construction S 2
 Which is the best evidence that the project manager has identified a client's expectations correctly?
-+ Ask which problem each listed item solves and what would happen if it were left out :: Confirmation of specific criteria shows understanding.
++ The client has reviewed specific success criteria and agreed that they reflect its aims :: Confirmation of specific criteria shows understanding.
 - The client has attended every meeting that the project has arranged so far :: Attendance shows interest only.
 - The team members all agree that they know what this kind of client wants :: The team's view is not the client's.
 - The project charter has been approved and filed in the document system :: A charter is high level.
@@ -560,7 +560,7 @@ A client's engineers, operators and accountants each gave expectations for a pla
 
 # P5 A I government S 3
 Stakeholders agree priorities at quarterly planning, then each lobbies developers during the quarter. What should the project manager do?
-+ Bring every ward in to agree which features are common and which may vary from ward to ward :: A single agreed route protects alignment.
++ Agree one route through the product owner for new requests and explain it to everyone :: A single agreed route protects alignment.
 - Let developers accept whatever they are asked, as this keeps people contented :: Erodes the agreed priorities.
 - Forbid stakeholders from speaking to developers about any subject at all :: Too restrictive.
 - Replan the whole quarter each time any stakeholder speaks to a developer :: Constant churn.
@@ -570,7 +570,7 @@ Stakeholders agree priorities at quarterly planning, then each lobbies developer
 
 # P5 H I healthcare S 1
 A home care programme lists family carers as "other". They will enter daily observations into the new system. What should change?
-+ Help to arrange a mentor whom she will accept and remain available to her if she wishes :: Those who use the system need deliberate analysis.
++ Identify carers as a distinct group and study how they will use the system :: Those who use the system need deliberate analysis.
 - Keep them under "other", since they are not employed by the care provider :: Employment does not determine importance.
 - Ask care staff to enter the observations so carers can be left off the register :: Redesigns the process to avoid analysis.
 - Record them once the system is live and their use of it can be measured :: Too late.

@@ -98,7 +98,7 @@ A schedule lists activities as single items such as "do design", lasting five mo
 ~ "Issue pump layout" replaces part of "do design".
 ! Activity decomposition
 
-# R8 H I government S 1
+# R8 A I government S 1
 A licensing authority needs a fixed public launch date, but screen features can vary. How should the schedule handle this?
 + Hold the date, order features by value and drop the lowest ones if time runs short :: Scope is the variable when time is fixed.
 - Hold both the date and every feature, and plan overtime from the first week onwards :: It leaves no flexibility.
@@ -128,7 +128,7 @@ A release plan assigns every story to a specific sprint for the next year. Each 
 ~ Later quarters show themes only.
 ! Release planning
 
-# R8 H B healthcare S 1
+# R8 P B healthcare S 1
 A task needs a particular surgeon's advice, and she is available only on Tuesdays. What should the schedule reflect?
 + Her resource calendar, so that the activity falls when she is available :: Availability affects dates.
 - A standard five-day working week, on the assumption that she will somehow make time :: It is unrealistic.
@@ -178,7 +178,7 @@ A schedule shows large total float on many activities, yet the team is always ru
 ~ Linking "cable pull" to "energise" removes 20 days of false float.
 ! Open ends
 
-# R8 H B it S 1
+# R8 A B it S 1
 What is the purpose of a release plan in adaptive work?
 + To forecast which value may be delivered by when :: It gives a revisable view across iterations.
 - To assign every task to a named person for a year :: That is not its purpose.
@@ -288,7 +288,7 @@ Several teams on one product run sprints of different lengths, and integration i
 ~ All teams end sprints on alternate Thursdays.
 ! Common cadence
 
-# R8 H I it S 2
+# R8 P I it S 2
 Your project needs a network upgrade that another project is delivering. How should this appear in your schedule?
 + As an external dependency with a named contact and a tracked date :: It is outside your control but affects your plan.
 - As an internal task assigned to one of your developers to complete :: Your team does not do that work.
@@ -298,7 +298,7 @@ Your project needs a network upgrade that another project is delivering. How sho
 ~ "Upgrade complete" links to load testing.
 ! External dependency
 
-# R8 H V mining S 2
+# R8 P V mining S 2
 Two projects both plan to use the site's only high-voltage electrician in March. Neither project manager can outrank the other. What should you do?
 + Agree a sequence with the other manager, taking it to the portfolio level if unresolved :: Shared resources need coordinated priority.
 - Book the electrician first and say nothing, so that your own project is protected :: It damages the wider organisation.
@@ -328,7 +328,7 @@ Four agile teams depend on one another's services, and surprises appear mid-spri
 ~ A board links stories across teams.
 ! Cross-team planning
 
-# R8 H B construction K 2
+# R8 P B construction K 2
 Two projects share a loading bay. What is the main reason to exchange schedules early?
 + To find clashes while dates can still be moved :: Early sight keeps options open.
 - To prove which project has the better planner :: That is not the aim.
@@ -338,7 +338,7 @@ Two projects share a loading bay. What is the main reason to exchange schedules 
 ~ Steel delivery and plant removal are moved apart.
 ! Schedule coordination
 
-# R8 H V engineering S 2
+# R8 P V engineering S 2
 A supplier project feeding yours reports "green", but its milestones have moved three times. Your critical path depends on its delivery. What should you do?
 + Ask for evidence of progress against interim milestones and plan a response to delay :: Status colour alone is not assurance.
 - Accept the green status, because each project manager is responsible for the reporting :: Your project carries the consequence.
@@ -348,7 +348,7 @@ A supplier project feeding yours reports "green", but its milestones have moved 
 ~ Drawings issued, material ordered, fabrication started.
 ! Dependency assurance
 
-# R8 H E healthcare S 2
+# R8 P E healthcare S 2
 A hospital programme runs five projects that all need ward access. Each plans its own disruption, and wards complain of constant work. What should the project manager propose?
 + A joint access calendar with the ward leads, grouping work into agreed windows :: The operational limit is shared by all projects.
 - Each project to keep its own plan but to send wards a notice the day before :: Disruption would not reduce.
@@ -368,7 +368,7 @@ A partner team works in a predictive way and needs your interface specification 
 ~ Version one is frozen; new fields are optional.
 ! Interface agreement
 
-# R8 H I government S 2
+# R8 P I government S 2
 A road project and your drainage project cross at one junction. Each plans to excavate it separately. What should the project manager do?
 + Coordinate the sequence and consider one shared excavation :: It avoids rework and repeated disruption.
 - Excavate first and let the road team dig the junction again afterwards :: The public bears double disruption.
@@ -378,7 +378,7 @@ A road project and your drainage project cross at one junction. Each plans to ex
 ~ Pipes are laid before the road base.
 ! Interface coordination
 
-# R8 H I it S 2
+# R8 P I it S 2
 A programme manager moves a shared test environment booking from your project to a more urgent one. Your testing is on the critical path. What should you do?
 + Assess the delay, explore alternatives and report the effect on your milestones :: Priorities are legitimate, but their effects must be known.
 - Use the environment anyway at night without telling the other project :: It may corrupt their testing.
@@ -408,7 +408,7 @@ Your team can finish a feature this sprint, but the department that must test it
 ~ A testable feature moves up instead.
 ! Downstream capacity
 
-# R8 H B mining S 2
+# R8 P B mining S 2
 A power line project by a utility will energise your new plant. Its dates are set by the utility alone. What should you do in your schedule?
 + Link commissioning to the utility's date and track it with an agreed contact :: The external event drives your work.
 - Set the energising date yourself so that it suits the plans of your commissioning team :: You do not control it.
@@ -418,7 +418,7 @@ A power line project by a utility will energise your new plant. Its dates are se
 ~ Monthly call with the utility's planner.
 ! External milestones
 
-# R8 H B it K 2
+# R8 A B it K 2
 What does a dependency board used by several teams mainly show?
 + Which work in one team waits on work in another :: It highlights links and timing.
 - The salary of each person in every team :: It is not a finance record.
@@ -498,7 +498,7 @@ Your factory fit-out depends on a building project whose manager shares only mon
 ~ Floor sealed, power live and lift working.
 ! Handover coordination
 
-# R8 H I it S 2
+# R8 A I it S 2
 A data team's work feeds both your project and another, and both ask for "highest priority". What should the project manager seek?
 + A single ordered queue agreed by those who set priorities for both projects :: The team needs one clear order.
 - A private arrangement with one data engineer to work on your items first :: It undermines the team.
@@ -518,7 +518,7 @@ A vendor's quarterly updates to a shared system break your team's work each time
 ~ A test run is scheduled on the preview version.
 ! Vendor release calendar
 
-# R8 H B government K 2
+# R8 P B government K 2
 Who should normally be consulted when your schedule depends on another project's deliverable?
 + That project's manager or the delivery owner :: They control and forecast the date.
 - Only your own team, who use the deliverable :: They do not control it.
@@ -568,11 +568,11 @@ A hardware team and a software team never attend each other's reviews and keep d
 ~ A connector change is heard a sprint earlier.
 ! Liaison members
 
-# R8 H V healthcare S 2
+# R8 P V healthcare S 2
 Your go-live falls in the same week as another project's major change to the patient booking system. Both need the same support desk. What should you do?
 + Raise the collision and agree whose date or support plan changes :: The support capacity cannot absorb both unplanned.
 - Keep your date, since your schedule was approved before theirs was :: Order of approval does not solve capacity.
-- Keep your date and tell your users to contact the other project's desk :: It is the same desk.
+- Keep your date and ask users to hold their questions until the other change has settled :: Users would lack support when they need it most.
 - Delay your go-live by six months without discussing it with anyone :: It is unilateral.
 = Check go-live dates against other changes to operations.
 ~ Your launch moves a fortnight.

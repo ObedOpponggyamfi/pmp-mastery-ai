@@ -72,7 +72,7 @@ A three-year programme reviewed its external environment only at start-up. What 
 A drug supplier's price rises by 8% for your trial. Drugs cost 250,000 of the remaining budget, and contingency available for this is 15,000. What is the shortfall?
 + 5,000 more than the contingency can cover :: 8% of 250,000 is 20,000, less 15,000 leaves 5,000.
 - 20,000 more than the contingency can cover :: 20,000 is the whole increase before contingency.
-- 10,000 more than the contingency can cover :: 10,000 would need only 10,000 of contingency.
+- 10,000 more than the contingency can cover :: 10,000 assumes that only 10,000 of contingency is available.
 - 1,200 more than the contingency can cover :: 1,200 applies 8% to the contingency.
 = Quantify an external price change before escalating.
 ~ A request for 5,000 goes to the change authority.
@@ -209,9 +209,9 @@ Your team is building a haul optimisation tool for diesel trucks. The company an
 ! Technology transition
 
 # B8 H E government S 3
-A border rule change means imported equipment now needs a 12-week permit before installation, and installation has 5 weeks of total float. The permit cannot start until a design is frozen in 3 weeks. Crashing the design can save 2 weeks at some cost. What is the best course?
+A border rule change means imported equipment now needs a 12-week permit before installation. The permit cannot start until the design is frozen in 3 weeks, which is also when installation was due to start, with 5 weeks of total float. Crashing the design can save 2 weeks at some cost. What is the best course?
 + Present the expected slip and the cost of options, including partial early permits if lawful :: Even with crashing the float cannot absorb the permit, so a decision is needed.
-- Crash the design and report that the problem is solved, as float will cover the rest :: 1 week plus 12 is still well beyond the 5 weeks of float.
+- Crash the design and report that the problem is solved, as float will cover the rest :: Installation could start in week 13 at best, well after its latest start in week 8.
 - Order the equipment without a permit so that it is waiting at the border on time :: This breaks the new rule.
 - Wait until the permit is refused or granted before saying anything to the sponsor :: Options close while waiting.
 = Test whether float really absorbs an external delay.
@@ -241,15 +241,15 @@ A heatwave forecast for the season will limit outdoor work hours by law. Your ag
 # B8 H B it A 4
 Which item is the best trigger for reviewing a product's assumptions about its market?
 + An agreed indicator, such as a rival launch or a fall in sign-ups, crossing a set level :: Defined indicators prompt timely review.
-- The anniversary of the date on which the first team member joined the project :: This has no link to the market.
-- The completion of the annual office furniture audit by the facilities team :: This is irrelevant.
-- A request from a developer to change the code editor used by the team :: This is an internal tool matter.
+- The end of each release, whether or not anything in the market has changed :: A release date can be far from the moment an assumption fails.
+- A remark from the sponsor that a competitor seems to be doing well :: Waiting for a remark is reactive and has no set measure.
+- A drop in the team's velocity across two iterations in a row :: Velocity reflects delivery, not the market.
 = Define signals that prompt a review.
 ~ Sign-ups fall 15% over two months.
 ! Review triggers
 
 # B8 P E manufacturing S 3
-A new energy price cap ends just as your plant project is completing. Running costs of the chosen furnace would rise by half. An efficient furnace needs a design change costing 10% of budget. What should you do?
+An energy price cap ends just as your plant project is completing. Running costs of the chosen furnace would rise by half. An efficient furnace needs a design change costing 10% of budget. What should you do?
 + Compare whole-life costs of both designs and put the change to the sponsor with a recommendation :: The decision turns on benefits after delivery, not build cost alone.
 - Keep the approved furnace, since running costs belong to operations and not the project :: The business case depends on running costs.
 - Fit the efficient furnace at once and seek approval when the extra cost appears :: Unapproved change bypasses control.

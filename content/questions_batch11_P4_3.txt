@@ -71,9 +71,9 @@ What is the main risk of reducing engagement with a stakeholder once they have b
 # P4 A B healthcare S 1
 A team building a home dialysis reminder app lists patients and nephrologists. Which other group is most likely to matter and be missed?
 + Family carers who help patients carry out treatment at home :: They shape daily use of the product.
-- Hospital parking staff who see the patients when they arrive for their appointments at clinic :: They have no link to home reminders.
-- The payroll team that pays the nephrologists and nurses who work in the renal unit each month :: Their stake is not affected.
-- The hospital's catering supplier :: It is unrelated to the product.
+- Clinic receptionists who book the patients' routine appointments and send them letters :: They have little to do with treatment at home.
+- The hospital finance team that reports the cost of the home dialysis service each quarter :: Their interest in daily reminders is slight.
+- Researchers who may later study the app's adherence data :: Their interest is later and indirect.
 = Consider who supports or acts for the primary user.
 ~ A daughter sets the alarms for her father.
 ! Secondary users

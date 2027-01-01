@@ -30,7 +30,7 @@ A site needs explosives delivery. Only a licensed transporter may carry them. Wh
 
 # R5 P B engineering K 1
 Which is the best description of a statement of work for a procurement?
-+ A description of what the seller is to provide, in enough detail to offer it :: Sellers use it to decide whether and how they can respond.
++ A description of what the seller is to provide, in enough detail for sellers to judge whether they can offer it :: Sellers use it to decide whether and how they can respond.
 - A statement of the money that the buyer holds back until the warranty period ends :: That is retention.
 - A list of the buyer's staff who will attend progress meetings with the seller :: This is not the substance of the work.
 - A formal record of why the project was approved :: That is found in the business case or charter.
@@ -548,7 +548,7 @@ A dispute over a variation cannot be settled by the two site teams. The contract
 ~ Two directors meet within fourteen days.
 ! Stepped dispute resolution
 
-# R5 A I it S 5
+# R5 H I it S 5
 Renewal talks with a well-performing vendor are near. The team wants to keep it; finance wants a lower rate. What should the project manager bring to the talks?
 + Evidence of value delivered, market rates and options that could be traded :: Facts and options support a fair and durable deal.
 - A threat to move to a rival, even though no rival has been looked at or approached :: A bluff is easily exposed.
@@ -579,7 +579,7 @@ A contractor asks to accelerate for a bonus, to recover delay that was its own f
 ! Acceleration requests
 
 # R5 A V manufacturing N 2
-A team asks to engage a supplier it already likes through a quick extension of an old contract for unrelated new work. What is the main problem?
+An agile team asks to engage a supplier it already likes through a quick extension of an old contract for unrelated new work. What is the main problem?
 + The new work falls outside the contract's scope and should be competed or justified :: Extensions cannot be used to avoid competition.
 - The supplier will be too busy to take on any work beyond what it is doing at present :: Nothing indicates this.
 - An extension always costs more in administration than running a completely new tender :: It usually costs less, which is the temptation.

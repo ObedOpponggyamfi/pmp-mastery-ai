@@ -381,9 +381,9 @@ A stakeholder register names a residents' association, but no one on the project
 # P4 P V it S 1
 A firewall replacement is classed as "internal only" and the project manager lists the network team and security. Which omission is most serious?
 + Business units and partners whose traffic passes through the firewall :: They bear the effect of any rule that is lost.
-- The finance officer who will process the invoice for the new firewall appliance when it arrives :: A minor administrative stake.
-- The facilities staff who will dispose of the packaging and the old rack-mounted hardware :: Their interest is very small.
-- The staff newsletter editor who may wish to mention that the replacement has happened :: This is not a serious omission.
+- The procurement officer who negotiated the price and support terms for the new appliance :: A real but narrow commercial stake.
+- The facilities staff who manage power, cooling and rack space where the appliance will sit :: They matter for installation, but bear little of the risk.
+- The appliance vendor's support team, which will be called if a fault appears after cut-over :: Useful to involve, but it does not depend on the traffic.
 = Identify who depends on what is being changed.
 ~ A partner's order feed uses an old port nobody documented.
 ! Dependency-based identification

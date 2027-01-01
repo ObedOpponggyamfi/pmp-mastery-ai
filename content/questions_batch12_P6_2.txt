@@ -151,7 +151,7 @@ A client expects a water treatment upgrade to end a seasonal odour. The approved
 # P6 A I government S 2
 A product owner for a benefits agency accepts stories without checking them against the agency's goal of fewer phone calls. What should the project manager suggest?
 + Add the goal to reviews and track call volumes after each release :: Outcome checks keep work pointed at expectations.
-- Stop accepting stories until the phone calls have reached zero :: Unrealistic.
+- Require each story to show a measured fall in calls before it can be accepted :: Effects often appear only after release.
 - Transfer acceptance from the product owner to the development team :: Removes customer ownership.
 - Count the accepted stories each sprint and report the total to the agency :: Output is not outcome.
 = Tie acceptance to the outcome the customer seeks.
@@ -223,7 +223,7 @@ A client expects a quiet generator room. The design meets the legal noise limit,
 + Show the client the predicted level and agree whether more attenuation is wanted :: A legal limit may not match the expectation.
 - Proceed, since compliance with the legal limit fully discharges the project's duty :: The customer may be dissatisfied.
 - Add the most costly enclosure available without asking, to avoid a later complaint :: Unapproved cost.
-- Suggest that the office staff wear hearing protection while the generator runs :: Unreasonable.
+- Plan generator tests for hours when the office is closed and leave the design as it is :: This assumes an answer the client has not agreed.
 = Compliance and satisfaction are different tests.
 ~ A sound demonstration compares two levels.
 ! Compliance and satisfaction

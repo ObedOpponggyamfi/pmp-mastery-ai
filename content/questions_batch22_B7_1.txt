@@ -1,7 +1,7 @@
 # B7 P B government K 1
 Which source gives the most reliable picture of how decisions are really made in an organisation?
-+ Watching how several recent decisions were really taken, and who shaped each of their outcomes :: Behaviour shows the real decision path, which may differ from the formal one.
-- Reading the values statement that the board published for all staff, partners and suppliers to follow :: Stated values describe hopes more than daily practice.
++ Watching how several recent decisions were really taken, and who shaped each one :: Behaviour shows the real decision path, which may differ from the formal one.
+- Reading the values statement that the board published for staff, partners and suppliers :: Stated values describe hopes more than daily practice.
 - Studying the organisation chart to see which manager sits above each team :: A chart shows reporting lines but not informal influence.
 - Checking the governance manual for the approval limits set at every level of management :: Rules show what should happen, which is not always what does.
 = Culture is read from behaviour as much as from documents.
@@ -271,7 +271,7 @@ Two units will share one platform. One values speed and accepts small faults; th
 # B7 P B general S 2
 Your organisation announces a new strategy. What is the first question to ask about your current project?
 + Does the project still support what the organisation has now decided that it wants to achieve? :: Strategic alignment decides whether the work remains worthwhile.
-- Can the project's logo, templates and status reports be updated to carry the new strategy's name? :: Branding does not establish alignment.
+- Is the project still on course for the scope, dates and budget approved in its charter? :: Delivering to plan says nothing about whether the result is still wanted.
 - How much of the budget can be spent before anyone reviews the project again? :: This avoids review.
 - Which team members would prefer to move to a project named in the new strategy? :: Preferences come after the alignment question.
 = Projects exist to serve organisational goals.
@@ -292,7 +292,7 @@ A release put a new booking screen in six clinics. Use is 90% in five and 20% in
 A new approval workflow will remove a supervisor's signature from small payments. Supervisors say they are being sidelined. What should the project manager help to arrange?
 + A clear account of their new role and duties, agreed in advance with their managers :: People cope better when they know what replaces the old duty.
 - A delay to the workflow until all of the supervisors have moved on to other posts :: Waiting indefinitely gives up the benefit.
-- A hidden second approval screen that has no effect on whether a payment is released :: A sham control deceives people and wastes time.
+- A temporary second signature step so that supervisors still feel involved in payments :: A token control adds delay and does not settle their future role.
 - A statement that no role in the organisation is affected by the new workflow at all :: This is untrue and will damage trust.
 = Address what people lose, not only what they gain.
 ~ Supervisors review exception reports each week.
@@ -343,7 +343,7 @@ A mine's new planning product will make dispatchers' personal shortcuts unnecess
 + Ask her privately what the product gets wrong and invite her to help shape the next release :: Her expertise and influence can both improve the product and change the mood.
 - Ask her manager to move her to another role until the product is well established :: Removing a respected expert loses knowledge and angers others.
 - Answer each of her remarks in the control room so that colleagues hear the project's side :: Public contests raise the stakes and harden views.
-- Give her a bonus for each week in which she makes no negative comment about the product :: Buying silence leaves the doubts unaddressed.
+- Give her early access to the product and leave her to come round to it in her own time :: Access without listening leaves her concerns unanswered.
 = Influential critics often hold knowledge worth using.
 ~ Her shortcut for wet-weather routing becomes a backlog item.
 ! Informal influence
@@ -353,7 +353,7 @@ Which statement best describes operational readiness before a go-live?
 + The people, processes and support needed to run the product are all in place :: Readiness covers the organisation, not just the software.
 - The development team has finished writing every item that was listed in the first plan :: Finished code is only one part of readiness.
 - The supplier has sent its final invoice and the purchase order has been fully closed :: Payment says nothing about running the product.
-- The project manager has been assigned to a new project starting the following month :: This is unrelated to readiness.
+- The product has passed acceptance testing and the sponsor has signed to accept it :: Acceptance confirms the product, not that the organisation can run it.
 = A working product can still fail in an unready organisation.
 ~ The help desk has answers to the ten likeliest questions.
 ! Operational readiness
@@ -452,7 +452,7 @@ Midway through a shared services project, leaders decide to move the affected te
 A new handover process will move defect closure from the project team to the estates team. Estates staff have not seen the defect tool. What should you plan?
 + Joint working between both teams on live defects before responsibility passes :: Shared practice transfers skill and ownership.
 - A handover email with a link to the tool's user manual on the final day of the project :: A late link leaves them unprepared.
-- Keeping the project team in charge of defects for the whole life of the building :: Projects are temporary.
+- Keeping the project team on defects until the last is closed, then handing over :: The estates team would take over without having practised the work.
 - Closing all defects as accepted before the estates team can see how many remain :: This hides faults and harms the client.
 = Transition work to operations gradually and openly.
 ~ Estates staff close ten defects with a project engineer beside them.
@@ -503,7 +503,7 @@ Why does support after go-live belong in the change plan?
 + Many difficulties appear only when people use the change in real work :: Early help prevents a return to old habits.
 - The supplier's warranty becomes invalid unless the project team stays on site :: Warranties do not normally require this.
 - Support after launch replaces the need to train people before the launch date :: Both are needed.
-- It lets the project postpone its closure for as long as the budget has money left :: Support should have a defined end.
+- It lets the team add the features that were deferred before the launch date :: Support helps people use the change; new scope still needs approval.
 = Adoption is still fragile just after launch.
 ~ A help point is staffed for the first two month ends.
 ! Post-launch support

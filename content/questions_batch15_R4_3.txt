@@ -251,7 +251,7 @@ A sponsor asks each developer to log hours against individual features to prove 
 # R4 H I mining S 1
 A resource plan for a hybrid sampling programme lists geologists and drill crews. Samples pile up waiting for assay. What was probably overlooked?
 + Laboratory capacity and turnaround :: Downstream resources limit the flow.
-- The colour of the core trays in which the samples are carried from the rigs to the storage shed :: This is irrelevant.
+- Storage space at the site for the samples that are still waiting to be sent for assay :: Storage holds the queue but does not shorten it.
 - An extra geologist to log core faster :: This would add to the pile.
 - A second site office :: Offices do not assay samples.
 = Plan resources for the whole chain of work.
@@ -329,11 +329,11 @@ A benefits system programme has funding for ten people. The predictive data conv
 ! Capacity shifting
 
 # R4 P E it C 2
-A task has an effort of 60 person-days. One person would take 60 days. Each added person costs 10 percent of one person's output in coordination. Two people therefore give 1.9 units of output. About how long do four people take, if they give 3.4 units?
+A task has an effort of 60 person-days. One person would take 60 days. Every pair of people who must coordinate loses 10 percent of one person's output. Two people therefore give 1.9 units of output. About how long do four people take, if they give 3.4 units?
 + About 18 days :: 60 divided by 3.4 is 17.6.
 - Exactly 15 days, because four people share the 60 person-days of effort equally between them :: Coordination loss is ignored.
 - About 32 days, dividing 60 by the 1.9 units that two people give :: That is for two people.
-- About 24 days, allowing 60 percent to be lost :: The stated output is 3.4.
+- About 16 days, dividing 60 by 3.7, as if each added person caused only one loss :: Four people form six pairs, which leaves 3.4 units.
 = Duration does not fall in direct proportion to people added.
 ~ 60 / 3.4 = 17.6 days.
 ! Coordination overhead

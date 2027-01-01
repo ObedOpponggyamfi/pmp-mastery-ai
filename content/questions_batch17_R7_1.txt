@@ -58,7 +58,7 @@ A team building a booking app has no users on hand and guesses what "reliable" m
 ~ Losing a saved booking may matter far more than a slow photo.
 ! Early user feedback
 
-# R7 H V government S 1
+# R7 P V government S 1
 Two agencies will share a permit platform. One defines a complete application as all fields filled; the other also requires verified documents. What should the project manager do first?
 + Bring both agencies to one agreed definition, noting any legal differences that must remain :: A shared platform needs a shared acceptance rule.
 - Build to the stricter definition for everyone without telling the less strict agency :: It changes their process without consent.
@@ -98,7 +98,7 @@ A conveyor upgrade must reach an availability target. Operations counts planned 
 ~ Ten hours of planned shutdown can decide pass or fail.
 ! Operational definitions
 
-# R7 H I construction S 1
+# R7 P I construction S 1
 Tenants of a new office block say comfort matters most. The design brief lists only floor area and budget. What should the project manager do?
 + Work with tenants to express comfort as targets for temperature, noise and daylight :: Targets let designers design and testers test.
 - Keep to area and budget, since comfort is personal and cannot be written as a requirement :: Much of comfort can be measured.
@@ -178,7 +178,7 @@ Which is the best way to learn the quality needs of surgeons who cannot attend l
 ~ Watching reveals that gloves make small buttons unusable.
 ! Observation
 
-# R7 H B mining S 1
+# R7 P B mining S 1
 A new shift-report tool must work for supervisors underground. What is the most suitable source for its quality requirements?
 + Supervisors who will use it, together with site safety and records rules :: Users and rules define what is fit.
 - The software vendor's brochure, which describes features that other sites like :: Marketing is not a site requirement.
@@ -303,7 +303,7 @@ A fit-out team works in two-week cycles. The client changes its view of finish q
 + Agree a mock-up room as the physical standard for later cycles :: A sample gives a shared reference.
 - Stop inviting the client to walk-throughs until all rooms are completely finished :: Disagreement would surface too late.
 - Accept each new view and rework earlier rooms to match it at no charge :: Rework would never end.
-- Refer the client to the drawings, which set out the layout but not the finish :: They cannot settle finish quality.
+- Refer the client to the drawings and specification, and decline further comments on finish :: The wording has already proved open to differing views.
 = A physical sample can define quality where words fail.
 ~ Paint, joints and fittings are approved in one room.
 ! Reference sample
@@ -318,7 +318,7 @@ Which of these is a quality metric for a help line?
 ~ Target: at least 90 per cent, measured weekly.
 ! Quality metrics
 
-# R7 H E it S 1
+# R7 P E it S 1
 A migration project promises "no data loss". Testers compare record counts, which match, yet users later find truncated addresses. How should the requirement have been stated?
 + As field-level reconciliation rules with sampling of content, not only counts :: Completeness of rows does not show integrity of values.
 - As a larger number of record count checks run at more points during the migration :: Counts would still match.
@@ -351,7 +351,7 @@ A product owner accepts a story although the security criterion was not checked,
 # R7 P V engineering S 1
 A customer asks for a battery pack that lasts "a long time". Engineering proposes "2,000 cycles". What is still missing for a sound requirement?
 + The test conditions and the capacity that must remain at 2,000 cycles :: Cycle life depends on how it is measured.
-- The names of the engineers who will be responsible for assembling each of the battery packs :: Assignment does not define performance.
+- The unit price and the delivery date for each of the battery packs that are to be supplied :: Commercial terms do not define performance.
 - A more impressive cycle number, so that the customer is reassured about durability :: A bigger figure is still undefined.
 - A statement that the packs are of high grade :: Grade is not a test criterion.
 = A target needs conditions and a pass level.
@@ -452,7 +452,7 @@ What should the project manager do to make sure quality activities are not squee
 A process has specification limits of 20 and 30 mm. It is centred at 25 mm with a standard deviation of 2.5 mm. What does this tell the quality planner?
 + Even when centred, it will often produce parts outside specification :: Limits lie only two standard deviations from the mean, so about 5 per cent fall outside.
 - It is highly capable, because the process mean sits exactly in the middle of the limits :: Centring does not offset wide variation.
-- It needs only less frequent sampling, since its average meets the nominal value :: The spread is the problem.
+- It can safely be sampled less often, since its average meets the nominal value :: The spread is the problem.
 - It will never exceed the limits while no point is outside control limits :: Control limits are not specification limits.
 = Capability depends on spread as well as centring.
 ~ Here Cp is 10 divided by 15, about 0.67.
@@ -468,7 +468,7 @@ A team wants quick warning when new code breaks existing features. What should i
 ~ Each commit triggers the login and payment tests.
 ! Regression testing
 
-# R7 H B general K 2
+# R7 P B general K 2
 What is the main purpose of a quality audit?
 + To check whether agreed processes are followed and are effective :: Audits examine how work is done.
 - To accept or reject each finished item against its specification :: That is inspection.
@@ -548,7 +548,7 @@ A hospital wants to understand where errors could enter the path of a blood samp
 ~ Two manual relabelling steps become visible.
 ! Flowchart
 
-# R7 H I it S 2
+# R7 P I it S 2
 A team's inspection tool passes units that users later reject. What should the project manager have the team check first?
 + Whether the tool is calibrated and measures what users actually care about :: A check is only as good as its measurement.
 - Whether the inspectors are working quickly enough to examine the planned number of units :: Speed does not explain false passes.

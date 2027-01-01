@@ -1,14 +1,14 @@
 # Question bank progress
 
-**706 of 10,000 questions exist.** The current goal is 5,000 more than the first 248; 458 of those are written.
+**5,248 of 10,000 questions exist.** The goal of 5,000 more than the first 248 is met.
 
 All are original, written by AI and passed through the app's automatic checks. **None has been reviewed or approved by a PMP expert**, so all carry the status "AI reviewed".
 
 | Bank | Planned | Written |
 |---|---:|---:|
-| People | 3,000 | 216 |
-| Process | 4,000 | 274 |
-| Business Environment | 2,000 | 216 |
+| People | 3,000 | 1,616 |
+| Process | 4,000 | 2,024 |
+| Business Environment | 2,000 | 1,608 |
 
 ## Adding the next batch
 1. Write `content/questions_batchNN.txt` in the same layout as the existing files (about 100 to 200 questions). IDs follow file order, so add at the end and never reorder. The concept map and labs live in `content/concepts.txt` and `content/labs.txt`.

@@ -171,9 +171,9 @@ A new right-to-repair law will require spare parts for seven years. Your product
 # B8 H I finance S 4
 A programme's external review is done by the same three people using the same sources each time. What risk does this create?
 + Shared blind spots that go unnoticed :: A narrow group tends to see the same things.
-- The review will take much longer each month than it did when the programme first started work :: Familiarity usually speeds it up.
-- The sources may object :: Not a realistic risk.
-- The programme will lose the right to change its plan :: Review does not affect that right.
+- Reviews that grow longer each month as the same sources publish more material :: Length is a lesser concern than what the review never sees.
+- Too many signals to act upon :: A narrow set of sources tends to produce too few signals.
+- Ratings that swing widely between one month and the next :: The same people and sources make ratings more consistent, not less.
 = Refresh viewpoints and sources.
 ~ A customer-facing lead joins twice a year.
 ! Blind spots
@@ -361,9 +361,9 @@ Six months ago you judged a new hydrogen technology too immature and left it out
 # B8 P B construction S 1
 Which is an example of an economic factor that a building project should watch?
 + A sharp rise in the price of cement :: It is a market price change affecting cost.
-- A change to the sequence in which the project's own team has decided to carry out the site works :: This is an internal decision.
-- A new designer joins :: Internal resourcing.
-- A change to the project's report template :: Internal process.
+- A new method of making wall panels in a factory :: This is a technological factor.
+- A new rule limiting working hours on building sites :: This is a legal factor.
+- A shift in buyers' tastes towards smaller homes :: This is a social factor.
 = Economic factors include prices, rates and demand.
 ~ Cement rises 18% in a quarter.
 ! Economic factor
@@ -451,9 +451,9 @@ A global insurer stops covering the type of tailings facility in your design. No
 # B8 P B healthcare S 3
 A new rule affects your hospital project. Which two things should a recommendation compare for each option?
 + Effect on compliance and on project objectives :: Options must meet the rule and preserve value.
-- The number of pages in the rule and the date on which the team first read through it carefully :: These do not compare options.
-- The names of the people proposing each option and the length of time they have worked there :: Merit does not depend on this.
-- The font and the layout :: Presentation is not the point.
+- Its build cost and the size of the team that it would need :: Cost alone does not show whether the option complies or still delivers value.
+- How soon it could start and which supplier would carry it out :: Speed and supplier do not show whether the option meets the rule.
+- Its support among the team and the rework that it avoids :: Neither shows that the rule is met.
 = Compare options on what matters to the decision.
 ~ Option A complies sooner but costs more.
 ! Comparing options

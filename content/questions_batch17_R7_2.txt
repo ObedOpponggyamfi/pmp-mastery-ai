@@ -18,7 +18,7 @@ A team building a grants portal wants to catch integration faults between its wo
 ~ A stub returns realistic rejections as well as successes.
 ! Early integration
 
-# R7 H V construction S 2
+# R7 P V construction S 2
 A modular housing project builds bathroom pods in a factory while groundworks proceed on site. Where should the quality plan place its main check on pod fit?
 + At a trial fit of the first pod against as-built interface dimensions :: It tests the join before volume production.
 - At final handover, when every pod has already been installed in the completed building :: Rework would then be repeated many times.
@@ -88,7 +88,7 @@ A hospital kitchen refit needs assurance that refrigeration holds safe temperatu
 ~ Between 1 and 5 degrees for 48 hours with doors cycled.
 ! Performance test
 
-# R7 H B general K 2
+# R7 P B general K 2
 Which is an example of prevention rather than inspection?
 + Training installers on the method before work starts :: It stops defects from being made.
 - Measuring each installed unit against the drawing :: That is inspection after the work.
@@ -228,7 +228,7 @@ A team iterating on a toy design finds that a small part in the latest prototype
 ~ The part is moulded into the body in the next prototype.
 ! Safety in done
 
-# R7 H I government S 3
+# R7 P I government S 3
 A records system must delete personal files after a legal retention period, a rule the users find inconvenient. What should the project manager ensure?
 + That deletion is designed, tested and evidenced as a requirement of the system :: The legal rule must be built in and verified.
 - That users can switch off deletion for any file that they would prefer to keep indefinitely :: It would breach the retention rule.
@@ -323,7 +323,7 @@ What is the difference between a standard and a regulation?
 + A regulation is mandatory by law; a standard is often voluntary unless a law or contract requires it :: Their force differs.
 - A standard is mandatory by law, while a regulation is only advice issued by a trade body :: This reverses them.
 - A regulation applies only to products, while a standard applies only to the people making them :: Neither is limited that way.
-- There is no difference, since both are written by the project team for its own use :: Neither is written by the team.
+- There is no practical difference, since a project is legally bound to follow both of them :: A standard binds only when a law or contract requires it.
 = Know which requirements are binding and why.
 ~ A contract can make a voluntary standard binding.
 ! Standards and regulations
@@ -361,7 +361,7 @@ During a prototype iteration, an engineer finds that the planned paint process w
 # R7 P I mining S 3
 The mine's environmental licence requires discharge water to meet stated limits. The new plant's design review covers only throughput. What should the project manager add?
 + Discharge limits as acceptance criteria, with sampling during commissioning :: Licence conditions are quality requirements.
-- A higher throughput target, so that the plant earns enough to pay any penalty for discharge :: It plans to breach the licence.
+- A commissioning check that the plant's water intake matches the design throughput figure :: It says nothing about the quality of discharged water.
 - A note asking operations to look at water quality after the plant has been handed over :: The design may then be unable to comply.
 - Nothing, because environmental matters belong to the site and not to a capital project :: The project's output must comply.
 = Include environmental conditions in design and acceptance.
@@ -421,7 +421,7 @@ Each escaped defect costs about 900 to fix. A practice costing 4,500 a month wou
 # R7 H I construction S 4
 A sponsor wants to cut the inspection budget to save money on a hybrid hospital project. What should the project manager show?
 + The likely failure costs that each proposed inspection cut would expose :: A trade-off needs both sides.
-- A statement that quality is priceless and that inspection budgets are therefore never reduced :: It gives no basis for decision.
+- The number of inspections completed so far and the pass rate that each trade has achieved :: Past activity does not show what a cut would risk.
 - Other projects' inspection budgets, to show this one is modest :: Comparisons do not show the risk here.
 - A revised plan with the inspections removed, so that the sponsor sees the saving at once :: It omits the consequences.
 = Use cost of quality to inform budget decisions.

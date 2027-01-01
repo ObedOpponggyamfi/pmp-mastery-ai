@@ -31,9 +31,9 @@ A project to move design approvals online is ready. Approvers say they will use 
 # B7 P B it K 1
 What does a cultural assessment aim to find out before a change?
 + The shared habits and beliefs that will help or hinder it :: These shape how people respond.
-- The legal ownership of the software that the organisation uses :: This is a licensing question.
-- The exact salary of each person who will be affected :: Pay details are not culture.
-- The order in which the product's screens should be built :: This is a delivery matter.
+- The formal reporting lines shown on the organisation chart :: A chart shows structure, not habits and beliefs.
+- The new skills that staff will need to use the system :: This is a training needs analysis.
+- The steps in each process that the change will alter :: This is process analysis.
 = Culture influences which change approach will work.
 ~ Decisions turn out to need wide consultation.
 ! Culture assessment
@@ -252,7 +252,7 @@ A restructure will transfer your product's users to a private operator in 14 mon
 A team's product will let users fix their own account problems. What should the team agree with the support group before release?
 + Which problems move to self-service and what support will still handle :: Both groups need a clear new division of work.
 - That support staff will no longer answer calls about any account matter :: Some users will still need help.
-- That the release date stays secret from support until the day it happens :: Support needs to prepare.
+- That support will go on handling every account problem until the team says otherwise :: Without a defined split, self-service and support will overlap or leave gaps.
 - That support will test the product alone while the team starts other work :: Quality remains with the team.
 = Agree how work shifts between groups.
 ~ Locked accounts move to self-service; fraud cases do not.

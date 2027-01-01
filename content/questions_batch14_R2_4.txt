@@ -19,7 +19,7 @@ A team building a test rig has a story, "record results", that hides several rul
 ! Splitting by variation
 
 # R2 H V healthcare S 3
-A breakdown for a new dialysis unit covers building and equipment well. The unit's building is planned predictively and its software iteratively. Nothing covers staff competence, clinical procedures or patient transfer. What should the project manager do?
+A new dialysis unit has its building planned predictively and its software built iteratively. The breakdown covers building and equipment well, but nothing covers staff competence, clinical procedures or patient transfer. What should the project manager do?
 + Add them as deliverables with the clinical leads as owners :: The unit cannot operate without them, so they belong in scope.
 - Leave them to clinical management, as a breakdown structure covers only physical items :: A breakdown covers all deliverables.
 - Mention them in the risk register as things that might delay the opening of the unit :: They are required work, not chances.

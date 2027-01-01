@@ -192,7 +192,7 @@ Union representatives are entitled by agreement to be consulted before changes t
 A testing lead complains that she hears of approved changes only when a test fails. What is the best fix to the process?
 + Add her team to the assessment and the decision notices :: Testers both inform impact and need the outcome.
 - Ask her to read every drawing each morning to spot anything that looks different :: This is wasteful and unreliable.
-- Tell developers to mention changes to her if they remember to do so at lunch :: Informal habit fails.
+- Ask developers to mention changes to her informally when they get the chance :: Informal habit fails.
 - Have her sign off all test results whether or not the tests reflect the changes :: This hides the problem.
 = Build notification into the change process.
 ~ The change form lists "test" as a required reviewer.
@@ -223,7 +223,7 @@ A vessel passes inspection, but the welder used an approved change that the insp
 + Inspection criteria were not updated as part of implementing the change :: The check must match the current design.
 - The welder should have refused the change until the inspector personally asked for it :: The change was approved and properly used.
 - The change board should include every inspector in the company as a voting member :: Voting membership is not the gap.
-- Inspection should stop relying on checklists and use each inspector's memory instead :: This would reduce reliability.
+- Inspectors should rely on their own professional judgement instead of fixed checklists :: This would reduce consistency.
 = Acceptance checks must be updated with the design.
 ~ The checklist now lists the new weld size.
 ! Updating acceptance criteria
@@ -341,9 +341,9 @@ A client's approved change adds smart sensors to rooms. The building work follow
 # B3 P I finance S 4
 A change removes a deliverable from a project. Which two things should the project manager make sure are brought up to date first?
 + The scope baseline and the work breakdown structure :: They define what is and is not to be done.
-- The team's holiday calendar and the office seating arrangement for the next quarter :: Neither defines the scope.
-- The kick-off presentation and the photograph of the team that appears on it :: These are not controlling documents.
-- The lessons learned register and the catering order for the monthly review :: Neither records current scope.
+- The risk register and the stakeholder engagement plan :: These may need review, but they do not define the scope.
+- The project charter and the business case :: These set out why the project exists and seldom change first.
+- The lessons learned register and the change log :: These record history, not the current scope.
 = Remove descoped work from the baseline that defines it.
 ~ Work package 3.4 is retired and its budget released.
 ! Scope baseline update
@@ -351,9 +351,9 @@ A change removes a deliverable from a project. Which two things should the proje
 # B3 P V healthcare S 4
 A change introduces a new category of patient data into a system. Besides design documents, what should the project manager check is updated?
 + The data protection assessment and access rules :: New data changes legal and security obligations.
-- The project team's list of preferred working hours for the coming release :: This is unaffected by a new data category.
+- The release notes and the user guide, which matter more than any legal record :: Useful, but they do not meet data protection duties.
 - The original estimate, which should be overwritten to match the new actual effort :: Estimates are history and should not be rewritten.
-- The sponsor's job description, to add the new data category to her duties :: Project changes do not rewrite job descriptions.
+- The project charter, to list the new data category among the high-level requirements :: The charter does not control how patient data is protected.
 = Changes can affect compliance records as well as plans.
 ~ Mental health notes need a narrower access group.
 ! Compliance document update
@@ -391,7 +391,7 @@ Which document most directly records what the team now intends to do, and by whe
 # B3 P I government A 4
 An approved change alters how progress will be measured for a work package. What must be updated so that reports stay meaningful?
 + The performance measurement baseline and the measurement rules :: Reports compare actuals with these.
-- The project's name and logo, so that readers know that something has changed :: Branding has no effect on measurement.
+- The reporting template, so that readers can see which work package has changed :: Layout does not change the basis of measurement.
 - Only the next report, by adding a footnote that the figures may look unusual :: A footnote does not fix the basis.
 - The archive of last year's reports, which should be recalculated and reissued :: History should not be rewritten.
 = Change the measurement basis formally, going forward.
@@ -432,8 +432,8 @@ A hybrid team keeps interface definitions in a wiki and baselined mechanical dra
 A project manager finds that the work breakdown structure was updated for an approved change, but the WBS dictionary was not. What problem is most likely?
 + Teams will lack the description and acceptance details of the new work :: The dictionary defines each package.
 - The cost of the whole project will double when the next report is produced :: A missing description does not change cost.
-- The change will be automatically reversed by the scheduling software overnight :: Software does not reverse approvals.
-- Stakeholders will no longer be allowed to submit any further change requests :: The process is unaffected.
+- The approval of the change will be invalid until the dictionary entry is written :: Approval does not depend on the dictionary.
+- The earned value already recorded for other work packages will have to be recalculated :: Other packages are not affected by a missing description.
 = Update companion documents together.
 ~ The new package has a code but no stated deliverable.
 ! WBS dictionary
@@ -473,7 +473,7 @@ A release forecast had 200 points remaining and a velocity of 25 per sprint. App
 + 10 :: Remaining work is 200 + 60 - 10 = 250 points, and 250 / 25 = 10.
 - 8 :: This is the old forecast before the changes.
 - 11 :: This ignores the 10 points that were removed, then rounds up.
-- 12 :: This adds the removed points instead of subtracting them, then rounds up.
+- 2 :: This counts only the net addition of 50 points, not all the remaining work.
 = Re-forecast from the net change in remaining work.
 ~ Two extra sprints are shown to stakeholders with the reason.
 ! Reforecast after change

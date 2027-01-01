@@ -19,7 +19,7 @@ Developers and the marketing group work separately and are often surprised by ea
 ! Shared roadmap
 
 # P8 H V finance N 2
-A hybrid project's good news is sent to all staff, while delays are discussed only in the project office. Staff now discount every announcement. What should the project manager do?
+A project with fixed milestones and fortnightly sprints sends its good news to all staff, while delays are discussed only in the project office. Staff now discount every announcement. What should the project manager do?
 + Report setbacks and good news on the same basis, with what is being done :: Balanced reporting restores credibility.
 - Send more good news with stronger wording to rebuild staff confidence :: This deepens distrust.
 - Stop all announcements until there is something entirely positive to say :: Silence feeds rumour.
@@ -129,7 +129,7 @@ A hospital squad's board is online, but ward staff have no accounts. They believ
 ! Reachable information
 
 # P8 H I general S 4
-A project manager on a hybrid project is asked to produce a report for a governance board meeting. When should the pack reach members?
+A project develops in sprints but reports to a governance board at fixed stage gates. The project manager is preparing the board report. When should the pack reach members?
 + Early enough for them to read and prepare decisions :: Lead time supports good governance.
 - On the table as the meeting begins, so figures are current :: Members cannot prepare.
 - The day after the meeting, with the decisions already noted :: Too late to inform them.
@@ -149,7 +149,7 @@ Design changes agreed on site are recorded in a foreman's notebook, while the de
 ! Shared change record
 
 # P8 H V it S 3
-A project manager on a hybrid project asks at every steering meeting, "Any concerns?" and hears none, yet concerns emerge later in corridors. What should she change?
+At every steering meeting of a project that combines stage gates with sprints, the project manager asks, "Any concerns?" and hears none, yet concerns emerge later in corridors. What should she change?
 + Invite specific concerns privately beforehand and ask pointed questions :: Safer, focused prompts draw out real views.
 - Ask the same question twice at the end of each meeting to give more time :: The format is unchanged.
 - Record in the minutes that members raised no concerns, to protect the project :: This documents silence, not agreement.
@@ -189,7 +189,7 @@ Two executives give the project team conflicting instructions about who must be 
 ! Conflicting instructions
 
 # P8 H E it S 4
-A project manager on a hybrid project discovers that last quarter's report to the board overstated testing progress because of a formula error she made. Nothing has yet been decided on it. What should she do?
+A project manager discovers that last quarter's report to the board overstated sprint testing progress towards a phase milestone because of a formula error she made. Nothing has yet been decided on it. What should she do?
 + Tell the board promptly, give corrected figures and explain the fix to the checks :: Honesty preserves trust and protects coming decisions.
 - Correct the formula and let the next report show the right figures without comment :: The board is left misinformed.
 - Wait to see whether any decision comes to depend on the wrong figure before speaking :: Delay increases risk.
@@ -229,7 +229,7 @@ Where should a team record the decisions that others will want to check?
 ! Decision record
 
 # P8 H V healthcare S 1
-A hybrid project covers a hospital and its outpatient clinics. Clinic staff were not identified as an audience and learn of changes from patients. What is the best correction?
+A project refits rooms to a fixed plan and releases software in iterations for a hospital and its outpatient clinics. Clinic staff were not identified as an audience and learn of changes from patients. What is the best correction?
 + Update the stakeholder register and plan to include them, then brief them now :: Fix the records and the immediate gap.
 - Ask hospital staff to tell clinic staff whatever they happen to remember :: Unreliable and unplanned.
 - Wait for the next planning phase to add the clinics to the audience list :: Harm continues meanwhile.
@@ -289,9 +289,9 @@ A transformation has a finance stream reporting by budget and agile streams repo
 ! Integrated view
 
 # P8 H I construction S 1
-A project manager on a hybrid project plans communication for a joint venture of two firms with different approval habits. What should she settle early?
+A joint venture of two firms with different approval habits will deliver civil works to a fixed plan and control software in sprints. In planning communication, what should the project manager settle early?
 + Who may speak for the venture and how messages are cleared :: Agreed authority avoids mixed messages.
-- Which firm's logo appears larger on each of the project documents :: A minor matter.
+- Which firm's report template will be used for internal papers :: Useful, but it does not prevent mixed messages.
 - That each firm communicates separately as it has done before :: Conflicting messages will follow.
 - That all messages go out at once without any clearance step :: Risk of error and dispute.
 = Define authority to communicate.
@@ -399,7 +399,7 @@ Operators, engineers and developers use different words for the same machine sta
 ! Shared vocabulary
 
 # P8 H I government S 3
-A project manager on a hybrid project sends a draft policy to departments asking for comments "when convenient". Almost none arrive. What should she change?
+Ahead of a stage approval for a system being built in sprints, the project manager sends a draft policy to departments asking for comments "when convenient". Almost none arrive. What should she change?
 + State what input is needed, by when and how it will be used :: Clear requests with purpose get responses.
 - Treat the absence of comments as approval from every department :: Silence is not agreement.
 - Send the draft again each day until someone finally replies :: Nagging without clarity.
@@ -439,7 +439,7 @@ A product owner gathers feedback from a few large customers who speak loudly. Th
 ! Representative feedback
 
 # P8 H I general S 4
-A project manager on a hybrid project finds that preparing reports takes a day because figures are copied by hand from four sources. What is the best improvement?
+Preparing reports on a project that tracks both phase milestones and sprint results takes a day because figures are copied by hand from four sources. What is the best improvement?
 + Link the reports to the source data and check the links :: Less manual copying reduces errors and effort.
 - Prepare the reports less often so the day is spent less :: Readers lose currency.
 - Ask four people to copy one source each and combine them :: Errors remain.
@@ -489,7 +489,7 @@ A sponsor asks for a report "to show the project is going well". What should the
 ! Honest reporting
 
 # P8 H V engineering N 1
-A hybrid project's technical reviews include 25 people, though only six decide anything. Others want to stay informed. What is the best redesign?
+On a project with phased hardware and iterative software, technical reviews include 25 people, though only six decide anything. Others want to stay informed. What is the best redesign?
 + Hold a small decision review and share the outcomes with the rest :: Each need is met with less load.
 - Keep all 25 in the review so that nobody feels left out of it :: Channels and cost stay high.
 - Restrict the review to six people and tell the others nothing :: Others lose needed information.
@@ -539,7 +539,7 @@ A site team using short cycles produces a rich task board, but the client's bank
 ! External reporting needs
 
 # P8 H E it S 1
-A hybrid project spans regions with different laws on what staff data may be shared. The draft communication plan sends a staff-level progress file to all managers. What should the project manager do?
+A project with a fixed rollout plan and iterative configuration spans regions with different laws on what staff data may be shared. The draft communication plan sends a staff-level progress file to all managers. What should the project manager do?
 + Check the rules with privacy advisers and limit or aggregate the data shared :: Legal duties bound the distribution.
 - Send the file as drafted, since managers within one company may see any data :: This may be unlawful.
 - Send the file only to the region with the strictest law and others on request :: Still unassessed.

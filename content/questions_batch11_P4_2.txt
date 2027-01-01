@@ -3,7 +3,7 @@ A project to raise a tailings dam wall has identified the company, its contracto
 + People living downstream who would be exposed if the structure failed or changed the water :: Those who bear the risk are stakeholders even without any role in delivery.
 - The suppliers of the earthmoving fleet, whose maintenance terms could affect the construction rate :: A commercial interest, but a lesser one.
 - The company's other mine sites, which may one day wish to learn from how the raise was done :: Their stake is remote.
-- The hotel used by visiting consultants :: It has very little stake.
+- The labour agencies that will supply temporary workers while the wall is raised :: They have a commercial stake but do not carry the main risk.
 = Identify those who carry the consequences, not only those who do the work.
 ~ Fishing households two villages down are added.
 ! Affected communities
@@ -42,7 +42,7 @@ A water authority's engagement plan promises landowners two weeks' notice before
 Lending officers see a new scoring tool as a threat to their judgement. Which action is most likely to build their support?
 + Involve them in setting how the tool advises and how they may override it :: A real part in design addresses the concern about judgement.
 - Explain that the tool is more accurate than people and that its use has already been decided :: It confirms their fear.
-- Release the tool to a few new officers first :: Manipulation damages trust.
+- Release it to new officers first, so that experienced ones feel pressure to follow :: Manipulation damages trust.
 - Offer a short training course just before release :: Training does not address the threat they perceive.
 = Address the concern that lies behind the resistance.
 ~ Officers define the cases that go to manual review.
