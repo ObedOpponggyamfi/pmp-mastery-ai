@@ -1,0 +1,1019 @@
+# P1 H I finance S 1
+A bank's fraud project has run for two months. A new analyst asks what success looks like and gets three different answers from three colleagues. What should the project manager do?
++ Bring the team back together to restate the outcome and how it will be judged :: Different answers show the shared picture has drifted.
+- Give the analyst the project charter to read and ask her to pass her questions to whoever wrote each section :: The others still disagree.
+- Ask the most senior colleague to give the analyst the official answer in private :: Only one person's view is spread.
+- Record the confusion as a risk and review it at the next monthly steering meeting :: The gap exists today.
+= A vision needs refreshing as people join and work evolves.
+~ Ten minutes at planning on "what will be different for customers" may do it.
+! Sustaining the vision
+
+# P1 A B general K 4
+Who should shape a team's working vision?
++ The team together, with the product owner and sponsor :: People support what they help to shape.
+- The project manager alone, then announce it to the team members :: Imposed visions draw weak commitment.
+- The most experienced developer, as the technical authority on the work :: Technical skill does not give the whole view.
+- An outside consultant who has no stake in how the product turns out :: The team would not own it.
+= Co-creating a vision builds understanding and commitment.
+~ A half-day workshop at the start.
+! Co-creating the vision
+
+# P1 P V construction N 2
+A contractor's crew and the client's staff both say they want a "quality" building. Arguments start when the crew finishes early by using a standard ceiling. What was most likely missing?
++ Agreement on what quality means for this building and how it would be shown :: One word covered two expectations.
+- A tighter schedule that left the crew less freedom to choose materials on its own :: Timing was not the disagreement.
+- A larger contingency to pay for a better ceiling once the complaint was raised :: Money does not create shared meaning.
+- A rule that the crew may not finish any section ahead of the planned date :: Early finish was not the problem.
+= Turn broad values into observable criteria.
+~ "Acoustic rating for meeting rooms" would have settled it at the start.
+! Shared meaning of success
+
+# P2 A B it K 2
+Two team members disagree openly about a design during planning. How should the team leader view this?
++ As normal and useful if it stays about the work and moves toward a decision :: Task conflict can improve results.
+- As a failure of the team that should be stopped the moment voices are raised :: Healthy debate is not failure.
+- As a personnel matter to be reported to the line managers of both members :: Nothing suggests misconduct.
+- As a reason to have future design choices made by the leader without discussion :: The team loses its insight.
+= Conflict about work is healthy when respectful.
+~ Set a time limit and agree how to decide.
+! Healthy conflict
+
+# P2 H V engineering S 3
+A lead engineer agrees to a resolution in a meeting but keeps working the old way. The other party notices and anger returns. What should the project manager do?
++ Speak with the lead about the gap and what is stopping him from following it :: Agreement without action signals an unmet concern or a misunderstanding.
+- Announce at the next team meeting that the lead has broken his word to the group :: Public shaming hardens positions.
+- Drop the agreed resolution and let each party work in whichever way it prefers :: The conflict continues.
+- Ask the other party to adapt to the lead, since he is the more senior of the two :: Seniority does not settle an agreement.
+= Follow through on resolutions and explore why they stall.
+~ He may not have been given the new template.
+! Follow-through
+
+# P2 P I healthcare S 1
+A project manager hears that a nurse and an IT technician "cannot work together". What should she do before acting?
++ Learn from each what happens between them and what they need from the work :: Second-hand labels hide the real source.
+- Reassign the technician at once :: The facts are unknown.
+- Arrange a team-building lunch and expect the difficulty to fade away by itself :: A social event does not find the cause.
+- Send both the code of conduct with a note reminding them of their duties :: No breach has been shown.
+= Identify the source before choosing a response.
+~ The nurse may be interrupted during medication rounds.
+! Understanding the dispute
+
+# P3 A V it S 2
+A newly self-organising team chooses an approach that the project manager believes is weaker than another. The choice is safe and easy to reverse. What should he do?
++ Share his concern, let the team decide and agree how they will check the result :: Empowerment includes room to learn from reversible choices.
+- Overrule the team now, before any time is spent on the weaker of the two options :: This removes ownership for a low-risk choice.
+- Say nothing at all, since a self-organising team must never be given an opinion :: His view is useful information.
+- Ask the sponsor to choose, so that neither he nor the team carries the blame :: The decision belongs to the team.
+= Support decisions inside the team's authority and use evidence to adjust.
+~ "Try it for one sprint and look at the defect count."
+! Trusting the team
+
+# P3 H I construction S 6
+Two supervisors both give orders to the same steel fixers and the instructions clash. What should the project manager fix first?
++ Who directs the fixers and for which work :: Unclear roles are the source of the clash.
+- The fixers' hours, so each supervisor gets a separate shift of the working day :: Splitting time does not define authority.
+- The drawings, by asking the designer to add more detail to every steel element :: Drawings are not said to be wrong.
+- The fixers' training, so that they can judge which order is the better one :: Crews should not have to arbitrate.
+= Set clear roles and responsibilities.
+~ One supervisor for foundations, the other for the deck.
+! Clear roles
+
+# P3 P E manufacturing A 5
+A project manager uses a highly consultative style that served a design phase well. During commissioning, a live fault appears and seconds matter. What is most appropriate?
++ Give clear direction for the emergency, then return to consultation and review it :: Leadership style should fit the situation.
+- Hold to consultation, since changing style would confuse the people who trust it :: Delay could cause harm.
+- Wait for the team to reach consensus before anyone touches the faulty equipment :: Consensus takes too long here.
+- Hand the whole commissioning phase to a more directive manager from another site :: A temporary need does not require replacement.
+= Effective leaders adapt and explain afterwards.
+~ "Stop the line and isolate. We will discuss the cause at two o'clock."
+! Situational leadership
+
+# P3 A I government S 1
+A team keeps missing its sprint goal. Members say they did not know that finishing the security review was part of "done". What should happen?
++ Agree expectations with the team, including what "done" requires, and make them visible :: Unstated expectations cannot be met.
+- Extend each sprint by several days so that the security review always fits inside it :: The expectation is still unclear.
+- Give the security review to a separate group after the sprint has been closed :: Work counted as done would be unfinished.
+- Tell members to work faster so that there is time left for anything that was missed :: Speed does not reveal hidden criteria.
+= Set expectations explicitly and together.
+~ Add the review to the definition of done.
+! Team expectations
+
+# P4 P I government S 2
+Which stakeholder should get the closest engagement during a bridge replacement?
++ A transport agency that must approve the design and will own the bridge :: It has high power and high interest.
+- A distant resident who sent one message asking about the expected finish date :: Keep such a person informed.
+- A supplier of office stationery to the project team's temporary site office :: Little influence and interest.
+- A national newspaper that has not mentioned the project at any point so far :: Monitor it.
+= Engagement effort should follow power and interest.
+~ Monthly design reviews with the agency.
+! Prioritising engagement
+
+# P4 A V manufacturing S 4
+The engagement plan calls for a monthly demonstration to line supervisors. They stop attending because it clashes with shift handover. What should the project manager do?
++ Change the time and format with the supervisors, then update the plan :: A plan should be adjusted when it stops working.
+- Keep the schedule, since the plan was approved and attendance is their duty :: The aim is engagement, not compliance with a calendar.
+- Remove the supervisors from the plan and brief their manager on their behalf :: Their direct insight is lost.
+- Record non-attendance each month as evidence for the project's closing report :: Recording does not restore engagement.
+= Carry out engagement and revise it from results.
+~ A 20-minute session on the floor after handover.
+! Adjusting engagement
+
+# P4 H E finance N 5
+A department head supported a project publicly but is now quietly withholding staff. The project manager has not yet spoken with him. What should she do first?
++ Meet him privately to understand what has changed for him :: Trust and influence start with listening.
+- Escalate to the sponsor with a list of each day the promised staff were absent :: Escalation before talking damages the relationship.
+- Raise the shortfall at the steering committee :: Public pressure invites defence.
+- Replan the work quietly around his staff and leave the matter unmentioned :: The underlying concern remains.
+= Seek to understand before escalating.
+~ A year-end close may have taken his team.
+! Withdrawn support
+
+# P4 P B general K 2
+What does a stakeholder engagement assessment compare?
++ Current and desired engagement levels :: The gap shows where work is needed.
+- Planned and actual cost for each stakeholder group over the life of the project :: Cost is not the subject.
+- The salaries of stakeholders against their influence on project decisions :: Salary is irrelevant.
+- The number of emails sent to stakeholders and the number of replies received :: Volume is not engagement.
+= Levels range from unaware and resistant to supportive and leading.
+~ A key user is neutral; the goal is supportive.
+! Engagement levels
+
+# P5 P I healthcare S 2
+A ward manager expects a new call system to cut nurse workload by half. The vendor claims only faster alerting. What should the project manager do?
++ Discuss the expectation now and agree what the system can realistically change :: Early alignment prevents later disappointment.
+- Leave the expectation in place, since enthusiasm will help the system be adopted :: Disappointment will be greater after launch.
+- Ask the vendor to add the promise of halved workload to its marketing material :: A claim does not create the ability.
+- Wait until staff surveys after launch show whether workload really has fallen :: It is too late to align then.
+= Draw out and correct expectations early.
+~ Alerting may save minutes per shift, not half the work.
+! Realistic expectations
+
+# P5 A V it N 3
+In a joint session, the loudest stakeholder dominates and others stop speaking, though they disagree. What should the facilitator do?
++ Use a method where each writes views first, then discuss them together :: Structure gives quieter voices equal weight.
+- Accept the loudest view as agreed, because nobody else has objected aloud :: Silence is not agreement.
+- Ask the dominant stakeholder to summarise what the others probably think :: This amplifies one voice.
+- End the session and decide priorities alone from notes taken so far :: Alignment is lost.
+= Lead discussions so that expectations surface fully.
+~ Silent ranking on cards before talking.
+! Facilitation
+
+# P5 H I government S 4
+A new committee chair has never worked on an agile program and asks for a fixed date for every feature over two years. What is the best response?
++ Explain how forecasts work here and show a roadmap with near and far horizons :: Mentoring helps the chair expect the right things.
+- Give the dates requested :: False precision sets up failure.
+- Tell the chair that agile programs cannot provide any forecast of future work :: Forecasts are possible with ranges.
+- Delay the reply until the chair has completed a training course on agile methods :: Help is needed now.
+= Mentor stakeholders on what the approach can promise.
+~ Next quarter committed, later quarters indicative.
+! Mentoring on forecasting
+
+# P5 P E mining N 1
+Landowners, regulators and the mine's owners all want a haul road "done properly". How should the project manager begin aligning them?
++ Group them by interest and influence and learn what each means by properly :: Alignment starts by distinguishing expectations.
+- Publish the engineering standard and state that it defines proper for all parties :: A standard answers only some concerns.
+- Follow the owners' meaning :: Others can still stop the work.
+- Average the three views into one statement and circulate it for comment :: An average may satisfy no one.
+= Categorise stakeholders, then elicit expectations.
+~ Dust, drainage and cost may each be someone's "properly".
+! Categorising expectations
+
+# P6 P I engineering S 2
+A client signs off a design but later expects a maintenance manual in two languages that was never discussed. What is the project manager's best first step?
++ Confirm what the client needs and why, then check scope and contract :: Facts precede any decision.
+- Translate the manual at once at the project's own expense to keep goodwill :: Cost is spent without authority.
+- Decline the request in writing, citing the signed design as the complete scope :: This ends discussion too early.
+- Hand the request to operations, as manuals matter mainly after closure :: The project owns its deliverables.
+= Clarify, assess, then use change control if needed.
+~ The operators' first language may differ from the engineers'.
+! Clarifying needs
+
+# P6 A I finance S 3
+Feedback at reviews is polite and positive, yet few customers use the released features. What should the team do?
++ Observe real use and ask users what gets in their way :: Behaviour tells more than courtesy.
+- Treat the positive review comments as proof that the features are meeting needs :: Low use contradicts them.
+- Release more features quickly :: The cause is unknown.
+- Ask the marketing team to announce the existing features to customers again :: Awareness may not be the issue.
+= Measure satisfaction with more than meeting comments.
+~ The button may sit three screens deep.
+! Real feedback
+
+# P6 H V construction S 1
+A school client's principal changes midway. The new one expects a library where the approved plan has classrooms. What should the project manager do?
++ Understand her goals, explain the approved baseline and route any change properly :: A new customer voice brings new expectations that need managing.
+- Build the library, since the principal now represents the client on the site :: Changes need authority and impact analysis.
+- State that the previous principal approved the plan and that it cannot be reopened :: Baselines can change through control.
+- Pause all construction until the principal accepts the classrooms as designed :: Cost rises while nothing is resolved.
+= Identify expectations again when key people change.
+~ A shared study room may meet the goal within scope.
+! New customer representative
+
+# P6 P B general K 2
+What helps most to keep outcomes matched to customer expectations?
++ Agreed acceptance criteria reviewed with the customer along the way :: Both sides know what will be accepted.
+- A final inspection carried out by the project team after all work is finished :: The customer is absent and it is late.
+- A contract clause stating that the supplier's judgement of quality is final :: This invites dispute.
+- Frequent reports of the hours the team has spent working on each deliverable :: Hours do not show fit.
+= Align on criteria early and check them during the work.
+~ Sample rooms approved before fitting out all floors.
+! Acceptance criteria
+
+# P7 P I construction S 2
+At the end of each phase, experienced supervisors leave for other sites. What should the project manager do?
++ Hold short handover sessions before each departure and record key decisions :: Gather knowledge while its holders are available.
+- Ask remaining staff to telephone departed supervisors whenever questions arise :: Access is uncertain and unplanned.
+- Write the phase history at project closure from the files that were kept :: Reasons behind decisions will be lost.
+- Keep every supervisor on the project until the very last phase is complete :: This is costly and rarely possible.
+= Gather knowledge at planned points.
+~ "Why we moved the drain" takes five minutes to capture.
+! Capturing knowledge
+
+# P7 A B it K 1
+What is an early sign of a knowledge transfer risk?
++ Only one person can do a critical task :: Loss of that person would stop the work.
+- The team holds a retrospective at the end of each of its development sprints :: This supports sharing.
+- Team members often work in pairs on unfamiliar parts of the code base :: This reduces the risk.
+- Design decisions are recorded briefly in a place that everyone can search :: This also reduces it.
+= Find single points of knowledge.
+~ Only Kofi can deploy to production.
+! Single points of failure
+
+# P7 H V healthcare S 3
+Clinical staff will not write in the project's knowledge base, calling it extra work. What is most likely to change this?
++ Fit capture into work they already do and show how it saves them time :: People share when it is easy and useful to them.
+- Require a fixed number of entries from each person every week of the project :: Quotas produce empty entries.
+- Have the project manager write all the entries from what she hears in meetings :: The expertise is thin and second-hand.
+- Move the knowledge base to a newer tool with many more ways to tag entries :: The barrier is effort and value.
+= Create conditions that make sharing natural.
+~ Record a two-minute voice note at the end of a test session.
+! Making sharing easy
+
+# P7 P E engineering N 2
+A design firm will hand a plant model to the owner. The owner's staff can open the file but do not know the assumptions behind it. What should the project require?
++ Documented assumptions and working sessions where owner staff change the model :: Usable knowledge includes the reasoning and practice.
+- A larger file containing every earlier version of the model that the firm produced :: Versions do not explain assumptions.
+- A signed statement from the owner that the model has been received in full :: Receipt is not understanding.
+- A promise from the firm to answer questions for as long as the plant operates :: Staff turnover makes this unreliable.
+= Transfer reasoning, not only files.
+~ Ask owner engineers to rerun a design case themselves.
+! Transferring reasoning
+
+# P8 P I engineering S 4
+A sponsor asks for a dashboard, while the regulator requires a formal monthly report. What should the communication plan do?
++ Serve both, drawing from the same data :: Each audience gets its format without conflicting figures.
+- Send the regulator the dashboard :: A formal requirement must be met.
+- Give the sponsor the long monthly report so that only one document is produced :: It does not suit the sponsor's need.
+- Keep two separate sets of figures, each maintained by a different team member :: Figures will diverge.
+= Understand each audience's reporting and governance needs.
+~ One data sheet feeds both outputs.
+! Reporting needs
+
+# P8 A I it S 2
+A team's board shows only finished work, and blockers surface late. What change best improves openness?
++ Show work in progress and blocked items where everyone can see them :: Problems can be helped only if visible.
+- Have the project manager collect blockers privately and solve them unannounced :: Others cannot help or learn.
+- Report blockers only after they have been removed :: This hides what needs help.
+- Replace the board with a weekly written summary sent out each Friday afternoon :: Delay increases.
+= Transparency includes bad news.
+~ A red marker for anything stuck more than a day.
+! Visible blockers
+
+# P8 H V government N 3
+Citizens' comments on a pilot are gathered in a web form, but no one reads them and people stop writing. What should change first?
++ Assign an owner to review comments and tell people what was done with them :: A feedback loop closes only with action and reply.
+- Move the form to a more prominent place on the website so more people find it :: More unread comments will not help.
+- Offer a small prize to one person from among those who send in a comment :: Reward does not create a response.
+- Replace open comments with a single score out of five after each visit :: Useful detail is lost and still needs an owner.
+= Close the loop: people keep giving feedback when they see what it changed.
+~ "You asked for larger text; it is now available."
+! Closing the loop
+
+# P8 P B general K 1
+A lengthy technical explanation with many questions expected is best delivered how?
++ In an interactive meeting or call :: Two-way communication checks understanding.
+- By posting the material on a shared drive for people to find when they need it :: This is pull communication with no dialogue.
+- In a single mass email with the full explanation attached as a document :: Push messages do not allow ready questions.
+- Through a brief status light on the project dashboard with no commentary :: It carries too little.
+= Choose interactive, push or pull communication according to what the message needs.
+~ Walk-through with the drawings on screen.
+! Communication methods
+
+# R1 P I government S 5
+A project manager must estimate a survey of 40 schools and has cost data from 5 surveyed last month. Which approach is most useful?
++ Use the measured rate per school, adjusted for differences in size and location :: Parametric estimating uses real data with judgement.
+- Ask each of the team members for a guess and take the lowest of the figures given :: This invites optimism bias.
+- Wait until all 40 schools have been visited before giving any estimate at all :: The estimate is needed to plan the visits.
+- Apply last month's total cost unchanged, since the type of work is the same :: Five schools are not forty.
+= Parametric estimates scale a measured unit rate and adjust it for known differences.
+~ Rural schools may need an added travel factor.
+! Parametric estimating
+
+# R1 H V finance N 2
+A core banking change has fixed regulatory dates, a stable ledger design and unknown customer screen needs. What planning structure suits it?
++ A milestone plan for the ledger and dates, with iterative work on the screens :: Each part is planned as its certainty allows.
+- A single detailed plan for ledger and screens, frozen before any build begins :: Screen needs are not yet known.
+- Sprints for everything with no milestones, so that no date restricts the team :: Regulatory dates cannot move.
+- Two separate projects with no shared plan, each run by its own project manager :: Integration and dates link them.
+= Recommend an approach part by part and plan the joins.
+~ Screen sprints must finish before the regulator's test window.
+! Hybrid planning
+
+# R1 A I it S 1
+A two-person, one-week data fix is about to get a 40-page plan because that is the template. What should the project manager do?
++ Tailor the plan to the size and risk of the work within organisational rules :: Process should serve the work.
+- Complete all 40 pages, since templates exist so that every project looks alike :: Effort would exceed the work itself.
+- Do the fix with no plan and no record, because it is too small to matter :: Data changes still need control.
+- Ask the sponsor to fund a third person to write the plan alongside the fix :: This adds cost without value.
+= Tailoring is expected: match the planning effort to size and risk.
+~ A page covering steps, backup and rollback.
+! Right-sized planning
+
+# R1 P E construction N 6
+Earned value data, the risk register and site diaries all suggest the finish date is no longer realistic, but no single report shows it. What should the project manager do?
++ Analyse the data together, revise the forecast and present options :: Integration means reading signals as one picture.
+- Wait until the schedule report alone turns red before saying anything about it :: Warning time would be wasted.
+- Update only the site diary :: Decision makers need the forecast.
+- Rebaseline the schedule quietly :: This hides the variance and bypasses control.
+= Combine project data from several sources before making a decision.
+~ Low SPI, two open risks and repeated rain stoppages.
+! Integrated forecasting
+
+# R2 P I it S 1
+A sponsor asks for "a better customer system". What should the project manager help produce before planning activities?
++ A scope statement with deliverables, boundaries, exclusions and acceptance criteria :: Planning needs a defined scope.
+- A list of team members with their skills and the dates on which they are free :: Resources follow from scope.
+- A detailed schedule with durations for the likely tasks in the coming months :: Tasks cannot be known yet.
+- A purchase order for the software product that the team thinks will be chosen :: Selection precedes need.
+= Define scope first, including what is out.
+~ "Phone support is excluded."
+! Scope statement
+
+# R2 A B it K 3
+In agile work, what is a large item called that is later split into smaller user stories?
++ An epic :: It is broken down as it nears delivery.
+- A sprint goal, which states the purpose of one timebox of the team's work :: A goal is not a backlog item to split.
+- A velocity figure, which records points completed in each past sprint :: It is a measure.
+- A burndown chart, which shows the work remaining against the days left :: It is a chart.
+= Progressive decomposition: epics to stories to tasks.
+~ "Manage account" splits into change address, reset password and more.
+! Epics and stories
+
+# R2 H E engineering N 2
+A client accepts the scope of a control system in principle but will not sign until details that depend on early testing are known. Delay threatens long lead orders. What is best?
++ Agree the stable scope now and a defined path and date for fixing the rest :: Staged agreement lets work proceed without false certainty.
+- Proceed with all orders and assume that the client will accept whatever is built :: Rework and dispute risk is high.
+- Stop all work until the client can sign every detail of the scope at one time :: Lead times will be missed.
+- Write the unknown details as the team expects them and ask the client to sign quickly :: The client would accept guesses.
+= Use progressive elaboration with explicit agreement points.
+~ Hardware baseline now; control logic baseline after bench tests.
+! Staged scope agreement
+
+# R2 P V construction A 1
+A client says the scope includes "all necessary landscaping". The contractor prices grass; the client expected trees and paths. What should have prevented this?
++ Specific scope wording with quantities, drawings and stated exclusions :: Vague words carry different meanings.
+- A higher contract price :: Price does not define scope.
+- A clause giving the client the final say on what "necessary" means at any time :: This leaves cost unbounded.
+- A shorter tender period :: Less time worsens ambiguity.
+= Write scope so that two readers reach the same list.
+~ "40 shade trees and 300 m of paved path."
+! Unambiguous scope
+
+# R3 P B general K 1
+What does the business case mainly explain?
++ Why the project is worth doing :: It justifies the investment.
+- Who will perform each activity on the project and on which days of the week :: That is resource scheduling.
+- How defects will be found and fixed during the testing of each deliverable :: That is quality planning.
+- Which supplier has been chosen and the payment terms agreed with that supplier :: That is procurement.
+= Value decisions refer back to it.
+~ Expected benefits, costs, options and risks.
+! Business case
+
+# R3 A I manufacturing S 3
+A team has built data capture for ten machines but no reports, so managers see nothing after four months. How should similar work be sliced next time?
++ End to end for one machine first, from capture to a report managers use :: A thin vertical slice delivers value and tests the whole path.
+- Capture for every machine in the factory before anyone starts on any report :: Value is delayed further.
+- All reports first, filled with sample data, with capture added in a later year :: Managers still get no real information.
+- By technical layer, with a separate team and a separate release for each layer :: Layers alone deliver nothing usable.
+= Slice by user value, not by layer.
+~ One press, one downtime report, in three weeks.
+! Vertical slicing
+
+# R3 H V government N 5
+Option one meets the need with a bought product in six months. Option two is custom built, fits better and takes two years. The service is failing now. What should the project manager present?
++ Both options with time to benefit, cost, risk and fit, including a staged route :: Decision makers need the trade-offs of delivery options.
+- Only option two, since the best fit gives the most value over the long run :: Urgency and risk are ignored.
+- Only option one, since quick delivery is always worth more than a good fit :: Long-term fit matters too.
+- Neither, until a further year of study makes the right answer completely certain :: The service is failing now.
+= Compare delivery options openly.
+~ Buy now for the core, extend later.
+! Delivery options
+
+# R3 P E finance D 2
+Project A has a net present value of 2.0 million and Project B of 1.4 million. B has a higher internal rate of return. Only one can be funded and value to the organisation is the aim. Which is usually preferred?
++ Project A, as it adds more value in money terms :: NPV measures the amount of value added.
+- Project B, since a higher rate of return always means a larger gain in value :: A rate says nothing about scale.
+- Neither, because the two measures disagree and so both must be unreliable :: They measure different things.
+- Project B, because net present value ignores the timing of the money received :: NPV discounts for timing.
+= When choosing between exclusive options, NPV is usually the guide.
+~ 20% on a small sum can be worth less than 12% on a large one.
+! NPV and IRR
+
+# R4 P I manufacturing S 1
+Resource planning for a line upgrade lists "technicians: 6". What is missing that matters most?
++ The skills needed and when each is needed :: Headcount alone cannot be scheduled or staffed well.
+- The names of the technicians' previous employers and the schools they attended :: These do not plan the work.
+- The colour of the overalls the technicians should wear while on the shop floor :: Irrelevant to planning.
+- A seating plan for the project office covering the full duration of the upgrade :: It does not define resources.
+= Define resources by type, skill, quantity and timing.
+~ Two PLC programmers in weeks 3 to 5.
+! Skills and timing
+
+# R4 A I it S 2
+A developer is assigned to four projects and completes little on any of them. What should the project manager advocate?
++ Fewer concurrent assignments with clear priority between them :: Task switching wastes capacity.
+- A fifth project of small tasks to fill the gaps while waiting on the other four :: More switching makes it worse.
+- Longer working days :: Fatigue lowers output.
+- Daily status reports from the developer to all four project managers separately :: Reporting consumes more time.
+= Optimise availability by limiting multitasking.
+~ Two weeks on one, then the next.
+! Multitasking
+
+# R4 H E construction N 2
+Levelling a schedule to fit one available crane adds three weeks. A second crane costs less than the penalty for finishing three weeks late. The site can safely hold two. What should the project manager do?
++ Present the comparison and seek approval for the second crane :: Options and costs support the decision.
+- Level to one crane and accept the penalty :: The larger loss is chosen without a decision.
+- Hire the second crane at once and explain the cost in the next monthly report :: Spending needs authority.
+- Keep the original dates in the schedule and hope one crane will somehow manage :: The plan would be false.
+= Weigh resource options against schedule impact.
+~ Check the lifting plan for two cranes first.
+! Resource trade-off
+
+# R4 P V mining S 1
+A project in a remote area plans on local welders who turn out to be fully employed at a nearby site. What should the project manager do first?
++ Reassess sources, lead time and cost for the skill, then update the plan :: A resource assumption has failed and needs replanning.
+- Continue the plan and deal with the shortage on the day welding is due to start :: Options will be fewer then.
+- Assign general labourers to weld after a short talk from the site supervisor :: Safety and quality are at risk.
+- Offer to double local welders' pay immediately, without checking the budget :: This exceeds authority and analysis.
+= Check availability assumptions and replan early.
+~ Contract a welding firm with travel included.
+! Resource availability
+
+# R5 P I it S 3
+Three vendors offer very different prices for the same requirement. What should the evaluation rest on?
++ Criteria and weights agreed before the offers were opened :: Fair selection uses preset criteria.
+- The lowest price, since all three vendors were asked for the same requirement :: Capability and risk differ.
+- Criteria written after reading the offers :: This is unfair.
+- The impression each vendor's sales team made during informal lunches with staff :: Not an objective basis.
+= Set evaluation criteria in advance.
+~ Technical 60, price 30, support 10.
+! Source selection
+
+# R5 A V it N 4
+A vendor's team meets every contract term, but its sprint outputs need heavy rework before use. The contract is silent on a definition of done. What is the best step?
++ Agree a definition of done with the vendor and record it in the agreement :: The gap is in what was agreed.
+- Withhold payment for the sprints already accepted under the present terms :: The vendor met the terms.
+- Give the rework to your own developers each sprint and say nothing to the vendor :: The problem continues at your cost.
+- End the contract immediately for breach and look for a different supplier :: No breach has occurred.
+= Improve the agreement and manage performance.
+~ Code reviewed, tested and documented before acceptance.
+! Shared definition of done
+
+# R5 H I construction S 1
+A precast supplier needs 14 weeks. The schedule shows installation in 16 weeks and the order is not placed. Design approval takes 3 weeks. What does this mean?
++ The panels are already likely to be late, so act and report now :: Approval plus lead time is 17 weeks.
+- There are two weeks of spare time, so the order can wait until next month :: The approval time was ignored.
+- Nothing needs doing until the supplier confirms that it cannot meet the date :: The sum already shows it.
+- The installation date should be removed from the schedule until panels arrive :: Removing dates hides the problem.
+= Include all steps in procurement lead time.
+~ Early release of the first panels may help.
+! Procurement lead time
+
+# R5 P V government S 2
+A statement of work is unclear and bidders ask many differing questions. What should the buyer do?
++ Issue the same written clarification to all bidders and extend time if needed :: Fairness and clear requirements reduce later claims.
+- Answer each bidder privately in whatever detail that bidder asks for on the phone :: Bidders get unequal information.
+- Decline to answer any question so that no bidder can claim to have been favoured :: Offers will rest on guesses.
+- Award to whichever bidder asked fewest questions :: Silence is not understanding.
+= Keep procurement fair and clear.
+~ A bidders' conference with minutes sent to all.
+! Fair clarification
+
+# R6 P I engineering D 5
+A project has BAC 500,000, EV 200,000 and AC 250,000. What is the estimate to complete, if current cost performance continues?
++ 375,000 :: CPI is 0.8, so remaining 300,000 of work needs 300,000 ÷ 0.8.
+- 300,000 :: This is the remaining budgeted work without using the cost index.
+- 625,000 :: This is the estimate at completion, not what remains to be spent.
+- 250,000 :: This simply repeats the amount already spent on the project so far.
+= ETC = (BAC − EV) ÷ CPI when current cost performance is expected to continue.
+~ EAC = 250,000 + 375,000 = 625,000.
+! Estimate to complete
+
+# R6 A V it S 4
+A sponsor funding an adaptive product asks for a monthly financial view. What is most useful?
++ Spend against the funded capacity, value delivered and the forecast :: It links money to results.
+- The number of story points each individual developer has completed in the month :: This is not a financial view.
+- A statement that agile teams do not report on money during product development :: Sponsors need oversight.
+- Every receipt and timesheet for the month, sent without any summary or analysis :: Raw data hides the picture.
+= Report finances in a way that supports decisions.
+~ Burn rate, releases shipped, next quarter's outlook.
+! Agile financial reporting
+
+# R6 H I construction S 3
+Invoices arrive months after work is done, so the cost report always looks healthy. What should the project manager do?
++ Record accrued cost for work done but not yet billed :: Performance needs cost matched to work.
+- Report only paid invoices :: The report understates cost.
+- Ask suppliers to stop sending invoices until the project has reached its end :: This worsens the gap.
+- Add a flat ten percent to every monthly report without explaining the reason :: A guess replaces real accrual.
+= Track committed and accrued cost so that reports match the work actually done.
+~ Concrete poured in May counts in May.
+! Accruals
+
+# R6 P B general K 2
+What is the cost baseline used for?
++ Measuring cost performance over time :: It is the approved time-phased budget.
+- Recording the names of the people who are permitted to approve each invoice :: That is an authority matrix.
+- Listing the defects found in each deliverable and the cost of fixing each one :: That is a quality log.
+- Holding the management reserve for work that nobody has yet identified :: Management reserve sits outside it.
+= The cost baseline is the S-curve against which EV and AC are compared.
+~ Planned spend by month, including contingency.
+! Cost baseline
+
+# R7 P I construction S 2
+Which plan best prevents defects in a large tiling package?
++ Approve a sample area, train the crews to it and check early rooms closely :: Prevention and early checks cost least.
+- Inspect every room after all the tiling in the building has been completed :: Faults would be repeated everywhere.
+- Add a ten percent allowance so that any failed tiling can be laid a second time :: This funds defects.
+- Rely on the tiling firm's warranty to cover anything that is found after handover :: It does not prevent defects.
+= Plan quality processes that prevent, then detect.
+~ A mock-up room signed by the architect.
+! Prevention
+
+# R7 A V it D 5
+A team's escaped defects rose while its test coverage figure also rose. What should it do?
++ Examine which defects escape and whether tests check what matters :: A coverage number can rise without better tests.
+- Celebrate the coverage result, since higher coverage means that quality improved :: The outcome measure worsened.
+- Stop measuring escaped defects :: The user-facing signal is lost.
+- Set a still higher coverage target and require every team member to meet it :: It may add more weak tests.
+= Judge measures against outcomes.
+~ Tests may run code without asserting results.
+! Meaningful metrics
+
+# R7 H I manufacturing S 4
+A cheaper packaging material meets strength tests but cannot be recycled where customers live. What should the project manager do?
++ Include disposal and customer impact in the comparison before deciding :: Quality decisions weigh whole-life and sustainability costs.
+- Choose it, because passing the strength test is all that quality requires here :: Other requirements exist.
+- Choose it and leave recycling to customers :: The impact is still the product's.
+- Reject every cheaper material on principle, without comparing its effects further :: Decisions need analysis.
+= Weigh cost of quality and sustainability together.
+~ A recyclable option may avoid a future levy.
+! Sustainability
+
+# R7 P V healthcare N 1
+Users ask for a system that is "fast". What makes this a usable quality requirement?
++ A measurable target, such as records opening within two seconds at peak :: It can be designed for and tested.
+- A promise from the supplier that the system will be the fastest one available :: Not measurable for this use.
+- A note that the team should use its best judgement about what counts as fast :: Judgements will differ.
+- A requirement that users report any time the system seems slow after launch :: Too late and subjective.
+= State quality in testable terms.
+~ Define peak as 200 concurrent users.
+! Testable requirements
+
+# R8 P I construction S 3
+A task needs 60 person-days and three equally productive workers are available full time. Other things equal, what duration is expected?
++ 20 days :: 60 ÷ 3 = 20 working days.
+- 60 days, because the amount of effort stays the same whoever does the work :: Effort is shared between them.
+- 180 days, found by multiplying the effort by the number of workers assigned :: This reverses the relation.
+- 3 days, since three workers are each counted as taking one day on the task :: Far too little effort.
+= Duration depends on effort and resources, within limits.
+~ Adding a tenth worker to a small room would not keep helping.
+! Effort and duration
+
+# R8 P V engineering N 5
+What turns a schedule into a schedule baseline?
++ Approval of it as the reference for measuring progress :: Changes then go through control.
+- Printing it and placing a copy on the wall of each site office where people work :: Display is not approval.
+- Updating it daily so that it always matches whatever has actually happened :: That would erase variance.
+- Adding a finish date that the sponsor mentioned in an informal conversation :: Not an approved plan.
+= A baseline is approved and then held.
+~ Variance is measured against it.
+! Schedule baseline
+
+# R8 A I it S 1
+A product must show progress to a trade fair on a fixed date. How should the schedule be built?
++ Fix the date, order by value and let scope flex around the fair :: Timeboxed delivery suits a fixed date.
+- List every feature, estimate each and move the fair to match the total effort :: The fair cannot move.
+- Plan all features for the final week so that the demonstration is most complete :: Risk of nothing working is high.
+- Avoid planning releases, since fixed dates do not belong in agile development :: Agile work handles fixed dates well.
+= Choose a schedule form that fits the approach and constraint.
+~ A releasable version exists four weeks before the fair.
+! Timeboxing
+
+# R8 H E construction A 3
+Network: A (3 days) precedes B (4) and C (6). D (2) follows both B and C. What is the project duration?
++ 11 days :: A, C, D is 3 + 6 + 2.
+- 9 days, following the path through A, then B, and finally D :: This is the shorter path.
+- 15 days, adding together the durations of all four activities :: B and C run in parallel.
+- 8 days, counting only activities B and C and the final activity :: This omits A and adds parallel work wrongly.
+= The longest path sets the duration.
+~ B has 2 days of float.
+! Forward pass
+
+# R9 P I construction S 1
+Which is the best evidence that a floor slab activity is complete?
++ It has passed its inspection against the stated criteria :: Completion should be verified.
+- The crew leader says that it is essentially finished apart from small matters :: Opinion, with work outstanding.
+- The full budget for the activity has already been spent according to the report :: Spending is not completion.
+- The planned finish date in the schedule has now passed without any complaint :: Dates do not show the state.
+= Assess progress on verifiable criteria.
+~ Level survey and strength result on file.
+! Verifying completion
+
+# R9 A V it N 4
+A release burnup shows completed work rising steadily while the total scope line rises just as fast. What should be communicated?
++ Progress is steady but scope growth is keeping the finish no closer :: The gap between the lines is not shrinking.
+- The release is on track :: Only the gap matters.
+- The team is slowing down, since the finish date is not getting any nearer :: Completion rate is steady.
+- Nothing needs saying until the two lines cross at some point in the future :: They may never cross.
+= Read both lines and discuss scope choices.
+~ Agree what moves to a later release.
+! Burnup charts
+
+# R9 H I government S 2
+Decisions made in meetings are lost and later disputed. Which artifact should be kept current?
++ A decision log with date, owner and reason :: It preserves what was decided and why.
+- A seating record showing where each person sat during every project meeting :: It records nothing useful.
+- A risk register holding every decision entered as though it were a risk :: Decisions are not uncertain events.
+- A Gantt chart with a new activity added for each meeting that takes place :: It does not capture decisions.
+= Manage artifacts that serve the project's memory.
+~ One line per decision is enough.
+! Decision log
+
+# R9 P V finance D 1
+A project manager reports 200 completed test cases as progress. The steering group asks whether the system will be ready. Which measure answers better?
++ Pass rate and open severe defects against exit criteria :: It speaks to readiness.
+- The total number of test cases written by the team since testing first began :: Writing is activity.
+- The average number of test cases each tester has executed in a working day :: It measures pace only.
+- The number of pages in the test report prepared for the steering group meeting :: Length says nothing.
+= Choose metrics tied to the question.
+~ Zero severe defects and 95 percent pass.
+! Readiness metrics
+
+# R10 P I government S 1
+A deliverable meets all agreed acceptance criteria, but the approver delays signing while asking for one more feature. What should the project manager do?
++ Seek approval on the agreed criteria and handle the new feature separately :: Acceptance rests on what was agreed.
+- Build the feature immediately :: Scope expands without control.
+- Record the deliverable as accepted on the approver's behalf and close the item :: This falsifies approval.
+- Leave the item open without comment until the approver chooses to sign it :: Closure stalls.
+= Separate acceptance from new requests.
+~ Show the signed criteria and log the request.
+! Obtaining approval
+
+# R10 A B it K 2
+When should closure criteria be agreed?
++ Early, before the work they judge is done :: People then know what finishing means.
+- At the closing meeting, once everyone has seen what the team managed to deliver :: Criteria would bend to results.
+- After handover, when operations report whether they are content with the product :: Too late to guide work.
+- Only if a disagreement about completion arises between the parties involved :: Dispute is then likely.
+= Define done early and confirm it at the end.
+~ Performance, training and documents listed.
+! Closure criteria
+
+# R10 H V manufacturing S 4
+After handover, the final retention payment to a contractor is due but two listed defects remain. What should the project manager do?
++ Follow the contract, confirming the defects are fixed before releasing the sum :: Closing contracts includes verifying obligations.
+- Release the full retention now to close the project's accounts before month end :: Leverage to fix the defects is lost.
+- Keep the whole sum indefinitely even after the contractor corrects the defects :: This may breach the contract.
+- Ask operations to repair the defects and charge nothing back to the contractor :: The owner pays for another's fault.
+= Close procurements according to their terms.
+~ An inspection certificate triggers release.
+! Contract closure
+
+# R10 P E mining N 3
+A conveyor passes performance tests, yet operations refuses to take it, saying they were never involved. What most likely failed, and what now?
++ Transition planning; agree readiness criteria with operations and close the gaps :: Handover needs the receiver's involvement.
+- Testing; repeat the performance tests until operations agrees to accept results :: The tests are not disputed.
+- Procurement; replace the conveyor supplier before any further handover talks :: The supplier is not the cause.
+- Nothing; transfer ownership on paper because the technical criteria are met :: An unready owner cannot run it.
+= Validate readiness for transition with those who receive.
+~ Spares, training and permits on a joint checklist.
+! Operational acceptance
+
+# B1 P I construction S 2
+What should define whether a housing project succeeded?
++ Measures agreed with the sponsor, including cost, time, quality and use :: Success is defined in advance and broadly.
+- Whether the project team enjoyed working together over the course of the project :: Welcome but not the measure.
+- Whichever figures look most favourable when the closing report is being written :: This is not honest measurement.
+- The finish date alone, since a building that is on time has met its purpose :: Quality and use matter too.
+= Define success metrics at the start.
+~ Units occupied within three months of handover.
+! Defining success
+
+# B1 A V government N 1
+A department requires monthly written reports; the agile team shows working software every two weeks. Reporting effort is high and both audiences complain. What is best?
++ Agree with the governance body how review evidence can meet its reporting needs :: Governance can be tailored while keeping oversight.
+- Stop the written reports, as working software is the only true sign of progress :: The requirement still applies.
+- Stop the software reviews so that the team has time to write fuller reports :: Early feedback is lost.
+- Have the team keep both unchanged and add overtime to cover the extra writing :: The waste remains.
+= Fit reporting to the delivery approach by agreement.
+~ Review notes plus a one-page financial sheet.
+! Tailoring reporting
+
+# B1 H I it S 3
+A team does not know which risks it may handle itself. What should governance provide?
++ Thresholds stating which risks the team owns and which must be escalated :: Clear limits let teams act with confidence.
+- A rule that each risk, however small, goes to the steering group for approval :: Decisions would jam.
+- A statement that the team should use common sense in each individual case :: No clear boundary.
+- A single owner for all risks, chosen from outside the project organisation :: Team knowledge is lost.
+= Set escalation paths and thresholds.
+~ Impact above two weeks or a set cost goes up.
+! Risk thresholds
+
+# B1 P E finance N 1
+A subsidiary runs a project under its own procedures. The parent group's policy sets stricter approval limits. What should the project manager do?
++ Confirm which rules apply and build governance that satisfies them :: Organisational policy frames project governance.
+- Use the subsidiary's looser limits :: Group policy may bind.
+- Choose whichever limit suits each decision at the time that it is being made :: Inconsistent and uncontrolled.
+- Split large purchases into small ones :: This evades a control.
+= Verify applicable governance before setting thresholds.
+~ Ask group finance and record the answer.
+! Policy hierarchy
+
+# B2 P I engineering S 1
+A project will import equipment with radio transmitters. What should the project manager do about compliance?
++ Identify the approvals required with specialists and plan them into the schedule :: Requirements must be known early enough to meet.
+- Assume that equipment sold abroad may be used here without any further approval :: Rules differ between countries.
+- Wait for customs to raise the matter when the equipment arrives at the port :: Delay or seizure may follow.
+- Ask the supplier to label the crates as ordinary electrical goods for shipping :: This is false declaration.
+= Confirm compliance requirements early.
+~ Type approval may take months.
+! Regulatory approvals
+
+# B2 A I it S 4
+How can an agile team keep track of compliance as it delivers?
++ Include compliance checks in the definition of done and keep the evidence :: Each increment is verified and traceable.
+- Do one compliance review in the week before the final release to customers :: Late findings cause heavy rework.
+- Ask each developer to state at the daily stand-up that their work is compliant :: A statement is not evidence.
+- Leave compliance entirely to the legal department once the product is live :: Breaches occur first.
+= Measure compliance continually.
+~ Automated access-control tests in the build.
+! Continuous compliance
+
+# B2 H V manufacturing N 2
+A hazard review finds three gaps: missing guard on a running press, an out-of-date signboard and an unfiled training sheet. Which comes first?
++ The missing guard, because people can be seriously hurt now :: Classify by threat and consequence.
+- The training sheet, because paperwork gaps are what auditors are most likely to see :: Audit visibility is not risk.
+- The signboard, because it is the cheapest and quickest of the three to correct :: Ease is not severity.
+- All three together next month :: The danger cannot wait.
+= Prioritise compliance threats by severity.
+~ Stop the press until the guard is fitted.
+! Compliance priority
+
+# B2 P B general K 3
+What is a possible consequence of project noncompliance?
++ Fines, stoppage, harm to people and loss of reputation :: Effects reach beyond the schedule.
+- A guaranteed early finish :: Stoppages usually delay.
+- Lower risk overall, as there are fewer rules for the project team to follow :: Risk rises.
+- No consequence, provided that the project stays within its approved budget :: Budget does not excuse breaches.
+= Weigh consequences when planning compliance work.
+~ A stop order halts the whole site.
+! Consequences
+
+# B3 A V it S 3
+A regulated product uses sprints, but changes to validated functions need documented approval. How should change be handled?
++ Let the backlog flow, with an added approval step for validated functions :: Tailor control to the risk of the change.
+- Send every backlog refinement through the full change board before planning :: Needless delay for low-risk items.
+- Apply no approval to any item, because agile teams welcome changing requirements :: Regulation still applies.
+- Freeze the validated functions so that no change to them can ever be requested :: Necessary fixes become impossible.
+= Combine adaptive flow with required control.
+~ Tag affected stories for quality sign-off.
+! Controlled change
+
+# B3 P I construction S 1
+A client verbally tells a foreman to move a wall. What should happen?
++ The request is recorded and assessed through change control before work :: Verbal instructions bypass analysis.
+- The foreman moves it straight away :: Cost and safety are unchecked.
+- The foreman ignores it and says nothing, as he takes orders only from his manager :: The client's need is lost.
+- The wall is moved and the drawings are corrected later if anyone asks about it :: Records and approvals fail.
+= All changes follow the process.
+~ "I will log it today and come back with the effect."
+! Verbal change
+
+# B3 H V finance N 4
+After several approved changes, the team works from one scope list and finance from an older budget. What failed?
++ Updating all affected baselines and documents after approval :: A change is not complete until records agree.
+- The initial analysis of each change :: Approval was not the fault.
+- The number of board meetings :: Frequency does not update records.
+- The team's estimate of effort :: Estimates do not sync documents.
+= Update documentation across functions.
+~ One change log drives both updates.
+! Consistent baselines
+
+# B3 P E engineering N 1
+A change would save money but shifts risk to operations, who are not on the change board. What should the project manager do?
++ Include operations' assessment in the impact analysis put to the board :: Decisions need the full impact.
+- Present only the saving :: The board decides blind to risk.
+- Approve it herself to secure the saving before operations can raise objections :: This exceeds authority and hides impact.
+- Reject it without analysis :: It may be acceptable with controls.
+= Assess impact on all affected parties.
+~ Maintenance hours may rise for ten years.
+! Impact analysis
+
+# B4 A I it S 4
+A blocker raised on Monday is still open on Thursday, though the daily stand-up noted it each day. What is missing?
++ An owner taking action on it, with follow-up until cleared :: Reporting is not resolving.
+- A longer stand-up in which each blocker is discussed in full technical detail :: Discussion alone does not clear it.
+- A separate chart that counts the number of days every blocker has been open :: Measurement is not action.
+- A rule that blockers are mentioned only once, to keep the stand-up brief :: It would then be forgotten.
+= Give each impediment an owner who acts, then reassess until it is cleared.
+~ "I will call the network team at nine."
+! Blocker ownership
+
+# B4 H I construction S 2
+Which impediment deserves attention first?
++ An expired permit that stops all excavation from tomorrow :: Its effect is large and immediate.
+- A printer in the site office that has been slow for the past two weeks :: Minor effect.
+- A request to repaint the meeting room before the next client visit in May :: Not an impediment to work.
+- A delivery of tiles needed in four months that is now one day later than stated :: There is ample time.
+= Rank impediments by how much work they stop and how soon.
+~ Renew the permit today.
+! Urgency and impact
+
+# B4 P V government S 1
+A data file needed from another agency is late. The team can do other work for two weeks. How should the project manager treat this?
++ As an issue: set the date it will block work and act before then :: Know the impact and time available.
+- As nothing yet, since the team still has other things to keep it occupied :: The window will close.
+- As a crisis: stop all work and escalate to the agency head this afternoon :: Disproportionate to the impact.
+- As a lesson learned to be recorded when the project reaches its closing stage :: It needs action now.
+= Judge the impact of an impediment.
+~ Escalate if not received by day eight.
+! Impact judgement
+
+# B4 P E mining N 5
+A monitored risk says a river crossing "may become impassable". Water is rising and trucks were turned back once this morning. What is the project manager's best action?
++ Treat it as an issue, activate the planned response and inform stakeholders :: The event is now occurring.
+- Keep it as a risk until the crossing has been closed for one full working day :: Waiting loses response time.
+- Raise its probability score in the register and review it at the weekly meeting :: Scoring is no longer the need.
+- Remove it from the register, since a risk that happens was badly forecast :: It needs handling and a record.
+= Recognise when a risk has become an issue.
+~ Switch haulage to the longer ridge road.
+! Trigger events
+
+# B5 P I it S 1
+Which technique helps a team surface risks that nobody has yet written down?
++ A facilitated workshop using prompts such as categories and past projects :: Varied views uncover more.
+- Copying the previous project's register and changing only the project name :: New risks would be missed.
+- Asking the sponsor alone to list the three things that worry her the most :: One view is too narrow.
+- Waiting until problems occur and entering each into the register afterwards :: Those are issues.
+= Identification uses many sources and people.
+~ Pre-mortem: "It is next year and we failed. Why?"
+! Identifying risks
+
+# B5 A V finance D 2
+A risk has a 30 percent chance of costing 200,000. A response costs 25,000 and cuts the chance to 5 percent. On expected value, what is the result?
++ Worthwhile: expected total falls from 60,000 to 35,000 :: 25,000 plus 5% of 200,000 is 35,000.
+- Not worthwhile: the response costs money and the risk still remains afterwards :: Residual risk is priced in.
+- Neutral: the expected total stays at 60,000 whether or not the response is used :: It falls to 35,000.
+- Worthwhile only if the chance of the risk can be reduced all the way to zero :: A partial cut already pays.
+= Compare expected cost with and without the response, including its price.
+~ Also consider whether 200,000 at once could be borne.
+! Expected monetary value
+
+# B5 H I engineering S 4
+What should a risk response plan name for each significant risk?
++ The action, the owner and the trigger :: Someone must act at the right time.
+- The name of the person who first noticed the risk and the date of that meeting :: History, not a plan.
+- A promise that the risk will not occur if the project team stays attentive :: Not a response.
+- The full budget of the project, so that readers can judge how serious it is :: Irrelevant to the action.
+= Plan responses with ownership and triggers.
+~ "If delivery is unconfirmed by 1 March, order from the second supplier."
+! Response planning
+
+# B5 P V government S 5
+The risk register was last opened at project start. What is the main problem?
++ It no longer reflects current threats, so decisions rest on stale information :: A register is a living record.
+- The file may have become too large to open on the computers used by the team :: Not the concern.
+- The auditors prefer registers to be printed on paper and signed each quarter :: No such basis.
+- Nothing, provided the risks listed at the start were identified with care :: Conditions change.
+= Keep the register current as threats, owners and responses change.
+~ Review owners and new risks monthly.
+! Living register
+
+# B6 P I manufacturing S 1
+The same tooling delay has appeared in the lessons of three past projects. What does this suggest?
++ Lessons are recorded but not acted on, so the process itself should change :: Learning means changed practice.
+- The lessons database is working well :: Repetition shows failure.
+- Tooling delays cannot be avoided, so future plans need not mention them at all :: That abandons improvement.
+- Each project manager should keep lessons privately to avoid repeating entries :: Sharing is needed.
+= Turn lessons into process and template changes.
+~ Add tooling order as an early milestone in the template.
+! Acting on lessons
+
+# B6 A I it S 2
+A team tries a new review practice. How should it decide whether to keep it?
++ Agree a measure and a trial period, then check the result :: Treat improvements as experiments.
+- Keep it permanently, because stopping a new practice shows a lack of commitment :: Unhelpful practices should go.
+- Drop it after the first day if any member finds that it feels unfamiliar to use :: Too short to judge.
+- Let the project manager decide privately without looking at any of the results :: Evidence and team are ignored.
+= Inspect and adapt: judge a new practice by data gathered over a trial.
+~ Two sprints, compare escaped defects.
+! Experiments
+
+# B6 H V construction N 3
+A superior method for curing concrete was found on site, but the company standard still shows the old one. What should the project manager do?
++ Propose the change to the standard's owner with the site evidence :: Organisational assets improve through their owners.
+- Rewrite the company standard herself and email it to every other site manager :: Bypasses ownership and review.
+- Use the new method quietly and leave the standard as it is to avoid paperwork :: Others cannot benefit or check it.
+- Forbid the new method on site until the standard happens to be revised someday :: A gain is lost.
+= Update organisational process assets properly.
+~ Cube strength results support the proposal.
+! Updating standards
+
+# B6 P B general K 2
+What keeps an improvement process useful?
++ Regular review of whether its actions produce results :: The process itself is improved.
+- Collecting as many suggestions as possible whether or not any of them are used :: Volume without action.
+- Holding it only when a major failure has embarrassed the organisation publicly :: Reactive only.
+- Keeping its records secret :: Learning cannot spread.
+= Keep improvement processes current by checking that their actions bring results.
+~ Retire steps that add nothing.
+! Maintaining improvement
+
+# B7 P I finance S 2
+A reorganisation moves the project's users into a new division with different priorities. What should the project manager assess?
++ How requirements, sponsorship and adoption are affected :: The change may alter the project's basis.
+- Only whether the users will now sit on a different floor of the same building :: Location is a minor point.
+- Nothing, since the project charter was approved before the reorganisation began :: Approval does not freeze reality.
+- Whether the new division's logo should replace the old one on project documents :: Cosmetic.
+= Judge the effect of organisational change.
+~ Meet the new division head early.
+! Reorganisation
+
+# B7 A V government N 1
+An organisation that rewards individual heroics asks for an agile team with shared ownership. What risk should be raised?
++ Reward and culture may work against the shared behaviour wanted :: Culture shapes whether the approach can work.
+- Agile teams cost more because each member must be paid the same salary as others :: Not a requirement.
+- Shared ownership means that no work can be planned more than one day ahead :: Untrue.
+- The team will need a separate building to keep it away from other employees :: Not necessary.
+= Assess culture and address conflicting incentives.
+~ Add team goals to appraisals.
+! Culture and incentives
+
+# B7 H I healthcare S 3
+A new pharmacy system will shift checking tasks from pharmacists to technicians. What should the project manager ensure?
++ The effect on roles is assessed, agreed with leaders and supported by training :: The project changes how the organisation works.
+- The technicians learn of their new tasks from the system screens on launch day :: Unprepared staff risk errors.
+- The change in tasks is left out of project documents so that it is not disputed :: Hidden changes breed distrust.
+- The pharmacists continue all checks indefinitely :: The intended benefit is lost.
+= Plan for the project's effect on the organisation.
+~ Professional rules on who may check must be confirmed.
+! Role changes
+
+# B7 P E manufacturing N 2
+A merger is announced but not completed. Both firms run similar system projects. What is most sensible?
++ Raise the overlap with sponsors and avoid hard-to-reverse spending until decided :: Judge how the change may affect the project.
+- Speed up spending so that your system is too costly to drop when the firms join :: Wasteful and self-serving.
+- Cancel your project immediately on the day of the announcement without consulting :: The decision belongs to sponsors.
+- Continue exactly as planned and refuse to discuss the other firm's similar work :: Risk of duplicate waste.
+= Keep options open during organisational uncertainty.
+~ Proceed with design, defer licences.
+! Merger uncertainty
+
+# B8 P I construction S 3
+Steel prices rise sharply after a trade dispute. What should the project manager do?
++ Analyse the effect and present options such as design, timing or funding :: Leaders need choices with impacts.
+- Replace the specified steel with a cheaper grade without telling the designer :: Unsafe and uncontrolled.
+- Keep reporting the old estimate until the steel invoices actually arrive on site :: Misleading forecast.
+- Use management reserve straight away without any request to the person holding it :: Exceeds authority.
+= Recommend options for external changes.
+~ Early bulk order may limit exposure.
+! Price shock
+
+# B8 A I it S 1
+How does a product team best notice relevant external changes?
++ Assign scanning of regulation, market and technology and review it regularly :: Noticing needs an owner and a rhythm.
+- Rely on someone happening to mention important news in casual conversation :: Unreliable.
+- Look only at the team's own velocity and defect charts at each retrospective :: These are internal.
+- Wait for customers to cancel before asking what has changed in the market :: Too late.
+= Survey external changes deliberately.
+~ Ten minutes on outside changes at each release planning.
+! Scanning
+
+# B8 H E government N 2
+A court ruling changes how personal data may be shared, affecting one of four workstreams. What should the project manager do first?
++ Get expert advice on what the ruling requires and assess the affected scope :: Understand the effect before deciding.
+- Halt all four workstreams until every possible legal question has been settled :: Unaffected work can continue.
+- Continue the affected workstream :: The law applies now.
+- Delete the affected workstream from the plan without any discussion or approval :: Uncontrolled change.
+= Judge the effect on scope or backlog.
+~ Data sharing may be redesigned with consent.
+! Legal change
+
+# B8 P V mining N 4
+A two-year project assumed a stable exchange rate. The currency has now lost a fifth of its value. What is the best practice going forward?
++ Reassess costs now and set triggers for reviewing the rate for the rest of the work :: Environment needs continuing review.
+- Note the fall once and keep the original budget as the forecast until completion :: The forecast is wrong.
+- Stop buying any imported item, whatever the project needs in order to function :: Scope may fail.
+- Wait until the project ends to calculate how much the currency fall has cost :: No chance to act.
+= Keep reviewing external conditions.
+~ Price imports in stable currency where allowed.
+! Currency change
