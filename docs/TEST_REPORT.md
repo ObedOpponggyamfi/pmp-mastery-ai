@@ -35,3 +35,6 @@ The build succeeds. The APK has no internet permission.
 - PDF text extraction on large real books inside the app (EPUB and Word books were read correctly with the same reader code on a computer)
 - Reminder notifications arriving at the set time
 - Review of question content by a PMP expert
+
+## Stripped build
+The delivered APK is the release build with unused code removed (about 16.6 MB, was 35.7 MB). `tools/smoke.py` (CI job `smoke`, commit message contains `[smoke]`) installs it over the debug build on an emulator and checks: the study plan is kept, a practice question is marked, the 180-question exam starts, lessons and tutor work, and a PDF is added, read and opened. Not covered: a real phone, the optional on-device AI model, password-protected PDFs, and the other screens.
