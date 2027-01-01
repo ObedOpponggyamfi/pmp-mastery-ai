@@ -26,11 +26,12 @@ android {
         // It is not a release key. Create a private one before publishing on Google Play.
         getByName("debug") { storeFile = file("debug-signing.p12"); storeType = "PKCS12"; storePassword = "android"; keyAlias = "androiddebugkey"; keyPassword = "android" }
     }
-    buildTypes { release { isMinifyEnabled = false } }
+    // The release build strips unused code. It keeps the test key so it installs over earlier builds and keeps the learner's data.
+    buildTypes { release { isMinifyEnabled = true; isShrinkResources = true; signingConfig = signingConfigs.getByName("debug"); proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro") } }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     buildFeatures { compose = true; buildConfig = true }
     packaging {
-        resources.excludes += setOf("META-INF/{AL2.0,LGPL2.1}", "META-INF/LICENSE*", "META-INF/versions/9/OSGI-INF/MANIFEST.MF")
+        resources.excludes += setOf("META-INF/{AL2.0,LGPL2.1}", "META-INF/LICENSE*", "META-INF/versions/9/OSGI-INF/MANIFEST.MF", "org/bouncycastle/pqc/**")
         jniLibs.useLegacyPackaging = true
     }
     lint { abortOnError = false; checkReleaseBuilds = false }

@@ -25,13 +25,16 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p out
-          ./gradlew :engine:test :app:assembleDebug --console=plain 2>&1 | tee out/build.log
+          ./gradlew :engine:test :app:assembleDebug :app:assembleRelease --console=plain 2>&1 | tee out/build.log
       - name: Check that the APK cannot use the internet
         run: |
           BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
           $BT/aapt2 dump badging app/build/outputs/apk/debug/app-debug.apk > out/badging.txt
           $BT/apksigner verify --print-certs app/build/outputs/apk/debug/app-debug.apk > out/signature.txt
           ! grep -E "INTERNET|ACCESS_NETWORK" out/badging.txt
+          $BT/aapt2 dump badging app/build/outputs/apk/release/app-release.apk > out/badging-release.txt
+          $BT/apksigner verify --print-certs app/build/outputs/apk/release/app-release.apk > out/signature-release.txt
+          ! grep -E "INTERNET|ACCESS_NETWORK" out/badging-release.txt
       - name: Collect
         if: always()
         run: |
@@ -39,6 +42,7 @@ jobs:
           cp engine/build/test-results/test/*.xml out/unit/ 2>/dev/null || true
           cp -r app/schemas/* out/schemas/ 2>/dev/null || true
           cp app/build/outputs/apk/debug/app-debug.apk out/PMP-Mastery-AI.apk 2>/dev/null || true
+          cp app/build/outputs/apk/release/app-release.apk out/PMP-Mastery-AI-small.apk 2>/dev/null || true
       - name: Publish the results to the ci-build branch
         if: always()
         run: |
@@ -93,3 +97,44 @@ jobs:
           cd out && git init -q -b ci-emulator && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A && git commit -qm "CI results for ${{ github.sha }}"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ci-emulator
+
+  smoke:
+    if: ${{ contains(github.event.head_commit.message, '[smoke]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/share/swift
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Compile before starting the emulator
+        run: |
+          set -o pipefail
+          mkdir -p out
+          ./gradlew assembleDebug assembleRelease -Pabis=x86_64 --console=plain 2>&1 | tee out/compile.log
+      - name: Tests on an emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: default
+          arch: x86_64
+          profile: pixel_5
+          ram-size: 4096M
+          disk-size: 5000M
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          disable-animations: true
+          script: python3 tools/smoke.py
+      - name: Publish the results to the ci-smoke branch
+        if: always()
+        run: |
+          # A branch and not a build artifact, so it does not use the account's artifact storage
+          echo "commit=${{ github.sha }} result=${{ job.status }}" > out/status.txt
+          cd out && git init -q -b ci-smoke && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "CI results for ${{ github.sha }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ci-smoke
