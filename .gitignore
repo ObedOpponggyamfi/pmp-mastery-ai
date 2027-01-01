@@ -10,3 +10,6 @@ local.properties
 captures/
 __pycache__/
 .kotlin/
+# Private signing keys must never be committed. The public test key is the only exception.
+*.p12
+!app/debug-signing.p12

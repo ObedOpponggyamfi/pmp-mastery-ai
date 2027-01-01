@@ -22,7 +22,12 @@ GitHub Actions builds and tests every push. Results go to the `ci-build` and `ci
 `tools/engine.sh` compiles and tests the engine alone, with only Java and Gradle installed.
 
 ## Signing
-`app/debug-signing.p12` is a **test** key with a public password, kept so that each test build installs over the last one.
-Before a public release, create a private key and keep it out of this repository.
+The app on the tester page is signed with a private release key that is not in this repository. Its certificate SHA-256 is
+
+`532826442e3451cea879934b7bf4e8518fe86dac66e5414b2d31aa2bedfc5ace`
+
+To release an update, raise `versionCode`, build, then run `tools/sign_release.sh` with the private key and put the result in `docs/`. Updates only install over the earlier app when they use the same key.
+
+`app/debug-signing.p12` is a **test** key with a public password, for development builds only, including the ones on the `ci-build` branch. Never give volunteers an app signed with it.
 
 PMP, PMI and PMBOK are marks of the Project Management Institute, Inc. This app is independent and is not endorsed by PMI.
