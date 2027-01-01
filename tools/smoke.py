@@ -39,7 +39,7 @@ def finish(rc):
     if bad: note('FAIL: crash in log: ' + '\n'.join(bad[:10])); rc = 1
     note('RESULT: ' + ('PASS' if rc == 0 else 'FAIL')); sys.exit(rc)
 
-sh('logcat', '-c'); sh('shell', 'settings', 'put', 'global', 'hide_error_dialogs', '1')
+sh('logcat', '-c'); sh('shell', 'settings', 'put', 'secure', 'immersive_mode_confirmations', 'confirmed'); sh('shell', 'settings', 'put', 'global', 'hide_error_dialogs', '1')
 sh('push', 'app/src/androidTest/assets/sample.pdf', '/sdcard/Download/sample.pdf')
 note(sh('install', '-r', 'app/build/outputs/apk/debug/app-debug.apk').strip())
 start(); see('Today', 180)
